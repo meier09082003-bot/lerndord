@@ -1,0 +1,31 @@
+{
+  "kachel": "tal_viertel_b",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 205,
+      "breite": 258,
+      "art": "thema"
+    },
+    {
+      "x": 278,
+      "unten": 368,
+      "breite": 258,
+      "art": "thema"
+    },
+    {
+      "x": 923,
+      "unten": 369,
+      "breite": 258,
+      "art": "thema"
+    },
+    {
+      "x": 600,
+      "unten": 532,
+      "breite": 251,
+      "art": "thema"
+    }
+  ]
+}

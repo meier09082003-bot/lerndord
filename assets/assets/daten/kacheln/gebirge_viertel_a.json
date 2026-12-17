@@ -1,0 +1,31 @@
+{
+  "kachel": "gebirge_viertel_a",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 207,
+      "breite": 258,
+      "art": "thema"
+    },
+    {
+      "x": 278,
+      "unten": 367,
+      "breite": 258,
+      "art": "thema"
+    },
+    {
+      "x": 923,
+      "unten": 367,
+      "breite": 258,
+      "art": "thema"
+    },
+    {
+      "x": 600,
+      "unten": 526,
+      "breite": 249,
+      "art": "thema"
+    }
+  ]
+}

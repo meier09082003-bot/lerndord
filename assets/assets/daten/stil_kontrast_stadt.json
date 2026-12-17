@@ -1,0 +1,50 @@
+{
+  "name": "Stufe 4 mit Farbschema B (frisch) – Boden bunt und frisch, Gebaeude kraeftig",
+  "boden": {
+    "saettigung": 1.0,
+    "helligkeit": 1.0,
+    "hinweis": "Kacheln sind bereits mit Farbschema B vorgefaerbt; zur Laufzeit kein Filter."
+  },
+  "gebaeude": {
+    "saettigung": 1.25,
+    "kontrast": 1.12
+  },
+  "schatten": {
+    "deckkraft": 0.75,
+    "versatz_x_anteil": 0.06,
+    "versatz_y_anteil": 0.045,
+    "weichzeichner_anteil": 0.03,
+    "farbe": [
+      25,
+      30,
+      40
+    ]
+  },
+  "umriss": {
+    "breite_px_bei_2k": 7,
+    "deckkraft": 0.9,
+    "farbe": [
+      30,
+      35,
+      45
+    ]
+  },
+  "verstaubt_filter": {
+    "saettigung": 0.35,
+    "grau_mischung": 0.25,
+    "grau": [
+      150,
+      145,
+      135
+    ],
+    "helligkeit": 0.92
+  },
+  "farbschema_b_vorfaerbung": {
+    "saettigung": 1.25,
+    "helligkeit": 1.04,
+    "gruen_verschiebung": 14,
+    "wasser_verschiebung": 18,
+    "waerme": 4,
+    "werkzeug": "werkzeuge/kachel_farbe.py"
+  }
+}

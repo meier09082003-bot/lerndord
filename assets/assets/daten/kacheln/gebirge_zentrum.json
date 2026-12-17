@@ -1,0 +1,31 @@
+{
+  "kachel": "gebirge_zentrum",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 362,
+      "breite": 227,
+      "art": "rathaus"
+    },
+    {
+      "x": 600,
+      "unten": 201,
+      "breite": 240,
+      "art": "sonder"
+    },
+    {
+      "x": 923,
+      "unten": 364,
+      "breite": 240,
+      "art": "sonder"
+    },
+    {
+      "x": 600,
+      "unten": 527,
+      "breite": 233,
+      "art": "sonder"
+    }
+  ]
+}

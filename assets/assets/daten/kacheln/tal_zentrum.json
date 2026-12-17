@@ -1,0 +1,31 @@
+{
+  "kachel": "tal_zentrum",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 342,
+      "breite": 148,
+      "art": "rathaus"
+    },
+    {
+      "x": 600,
+      "unten": 205,
+      "breite": 258,
+      "art": "sonder"
+    },
+    {
+      "x": 923,
+      "unten": 369,
+      "breite": 258,
+      "art": "sonder"
+    },
+    {
+      "x": 601,
+      "unten": 532,
+      "breite": 250,
+      "art": "sonder"
+    }
+  ]
+}

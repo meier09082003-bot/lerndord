@@ -1,0 +1,31 @@
+{
+ "kachel": "fluss_viertel_b",
+ "breite": 1200,
+ "hoehe": 600,
+ "plaetze": [
+  {
+   "x": 576,
+   "unten": 200,
+   "breite": 270,
+   "art": "thema"
+  },
+  {
+   "x": 266,
+   "unten": 385,
+   "breite": 275,
+   "art": "thema"
+  },
+  {
+   "x": 949,
+   "unten": 385,
+   "breite": 250,
+   "art": "thema"
+  },
+  {
+   "x": 601,
+   "unten": 540,
+   "breite": 300,
+   "art": "thema"
+  }
+ ]
+}
