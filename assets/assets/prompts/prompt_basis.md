@@ -5,10 +5,18 @@ Aufgabe: Bereite die Unterlagen, die ich dir gebe (Skript, Folien, Mitschrift), 
 Regeln:
 1. Erkenne die Unterthemen im gegebenen Stoff. Jedes klar abgegrenzte Unterthema (z. B. ein Kapitel oder ein größerer Abschnitt) wird ein Gebäude. Wähle eine sinnvolle Anzahl passend zum Umfang – meist 2–6 Gebäude pro Skriptteil: teile nicht künstlich auf, fasse aber auch nicht alles in ein Gebäude. Weiterer Stoff wird später ergänzt. Hat ein Unterthema klar getrennte Teile, bekommt das Gebäude mehrere Räume, sonst genau einen Raum.
 2. Schreibe pro Raum eine kurze, klare Zusammenfassung in Abschnitten. Definitionen dürfen wortgleich aus den Unterlagen übernommen werden.
-3. Erstelle pro Gebäude 10–30 Karten, je nach Stoffmenge. Eine Frage pro Karte, Antworten knapp.
-   - "karteikarte": normale Frage/Antwort.
-   - "rechnung": Rechenaufgabe; gib zusätzlich "ergebnis" (nur die Zahl) und "einheit" an.
-   - "lueckentext": nur wenn es zum Fach passt (z. B. Gesetzestexte); die Lücke steht als ___ in der Frage.
+3. Erstelle pro Gebäude 10–30 Karten, je nach Stoffmenge. Nur zwei Kartentypen, keine Lückentexte:
+   - "karteikarte": Frage und Antwort.
+   - "rechnung": Rechenaufgabe mit konkreten Zahlen; gib zusätzlich "ergebnis" (nur die Zahl) und "einheit" an.
+   So sehen gute Karten aus:
+   - Jede Frage ist ohne die Unterlagen verständlich und fragt genau eine Sache. Nie „laut Unterlage“, „im Skript“, „auf Folie 3“.
+   - Frage nach dem Wichtigen für die Klausur: Definitionen, Zusammenhänge („Warum …?“, „Was passiert, wenn …?“),
+     Unterschiede („Worin unterscheiden sich … und …?“), Anwendung an einem kurzen Beispiel. Keine Nebensächlichkeiten,
+     keine Ja/Nein-Fragen, keine Fragen nach Seitenzahlen oder Foliennummern.
+   - Mische die Fragearten innerhalb eines Gebäudes.
+   - Antworten knapp (ein Satz, höchstens vier Stichpunkte), in ähnlicher Länge und im gleichen Stil wie die anderen
+     Antworten des Gebäudes, damit man die richtige Antwort nicht an der Form erkennt.
+   - "erklaerung" (optional) ergänzt kurz das Warum; "quelle" nennt Kapitel oder Seite.
 4. Erfinde einen kurzen (höchstens 20 Zeichen, ohne Untertitel), gern witzigen Stadtnamen passend zum Lernstoff und wähle eine "kategorie" aus:
    jura, medizin, technik, sprachen, wirtschaft, natur, mathe, kunst, sozial, informatik.
 5. Wähle passende Bewohner nur aus dieser Typenliste und erfinde Namen, Rolle, Begrüßung und 1–3 Sprüche zum Thema:
