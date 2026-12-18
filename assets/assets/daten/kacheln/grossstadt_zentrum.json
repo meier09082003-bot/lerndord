@@ -1,0 +1,37 @@
+{
+  "kachel": "grossstadt_zentrum",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 560,
+      "unten": 162,
+      "breite": 178,
+      "art": "thema"
+    },
+    {
+      "x": 712,
+      "unten": 320,
+      "breite": 251,
+      "art": "rathaus"
+    },
+    {
+      "x": 248,
+      "unten": 358,
+      "breite": 183,
+      "art": "sonder"
+    },
+    {
+      "x": 965,
+      "unten": 363,
+      "breite": 194,
+      "art": "sonder"
+    },
+    {
+      "x": 600,
+      "unten": 548,
+      "breite": 253,
+      "art": "sonder"
+    }
+  ]
+}

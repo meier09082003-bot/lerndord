@@ -1,0 +1,31 @@
+{
+  "kachel": "unterwasser_zentrum",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 560,
+      "unten": 162,
+      "breite": 181,
+      "art": "sonder"
+    },
+    {
+      "x": 721,
+      "unten": 320,
+      "breite": 234,
+      "art": "rathaus"
+    },
+    {
+      "x": 272,
+      "unten": 360,
+      "breite": 220,
+      "art": "sonder"
+    },
+    {
+      "x": 965,
+      "unten": 363,
+      "breite": 196,
+      "art": "sonder"
+    }
+  ]
+}

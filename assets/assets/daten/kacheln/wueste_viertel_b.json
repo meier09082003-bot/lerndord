@@ -1,0 +1,31 @@
+{
+  "kachel": "wueste_viertel_b",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 560,
+      "unten": 162,
+      "breite": 180,
+      "art": "thema"
+    },
+    {
+      "x": 841,
+      "unten": 331,
+      "breite": 204,
+      "art": "thema"
+    },
+    {
+      "x": 310,
+      "unten": 359,
+      "breite": 293,
+      "art": "thema"
+    },
+    {
+      "x": 687,
+      "unten": 499,
+      "breite": 168,
+      "art": "thema"
+    }
+  ]
+}

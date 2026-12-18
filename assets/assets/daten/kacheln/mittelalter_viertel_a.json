@@ -1,0 +1,31 @@
+{
+  "kachel": "mittelalter_viertel_a",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 571,
+      "unten": 151,
+      "breite": 158,
+      "art": "thema"
+    },
+    {
+      "x": 852,
+      "unten": 218,
+      "breite": 135,
+      "art": "thema"
+    },
+    {
+      "x": 718,
+      "unten": 298,
+      "breite": 189,
+      "art": "thema"
+    },
+    {
+      "x": 306,
+      "unten": 367,
+      "breite": 285,
+      "art": "thema"
+    }
+  ]
+}

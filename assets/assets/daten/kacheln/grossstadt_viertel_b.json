@@ -1,0 +1,31 @@
+{
+  "kachel": "grossstadt_viertel_b",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 590,
+      "unten": 213,
+      "breite": 298,
+      "art": "thema"
+    },
+    {
+      "x": 957,
+      "unten": 343,
+      "breite": 210,
+      "art": "thema"
+    },
+    {
+      "x": 268,
+      "unten": 358,
+      "breite": 222,
+      "art": "thema"
+    },
+    {
+      "x": 656,
+      "unten": 523,
+      "breite": 153,
+      "art": "thema"
+    }
+  ]
+}

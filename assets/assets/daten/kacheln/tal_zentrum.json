@@ -4,27 +4,27 @@
   "hoehe": 600,
   "plaetze": [
     {
-      "x": 600,
-      "unten": 342,
-      "breite": 148,
+      "x": 582,
+      "unten": 179,
+      "breite": 223,
       "art": "rathaus"
     },
     {
+      "x": 955,
+      "unten": 341,
+      "breite": 192,
+      "art": "sonder"
+    },
+    {
+      "x": 304,
+      "unten": 358,
+      "breite": 277,
+      "art": "sonder"
+    },
+    {
       "x": 600,
-      "unten": 205,
-      "breite": 258,
-      "art": "sonder"
-    },
-    {
-      "x": 923,
-      "unten": 369,
-      "breite": 258,
-      "art": "sonder"
-    },
-    {
-      "x": 601,
       "unten": 532,
-      "breite": 250,
+      "breite": 209,
       "art": "sonder"
     }
   ]

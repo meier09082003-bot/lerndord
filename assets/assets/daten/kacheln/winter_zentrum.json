@@ -1,0 +1,31 @@
+{
+  "kachel": "winter_zentrum",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 560,
+      "unten": 162,
+      "breite": 181,
+      "art": "sonder"
+    },
+    {
+      "x": 712,
+      "unten": 320,
+      "breite": 253,
+      "art": "rathaus"
+    },
+    {
+      "x": 252,
+      "unten": 344,
+      "breite": 178,
+      "art": "sonder"
+    },
+    {
+      "x": 949,
+      "unten": 363,
+      "breite": 164,
+      "art": "sonder"
+    }
+  ]
+}

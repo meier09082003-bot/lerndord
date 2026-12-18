@@ -1,0 +1,37 @@
+{
+  "kachel": "unterwasser_viertel_a",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 548,
+      "unten": 162,
+      "breite": 159,
+      "art": "thema"
+    },
+    {
+      "x": 698,
+      "unten": 290,
+      "breite": 189,
+      "art": "thema"
+    },
+    {
+      "x": 984,
+      "unten": 349,
+      "breite": 157,
+      "art": "thema"
+    },
+    {
+      "x": 299,
+      "unten": 355,
+      "breite": 274,
+      "art": "thema"
+    },
+    {
+      "x": 888,
+      "unten": 443,
+      "breite": 245,
+      "art": "thema"
+    }
+  ]
+}

@@ -4,21 +4,27 @@
   "hoehe": 600,
   "plaetze": [
     {
-      "x": 600,
-      "unten": 205,
-      "breite": 258,
+      "x": 560,
+      "unten": 162,
+      "breite": 181,
       "art": "thema"
     },
     {
-      "x": 278,
-      "unten": 368,
-      "breite": 258,
+      "x": 264,
+      "unten": 329,
+      "breite": 255,
       "art": "thema"
     },
     {
-      "x": 923,
-      "unten": 369,
-      "breite": 258,
+      "x": 986,
+      "unten": 348,
+      "breite": 185,
+      "art": "thema"
+    },
+    {
+      "x": 307,
+      "unten": 408,
+      "breite": 128,
       "art": "thema"
     }
   ]

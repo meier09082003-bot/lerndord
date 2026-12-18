@@ -1,0 +1,31 @@
+{
+  "kachel": "winter_viertel_b",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 590,
+      "unten": 190,
+      "breite": 214,
+      "art": "thema"
+    },
+    {
+      "x": 934,
+      "unten": 343,
+      "breite": 235,
+      "art": "thema"
+    },
+    {
+      "x": 307,
+      "unten": 367,
+      "breite": 290,
+      "art": "thema"
+    },
+    {
+      "x": 538,
+      "unten": 491,
+      "breite": 132,
+      "art": "thema"
+    }
+  ]
+}

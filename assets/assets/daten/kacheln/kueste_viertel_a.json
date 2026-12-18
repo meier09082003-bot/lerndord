@@ -4,27 +4,27 @@
   "hoehe": 600,
   "plaetze": [
     {
-      "x": 600,
-      "unten": 205,
-      "breite": 258,
+      "x": 560,
+      "unten": 162,
+      "breite": 182,
       "art": "thema"
     },
     {
-      "x": 278,
-      "unten": 368,
-      "breite": 258,
+      "x": 920,
+      "unten": 254,
+      "breite": 127,
       "art": "thema"
     },
     {
-      "x": 923,
-      "unten": 369,
-      "breite": 258,
+      "x": 658,
+      "unten": 292,
+      "breite": 179,
       "art": "thema"
     },
     {
-      "x": 600,
-      "unten": 532,
-      "breite": 250,
+      "x": 319,
+      "unten": 362,
+      "breite": 254,
       "art": "thema"
     }
   ]
