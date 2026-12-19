@@ -109,7 +109,12 @@
         "de": "Von den ersten Hochkulturen bis zur Deutschen Einheit – Ereignisse, Jahreszahlen, Zusammenhänge.",
         "en": "From the first civilisations to German reunification – events, dates and connections."
       },
-      "bald": true
+      "gebaeude": 10,
+      "karten": 254,
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "erde",

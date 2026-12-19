@@ -1,0 +1,3997 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Chronicle Hill",
+    "fach": "Historic Events",
+    "kategorie": "allgemein",
+    "beschreibung": "From the first civilisations to German reunification: the great events of history with dates and connections.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Annals",
+      "rolle": "Keeper of the chronicle",
+      "begruessung": "Welcome to Chronicle Hill! History comes alive here – year by year.",
+      "sprueche": [
+        "Know the past and you'll understand the present.",
+        "Dates are signposts, not obstacles.",
+        "History doesn't repeat itself – but you should review."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "bibliothekarin",
+      "name": "Tilda Tablet",
+      "rolle": "Keeper of the Clay Tablets",
+      "begruessung": "Welcome! These shelves hold humanity's oldest texts – kindly don't sit on the tablets.",
+      "sprueche": [
+        "Write it in clay and it's here to stay.",
+        "Cuneiform: handwriting with extra corners.",
+        "Five thousand years old and not a single dog-ear!"
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "professorin",
+      "name": "Professor Julia Rubicon",
+      "rolle": "Classicist with a soft spot for togas",
+      "begruessung": "Salve! Come in – the die is cast, time to learn.",
+      "sprueche": [
+        "Veni, vidi, revisi.",
+        "Rome wasn't built in a day – and neither is knowledge."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "handwerker",
+      "name": "Sir Kunibert of Parchment",
+      "rolle": "Cathedral builder and chronicler",
+      "begruessung": "Well met! My studio is my scriptorium – just with better lighting.",
+      "sprueche": [
+        "The Middle Ages weren't dark – just badly lit.",
+        "A king barefoot in the snow at Canossa? Hard to forget."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "fahrradkurier",
+      "name": "Theo Theses",
+      "rolle": "Express courier between Wittenberg and the world",
+      "begruessung": "Hi there! I deliver news from the New World – faster than any caravel.",
+      "sprueche": [
+        "Here I stand – and then I ride on.",
+        "Pamphlets? They fly off my carrier rack."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "studentin",
+      "name": "Marianne Barricade",
+      "rolle": "Revolution researcher in a tricolour scarf",
+      "begruessung": "Bonjour, citizen! Here it's all about liberty, equality – and good grades.",
+      "sprueche": [
+        "Knowledge is the finest revolution.",
+        "First the Bastille, then the library."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "bibliothekarin",
+      "name": "Augusta Annals",
+      "rolle": "Archivist of the Imperial Age",
+      "begruessung": "Welcome! The files here stretch from Königgrätz to Kiautschou – no spiked helmet required.",
+      "sprueche": [
+        "Bismarck would have passed a law just for this archive.",
+        "First unification, then order – that's how I shelve my books, too.",
+        "Colonial history gets told honestly here, not glorified."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "studentin",
+      "name": "Lottie Roaring",
+      "rolle": "Student of modern history",
+      "begruessung": "Come on in! My house covers everything from the summer of 1914 to the crash of 1929.",
+      "sprueche": [
+        "In 1923 I'd have spent my pocket money the minute I got it.",
+        "A trillion marks for one Rentenmark – now that's small change.",
+        "Article 48? I'd have added a few more safeguards."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "professorin",
+      "name": "Prof. Hannah Memorial",
+      "rolle": "Historian and memorial educator",
+      "begruessung": "Welcome. This house is about dictatorship, genocide and war – we look at it closely.",
+      "sprueche": [
+        "Remembering means taking responsibility.",
+        "Behind every number are people with names.",
+        "Knowledge is the best protection against repetition."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "fahrradkurier",
+      "name": "Airlift Archie",
+      "rolle": "Courier between East and West",
+      "begruessung": "Hi there! I always deliver on time – learned it from the raisin bombers.",
+      "sprueche": [
+        "Nobody has any intention of delivering late!",
+        "Cold War, warm rolls – I bring both.",
+        "Checkpoint Charlie? I know every barrier there."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "maskottchen",
+      "name": "Glasnost the Wall Cat",
+      "rolle": "Free to roam since 9 November 1989",
+      "begruessung": "Meow! I used to sit on the Wall – now I roam all over Europe.",
+      "sprueche": [
+        "Schabowski said “immediately” – so I was across in a flash.",
+        "Since Schengen I purr my way past every passport check.",
+        "Borders? The only ones I know are around my scratching post."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Early Civilisations",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "What makes a society an early “civilisation”?",
+          "antwort": "Cities, writing, administration, division of labour and an organised state."
+        },
+        {
+          "frage": "Why did the first civilisations arise along great rivers?",
+          "antwort": "Water and fertile soil produced surpluses – and surpluses fed cities and specialists."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Between the Two Rivers",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sumerians and writing",
+                "text": "In southern Mesopotamia the Sumerians developed cuneiform around 3200 BC. With a reed stylus they pressed wedge-shaped signs into soft clay tablets. Uruk is regarded as one of the world's first cities."
+              },
+              {
+                "ueberschrift": "Temples and poetry",
+                "text": "Ziggurats – stepped temple towers of mud brick – rose above the cities. The Epic of Gilgamesh, about a king of Uruk, is one of the oldest surviving works of literature."
+              },
+              {
+                "ueberschrift": "Hammurabi and the number 60",
+                "text": "Around 1750 BC the Babylonian king Hammurabi had a law code carved into a stone stele. Many penalties follow the principle of retaliation, “an eye for an eye”. Mesopotamians counted in base 60 – which is why an hour still has 60 minutes."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Which people developed cuneiform writing in Mesopotamia?",
+              "antwort": "The Sumerians",
+              "falsch": [
+                "The Akkadians",
+                "The Hittites",
+                "The Phoenicians"
+              ],
+              "erklaerung": "The oldest cuneiform tablets come from the city of Uruk."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "What was cuneiform usually written on?",
+              "antwort": "Soft clay tablets",
+              "falsch": [
+                "Papyrus scrolls",
+                "Sheets of parchment",
+                "Bamboo strips"
+              ],
+              "erklaerung": "“Cuneiform” comes from Latin cuneus, “wedge” – the shape a reed stylus leaves."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Which Sumerian city is regarded as one of the world's first cities?",
+              "antwort": "Uruk",
+              "falsch": [
+                "Nineveh",
+                "Babylon",
+                "Persepolis"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "What are the stepped temple towers of Mesopotamia called?",
+              "antwort": "Ziggurats",
+              "falsch": [
+                "Obelisks",
+                "Mastabas",
+                "Pagodas"
+              ],
+              "erklaerung": "The biblical Tower of Babel was probably inspired by the ziggurat of Babylon."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Which work is one of the oldest surviving pieces of literature?",
+              "antwort": "The Epic of Gilgamesh",
+              "falsch": [
+                "The Aeneid",
+                "The Nibelungenlied",
+                "The Poetic Edda"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Which Babylonian king had a famous law code carved into a stone stele?",
+              "antwort": "Hammurabi",
+              "falsch": [
+                "Nebuchadnezzar II",
+                "Sargon of Akkad",
+                "Ashurbanipal"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Which principle shapes many penalties in Hammurabi's code?",
+              "antwort": "“An eye for an eye”",
+              "falsch": [
+                "“Mercy before justice”",
+                "“Innocent until proven guilty”",
+                "“Equal law for all”"
+              ],
+              "erklaerung": "Penalties also depended on the social rank of offender and victim."
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Which Mesopotamian number system survives in the 60 minutes of an hour?",
+              "antwort": "Base 60 (sexagesimal)",
+              "falsch": [
+                "Base 10 (decimal)",
+                "Base 12 (duodecimal)",
+                "Base 20 (vigesimal)"
+              ],
+              "erklaerung": "The 360 degrees of a circle go back to it as well."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Nile, Indus, Yellow River",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Egypt on the Nile",
+                "text": "The yearly Nile flood spread fertile silt over the fields and fed Egypt. The Great Pyramid of Giza was built as the tomb of Pharaoh Khufu (Cheops). Hieroglyphs could only be deciphered after the discovery of the Rosetta Stone, which carries the same text in hieroglyphs, Demotic and Greek."
+              },
+              {
+                "ueberschrift": "The Indus civilisation",
+                "text": "In today's Pakistan and north-west India the Indus civilisation flourished, with cities such as Harappa and Mohenjo-daro. They had grid-plan streets and brick-lined drains. Its script has still not been deciphered – it is the only one of the great river civilisations whose writing remains unread."
+              },
+              {
+                "ueberschrift": "China on the Yellow River",
+                "text": "Under the Shang dynasty, questions to the ancestors were carved into oracle bones – the earliest evidence of Chinese writing. Qin Shi Huang unified China and called himself the “First Emperor”. In 1974 farmers near his tomb discovered the Terracotta Army."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "What did the yearly Nile flood leave on Egypt's fields?",
+              "antwort": "Fertile silt",
+              "falsch": [
+                "Salty sand",
+                "Coarse gravel",
+                "Volcanic ash"
+              ],
+              "erklaerung": "Egyptians called their country Kemet, “the black land”, after this dark soil."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "For which pharaoh was the Great Pyramid of Giza built?",
+              "antwort": "Khufu (Cheops)",
+              "falsch": [
+                "Khafre (Chephren)",
+                "Menkaure (Mycerinus)",
+                "Djoser"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Which find made it possible to decipher hieroglyphs?",
+              "antwort": "The Rosetta Stone",
+              "falsch": [
+                "The Narmer Palette",
+                "The Ebers Papyrus",
+                "The Abydos King List"
+              ],
+              "erklaerung": "It carries the same text in hieroglyphs, Demotic and Greek."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Which two cities are the best-known of the Indus civilisation?",
+              "antwort": "Harappa and Mohenjo-daro",
+              "falsch": [
+                "Ur and Uruk",
+                "Memphis and Thebes",
+                "Nineveh and Ashur"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "What was special about the layout of Indus cities?",
+              "antwort": "Grid streets and brick drains",
+              "falsch": [
+                "Pyramids and obelisks",
+                "Ziggurats and temple precincts",
+                "Aqueducts and amphitheatres"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Which script of one of the great river civilisations has still not been deciphered?",
+              "antwort": "The Indus script",
+              "falsch": [
+                "Egyptian hieroglyphs",
+                "The cuneiform script",
+                "The oracle-bone script"
+              ],
+              "erklaerung": "The inscriptions are very short, and no bilingual text has been found."
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "What were oracle bones used for under the Shang dynasty?",
+              "antwort": "Consulting the ancestors",
+              "falsch": [
+                "Calculating taxes",
+                "Recording trade deals",
+                "Grave goods for warriors"
+              ],
+              "erklaerung": "They bear the earliest evidence of Chinese writing."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Which ruler unified China and called himself the “First Emperor”?",
+              "antwort": "Qin Shi Huang",
+              "falsch": [
+                "Emperor Wu of Han",
+                "Kublai Khan",
+                "The Yongle Emperor"
+              ],
+              "erklaerung": "The name “China” is probably derived from his Qin dynasty."
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "What did farmers discover near the First Emperor's tomb in 1974?",
+              "antwort": "The Terracotta Army",
+              "falsch": [
+                "The Jade Army",
+                "The Bronze Cavalry",
+                "The Stone Guard"
+              ],
+              "erklaerung": "Thousands of life-size clay soldiers were meant to guard the emperor in the afterlife."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Ancient Timeline",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Writing, pyramids, laws",
+                "text": "The earliest written records, cuneiform tablets from Uruk, date from around 3200 BC. The Great Pyramid of Giza was completed around 2560 BC. Hammurabi's laws date from around 1750 BC."
+              },
+              {
+                "ueberschrift": "China and the end of ancient Egypt",
+                "text": "The Shang oracle bones date from around 1200 BC. In 221 BC Qin Shi Huang unified China. With Cleopatra's death in 30 BC, Egypt became a Roman province – the end of the pharaohs' realm."
+              },
+              {
+                "ueberschrift": "Rediscovery",
+                "text": "In 1822 Jean-François Champollion deciphered hieroglyphs with the help of the Rosetta Stone. In 1922 Howard Carter found Tutankhamun's almost untouched tomb in the Valley of the Kings."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "When did the earliest written records appear in Mesopotamia?",
+              "antwort": "c. 3200 BC",
+              "falsch": [
+                "c. 4500 BC",
+                "c. 3900 BC",
+                "c. 2700 BC"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "When was the Great Pyramid of Giza completed?",
+              "antwort": "c. 2560 BC",
+              "falsch": [
+                "c. 2900 BC",
+                "c. 2200 BC",
+                "c. 1900 BC"
+              ],
+              "erklaerung": "It remained the tallest building in the world for more than 3,800 years."
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "When was Hammurabi's law code created?",
+              "antwort": "c. 1750 BC",
+              "falsch": [
+                "c. 2300 BC",
+                "c. 1450 BC",
+                "c. 950 BC"
+              ]
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "When do the Shang oracle bones date from?",
+              "antwort": "c. 1200 BC",
+              "falsch": [
+                "c. 1900 BC",
+                "c. 800 BC",
+                "c. 600 BC"
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "In which year did Qin Shi Huang unify China?",
+              "antwort": "221 BC",
+              "falsch": [
+                "256 BC",
+                "206 BC",
+                "202 BC"
+              ],
+              "erklaerung": "He standardised writing, measures, weights and coinage."
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "When did Egypt become a Roman province after Cleopatra's death?",
+              "antwort": "30 BC",
+              "falsch": [
+                "31 BC",
+                "47 BC",
+                "51 BC"
+              ],
+              "erklaerung": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "When did Champollion decipher hieroglyphs?",
+              "antwort": "1822",
+              "falsch": [
+                "1799",
+                "1809",
+                "1836"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "When did Howard Carter discover Tutankhamun's tomb?",
+              "antwort": "1922",
+              "falsch": [
+                "1907",
+                "1912",
+                "1932"
+              ],
+              "erklaerung": "Exactly 100 years after Champollion's breakthrough."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Greeks & Romans",
+      "haustyp": "bibliothek",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "What does “democracy” literally mean?",
+          "antwort": "“Rule by the people” – from Greek dēmos (people) and kratos (power)."
+        },
+        {
+          "frage": "What is meant by “classical antiquity”?",
+          "antwort": "The age of the Greeks and Romans, roughly from the 8th century BC to the fall of the Western Roman Empire in 476."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Athens & Alexander",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Democracy in Athens",
+                "text": "Democracy arose in Athens with the reforms of Cleisthenes at the end of the 6th century BC. Only free adult male citizens voted in the assembly – women, slaves and foreign residents were excluded. Through ostracism, citizens could exile a powerful man for ten years by writing his name on a potsherd."
+              },
+              {
+                "ueberschrift": "Persians and the Peloponnese",
+                "text": "At Marathon the Athenians repelled the first Persian invasion of Greece. In the Peloponnesian War, Athens and Sparta fought for supremacy, and Athens lost."
+              },
+              {
+                "ueberschrift": "Alexander and the Hellenistic age",
+                "text": "Alexander the Great of Macedon was taught by Aristotle. He conquered the Persian Empire as far as India and founded Alexandria in Egypt, whose library made it a centre of learning. The following era, in which Greek culture spread across the East, is called the Hellenistic age."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Whose reforms are regarded as founding Athenian democracy?",
+              "antwort": "Cleisthenes",
+              "falsch": [
+                "Pericles",
+                "Draco",
+                "Peisistratos"
+              ],
+              "erklaerung": "He reorganised the citizens into ten tribes, breaking the power of the noble clans."
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Who was allowed to vote in the Athenian assembly?",
+              "antwort": "Only free male citizens",
+              "falsch": [
+                "All residents of Athens",
+                "Only the nobility",
+                "All free men and women"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "What was the Athenian procedure for exiling a citizen by potsherd vote called?",
+              "antwort": "Ostracism",
+              "falsch": [
+                "Sortition",
+                "Areopagus verdict",
+                "Heliaia (people's court)"
+              ],
+              "erklaerung": "The Greek ostrakon means “potsherd” – hence “to ostracise”."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "In which battle did the Athenians repel the first Persian invasion?",
+              "antwort": "The Battle of Marathon",
+              "falsch": [
+                "The Battle of Salamis",
+                "The Battle of Thermopylae",
+                "The Battle of Plataea"
+              ],
+              "erklaerung": "Legend says a messenger ran some 40 km to Athens – the origin of the marathon race."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "In which war was Athens defeated by Sparta?",
+              "antwort": "The Peloponnesian War",
+              "falsch": [
+                "The Persian Wars",
+                "The Trojan War",
+                "The Lamian War"
+              ],
+              "erklaerung": "It lasted from 431 to 404 BC."
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Which philosopher taught the young Alexander the Great?",
+              "antwort": "Aristotle",
+              "falsch": [
+                "Plato",
+                "Socrates",
+                "Diogenes"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Which great empire did Alexander the Great conquer?",
+              "antwort": "The Persian Empire",
+              "falsch": [
+                "The Roman Empire",
+                "The Assyrian Empire",
+                "The Carthaginian Empire"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Which city founded by Alexander became famous for its library?",
+              "antwort": "Alexandria",
+              "falsch": [
+                "Pergamon",
+                "Antioch",
+                "Seleucia"
+              ]
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "What is the era after Alexander called, when Greek culture spread across the East?",
+              "antwort": "The Hellenistic age",
+              "falsch": [
+                "The Classical age",
+                "The Archaic age",
+                "Late Antiquity"
+              ],
+              "erklaerung": "Greek became the common language from Egypt to Persia."
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Rome: Republic to Empire",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Punic Wars",
+                "text": "In three Punic Wars Rome fought Carthage for control of the western Mediterranean. The Carthaginian general Hannibal crossed the Alps into Italy with war elephants."
+              },
+              {
+                "ueberschrift": "Caesar and Augustus",
+                "text": "In 49 BC Caesar led his army across the border river Rubicon and started a civil war. He was murdered by senators on the Ides of March. His great-nephew Octavian received the title Augustus in 27 BC; under him began the long peace known as the Pax Romana."
+              },
+              {
+                "ueberschrift": "Germania and the end of the West",
+                "text": "Arminius, a chieftain of the Cherusci, destroyed three legions under the governor Varus in the Battle of the Teutoburg Forest. Later the Limes, a frontier of ramparts, ditches and watchtowers, protected Rome's provinces in Germania. The Germanic commander Odoacer deposed the last Western Roman emperor in 476."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Which city did Rome fight in the Punic Wars?",
+              "antwort": "Carthage",
+              "falsch": [
+                "Corinth",
+                "Tyre",
+                "Alexandria"
+              ],
+              "erklaerung": "“Punic” was the Roman word for Carthaginian."
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Which general crossed the Alps into Italy with war elephants?",
+              "antwort": "Hannibal",
+              "falsch": [
+                "Hamilcar Barca",
+                "Pyrrhus",
+                "Scipio"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Which border river did Caesar cross in 49 BC, starting a civil war?",
+              "antwort": "The Rubicon",
+              "falsch": [
+                "The Tiber",
+                "The Arno",
+                "The Po"
+              ],
+              "erklaerung": "He is said to have declared: “The die is cast.”"
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "On which day was Caesar assassinated?",
+              "antwort": "On the Ides of March",
+              "falsch": [
+                "On the Kalends of March",
+                "On the Nones of March",
+                "On the Ides of April"
+              ],
+              "erklaerung": "That is, 15 March."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Which honorary title did Octavian receive in 27 BC?",
+              "antwort": "Augustus",
+              "falsch": [
+                "Magnus",
+                "Africanus",
+                "Germanicus"
+              ],
+              "erklaerung": "“Augustus” means “the revered one”; the month of August is named after him."
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the long period of peace that began under Augustus called?",
+              "antwort": "Pax Romana",
+              "falsch": [
+                "Pax Hellenica",
+                "Pax Mongolica",
+                "Concordia Romana"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Which Cheruscan chieftain destroyed three of Varus's legions?",
+              "antwort": "Arminius",
+              "falsch": [
+                "Maroboduus",
+                "Vercingetorix",
+                "Segestes"
+              ],
+              "erklaerung": "In the 19th century Germans turned him into a national hero called “Hermann”."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "What was the frontier system protecting Rome's provinces in Germania called?",
+              "antwort": "The Limes",
+              "falsch": [
+                "Hadrian's Wall",
+                "The Via Appia",
+                "The Danevirke"
+              ],
+              "erklaerung": "The Upper German–Raetian Limes is now a UNESCO World Heritage Site."
+            },
+            {
+              "id": "g2r2k9",
+              "typ": "karteikarte",
+              "frage": "Which Germanic commander deposed the last Western Roman emperor?",
+              "antwort": "Odoacer",
+              "falsch": [
+                "Alaric",
+                "Theodoric",
+                "Gaiseric"
+              ],
+              "erklaerung": "The deposed emperor was the young Romulus Augustulus."
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Classical Timeline",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Founding and the Greeks",
+                "text": "According to legend, Rome was founded in 753 BC. In 490 BC the Athenians defeated the Persians at Marathon. Alexander the Great died in Babylon in 323 BC, aged only 32."
+              },
+              {
+                "ueberschrift": "Rome's rise",
+                "text": "In 146 BC the Romans destroyed Carthage, ending the Punic Wars. Caesar was assassinated in 44 BC. In AD 9 Varus lost his three legions to Arminius."
+              },
+              {
+                "ueberschrift": "Pompeii and the end",
+                "text": "In AD 79 an eruption of Vesuvius buried Pompeii under ash. In AD 476 the Western Roman Empire ended when its last emperor was deposed. Careful with arithmetic: 1 BC is followed directly by AD 1 – there is no year 0."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "When was Rome founded, according to legend?",
+              "antwort": "753 BC",
+              "falsch": [
+                "776 BC",
+                "509 BC",
+                "814 BC"
+              ],
+              "erklaerung": "German pupils learn the rhyme: “7-5-3 – Rome hatched from its egg.”"
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "In which year was the Battle of Marathon fought?",
+              "antwort": "490 BC",
+              "falsch": [
+                "480 BC",
+                "479 BC",
+                "499 BC"
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "When did Alexander the Great die?",
+              "antwort": "323 BC",
+              "falsch": [
+                "336 BC",
+                "331 BC",
+                "356 BC"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "When did the Romans destroy Carthage?",
+              "antwort": "146 BC",
+              "falsch": [
+                "202 BC",
+                "241 BC",
+                "149 BC"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "In which year was Caesar assassinated?",
+              "antwort": "44 BC",
+              "falsch": [
+                "49 BC",
+                "31 BC",
+                "27 BC"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "In which year did the Battle of the Teutoburg Forest take place?",
+              "antwort": "AD 9",
+              "falsch": [
+                "AD 4",
+                "AD 14",
+                "AD 16"
+              ],
+              "erklaerung": "The exact site is debated; many researchers place it at Kalkriese near Osnabrück."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "When did Vesuvius bury the city of Pompeii?",
+              "antwort": "AD 79",
+              "falsch": [
+                "AD 62",
+                "AD 64",
+                "AD 70"
+              ],
+              "erklaerung": "The ash preserved houses, frescoes and even loaves of bread."
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "In which year did the Western Roman Empire end?",
+              "antwort": "AD 476",
+              "falsch": [
+                "AD 395",
+                "AD 410",
+                "AD 455"
+              ],
+              "erklaerung": "The Eastern Roman Empire survived for almost another 1,000 years."
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "rechnung",
+              "frage": "How many years lie between Rome's legendary founding (753 BC) and the end of the Western Empire (AD 476)?",
+              "antwort": "753 + 476 − 1 (no year 0) = 1,228 years",
+              "erklaerung": "Because there is no year 0, subtract one when counting across the BC/AD divide.",
+              "ergebnis": 1228,
+              "einheit": "years"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Middle Ages",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Roughly which period do the Middle Ages cover?",
+          "antwort": "About 500 to 1500 – from the fall of Rome to printing, the voyages of discovery and the Reformation."
+        },
+        {
+          "frage": "Why do historians dislike the phrase “Dark Ages”?",
+          "antwort": "Because the era also produced towns, universities, cathedrals and flourishing trade."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Emperors, Empire & Church",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Charlemagne and Otto I",
+                "text": "The Frankish king Charlemagne was crowned emperor by the pope in Rome on Christmas Day; his favourite palace and burial place was Aachen. The East Frankish (German) king Otto I revived the imperial title and is regarded as the founder of the Holy Roman Empire. From the 15th century it bore the addition “of the German Nation”."
+              },
+              {
+                "ueberschrift": "Feudalism and the Golden Bull",
+                "text": "Under feudalism a lord granted land as a fief in return for loyalty and military service. Emperor Charles IV's Golden Bull laid down that seven prince-electors choose the king."
+              },
+              {
+                "ueberschrift": "Emperor versus pope",
+                "text": "In the Investiture Controversy emperor and pope fought over who could appoint bishops. The excommunicated King Henry IV travelled to Canossa in winter to beg Pope Gregory VII to lift the ban. Earlier, the churches of Rome and Constantinople had split in the East–West Schism. The Orthodox Christian Byzantine Empire only ended with the Ottoman conquest of Constantinople."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Which Frankish king was crowned emperor by the pope in Rome on Christmas Day?",
+              "antwort": "Charlemagne",
+              "falsch": [
+                "Pepin the Short",
+                "Clovis I",
+                "Louis the Pious"
+              ],
+              "erklaerung": "Both France and Germany regard him as a founding father."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Which city was Charlemagne's favourite residence and burial place?",
+              "antwort": "Aachen",
+              "falsch": [
+                "Paderborn",
+                "Ingelheim",
+                "Regensburg"
+              ]
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "With which East Frankish king does the Holy Roman Empire begin, by the usual reckoning?",
+              "antwort": "Otto I (the Great)",
+              "falsch": [
+                "Henry I (the Fowler)",
+                "Conrad I",
+                "Louis the German"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "What is the system called in which a lord granted land in return for loyalty and military service?",
+              "antwort": "Feudalism",
+              "falsch": [
+                "The guild system",
+                "Mercantilism",
+                "The Truce of God"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "What was the conflict between emperor and pope over appointing bishops called?",
+              "antwort": "The Investiture Controversy",
+              "falsch": [
+                "The Iconoclastic Controversy",
+                "The Filioque Controversy",
+                "The Poverty Controversy"
+              ],
+              "erklaerung": "It was settled by the Concordat of Worms in 1122."
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Where did Henry IV travel in winter to have his excommunication lifted?",
+              "antwort": "To Canossa",
+              "falsch": [
+                "To Rome",
+                "To Avignon",
+                "To Worms"
+              ],
+              "erklaerung": "“Going to Canossa” still means a humiliating submission."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Which law of Charles IV laid down that seven prince-electors choose the king?",
+              "antwort": "The Golden Bull",
+              "falsch": [
+                "The Concordat of Worms",
+                "The Sachsenspiegel",
+                "The Perpetual Public Peace"
+              ],
+              "erklaerung": "Named after the document's golden seal (Latin bulla)."
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the split between the churches of Rome and Constantinople called?",
+              "antwort": "The East–West Schism",
+              "falsch": [
+                "The Western Schism",
+                "The Arian Controversy",
+                "The Nestorian Controversy"
+              ],
+              "erklaerung": "Since then the Catholic and Orthodox churches have gone separate ways."
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Which empire ended with the Ottoman conquest of Constantinople?",
+              "antwort": "The Byzantine Empire",
+              "falsch": [
+                "The Western Roman Empire",
+                "The Seljuk Empire",
+                "The Bulgarian Empire"
+              ],
+              "erklaerung": "It was the Eastern Roman Empire; the Ottomans made the city, later known as Istanbul, their capital."
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Crusades, Plague & Hansa",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Crusades",
+                "text": "In 1095 Pope Urban II called for the First Crusade at Clermont. In 1099 the crusaders captured Jerusalem, massacring Muslims and Jews."
+              },
+              {
+                "ueberschrift": "Magna Carta",
+                "text": "English barons forced King John to seal Magna Carta. It established that even the king is bound by the law – for example, no free man may be imprisoned without lawful judgement."
+              },
+              {
+                "ueberschrift": "The Black Death",
+                "text": "Plague is caused by the bacterium Yersinia pestis and is spread mainly by fleas, for instance from rats. Between 1347 and 1351 about a third of Europe's population died. In many places Jews were made scapegoats and murdered in pogroms."
+              },
+              {
+                "ueberschrift": "The Hanseatic League",
+                "text": "The Hanseatic League was an alliance of north German merchants and towns that dominated trade on the North Sea and the Baltic. Its leading city was Lübeck, the “Queen of the Hansa”; it had trading posts in London, Bruges, Bergen and Novgorod."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Which pope called for the First Crusade?",
+              "antwort": "Urban II",
+              "falsch": [
+                "Gregory VII",
+                "Innocent III",
+                "Eugene III"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Which city did the crusaders capture in 1099?",
+              "antwort": "Jerusalem",
+              "falsch": [
+                "Constantinople",
+                "Acre",
+                "Antioch"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Which English king was forced to seal Magna Carta?",
+              "antwort": "King John",
+              "falsch": [
+                "King Richard I",
+                "King Henry II",
+                "King Edward I"
+              ],
+              "erklaerung": "He was nicknamed “Lackland” because as a youngest son he was not expected to inherit land."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Which principle did Magna Carta establish?",
+              "antwort": "Even the king is bound by law",
+              "falsch": [
+                "The king stands above the law",
+                "The pope stands above the king",
+                "Parliament elects the king"
+              ],
+              "erklaerung": "It is seen as an early root of the rule of law and civil rights."
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Which bacterium causes plague?",
+              "antwort": "Yersinia pestis",
+              "falsch": [
+                "Vibrio cholerae",
+                "Mycobacterium tuberculosis",
+                "Bacillus anthracis"
+              ],
+              "erklaerung": "Named after Alexandre Yersin, who discovered it in 1894."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "How was plague mainly transmitted?",
+              "antwort": "By fleas, for instance from rats",
+              "falsch": [
+                "By contaminated drinking water",
+                "By mosquito bites",
+                "By spoiled grain"
+              ],
+              "erklaerung": "Pneumonic plague also spread directly from person to person."
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Roughly what share of Europe's population died in the Black Death?",
+              "antwort": "About a third",
+              "falsch": [
+                "About a twentieth",
+                "About a tenth",
+                "About two thirds"
+              ],
+              "erklaerung": "Some estimates go as high as half."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "What was the Hanseatic League?",
+              "antwort": "An alliance of merchants and towns",
+              "falsch": [
+                "An alliance of princes and bishops",
+                "An order of crusading knights",
+                "A guild of craftsmen"
+              ]
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "Which city was known as the “Queen of the Hansa”?",
+              "antwort": "Lübeck",
+              "falsch": [
+                "Hamburg",
+                "Danzig (Gdańsk)",
+                "Cologne"
+              ],
+              "erklaerung": "Its Holsten Gate is still the city's landmark."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Medieval Timeline",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Emperors are crowned",
+                "text": "Charlemagne was crowned emperor in 800, Otto I in 962. By the usual reckoning this marks the start of the Holy Roman Empire, which lasted until 1806."
+              },
+              {
+                "ueberschrift": "Church and law",
+                "text": "In 1054 the churches of Rome and Constantinople split. In 1077 Henry IV stood as a penitent outside the castle of Canossa. In 1215 Magna Carta was sealed in England."
+              },
+              {
+                "ueberschrift": "Crises and turning points",
+                "text": "In 1347 plague reached Europe aboard trading ships. In 1356 Charles IV issued the Golden Bull. In 1453 the Ottomans under Sultan Mehmed II conquered Constantinople – often cited as the end of the Middle Ages."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "In which year was Charlemagne crowned emperor?",
+              "antwort": "800",
+              "falsch": [
+                "768",
+                "814",
+                "843"
+              ],
+              "erklaerung": "An easy round number: Christmas Day, 800."
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "In which year was Otto I crowned emperor?",
+              "antwort": "962",
+              "falsch": [
+                "936",
+                "955",
+                "973"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "In which year did the churches of Rome and Constantinople split?",
+              "antwort": "1054",
+              "falsch": [
+                "1043",
+                "1071",
+                "1095"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "In which year did Henry IV go to Canossa?",
+              "antwort": "1077",
+              "falsch": [
+                "1066",
+                "1076",
+                "1122"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "In which year was Magna Carta sealed?",
+              "antwort": "1215",
+              "falsch": [
+                "1189",
+                "1204",
+                "1265"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "In which year did the Black Death reach Europe?",
+              "antwort": "1347",
+              "falsch": [
+                "1315",
+                "1337",
+                "1381"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "In which year was the Golden Bull issued?",
+              "antwort": "1356",
+              "falsch": [
+                "1338",
+                "1346",
+                "1365"
+              ]
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "In which year did the Ottomans conquer Constantinople?",
+              "antwort": "1453",
+              "falsch": [
+                "1204",
+                "1439",
+                "1461"
+              ],
+              "erklaerung": "Many Greek scholars fled to Italy and helped fuel the Renaissance."
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "rechnung",
+              "frage": "How many years did the Holy Roman Empire last, counting from Otto's coronation in 962 to 1806?",
+              "antwort": "1806 − 962 = 844 years",
+              "erklaerung": "It ended when Francis II laid down the crown under pressure from Napoleon.",
+              "ergebnis": 844,
+              "einheit": "years"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Discovery & Reformation",
+      "haustyp": "observatorium",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Why did Europeans look for new sea routes to Asia in the 15th century?",
+          "antwort": "Spices and silk were in demand, but the overland routes were costly and controlled by middlemen."
+        },
+        {
+          "frage": "What does “Reformation” mean?",
+          "antwort": "The 16th-century movement to reform the Church, from which the Protestant churches emerged."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "New Worlds, New Ideas",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Across the oceans",
+                "text": "Columbus sailed west for the Spanish Crown and believed the islands he reached were part of the Indies. Vasco da Gama found the sea route around Africa to India for Portugal. In the Treaty of Tordesillas, Spain and Portugal divided the newly discovered lands of the world between them."
+              },
+              {
+                "ueberschrift": "Circumnavigation and conquest",
+                "text": "Magellan's expedition was the first to sail around the world (1519–1522); Magellan himself was killed on the way, and Juan Sebastián Elcano brought the last ship home. Hernán Cortés destroyed the Aztec Empire. The “Columbian Exchange” moved plants, animals and diseases between the Old and New Worlds – potatoes to Europe, smallpox to the Americas."
+              },
+              {
+                "ueberschrift": "Renaissance, print and the heavens",
+                "text": "“Renaissance” means “rebirth” – the rediscovery of classical antiquity, which began in Florence. In Mainz, Johannes Gutenberg invented printing with movable metal type. In 1543 Nicolaus Copernicus published his work arguing that the Earth orbits the Sun."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "On whose behalf did Columbus sail west?",
+              "antwort": "The Spanish Crown",
+              "falsch": [
+                "The Portuguese Crown",
+                "The Republic of Genoa",
+                "The Pope"
+              ],
+              "erklaerung": "Isabella of Castile and Ferdinand of Aragon financed the voyage."
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Which navigator was the first European to reach India by sea around Africa?",
+              "antwort": "Vasco da Gama",
+              "falsch": [
+                "Bartolomeu Dias",
+                "Pedro Álvares Cabral",
+                "Henry the Navigator"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "In which treaty did Spain and Portugal divide the newly discovered world?",
+              "antwort": "The Treaty of Tordesillas",
+              "falsch": [
+                "The Peace of Utrecht",
+                "The Treaty of Granada",
+                "The Treaty of Lisbon"
+              ],
+              "erklaerung": "That is why Brazil speaks Portuguese today."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Who brought the last ship of the first circumnavigation home after Magellan's death?",
+              "antwort": "Juan Sebastián Elcano",
+              "falsch": [
+                "Antonio Pigafetta",
+                "Francis Drake",
+                "Amerigo Vespucci"
+              ],
+              "erklaerung": "Of more than 200 men, only 18 returned aboard the Victoria."
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Which conquistador destroyed the Aztec Empire?",
+              "antwort": "Hernán Cortés",
+              "falsch": [
+                "Francisco Pizarro",
+                "Hernando de Soto",
+                "Vasco Núñez de Balboa"
+              ]
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "What does the “Columbian Exchange” refer to?",
+              "antwort": "Exchange of crops, animals and diseases",
+              "falsch": [
+                "Trade in slaves, sugar and rum",
+                "Swapping gold for glass beads",
+                "Exchange of envoys and hostages"
+              ],
+              "erklaerung": "Maize, potatoes and tomatoes came to Europe – smallpox and measles to the Americas."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "What does the word “Renaissance” mean?",
+              "antwort": "“Rebirth”",
+              "falsch": [
+                "“Enlightenment”",
+                "“Flowering”",
+                "“Golden age”"
+              ],
+              "erklaerung": "It refers to the revival of classical art and learning."
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "What was new about Gutenberg's printing method?",
+              "antwort": "Movable metal type",
+              "falsch": [
+                "Carved wooden blocks",
+                "Engraved copper plates",
+                "Paper made from linen rags"
+              ],
+              "erklaerung": "The letters could be rearranged again and again to set new pages."
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "Who published a work in 1543 arguing that the Earth orbits the Sun?",
+              "antwort": "Nicolaus Copernicus",
+              "falsch": [
+                "Galileo Galilei",
+                "Johannes Kepler",
+                "Tycho Brahe"
+              ],
+              "erklaerung": "His heliocentric model gradually replaced the Earth-centred view."
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Reformation & War",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Luther",
+                "text": "Martin Luther's 95 Theses attacked above all the sale of indulgences – paying to be spared punishment for sins. According to tradition he nailed them to the door of the Castle Church in Wittenberg. Hidden at the Wartburg castle, he translated the New Testament into German."
+              },
+              {
+                "ueberschrift": "Print and new churches",
+                "text": "Printed pamphlets spread Luther's ideas cheaply and quickly – without Gutenberg's invention the Reformation could hardly have succeeded. In Geneva the reformer John Calvin was active. The Peace of Augsburg laid down that each ruler decided the religion of his subjects: “whose realm, his religion”."
+              },
+              {
+                "ueberschrift": "The Thirty Years' War",
+                "text": "The Defenestration of Prague, in which Protestants threw imperial governors out of a window, set off the Thirty Years' War. The Peace of Westphalia was negotiated in Münster and Osnabrück. It recognised the independence of Switzerland and the Netherlands from the Empire."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Which Church practice did Luther's 95 Theses chiefly attack?",
+              "antwort": "The sale of indulgences",
+              "falsch": [
+                "The veneration of saints",
+                "Clerical celibacy",
+                "Infant baptism"
+              ],
+              "erklaerung": "A slogan attributed to the indulgence preacher Johann Tetzel: “As soon as the coin in the coffer rings, the soul from purgatory springs.”"
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "To which church door is Luther said to have nailed his theses?",
+              "antwort": "The Castle Church in Wittenberg",
+              "falsch": [
+                "The Town Church in Wittenberg",
+                "Erfurt Cathedral",
+                "St Thomas Church in Leipzig"
+              ],
+              "erklaerung": "Historians debate whether the nailing actually happened this way."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "What did Luther do while hiding at the Wartburg?",
+              "antwort": "He translated the New Testament",
+              "falsch": [
+                "He wrote the 95 Theses",
+                "He drafted the Augsburg Confession",
+                "He wrote the Large Catechism"
+              ],
+              "erklaerung": "His Bible translation strongly shaped written German."
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "What helped the Reformation spread so quickly?",
+              "antwort": "Printed pamphlets",
+              "falsch": [
+                "Handwritten Bibles",
+                "Sermons by bishops",
+                "Papal bulls"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Which reformer was based in Geneva?",
+              "antwort": "John Calvin",
+              "falsch": [
+                "Huldrych Zwingli",
+                "Philip Melanchthon",
+                "Thomas Müntzer"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Which principle of the Peace of Augsburg tied religion to the ruler?",
+              "antwort": "“Whose realm, his religion”",
+              "falsch": [
+                "“One emperor, one faith”",
+                "“To each his own faith”",
+                "“The whole Church to the pope”"
+              ],
+              "erklaerung": "In Latin: “cuius regio, eius religio”."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Which event triggered the Thirty Years' War?",
+              "antwort": "The Defenestration of Prague",
+              "falsch": [
+                "The Battle of White Mountain",
+                "The Sack of Rome",
+                "The St Bartholomew's Day Massacre"
+              ],
+              "erklaerung": "The men survived the fall into the castle moat."
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "In which towns was the Peace of Westphalia negotiated?",
+              "antwort": "Münster and Osnabrück",
+              "falsch": [
+                "Cologne and Aachen",
+                "Augsburg and Nuremberg",
+                "Prague and Vienna"
+              ]
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "karteikarte",
+              "frage": "Which two countries were recognised as independent of the Empire at Westphalia?",
+              "antwort": "Switzerland and the Netherlands",
+              "falsch": [
+                "Bohemia and Silesia",
+                "Sweden and Denmark",
+                "Savoy and Lorraine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Timeline of Change",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Print and seafaring",
+                "text": "Around 1450 Gutenberg developed printing in Mainz. In 1492 Columbus reached the Caribbean, and in 1498 Vasco da Gama landed in India."
+              },
+              {
+                "ueberschrift": "Reformation",
+                "text": "In 1517 Luther published his 95 Theses – 31 October is still Reformation Day. In 1521 he refused to recant his writings before the Diet of Worms. In 1555 the Peace of Augsburg brought a settlement between Catholics and Lutherans."
+              },
+              {
+                "ueberschrift": "Thirty years of war",
+                "text": "In 1618 the Defenestration of Prague started the Thirty Years' War. In 1648 the Peace of Westphalia ended it."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "When did Gutenberg develop printing with movable type?",
+              "antwort": "c. 1450",
+              "falsch": [
+                "c. 1370",
+                "c. 1400",
+                "c. 1500"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "In which year did Columbus reach the Americas?",
+              "antwort": "1492",
+              "falsch": [
+                "1488",
+                "1494",
+                "1502"
+              ],
+              "erklaerung": "Rhyme: “In fourteen hundred and ninety-two, Columbus sailed the ocean blue.” In the same year, the fall of Granada ended Muslim rule in Spain."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "In which year did Vasco da Gama reach India?",
+              "antwort": "1498",
+              "falsch": [
+                "1488",
+                "1494",
+                "1510"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "In which year did Luther publish his 95 Theses?",
+              "antwort": "1517",
+              "falsch": [
+                "1515",
+                "1519",
+                "1525"
+              ]
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "When did Luther refuse to recant before the Diet of Worms?",
+              "antwort": "1521",
+              "falsch": [
+                "1519",
+                "1524",
+                "1530"
+              ],
+              "erklaerung": "He was then declared an outlaw of the Empire."
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "In which year was the Peace of Augsburg concluded?",
+              "antwort": "1555",
+              "falsch": [
+                "1530",
+                "1546",
+                "1563"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "In which year did the Thirty Years' War begin?",
+              "antwort": "1618",
+              "falsch": [
+                "1608",
+                "1620",
+                "1630"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "In which year was the Peace of Westphalia signed?",
+              "antwort": "1648",
+              "falsch": [
+                "1635",
+                "1645",
+                "1660"
+              ],
+              "erklaerung": "It is often seen as the birth of the modern system of sovereign states."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Age of Revolutions",
+      "haustyp": "studiohaus",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Which ideas drove the revolutions around 1800?",
+          "antwort": "The ideas of the Enlightenment: liberty, equality, human rights and popular sovereignty."
+        },
+        {
+          "frage": "How does the Industrial Revolution differ from political revolutions?",
+          "antwort": "It changed not governments but work, technology and daily life – over many decades."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "America, France, Napoleon",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "American independence",
+                "text": "At the Boston Tea Party in 1773, colonists protesting British taxes dumped tea into the harbour. The US Declaration of Independence was drafted mainly by Thomas Jefferson."
+              },
+              {
+                "ueberschrift": "The French Revolution",
+                "text": "On 14 July Parisians stormed the Bastille – today France's national holiday. In August the National Assembly proclaimed the Declaration of the Rights of Man and of the Citizen. In 1793–94 Maximilien de Robespierre led the Reign of Terror, in which thousands were executed."
+              },
+              {
+                "ueberschrift": "Napoleon and the Congress of Vienna",
+                "text": "Napoleon's Civil Code created a uniform civil law and still shapes many legal systems. At the Battle of the Nations near Leipzig in 1813 he lost control of Germany; at Waterloo he was finally defeated. The Congress of Vienna, which redrew the map of Europe, was led by the Austrian statesman Prince Metternich."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "What was the 1773 protest in which colonists dumped tea into the harbour called?",
+              "antwort": "The Boston Tea Party",
+              "falsch": [
+                "The Boston Massacre",
+                "The Gaspee Affair",
+                "The Stamp Act Riots"
+              ],
+              "erklaerung": "The colonists' rallying cry: “No taxation without representation.”"
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Who was the main author of the American Declaration of Independence?",
+              "antwort": "Thomas Jefferson",
+              "falsch": [
+                "Benjamin Franklin",
+                "John Adams",
+                "George Washington"
+              ],
+              "erklaerung": "He later became the third President of the United States."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Which event on 14 July is seen as the start of the French Revolution?",
+              "antwort": "The storming of the Bastille",
+              "falsch": [
+                "The Tennis Court Oath",
+                "The Women's March on Versailles",
+                "The storming of the Tuileries"
+              ],
+              "erklaerung": "The Bastille was a prison and a symbol of royal tyranny."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Which document proclaimed basic rights for all French citizens in August?",
+              "antwort": "Declaration of the Rights of Man",
+              "falsch": [
+                "Declaration of the Rights of Woman",
+                "Constitution of the Directory",
+                "Edict of Nantes"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Who led the Jacobins' Reign of Terror in 1793–94?",
+              "antwort": "Maximilien Robespierre",
+              "falsch": [
+                "Georges Danton",
+                "Jean-Paul Marat",
+                "Emmanuel Joseph Sieyès"
+              ],
+              "erklaerung": "In 1794 he went to the guillotine himself."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Which law code of Napoleon still shapes many legal systems?",
+              "antwort": "The Civil Code (Code Napoléon)",
+              "falsch": [
+                "The Prussian General Land Law",
+                "The Sachsenspiegel",
+                "The Constitutio Criminalis Carolina"
+              ],
+              "erklaerung": "In the Rhineland it remained in force until Germany's Civil Code took effect in 1900."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "In which battle in 1813 did Napoleon lose control of Germany?",
+              "antwort": "Battle of the Nations (Leipzig)",
+              "falsch": [
+                "Battle of Austerlitz",
+                "Battle of Jena–Auerstedt",
+                "Battle of Wagram"
+              ],
+              "erklaerung": "The huge Monument to the Battle of the Nations in Leipzig commemorates it."
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Where was Napoleon finally defeated?",
+              "antwort": "At Waterloo",
+              "falsch": [
+                "At Trafalgar",
+                "At Borodino",
+                "At Ligny"
+              ],
+              "erklaerung": "He was then exiled to the Atlantic island of St Helena, where he died in 1821."
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "Which Austrian statesman led the Congress of Vienna?",
+              "antwort": "Prince Metternich",
+              "falsch": [
+                "Prince Hardenberg",
+                "Prince Talleyrand",
+                "Prince Schwarzenberg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Parliament & Factories",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The March Revolution",
+                "text": "Black, red and gold had been the colours of the movement for unity and freedom since the Hambach Festival of 1832. During the March Revolution the first all-German National Assembly met in Frankfurt's St Paul's Church. In 1849 King Frederick William IV of Prussia refused the imperial crown it offered him, and the revolution failed."
+              },
+              {
+                "ueberschrift": "Steam and factories",
+                "text": "The Industrial Revolution began in Great Britain. James Watt decisively improved the steam engine, making it the power source for factories, mines and later railways."
+              },
+              {
+                "ueberschrift": "The social question",
+                "text": "Long working days, child labour and slums – the plight of the workers was called the “social question”. In 1844 the revolt of the Silesian weavers became a symbol of this misery. In the Communist Manifesto, Marx and Engels proclaimed: “Workers of the world, unite!” In the 1880s Bismarck responded with social insurance: health, accident, and disability and old-age insurance."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Which colours became the symbol of the German movement for unity and freedom?",
+              "antwort": "Black, red and gold",
+              "falsch": [
+                "Black, white and red",
+                "Black and yellow",
+                "Black and white"
+              ],
+              "erklaerung": "They were already flown in large numbers at the Hambach Festival in 1832."
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Where did the first all-German National Assembly meet?",
+              "antwort": "St Paul's Church, Frankfurt",
+              "falsch": [
+                "The Römer, Frankfurt",
+                "The City Palace, Berlin",
+                "The Augustinian Church, Erfurt"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "What did Frederick William IV of Prussia refuse in 1849?",
+              "antwort": "The imperial crown offered him",
+              "falsch": [
+                "The office of Imperial Regent",
+                "The chair of the German Confederation",
+                "The Assembly's honorary presidency"
+              ],
+              "erklaerung": "He scorned it as carrying the “carrion stench of revolution”."
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "In which country did the Industrial Revolution begin?",
+              "antwort": "Great Britain",
+              "falsch": [
+                "France",
+                "The Netherlands",
+                "Belgium"
+              ],
+              "erklaerung": "Coal, capital, colonial trade and inventiveness came together there."
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Who decisively improved the steam engine?",
+              "antwort": "James Watt",
+              "falsch": [
+                "George Stephenson",
+                "Richard Arkwright",
+                "Isambard Kingdom Brunel"
+              ],
+              "erklaerung": "The unit of power, the watt, is named after him."
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "What was the plight of 19th-century workers called?",
+              "antwort": "The social question",
+              "falsch": [
+                "The German question",
+                "The Eastern question",
+                "The constitutional question"
+              ]
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Which 1844 uprising became a symbol of workers' misery?",
+              "antwort": "The Silesian weavers' revolt",
+              "falsch": [
+                "The Baden uprising",
+                "The Lyon silk workers' revolt",
+                "The Peasants' War"
+              ],
+              "erklaerung": "Gerhart Hauptmann made it the subject of his play “The Weavers”."
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Which text ends with “Workers of the world, unite!”?",
+              "antwort": "The Communist Manifesto",
+              "falsch": [
+                "Das Kapital",
+                "The Erfurt Programme",
+                "The Condition of the Working Class in England"
+              ],
+              "erklaerung": "Written by Karl Marx and Friedrich Engels."
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "How did Bismarck respond to the social question in the 1880s?",
+              "antwort": "With state social insurance",
+              "falsch": [
+                "With the eight-hour day",
+                "With freedom of trade",
+                "With a general minimum wage"
+              ],
+              "erklaerung": "He also hoped to take the wind out of the Social Democrats' sails."
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Timeline of Upheaval",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Technology and independence",
+                "text": "In 1769 James Watt patented his improved steam engine. On 4 July 1776 the 13 American colonies declared independence. In 1789 the storming of the Bastille began the French Revolution."
+              },
+              {
+                "ueberschrift": "The age of Napoleon",
+                "text": "In 1804 Napoleon crowned himself Emperor of the French in Paris. In 1806 Francis II laid down his crown – the Holy Roman Empire ended. In 1815 Napoleon was defeated at Waterloo and the Congress of Vienna completed its work."
+              },
+              {
+                "ueberschrift": "Railways and revolution",
+                "text": "In 1835 Germany's first railway ran between Nuremberg and Fürth, pulled by the locomotive “Adler”. In 1848 revolutions broke out in many European states, in Germany the March Revolution."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "In which year did James Watt patent his improved steam engine?",
+              "antwort": "1769",
+              "falsch": [
+                "1712",
+                "1754",
+                "1790"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "In which year did the United States declare independence?",
+              "antwort": "1776",
+              "falsch": [
+                "1773",
+                "1775",
+                "1783"
+              ],
+              "erklaerung": "The Fourth of July has been the US national holiday ever since."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "In which year did the French Revolution begin?",
+              "antwort": "1789",
+              "falsch": [
+                "1787",
+                "1791",
+                "1793"
+              ]
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "In which year did Napoleon crown himself emperor?",
+              "antwort": "1804",
+              "falsch": [
+                "1799",
+                "1802",
+                "1807"
+              ],
+              "erklaerung": "He placed the crown on his own head in the presence of the pope."
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "In which year did the Holy Roman Empire end?",
+              "antwort": "1806",
+              "falsch": [
+                "1803",
+                "1805",
+                "1810"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "In which year was Napoleon defeated at Waterloo?",
+              "antwort": "1815",
+              "falsch": [
+                "1812",
+                "1813",
+                "1814"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "In which year did Germany's first railway open?",
+              "antwort": "1835",
+              "falsch": [
+                "1825",
+                "1830",
+                "1839"
+              ],
+              "erklaerung": "The Nuremberg–Fürth line was only about 6 km long."
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "In which year did Germany's March Revolution break out?",
+              "antwort": "1848",
+              "falsch": [
+                "1830",
+                "1832",
+                "1844"
+              ],
+              "erklaerung": "The Communist Manifesto appeared in the same year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "German Unification & Imperialism",
+      "haustyp": "bibliothek",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Who is regarded as the founder of the German Empire of 1871?",
+          "antwort": "Otto von Bismarck"
+        },
+        {
+          "frage": "Which emperor dismissed Bismarck in 1890?",
+          "antwort": "Wilhelm II"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "The Road to Empire",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "“Iron and blood”",
+                "text": "In 1862 Otto von Bismarck became Prussia's minister-president. That same year he declared that the great questions of the day would be decided not by speeches and majority votes but “by iron and blood”. Germany was to be united under Prussian leadership and without Austria – the “Lesser Germany” solution."
+              },
+              {
+                "ueberschrift": "Three wars of unification",
+                "text": "In 1864 Prussia and Austria fought side by side against Denmark over Schleswig and Holstein in the Second Schleswig War. In 1866 Prussia defeated Austria at the Battle of Königgrätz and in 1867 founded the North German Confederation. In 1870 the Ems Dispatch, sharpened by Bismarck, provided the pretext for war with France."
+              },
+              {
+                "ueberschrift": "The founding of the Empire, 1871",
+                "text": "On 18 January 1871 the German Empire was proclaimed in the Hall of Mirrors at Versailles; King Wilhelm I of Prussia became German Emperor. In the Treaty of Frankfurt, France had to give up Alsace-Lorraine and pay heavy reparations. This humiliation strained Franco-German relations for decades."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "In 1862, how did Bismarck say the great questions of the day would be decided?",
+              "antwort": "“By iron and blood”",
+              "falsch": [
+                "“By speeches and majority votes”",
+                "“By gold and trade”",
+                "“By law and treaties”"
+              ],
+              "erklaerung": "The phrase shaped his image as “the Iron Chancellor”."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the name for uniting Germany under Prussia but without Austria?",
+              "antwort": "The “Lesser Germany” solution",
+              "falsch": [
+                "The “Greater Germany” solution",
+                "The “Trias” solution",
+                "The “Central Europe” solution"
+              ],
+              "erklaerung": "The “Greater Germany” alternative would have included Austria."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "In which 1864 war did Prussia and Austria fight together over Schleswig and Holstein?",
+              "antwort": "The Second Schleswig War",
+              "falsch": [
+                "The Crimean War",
+                "The Austro-Prussian War",
+                "The Franco-Prussian War"
+              ]
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Which battle decided the war between Prussia and Austria in 1866?",
+              "antwort": "The Battle of Königgrätz",
+              "falsch": [
+                "The Battle of Sedan",
+                "The Battle of Leipzig",
+                "The Battle of Solferino"
+              ],
+              "erklaerung": "Afterwards Austria was shut out of German affairs."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Which federation did Prussia found in 1867 after defeating Austria?",
+              "antwort": "The North German Confederation",
+              "falsch": [
+                "The German Confederation",
+                "The German Customs Union",
+                "The Confederation of the Rhine"
+              ]
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Which telegram, edited by Bismarck, became the pretext for war with France in 1870?",
+              "antwort": "The Ems Dispatch",
+              "falsch": [
+                "The Kruger Telegram",
+                "The Zimmermann Telegram",
+                "The Gastein Telegram"
+              ],
+              "erklaerung": "Bismarck shortened it so that it read like an insult."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Where was the German Empire proclaimed on 18 January 1871?",
+              "antwort": "In the Hall of Mirrors at Versailles",
+              "falsch": [
+                "In the Berlin City Palace",
+                "In St Paul's Church, Frankfurt",
+                "In Sanssouci Palace"
+              ],
+              "erklaerung": "Pointedly, in the palace of the defeated enemy."
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Which territory did France have to cede to the German Empire in 1871?",
+              "antwort": "Alsace-Lorraine",
+              "falsch": [
+                "Savoy and Nice",
+                "Burgundy",
+                "Luxembourg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Bismarck at Home",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Suffrage and the Kulturkampf",
+                "text": "From 1871 the Reichstag was elected by all men aged 25 and over in general, equal and secret elections. In the 1870s Bismarck fought the influence of the Catholic Church in the so-called Kulturkampf. A lasting result is civil marriage at the registry office, made compulsory throughout the Empire by a law of 1875 that took effect on 1 January 1876."
+              },
+              {
+                "ueberschrift": "Carrot and stick",
+                "text": "With the Anti-Socialist Laws of 1878 Bismarck banned Social Democratic associations, meetings and newspapers; they stayed in force until 1890. At the same time he wanted to bind workers to the state through state social insurance. This double strategy is known as “carrot and stick”."
+              },
+              {
+                "ueberschrift": "Social insurance",
+                "text": "In 1883 the Empire introduced health insurance as its first social insurance, followed by accident insurance in 1884. In 1889 came old-age and disability insurance, the forerunner of today's state pension. This makes Germany a pioneer of the modern welfare state."
+              },
+              {
+                "ueberschrift": "The Year of the Three Emperors",
+                "text": "In 1888 three emperors reigned in Germany in turn: Wilhelm I, Frederick III and Wilhelm II. Frederick III was gravely ill and died after only 99 days. The young Wilhelm II dismissed Bismarck in 1890 because he wanted to rule himself."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Who was allowed to vote in Reichstag elections from 1871?",
+              "antwort": "All men aged 25 and over",
+              "falsch": [
+                "All men and women aged 21 and over",
+                "Only men who owned property",
+                "All men aged 21 and over"
+              ],
+              "erklaerung": "Women did not get the vote until 1918."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "What is Bismarck's conflict with the Catholic Church in the 1870s called?",
+              "antwort": "The Kulturkampf",
+              "falsch": [
+                "The Constitutional Conflict",
+                "The Investiture Controversy",
+                "The Trade Union Dispute"
+              ]
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Which form of marriage did an imperial law of 1875 make compulsory?",
+              "antwort": "Civil marriage at the registry office",
+              "falsch": [
+                "Compulsory church weddings",
+                "Marriage only with the ruler's permission",
+                "Marriage only before a notary"
+              ],
+              "erklaerung": "The law took effect on 1 January 1876; since then only the registry office wedding has counted in law."
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Which law of 1878 was aimed at the Social Democrats?",
+              "antwort": "The Anti-Socialist Laws",
+              "falsch": [
+                "The Enabling Act",
+                "The Pulpit Law",
+                "The Jesuit Law"
+              ],
+              "erklaerung": "They remained in force until 1890."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Which catchphrase describes Bismarck's policy towards the labour movement?",
+              "antwort": "“Carrot and stick”",
+              "falsch": [
+                "“Divide and rule”",
+                "“Bread and circuses”",
+                "“Live and let live”"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Which social insurance did the Empire introduce first, in 1883?",
+              "antwort": "Health insurance",
+              "falsch": [
+                "Unemployment insurance",
+                "Accident insurance",
+                "Long-term care insurance"
+              ],
+              "erklaerung": "Accident insurance followed in 1884."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Which insurance of 1889 is seen as the forerunner of today's state pension?",
+              "antwort": "Old-age and disability insurance",
+              "falsch": [
+                "Accident insurance",
+                "Unemployment insurance",
+                "Long-term care insurance"
+              ]
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Why is 1888 called the “Year of the Three Emperors” in Germany?",
+              "antwort": "Three emperors reigned in turn",
+              "falsch": [
+                "Three emperors formed an alliance",
+                "Three emperors were crowned at once",
+                "Three emperors made peace"
+              ],
+              "erklaerung": "Frederick III died after only 99 days."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Colonies & World Politics",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Scramble for Africa",
+                "text": "At Bismarck's invitation the Berlin Conference, also called the Congo Conference, met in 1884/85. There the European powers agreed rules for carving up Africa – with no Africans present. Germany acquired, among others, German South West Africa (today Namibia) and German East Africa (today mostly Tanzania)."
+              },
+              {
+                "ueberschrift": "Colonial violence",
+                "text": "In German South West Africa, German troops waged a war of extermination against the Herero and Nama in 1904–1908, which is regarded as the first genocide of the 20th century. In German East Africa the Maji Maji uprising of 1905–1907 was brutally crushed. Altogether, well over 100,000 people died."
+              },
+              {
+                "ueberschrift": "“A place in the sun”",
+                "text": "Under Wilhelm II the Empire pursued “world policy”. In 1897 Bernhard von Bülow demanded “a place in the sun” for Germany in the Reichstag. From 1898 Admiral Alfred von Tirpitz drove the build-up of a large battle fleet; the naval arms race strained relations with Britain."
+              },
+              {
+                "ueberschrift": "A look at the wider world",
+                "text": "From 1861 to 1865 the United States was torn by the Civil War between North and South. Lincoln's Emancipation Proclamation of 1863 declared the slaves in the rebel Southern states free; slavery was finally abolished in 1865. In Japan the Meiji Restoration of 1868 launched rapid modernisation on Western lines."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "What did the powers discuss at the Berlin Conference of 1884/85?",
+              "antwort": "Rules for carving up Africa",
+              "falsch": [
+                "Carving up China",
+                "An alliance against Russia",
+                "The borders in the Balkans"
+              ],
+              "erklaerung": "No Africans had a seat at the table."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "What was the German colony in what is now Namibia called?",
+              "antwort": "German South West Africa",
+              "falsch": [
+                "Cameroon",
+                "Togoland",
+                "German New Guinea"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Against which peoples did German troops wage a war of extermination in 1904–1908?",
+              "antwort": "The Herero and Nama",
+              "falsch": [
+                "The Zulu and Xhosa",
+                "The Maasai and Kikuyu",
+                "The Ashanti and Fante"
+              ],
+              "erklaerung": "It is regarded as the first genocide of the 20th century."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "In which colony did the Maji Maji uprising of 1905–1907 take place?",
+              "antwort": "German East Africa",
+              "falsch": [
+                "Cameroon",
+                "Togoland",
+                "German New Guinea"
+              ],
+              "erklaerung": "The area is mostly part of Tanzania today."
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Who demanded “a place in the sun” for Germany in the Reichstag in 1897?",
+              "antwort": "Bernhard von Bülow",
+              "falsch": [
+                "Leo von Caprivi",
+                "Theobald von Bethmann Hollweg",
+                "Chlodwig zu Hohenlohe-Schillingsfürst"
+              ]
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Who drove the build-up of the German battle fleet from 1898?",
+              "antwort": "Alfred von Tirpitz",
+              "falsch": [
+                "Helmuth von Moltke",
+                "Alfred von Schlieffen",
+                "Erich Ludendorff"
+              ],
+              "erklaerung": "The naval arms race soured relations with Britain."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "What did Lincoln's Emancipation Proclamation of 1863 declare?",
+              "antwort": "Slaves in the rebel states free",
+              "falsch": [
+                "The secession of the South lawful",
+                "The Civil War over",
+                "Women entitled to vote nationwide"
+              ],
+              "erklaerung": "Slavery was finally abolished in 1865 by the 13th Amendment."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "What did the Meiji Restoration of 1868 set in motion in Japan?",
+              "antwort": "Rapid modernisation",
+              "falsch": [
+                "Isolation from the West",
+                "Rule by the shoguns",
+                "A return to feudalism"
+              ],
+              "erklaerung": "Within a few decades Japan became an industrial great power."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "World War I & Weimar",
+      "haustyp": "studiohaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "In which year did World War I begin?",
+          "antwort": "1914"
+        },
+        {
+          "frage": "What is Germany's first democracy (1919–1933) called?",
+          "antwort": "The Weimar Republic"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "The Great War",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Sarajevo assassination",
+                "text": "On 28 June 1914 the Bosnian Serb nationalist Gavrilo Princip shot Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, in Sarajevo. In early July Germany promised Austria-Hungary unconditional support – the so-called “blank cheque”. Through the alliance system the conflict grew into a world war within weeks."
+              },
+              {
+                "ueberschrift": "Trench warfare in the west",
+                "text": "The Schlieffen Plan aimed to defeat France quickly by marching through neutral Belgium; the invasion of Belgium brought Britain into the war, and the plan failed in the autumn of 1914. The Western Front then froze into trench warfare. The Battle of Verdun in 1916, lasting about ten months, became the symbol of a costly war of attrition."
+              },
+              {
+                "ueberschrift": "New weapons, new enemies",
+                "text": "In 1915 Germany used poison gas (chlorine) on a large scale for the first time, at Ypres. Unrestricted submarine warfare was decisive in bringing the USA into the war in 1917. The Zimmermann Telegram, in which Germany offered Mexico an alliance against the USA, added to this."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Who was assassinated in Sarajevo on 28 June 1914?",
+              "antwort": "Archduke Franz Ferdinand",
+              "falsch": [
+                "Emperor Franz Joseph I",
+                "Crown Prince Rudolf",
+                "Empress Elisabeth"
+              ],
+              "erklaerung": "He was heir to the Austro-Hungarian throne."
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Who carried out the Sarajevo assassination?",
+              "antwort": "Gavrilo Princip",
+              "falsch": [
+                "Luigi Lucheni",
+                "Leon Czolgosz",
+                "Raoul Villain"
+              ]
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "What was Germany's “blank cheque” of July 1914?",
+              "antwort": "Unconditional backing for Austria-Hungary",
+              "falsch": [
+                "Unconditional backing for Serbia",
+                "A peace offer to France",
+                "A war loan to Italy"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Which German plan aimed at a quick victory over France via Belgium?",
+              "antwort": "The Schlieffen Plan",
+              "falsch": [
+                "The Tirpitz Plan",
+                "The Young Plan",
+                "The Morgenthau Plan"
+              ],
+              "erklaerung": "The invasion of neutral Belgium brought Britain into the war."
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the frozen, entrenched fighting on the Western Front called?",
+              "antwort": "Trench warfare",
+              "falsch": [
+                "Mobile warfare",
+                "Blitzkrieg",
+                "Guerrilla warfare"
+              ]
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Which 1916 battle became the symbol of the war of attrition?",
+              "antwort": "The Battle of Verdun",
+              "falsch": [
+                "The Battle of the Marne",
+                "The Battle of Tannenberg",
+                "The Battle of Jutland"
+              ],
+              "erklaerung": "It lasted about ten months."
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Which weapon did Germany first use on a large scale at Ypres in 1915?",
+              "antwort": "Poison gas (chlorine)",
+              "falsch": [
+                "Tanks",
+                "Airships",
+                "Submarines"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "What was decisive in bringing the USA into the war in 1917?",
+              "antwort": "Unrestricted submarine warfare",
+              "falsch": [
+                "The sinking of the Titanic",
+                "A German attack on Canada",
+                "A Japanese attack on Hawaii"
+              ],
+              "erklaerung": "The Zimmermann Telegram to Mexico added to it."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Revolution & Versailles",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Revolutions in Russia",
+                "text": "The February Revolution of 1917 ended the rule of Tsar Nicholas II. In the October Revolution – November by the Western calendar – the Bolsheviks under Lenin seized power. With the Treaty of Brest-Litovsk, Soviet Russia left the war in March 1918."
+              },
+              {
+                "ueberschrift": "The German Revolution",
+                "text": "In early November 1918 sailors in Kiel mutinied because they refused to sail out for a final naval battle; the revolt spread across the Reich. On 9 November 1918 Philipp Scheidemann proclaimed the republic from the Reichstag, and shortly afterwards Karl Liebknecht proclaimed a “socialist republic”. On 11 November the armistice signed in the Forest of Compiègne came into force."
+              },
+              {
+                "ueberschrift": "The Treaty of Versailles",
+                "text": "In January 1918 US President Woodrow Wilson had set out a peace programme in his Fourteen Points. The Treaty of Versailles was signed on 28 June 1919 – exactly five years after the Sarajevo assassination. Article 231 assigned responsibility for the war to Germany and its allies, providing the basis for reparations. In 1920 the League of Nations began its work."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Whose rule did the February Revolution of 1917 end in Russia?",
+              "antwort": "The rule of the Tsar",
+              "falsch": [
+                "The rule of the Bolsheviks",
+                "The rule of the Sultan",
+                "The rule of the Habsburgs"
+              ],
+              "erklaerung": "Nicholas II was forced to abdicate in March 1917."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Who led the Bolsheviks in the October Revolution of 1917?",
+              "antwort": "Lenin",
+              "falsch": [
+                "Stalin",
+                "Kerensky",
+                "Rasputin"
+              ],
+              "erklaerung": "By the Western calendar it took place in November."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Which treaty took Soviet Russia out of the war in 1918?",
+              "antwort": "The Treaty of Brest-Litovsk",
+              "falsch": [
+                "The Treaty of Rapallo",
+                "The Treaty of Bucharest",
+                "The Treaty of Riga"
+              ]
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Where did the revolt that sparked the German Revolution begin in early November 1918?",
+              "antwort": "Among the sailors in Kiel",
+              "falsch": [
+                "Among the workers in Berlin",
+                "Among the soldiers in Munich",
+                "Among the miners in the Ruhr"
+              ],
+              "erklaerung": "They refused to sail out for a final naval battle."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Who proclaimed the republic from the Reichstag on 9 November 1918?",
+              "antwort": "Philipp Scheidemann",
+              "falsch": [
+                "Friedrich Ebert",
+                "Gustav Noske",
+                "Matthias Erzberger"
+              ],
+              "erklaerung": "Shortly afterwards Karl Liebknecht proclaimed a “socialist republic”."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Where was the armistice of 11 November 1918 signed?",
+              "antwort": "In the Forest of Compiègne",
+              "falsch": [
+                "In the Hall of Mirrors at Versailles",
+                "In Spa, Belgium",
+                "In the Palace of Fontainebleau"
+              ],
+              "erklaerung": "In 1940 Hitler deliberately had France's armistice signed at the same spot."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "What was US President Wilson's peace programme of January 1918 called?",
+              "antwort": "The Fourteen Points",
+              "falsch": [
+                "The Atlantic Charter",
+                "The Monroe Doctrine",
+                "The New Deal"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Which article of the Treaty of Versailles assigned war guilt to Germany?",
+              "antwort": "Article 231",
+              "falsch": [
+                "Article 14",
+                "Article 48",
+                "Article 100"
+              ],
+              "erklaerung": "Known as the “war guilt clause”, it was the basis for reparations."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "The Weimar Republic",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "A constitution from Weimar",
+                "text": "In 1919 the National Assembly met in Weimar because Berlin was too turbulent. At its election in January 1919, women could vote nationwide for the first time. Friedrich Ebert (SPD) became the first Reich President. Article 48 of the constitution allowed the president to issue emergency decrees – from 1930, presidential cabinets used it to govern around parliament."
+              },
+              {
+                "ueberschrift": "The crisis year 1923",
+                "text": "Because Germany had fallen behind on reparations, France and Belgium occupied the Ruhr in January 1923. The government paid for passive resistance by printing money, and inflation spiralled out of control. In November 1923 the Rentenmark replaced the worthless currency: 1 Rentenmark was worth 1 trillion paper marks. On 8/9 November 1923 Hitler's attempted coup in Munich failed."
+              },
+              {
+                "ueberschrift": "The Golden Twenties and the crash",
+                "text": "The Dawes Plan of 1924 reorganised reparations and brought American loans into the country. Foreign Minister Gustav Stresemann (1923–1929) worked for reconciliation with France and received the Nobel Peace Prize in 1926. The Wall Street Crash, which began on Thursday 24 October 1929 (“Black Thursday”), triggered the Great Depression; in Germany it is often called “Black Friday”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Why did the National Assembly meet in Weimar rather than Berlin in 1919?",
+              "antwort": "Berlin was too turbulent",
+              "falsch": [
+                "Berlin was occupied by France",
+                "Berlin lay in ruins",
+                "Weimar was Prussia's capital"
+              ],
+              "erklaerung": "Weimar also stood for Goethe and Schiller."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Who became the first Reich President of the Weimar Republic in 1919?",
+              "antwort": "Friedrich Ebert",
+              "falsch": [
+                "Paul von Hindenburg",
+                "Philipp Scheidemann",
+                "Walther Rathenau"
+              ]
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Which article of the constitution allowed the Reich President to rule by emergency decree?",
+              "antwort": "Article 48",
+              "falsch": [
+                "Article 1",
+                "Article 25",
+                "Article 109"
+              ],
+              "erklaerung": "From 1930 presidential cabinets used it to bypass parliament."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "What drove the hyperinflation of 1923?",
+              "antwort": "The Ruhr occupation and passive resistance",
+              "falsch": [
+                "The gold standard and high interest rates",
+                "The introduction of the Rentenmark",
+                "The Dawes Plan and US loans"
+              ],
+              "erklaerung": "Inflation had begun with the financing of the war; in 1923 the state paid for the resistance with freshly printed money."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "rechnung",
+              "frage": "In the currency reform of November 1923, 1 Rentenmark = 1 trillion paper marks. How many Rentenmarks did you get for 500 billion paper marks?",
+              "antwort": "500 billion ÷ 1,000 billion = 0.5 Rentenmark",
+              "ergebnis": 0.5,
+              "einheit": "Rentenmark",
+              "erklaerung": "One trillion is 1,000 billion."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "What did Hitler attempt in Munich on 8/9 November 1923?",
+              "antwort": "A coup against the Republic",
+              "falsch": [
+                "An election to the presidency",
+                "A strike against the Ruhr occupation",
+                "A speech to the Reichstag"
+              ],
+              "erklaerung": "During his subsequent imprisonment he wrote “Mein Kampf”."
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Which foreign minister stood for reconciliation with France from 1923?",
+              "antwort": "Gustav Stresemann",
+              "falsch": [
+                "Walther Rathenau",
+                "Joseph Wirth",
+                "Heinrich Brüning"
+              ],
+              "erklaerung": "He received the Nobel Peace Prize in 1926."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Which event in October 1929 triggered the Great Depression?",
+              "antwort": "The Wall Street Crash",
+              "falsch": [
+                "Hyperinflation in Germany",
+                "The collapse of the Danat Bank",
+                "The end of the Dawes Plan"
+              ],
+              "erklaerung": "It began on Thursday 24 October 1929, “Black Thursday” – in Germany it is often called “Black Friday”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Nazi Era & World War II",
+      "haustyp": "bibliothek",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "On what date was Hitler appointed Reich Chancellor?",
+          "antwort": "On 30 January 1933"
+        },
+        {
+          "frage": "On what date did World War II end in Europe?",
+          "antwort": "On 8 May 1945"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "The Road to Dictatorship",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The transfer of power",
+                "text": "On 30 January 1933 President Paul von Hindenburg appointed Adolf Hitler Reich Chancellor. The Nazis used the Reichstag fire of 27 February 1933 to suspend key civil rights by the Reichstag Fire Decree, which remained in force until 1945. Thousands of political opponents, above all Communists, were arrested."
+              },
+              {
+                "ueberschrift": "Enabling Act and Gleichschaltung",
+                "text": "The Enabling Act of March 1933 allowed the government to pass laws without the Reichstag. The SPD was the only party to vote against it – the Communist deputies had already been arrested or had fled. SPD leader Otto Wels said: “You can take our lives and our freedom, but not our honour.” The states, parties, trade unions, associations and press were then brought into line – the Nazis called it “Gleichschaltung” (coordination)."
+              },
+              {
+                "ueberschrift": "Terror and absolute power",
+                "text": "On 10 May 1933 students in many university towns publicly burned books by unwanted authors. As early as March 1933 the Dachau concentration camp was set up near Munich; it became the model for later camps. After Hindenburg died in August 1934, Hitler combined the offices of Chancellor and President, calling himself “Führer and Reich Chancellor”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Who appointed Hitler Reich Chancellor on 30 January 1933?",
+              "antwort": "President Paul von Hindenburg",
+              "falsch": [
+                "President Friedrich Ebert",
+                "Chancellor Franz von Papen",
+                "Chancellor Kurt von Schleicher"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Which event did the Nazis use in February 1933 to suspend civil rights?",
+              "antwort": "The Reichstag fire",
+              "falsch": [
+                "Hindenburg's death",
+                "The murder of Rathenau",
+                "The stock market crash of 1929"
+              ],
+              "erklaerung": "The Reichstag Fire Decree remained in force until 1945."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Which law of March 1933 let the government pass laws without parliament?",
+              "antwort": "The Enabling Act",
+              "falsch": [
+                "The Anti-Socialist Laws",
+                "The Reich Citizenship Law",
+                "The Law for the Protection of the Republic"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Which was the only party in the Reichstag to vote against the Enabling Act?",
+              "antwort": "The Social Democrats (SPD)",
+              "falsch": [
+                "The Communists (KPD)",
+                "The Centre Party (Zentrum)",
+                "The Nationalists (DNVP)"
+              ],
+              "erklaerung": "Otto Wels: “You can take our lives and our freedom, but not our honour.”"
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "What did the Nazis call bringing the states, associations and press into line?",
+              "antwort": "Gleichschaltung (“coordination”)",
+              "falsch": [
+                "Machtergreifung (“seizure of power”)",
+                "Anschluss (“annexation”)",
+                "Volksgemeinschaft (“national community”)"
+              ]
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "What happened in many German university towns on 10 May 1933?",
+              "antwort": "Public book burnings",
+              "falsch": [
+                "A nationwide general strike",
+                "Public rallies against Hitler",
+                "The closure of all universities"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Which concentration camp was set up near Munich in March 1933?",
+              "antwort": "Dachau",
+              "falsch": [
+                "Buchenwald",
+                "Sachsenhausen",
+                "Bergen-Belsen"
+              ],
+              "erklaerung": "It became the model for later camps."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Which two offices did Hitler combine after Hindenburg's death in 1934?",
+              "antwort": "Chancellor and President",
+              "falsch": [
+                "Chancellor and Minister of Defence",
+                "President and Foreign Minister",
+                "Chancellor and President of the Reichstag"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Persecution & Holocaust",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Stripped of rights",
+                "text": "The Nuremberg Laws of 1935 made Jews second-class citizens and banned marriages between Jews and non-Jews. In the night of 9 to 10 November 1938, in the November pogroms, Nazis across the Reich destroyed synagogues, shops and homes. Hundreds of people were murdered or died as a result, and about 30,000 Jewish men were taken to concentration camps."
+              },
+              {
+                "ueberschrift": "The genocide",
+                "text": "The Holocaust, in Hebrew the Shoah (“catastrophe”), is the systematic murder of about six million European Jews. At the Wannsee Conference in January 1942, senior officials and SS leaders coordinated the implementation of the so-called “Final Solution of the Jewish Question” – that is, this genocide. Auschwitz-Birkenau was the largest extermination camp; the Red Army liberated it on 27 January 1945, which has been International Holocaust Remembrance Day (UN) since 2005 and, in Germany, the Day of Remembrance for the Victims of National Socialism since 1996. The Sinti and Roma were also victims of genocide."
+              },
+              {
+                "ueberschrift": "Resistance and remembrance",
+                "text": "The Munich student group the White Rose, around siblings Hans and Sophie Scholl, distributed leaflets against the regime in 1942/43; both were executed in 1943. On 20 July 1944 Claus von Stauffenberg's bomb attack on Hitler failed. The diary young Anne Frank kept in her Amsterdam hiding place became world-famous after the war."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "What did the Nuremberg Laws of 1935 lay down?",
+              "antwort": "Jews lost rights; mixed marriages banned",
+              "falsch": [
+                "Conscription and rearmament",
+                "All parties but the NSDAP banned",
+                "State parliaments abolished"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "What happened in the night of 9 to 10 November 1938?",
+              "antwort": "Nationwide pogroms against Jews",
+              "falsch": [
+                "The murder of the SA leadership",
+                "The invasion of Austria",
+                "The signing of the Munich Agreement"
+              ],
+              "erklaerung": "They are known as the November pogroms; synagogues burned all over the Reich."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "What does the term Holocaust (Hebrew: Shoah) refer to?",
+              "antwort": "The murder of about six million European Jews",
+              "falsch": [
+                "The Armenian genocide",
+                "The Rwandan genocide of 1994",
+                "The Ukrainian famine of 1932/33"
+              ],
+              "erklaerung": "Shoah means “catastrophe”."
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "What did the Wannsee Conference of January 1942 coordinate?",
+              "antwort": "Implementing the so-called “Final Solution”",
+              "falsch": [
+                "Planning the attack on the Soviet Union",
+                "Armaments production in the Reich",
+                "Evacuating the major cities"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Which extermination camp was liberated on 27 January 1945?",
+              "antwort": "Auschwitz-Birkenau",
+              "falsch": [
+                "Majdanek",
+                "Sobibór",
+                "Treblinka"
+              ],
+              "erklaerung": "27 January is International Holocaust Remembrance Day and, in Germany, the Day of Remembrance for the Victims of National Socialism."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Which minority, besides the Jews, was also the victim of genocide?",
+              "antwort": "The Sinti and Roma",
+              "falsch": [
+                "The Sorbs",
+                "The Danes of Schleswig",
+                "The Frisians"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Which Munich student group distributed leaflets against the regime in 1942/43?",
+              "antwort": "The White Rose",
+              "falsch": [
+                "The Red Orchestra",
+                "The Kreisau Circle",
+                "The Edelweiss Pirates"
+              ],
+              "erklaerung": "Hans and Sophie Scholl were executed in 1943."
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Who carried out the bomb attack on Hitler on 20 July 1944?",
+              "antwort": "Claus von Stauffenberg",
+              "falsch": [
+                "Georg Elser",
+                "Dietrich Bonhoeffer",
+                "Helmuth James von Moltke"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "War & Its End",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The war begins",
+                "text": "In August 1939 Germany and the Soviet Union concluded the Hitler–Stalin Pact; a secret protocol divided Eastern Europe into spheres of interest. Germany's invasion of Poland on 1 September 1939 began World War II in Europe. On 22 June 1941 Germany attacked the Soviet Union under the code name “Operation Barbarossa”."
+              },
+              {
+                "ueberschrift": "A world war and its turning points",
+                "text": "Japan's attack on Pearl Harbor on 7 December 1941 brought the USA into the war. The surrender of the German Sixth Army at Stalingrad in early 1943 is seen as the turning point on the Eastern Front. On 6 June 1944, D-Day, the Allies landed in Normandy."
+              },
+              {
+                "ueberschrift": "The end of the war and its reckoning",
+                "text": "On 8 May 1945 the unconditional surrender of the German armed forces took effect; in 1985 Federal President Richard von Weizsäcker called it a “day of liberation”. In August 1945 the USA dropped atomic bombs on Hiroshima and Nagasaki, and Japan signed its surrender on 2 September 1945. From November 1945 the major war criminals stood trial before an international military tribunal in Nuremberg."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Which treaty secretly divided Eastern Europe into spheres of interest in August 1939?",
+              "antwort": "The Hitler–Stalin Pact",
+              "falsch": [
+                "The Munich Agreement",
+                "The Anti-Comintern Pact",
+                "The Pact of Steel"
+              ],
+              "erklaerung": "It is also called the Molotov–Ribbentrop Pact."
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Which attack began World War II on 1 September 1939?",
+              "antwort": "Germany's invasion of Poland",
+              "falsch": [
+                "Germany's invasion of Czechoslovakia",
+                "Germany's attack on France",
+                "Germany's annexation of Austria"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Under which code name did Germany attack the Soviet Union in June 1941?",
+              "antwort": "“Operation Barbarossa”",
+              "falsch": [
+                "“Operation Sea Lion”",
+                "“Operation Citadel”",
+                "“Operation Weserübung”"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Which attack brought the USA into the war in December 1941?",
+              "antwort": "Japan's attack on Pearl Harbor",
+              "falsch": [
+                "The sinking of the Lusitania",
+                "Japan's attack on Midway",
+                "The sinking of the Bismarck"
+              ]
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Which battle in the winter of 1942/43 is seen as the turning point on the Eastern Front?",
+              "antwort": "The Battle of Stalingrad",
+              "falsch": [
+                "The Battle of El Alamein",
+                "The Battle of Monte Cassino",
+                "The Battle of the Bulge"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Where did the Allies land on 6 June 1944 (D-Day)?",
+              "antwort": "In Normandy",
+              "falsch": [
+                "In Brittany",
+                "In Sicily",
+                "At Dunkirk"
+              ],
+              "erklaerung": "It was the largest seaborne invasion in history."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "What did Federal President Richard von Weizsäcker call 8 May 1945 in 1985?",
+              "antwort": "A “day of liberation”",
+              "falsch": [
+                "A “day of defeat”",
+                "A “day of reconciliation”",
+                "A “day of shame”"
+              ]
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "On which cities did the USA drop atomic bombs in August 1945?",
+              "antwort": "Hiroshima and Nagasaki",
+              "falsch": [
+                "Tokyo and Osaka",
+                "Kyoto and Nagoya",
+                "Kobe and Yokohama"
+              ]
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "Where did the major war criminals face an international tribunal from 1945?",
+              "antwort": "In Nuremberg",
+              "falsch": [
+                "In The Hague",
+                "In Munich",
+                "In Potsdam"
+              ],
+              "erklaerung": "It was the first international trial for “crimes against humanity”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Cold War & Division",
+      "haustyp": "observatorium",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "On what date did the building of the Berlin Wall begin?",
+          "antwort": "On 13 August 1961"
+        },
+        {
+          "frage": "Which US president said “Ich bin ein Berliner” in West Berlin in 1963?",
+          "antwort": "John F. Kennedy"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Occupation & Two States",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "The fronts take shape",
+                "text": "At the Potsdam Conference in the summer of 1945, the USA, the Soviet Union and Britain set out the basic lines of occupation policy for Germany. In 1946 Winston Churchill spoke of an “iron curtain” that had descended across Europe. With the Truman Doctrine of 1947 the USA committed itself to containing communism; from 1948 the Marshall Plan helped rebuild Western Europe."
+              },
+              {
+                "ueberschrift": "Blockade and airlift",
+                "text": "In June 1948 the Deutschmark was introduced in the Western zones. The Soviet Union responded by blockading all land and water routes to West Berlin. The Western Allies supplied the city by airlift for almost a year; Berliners called the planes “raisin bombers”."
+              },
+              {
+                "ueberschrift": "Two German states",
+                "text": "On 23 May 1949 the Basic Law was proclaimed and the Federal Republic of Germany was founded; Konrad Adenauer (CDU) became its first chancellor. On 7 October 1949 the German Democratic Republic (GDR) followed in the East."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Which conference set out the basic lines of occupation policy in the summer of 1945?",
+              "antwort": "The Potsdam Conference",
+              "falsch": [
+                "The Yalta Conference",
+                "The Tehran Conference",
+                "The Casablanca Conference"
+              ]
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Who spoke of an “iron curtain” across Europe in 1946?",
+              "antwort": "Winston Churchill",
+              "falsch": [
+                "Harry S. Truman",
+                "Charles de Gaulle",
+                "Clement Attlee"
+              ],
+              "erklaerung": "He gave the speech in Fulton, Missouri."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Which strategy did the USA announce with the Truman Doctrine of 1947?",
+              "antwort": "Containment of communism",
+              "falsch": [
+                "Détente with the Soviet Union",
+                "A return to isolationism",
+                "Abolishing all nuclear weapons"
+              ],
+              "erklaerung": "It became the guiding idea of US Cold War policy."
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "What was the US aid programme for rebuilding Western Europe from 1948 called?",
+              "antwort": "The Marshall Plan",
+              "falsch": [
+                "The Morgenthau Plan",
+                "The Dawes Plan",
+                "The Schuman Plan"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Which currency was introduced in the Western zones in June 1948?",
+              "antwort": "The Deutschmark",
+              "falsch": [
+                "The Rentenmark",
+                "The Reichsmark",
+                "The gold mark"
+              ],
+              "erklaerung": "It triggered the Berlin Blockade."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "How did the Western Allies supply West Berlin during the 1948/49 blockade?",
+              "antwort": "By an airlift",
+              "falsch": [
+                "By road convoys through the Soviet zone",
+                "By barges on the Havel and Spree",
+                "By a tunnel under the sector border"
+              ],
+              "erklaerung": "Berliners called the planes “raisin bombers”."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Who became the first chancellor of the Federal Republic in 1949?",
+              "antwort": "Konrad Adenauer",
+              "falsch": [
+                "Ludwig Erhard",
+                "Theodor Heuss",
+                "Kurt Schumacher"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Which state was founded on 7 October 1949?",
+              "antwort": "The German Democratic Republic",
+              "falsch": [
+                "The Federal Republic of Germany",
+                "The People's Republic of China",
+                "The State of Israel"
+              ],
+              "erklaerung": "The Federal Republic had been founded in May 1949."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Blocs, Crises, the Wall",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Two alliances",
+                "text": "In 1949 the USA, Canada and Western European states founded NATO. After West Germany joined in 1955, the Eastern Bloc founded the Warsaw Pact the same year."
+              },
+              {
+                "ueberschrift": "Uprisings in the East",
+                "text": "On 17 June 1953 hundreds of thousands protested in East Germany, sparked by raised work quotas; Soviet tanks crushed the uprising. In West Germany, 17 June was then a public holiday until 1990. In 1956 Soviet troops crushed the popular uprising in Hungary, and in 1968 Warsaw Pact troops ended the Prague Spring in Czechoslovakia."
+              },
+              {
+                "ueberschrift": "The Wall",
+                "text": "As late as June 1961, East German leader Walter Ulbricht declared: “Nobody has any intention of building a wall.” Two months later, on 13 August 1961, construction of the Berlin Wall began. The East German leadership officially called it the “Anti-Fascist Protection Rampart”."
+              },
+              {
+                "ueberschrift": "On the brink of nuclear war",
+                "text": "In October 1962 the USA discovered Soviet nuclear missiles in Cuba. After 13 days of extreme tension the Soviet Union withdrew the missiles, and the USA promised not to invade Cuba. The Cuban Missile Crisis is regarded as the most dangerous moment of the Cold War."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Which military alliance did Western states found in 1949?",
+              "antwort": "NATO",
+              "falsch": [
+                "The OSCE",
+                "SEATO",
+                "The EEC"
+              ]
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Which alliance did the Eastern Bloc found in 1955?",
+              "antwort": "The Warsaw Pact",
+              "falsch": [
+                "Comecon",
+                "The Cominform",
+                "The Balkan Pact"
+              ],
+              "erklaerung": "Shortly before, West Germany had joined NATO."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "What sparked the East German uprising of 17 June 1953?",
+              "antwort": "Raised work quotas",
+              "falsch": [
+                "The building of the Berlin Wall",
+                "The introduction of the Deutschmark",
+                "The founding of the Bundeswehr"
+              ],
+              "erklaerung": "In West Germany, 17 June was a public holiday until 1990."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "In which country did Soviet troops crush a popular uprising in 1956?",
+              "antwort": "Hungary",
+              "falsch": [
+                "Czechoslovakia",
+                "Romania",
+                "Yugoslavia"
+              ]
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Who said in June 1961: “Nobody has any intention of building a wall”?",
+              "antwort": "Walter Ulbricht",
+              "falsch": [
+                "Erich Honecker",
+                "Wilhelm Pieck",
+                "Nikita Khrushchev"
+              ],
+              "erklaerung": "Two months later the Wall went up."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "What did the East German leadership officially call the Berlin Wall?",
+              "antwort": "The “Anti-Fascist Protection Rampart”",
+              "falsch": [
+                "The “Iron Curtain”",
+                "The “Democratic Border Wall”",
+                "The “Anti-Imperialist People's Wall”"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "What triggered the Cuban Missile Crisis in October 1962?",
+              "antwort": "Soviet nuclear missiles in Cuba",
+              "falsch": [
+                "Chinese nuclear missiles in Cuba",
+                "A spy flight over the Soviet Union",
+                "Soviet nuclear submarines off New York"
+              ],
+              "erklaerung": "It is seen as the most dangerous moment of the Cold War."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Which reform movement did Warsaw Pact troops crush in 1968?",
+              "antwort": "The Prague Spring",
+              "falsch": [
+                "The Solidarity movement",
+                "Charter 77",
+                "The Khrushchev Thaw"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Races & the World Stage",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The space race",
+                "text": "On 4 October 1957 the Soviet Union put the first artificial satellite, Sputnik 1, into orbit – the “Sputnik shock” rattled the West. In response the USA founded the space agency NASA in 1958. In 1961 Yuri Gagarin became the first human to orbit the Earth, and in 1969 Apollo 11 put the first humans on the Moon."
+              },
+              {
+                "ueberschrift": "Hot wars in the Cold War",
+                "text": "In the Korean War of 1950–1953, East and West faced each other for the first time in a major “hot” war. The Vietnam War ended in 1975 with the fall of Saigon and victory for the communist North."
+              },
+              {
+                "ueberschrift": "The end of empires",
+                "text": "In 1947 India gained independence from Britain, helped by Gandhi's non-violent resistance. In 1960 alone, 17 African states became independent, which is why it is called the “Year of Africa”."
+              },
+              {
+                "ueberschrift": "Détente",
+                "text": "With his Ostpolitik, Chancellor Willy Brandt sought reconciliation with the East. His kneeling before the memorial to the Warsaw Ghetto Uprising in 1970 became a gesture of humility and reconciliation; in 1971 he received the Nobel Peace Prize. In the Helsinki Final Act of 1975, East and West also committed themselves to respecting human rights."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Which satellite sent a shock through the West in 1957?",
+              "antwort": "Sputnik 1",
+              "falsch": [
+                "Explorer 1",
+                "Vostok 1",
+                "Telstar 1"
+              ],
+              "erklaerung": "It was the first artificial Earth satellite."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Which agency did the USA found in 1958 in response to the Sputnik shock?",
+              "antwort": "NASA",
+              "falsch": [
+                "ESA",
+                "The CIA",
+                "The NSA"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Who became the first human to orbit the Earth, in 1961?",
+              "antwort": "Yuri Gagarin",
+              "falsch": [
+                "Neil Armstrong",
+                "Valentina Tereshkova",
+                "Alan Shepard"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Which war of 1950–1953 was the first major “hot” conflict of the Cold War?",
+              "antwort": "The Korean War",
+              "falsch": [
+                "The Suez War",
+                "The Algerian War",
+                "The Six-Day War"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Which war ended in 1975 with the fall of Saigon?",
+              "antwort": "The Vietnam War",
+              "falsch": [
+                "The Soviet–Afghan War",
+                "The Yom Kippur War",
+                "The Iran–Iraq War"
+              ]
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Which country gained independence in 1947, helped by Gandhi's non-violent resistance?",
+              "antwort": "India",
+              "falsch": [
+                "Indonesia",
+                "South Africa",
+                "Ceylon"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Why is 1960 called the “Year of Africa”?",
+              "antwort": "17 African states became independent",
+              "falsch": [
+                "17 African states formed a union",
+                "Apartheid in South Africa ended",
+                "The last colonial wars in Africa ended"
+              ],
+              "erklaerung": "Most of them had been under French rule."
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "What did Willy Brandt's kneeling in Warsaw in 1970 stand for?",
+              "antwort": "Humility and reconciliation",
+              "falsch": [
+                "Gratitude to the Soviet Union",
+                "Mourning for German war dead",
+                "A claim to the former eastern territories"
+              ],
+              "erklaerung": "Brandt received the Nobel Peace Prize in 1971."
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "Which 1975 document also committed East and West to human rights?",
+              "antwort": "The Helsinki Final Act",
+              "falsch": [
+                "The UN Charter",
+                "The Basic Treaty",
+                "The Non-Proliferation Treaty"
+              ],
+              "erklaerung": "Dissidents in the East later invoked it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Fall of the Wall, Unity & Europe",
+      "haustyp": "studiohaus",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "On what date did the Berlin Wall fall?",
+          "antwort": "On 9 November 1989"
+        },
+        {
+          "frage": "Which public holiday marks German reunification in 1990?",
+          "antwort": "German Unity Day on 3 October"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Awakening in the East",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Poland and Moscow",
+                "text": "In 1980 Solidarity (Solidarność), the first independent trade union in the Eastern Bloc, was founded in Gdańsk. The strikes at the Lenin Shipyard were led by the electrician Lech Wałęsa, who became President of Poland in 1990. From 1985 Mikhail Gorbachev reformed the Soviet Union under the slogans glasnost (openness) and perestroika (restructuring)."
+              },
+              {
+                "ueberschrift": "Holes in the curtain",
+                "text": "In May 1989 Hungary began dismantling its border fence with Austria; in September it officially let East Germans leave for the West. Thousands of East German refugees camped in the West German embassy in Prague. On 30 September 1989 Foreign Minister Hans-Dietrich Genscher announced from the embassy balcony that they could leave – his words were drowned out by cheering."
+              },
+              {
+                "ueberschrift": "Peaceful Revolution",
+                "text": "In Leipzig the Monday demonstrations grew into a mass movement in the autumn of 1989; on 9 October about 70,000 people marched peacefully through the city. Their chant “Wir sind das Volk!” (“We are the people!”) became the motto of the Peaceful Revolution; later it also became “We are one people!”. In Czechoslovakia the Velvet Revolution toppled the communist regime in November 1989."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "What was the independent trade union founded in Gdańsk in 1980 called?",
+              "antwort": "Solidarity (Solidarność)",
+              "falsch": [
+                "Charter 77",
+                "New Forum",
+                "The FDGB"
+              ],
+              "erklaerung": "It was the first independent trade union in the Eastern Bloc."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Who led the 1980 strikes at the Lenin Shipyard in Gdańsk?",
+              "antwort": "Lech Wałęsa",
+              "falsch": [
+                "Wojciech Jaruzelski",
+                "Václav Havel",
+                "Karol Wojtyła"
+              ],
+              "erklaerung": "He became President of Poland in 1990."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Under which slogans did Gorbachev reform the Soviet Union?",
+              "antwort": "Glasnost and perestroika",
+              "falsch": [
+                "Thaw and coexistence",
+                "Collectivisation and industrialisation",
+                "Agitation and propaganda"
+              ],
+              "erklaerung": "They mean “openness” and “restructuring”."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Which country was the first to start dismantling its border fence with the West, in May 1989?",
+              "antwort": "Hungary",
+              "falsch": [
+                "Poland",
+                "Czechoslovakia",
+                "East Germany"
+              ]
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "From where did Genscher announce on 30 September 1989 that the East German refugees could leave?",
+              "antwort": "The balcony of the Prague embassy",
+              "falsch": [
+                "The balcony of Schöneberg Town Hall",
+                "The Brandenburg Gate",
+                "The lectern of the Bundestag"
+              ],
+              "erklaerung": "His words were drowned out by cheering."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "In which city did the Monday demonstrations become a mass movement in 1989?",
+              "antwort": "Leipzig",
+              "falsch": [
+                "Dresden",
+                "East Berlin",
+                "Rostock"
+              ],
+              "erklaerung": "On 9 October 1989 about 70,000 people marched there peacefully."
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Which chant became the motto of the 1989 demonstrations in East Germany?",
+              "antwort": "“We are the people!”",
+              "falsch": [
+                "“No more war!”",
+                "“Ich bin ein Berliner!”",
+                "“Dare more democracy!”"
+              ],
+              "erklaerung": "Later it also became “We are one people!”."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the peaceful upheaval in Czechoslovakia in 1989 called?",
+              "antwort": "The Velvet Revolution",
+              "falsch": [
+                "The Carnation Revolution",
+                "The Orange Revolution",
+                "The Singing Revolution"
+              ],
+              "erklaerung": "Václav Havel then became president."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "The Wall Falls, Unity Follows",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "9 November 1989",
+                "text": "On the evening of 9 November 1989 Politburo member Günter Schabowski read out new travel rules at a press conference. Asked when they applied, he said “immediately, without delay”. Thousands of East Berliners streamed to the border, and late that evening Bornholmer Straße became the first crossing to open."
+              },
+              {
+                "ueberschrift": "The road to unity",
+                "text": "On 18 March 1990 the GDR held its first free parliamentary (Volkskammer) election. With the economic, monetary and social union, East Germany adopted the Deutschmark on 1 July 1990; wages and pensions were converted 1 : 1. The Treuhand agency was tasked with privatising or winding up the state-owned enterprises."
+              },
+              {
+                "ueberschrift": "Unity abroad and at home",
+                "text": "In the Two Plus Four Treaty of September 1990, the two German states and the four victorious powers settled the external aspects of unification; Germany regained full sovereignty. On 3 October 1990 the GDR joined the Federal Republic under Article 23 of the Basic Law; Helmut Kohl was chancellor. In June 1991 the Bundestag voted 338 to 320 to move parliament and government to Berlin."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Who announced the new travel rules at a press conference on 9 November 1989?",
+              "antwort": "Günter Schabowski",
+              "falsch": [
+                "Egon Krenz",
+                "Erich Honecker",
+                "Hans Modrow"
+              ],
+              "erklaerung": "When asked, he said: “immediately, without delay”."
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Which Berlin border crossing was the first to open on 9 November 1989?",
+              "antwort": "Bornholmer Straße",
+              "falsch": [
+                "Checkpoint Charlie",
+                "Invalidenstraße",
+                "Oberbaum Bridge"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "What took place in East Germany on 18 March 1990?",
+              "antwort": "The first free Volkskammer election",
+              "falsch": [
+                "The signing of the Unification Treaty",
+                "Accession to the Federal Republic",
+                "The first all-German Bundestag election"
+              ]
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Which currency did East Germany adopt on 1 July 1990?",
+              "antwort": "The Deutschmark",
+              "falsch": [
+                "The euro",
+                "The Rentenmark",
+                "The Reichsmark"
+              ],
+              "erklaerung": "Wages and pensions were converted 1 : 1."
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Which agency was tasked with privatising East Germany's state-owned enterprises?",
+              "antwort": "The Treuhand agency",
+              "falsch": [
+                "The Bundesbank",
+                "The Stasi Records Agency",
+                "The Federal Cartel Office"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Which 1990 treaty with the four victorious powers settled the external aspects of unification?",
+              "antwort": "The Two Plus Four Treaty",
+              "falsch": [
+                "The Unification Treaty",
+                "The Basic Treaty",
+                "The Treaty of Moscow"
+              ],
+              "erklaerung": "It restored Germany's full sovereignty."
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Under which article of the Basic Law did the GDR join the Federal Republic in 1990?",
+              "antwort": "Article 23",
+              "falsch": [
+                "Article 146",
+                "Article 1",
+                "Article 20"
+              ]
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "What did the Bundestag decide by a narrow majority in June 1991?",
+              "antwort": "To move to Berlin",
+              "falsch": [
+                "To stay in Bonn",
+                "To adopt a new constitution",
+                "To tear down the Berlin Wall"
+              ],
+              "erklaerung": "The vote was 338 to 320."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "New World Order & Europe",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The end of the Soviet Union",
+                "text": "In December 1991 the Soviet Union dissolved; 15 independent states emerged from it. Gorbachev resigned as president on 25 December 1991. With that, the Cold War was finally over."
+              },
+              {
+                "ueberschrift": "Europe grows together",
+                "text": "The Schengen Agreement of 1985 paved the way for travel without border checks. The Maastricht Treaty of 1992 founded the European Union and came into force in 1993. On 1 January 2002 euro notes and coins arrived in twelve EU countries; one euro was worth 1.95583 Deutschmarks. On 1 May 2004 ten countries joined, mostly from Central and Eastern Europe."
+              },
+              {
+                "ueberschrift": "New conflicts",
+                "text": "In July 1995 Bosnian Serb forces murdered about 8,000 Bosniak men and boys at Srebrenica; international courts ruled the massacre a genocide. On 11 September 2001 the terrorist network al-Qaeda carried out attacks in the USA, including on the World Trade Center in New York. In response NATO invoked its collective defence clause, Article 5, for the first time in its history."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "What happened to the Soviet Union in December 1991?",
+              "antwort": "It dissolved",
+              "falsch": [
+                "It joined NATO",
+                "It left the United Nations",
+                "It joined the European Community"
+              ],
+              "erklaerung": "Fifteen independent states emerged from it; Gorbachev resigned on 25 December 1991."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Which 1985 agreement paved the way for travel without border checks?",
+              "antwort": "The Schengen Agreement",
+              "falsch": [
+                "The Treaties of Rome",
+                "The Treaty of Lisbon",
+                "The Élysée Treaty"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Which 1992 treaty founded the European Union?",
+              "antwort": "The Maastricht Treaty",
+              "falsch": [
+                "The Treaty of Lisbon",
+                "The Treaties of Rome",
+                "The Treaty of Nice"
+              ],
+              "erklaerung": "It came into force in 1993."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "What was introduced in twelve EU countries on 1 January 2002?",
+              "antwort": "Euro notes and coins",
+              "falsch": [
+                "A common EU constitution",
+                "The European Central Bank",
+                "The European Arrest Warrant"
+              ],
+              "erklaerung": "As a non-cash currency the euro had existed since 1999."
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "rechnung",
+              "frage": "One euro was worth 1.95583 Deutschmarks. How many euros did you get for 391.166 Deutschmarks?",
+              "antwort": "391.166 ÷ 1.95583 = 200 euros",
+              "ergebnis": 200,
+              "einheit": "euros",
+              "erklaerung": "Rule of thumb: a euro was worth just under two marks."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "What happened in the EU's eastern enlargement on 1 May 2004?",
+              "antwort": "Ten countries joined the EU",
+              "falsch": [
+                "Ten countries adopted the euro",
+                "Britain left the EU",
+                "The EU adopted a common constitution"
+              ],
+              "erklaerung": "They included Poland, the Czech Republic and the Baltic states."
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Which massacre of July 1995 did international courts rule a genocide?",
+              "antwort": "The Srebrenica massacre",
+              "falsch": [
+                "The Katyn massacre",
+                "The My Lai massacre",
+                "The Račak massacre"
+              ]
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "What happened in the USA on 11 September 2001?",
+              "antwort": "Terrorist attacks by al-Qaeda",
+              "falsch": [
+                "Terrorist attacks by Islamic State",
+                "An attack by North Korea",
+                "A stock market crash on Wall Street"
+              ],
+              "erklaerung": "Targets included the World Trade Center in New York."
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "What did NATO invoke for the first time after 11 September 2001?",
+              "antwort": "Collective defence under Article 5",
+              "falsch": [
+                "A state of defence under Article 115a",
+                "A state of war under Article 10",
+                "Dissolution under Article 13"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

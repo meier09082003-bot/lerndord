@@ -1,0 +1,3997 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Chronikburg",
+    "fach": "Historische Ereignisse",
+    "kategorie": "allgemein",
+    "beschreibung": "Von den ersten Hochkulturen bis zur Deutschen Einheit: die großen Ereignisse der Geschichte mit Jahreszahlen und Zusammenhängen.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Annalen",
+      "rolle": "Hüter der Chronik",
+      "begruessung": "Willkommen in Chronikburg! Hier wird Geschichte lebendig – Jahr für Jahr.",
+      "sprueche": [
+        "Wer die Vergangenheit kennt, versteht die Gegenwart besser.",
+        "Jahreszahlen sind Wegweiser, keine Hindernisse.",
+        "Geschichte wiederholt sich nicht – du aber solltest es tun."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "bibliothekarin",
+      "name": "Tilda Tontafel",
+      "rolle": "Hüterin der Tontafeln",
+      "begruessung": "Willkommen! Hier lagern die ältesten Texte der Menschheit – bitte nicht auf die Tontafeln setzen.",
+      "sprueche": [
+        "Wer schreibt, der bleibt – am besten in gebranntem Ton.",
+        "Keilschrift ist wie Handschrift, nur mit mehr Ecken.",
+        "Fünftausend Jahre alt und kein Eselsohr!"
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "professorin",
+      "name": "Prof. Julia Rubikon",
+      "rolle": "Altertumsforscherin mit Toga-Faible",
+      "begruessung": "Salve! Tritt ein – die Würfel sind gefallen, jetzt wird gelernt.",
+      "sprueche": [
+        "Veni, vidi, gelernt.",
+        "Rom wurde nicht an einem Tag erbaut – dein Wissen auch nicht."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "handwerker",
+      "name": "Kunibert von Pergament",
+      "rolle": "Dombaumeister und Chronist",
+      "begruessung": "Gott zum Gruße! Mein Studio ist mein Skriptorium – nur mit besserem Licht.",
+      "sprueche": [
+        "Das Mittelalter war nicht finster – nur schlecht beleuchtet.",
+        "Ein König barfuß im Schnee vor Canossa? Das merkt man sich."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "fahrradkurier",
+      "name": "Theo Thesenreich",
+      "rolle": "Eilbote zwischen Wittenberg und der Welt",
+      "begruessung": "Servus! Ich liefere Neuigkeiten aus der Neuen Welt – schneller als jede Karavelle.",
+      "sprueche": [
+        "Hier stehe ich – und dann radle ich weiter.",
+        "Flugschriften? Die fliegen bei mir auf dem Gepäckträger mit."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "studentin",
+      "name": "Marianne Barrikade",
+      "rolle": "Revolutionsforscherin mit Trikolore-Schal",
+      "begruessung": "Bonjour! Hier geht es um Freiheit, Gleichheit – und gute Noten.",
+      "sprueche": [
+        "Wissen ist die schönste Revolution.",
+        "Erst die Bastille, dann die Bibliothek."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "bibliothekarin",
+      "name": "Augusta Annalia",
+      "rolle": "Archivarin der Kaiserzeit",
+      "begruessung": "Willkommen! Hier stapeln sich die Akten von Königgrätz bis Kiautschou – ganz ohne Pickelhaube.",
+      "sprueche": [
+        "Bismarck hätte für dieses Archiv glatt ein eigenes Gesetz erlassen.",
+        "Erst Einigung, dann Ordnung – so sortiere ich auch meine Regale.",
+        "Kolonialgeschichte wird bei mir ehrlich erzählt, nicht verklärt."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "studentin",
+      "name": "Lotte Zwanziger",
+      "rolle": "Studentin der Zeitgeschichte",
+      "begruessung": "Hereinspaziert! Bei mir geht es vom Sommer 1914 bis zum Börsenkrach von 1929.",
+      "sprueche": [
+        "1923 hätte ich mein Taschengeld lieber sofort ausgegeben.",
+        "Eine Billion für eine Rentenmark – das nenne ich mal Kleingeld.",
+        "Artikel 48? Den hätte ich mit mehr Sicherungen versehen."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "professorin",
+      "name": "Prof. Hanna Gedenkstein",
+      "rolle": "Historikerin und Gedenkstättenpädagogin",
+      "begruessung": "Willkommen. In diesem Haus geht es um Diktatur, Völkermord und Krieg – wir sehen genau hin.",
+      "sprueche": [
+        "Erinnern heißt, Verantwortung zu übernehmen.",
+        "Hinter jeder Zahl stehen Menschen mit Namen.",
+        "Wissen ist der beste Schutz vor Wiederholung."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "fahrradkurier",
+      "name": "Luftbrücken-Lutz",
+      "rolle": "Kurier zwischen Ost und West",
+      "begruessung": "Moin! Ich liefere zuverlässig – das habe ich mir bei den Rosinenbombern abgeschaut.",
+      "sprueche": [
+        "Niemand hat die Absicht, zu spät zu liefern!",
+        "Kalter Krieg, warme Brötchen – ich bringe beides.",
+        "Checkpoint Charlie? Da kenne ich jede Schranke."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "maskottchen",
+      "name": "Glasnost, die Mauerkatze",
+      "rolle": "Freigängerin seit dem 9. November 1989",
+      "begruessung": "Miau! Früher saß ich auf der Mauer – heute streife ich durch ganz Europa.",
+      "sprueche": [
+        "Schabowski sagte „unverzüglich“ – ich war sofort drüben.",
+        "Seit Schengen schnurre ich ohne Passkontrolle.",
+        "Grenzen? Ich kenne nur noch Kratzbäume."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Frühe Hochkulturen",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Was macht eine Gesellschaft zur „Hochkultur“?",
+          "antwort": "Städte, Schrift, Verwaltung, Arbeitsteilung und eine Herrschaftsordnung."
+        },
+        {
+          "frage": "Warum entstanden die ersten Hochkulturen an großen Flüssen?",
+          "antwort": "Wasser und fruchtbarer Boden erlaubten Überschüsse – und damit Städte und Spezialisten."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Zwischen Euphrat und Tigris",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sumerer und Schrift",
+                "text": "Im Süden Mesopotamiens entwickelten die Sumerer um 3200 v. Chr. die Keilschrift. Mit einem Griffel aus Schilfrohr drückten sie keilförmige Zeichen in weiche Tontafeln. Uruk gilt als eine der ersten Großstädte der Welt."
+              },
+              {
+                "ueberschrift": "Tempel und Dichtung",
+                "text": "Über den Städten erhoben sich Zikkurate – gestufte Tempeltürme aus Lehmziegeln. Das Gilgamesch-Epos über einen König von Uruk gehört zu den ältesten erhaltenen Dichtungen der Welt."
+              },
+              {
+                "ueberschrift": "Hammurabi und die Zahl 60",
+                "text": "Der babylonische König Hammurabi ließ um 1750 v. Chr. eine Gesetzessammlung in eine Steinstele meißeln. Viele Strafen folgen dem Vergeltungsprinzip „Auge um Auge“. Die Mesopotamier rechneten mit der Basis 60 – darum hat eine Stunde noch heute 60 Minuten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Welches Volk entwickelte in Mesopotamien die Keilschrift?",
+              "antwort": "Die Sumerer",
+              "falsch": [
+                "Die Akkader",
+                "Die Hethiter",
+                "Die Phönizier"
+              ],
+              "erklaerung": "Die ältesten Keilschrift-Tafeln stammen aus der Stadt Uruk."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Worauf schrieb man Keilschrift meistens?",
+              "antwort": "Auf weiche Tontafeln",
+              "falsch": [
+                "Auf Papyrusrollen",
+                "Auf Pergament",
+                "Auf Bambusstreifen"
+              ],
+              "erklaerung": "„Keil“-Schrift heißt so, weil der Schilfgriffel keilförmige Abdrücke hinterlässt."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche sumerische Stadt gilt als eine der ersten Großstädte der Welt?",
+              "antwort": "Uruk",
+              "falsch": [
+                "Ninive",
+                "Babylon",
+                "Persepolis"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die gestuften Tempeltürme Mesopotamiens?",
+              "antwort": "Zikkurate",
+              "falsch": [
+                "Obelisken",
+                "Mastabas",
+                "Pagoden"
+              ],
+              "erklaerung": "Der „Turm zu Babel“ der Bibel geht vermutlich auf die Zikkurat von Babylon zurück."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Werk gilt als eine der ältesten erhaltenen Dichtungen der Welt?",
+              "antwort": "Das Gilgamesch-Epos",
+              "falsch": [
+                "Die Aeneis",
+                "Das Nibelungenlied",
+                "Die Lieder-Edda"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher babylonische König ließ eine berühmte Gesetzessammlung auf eine Stele meißeln?",
+              "antwort": "Hammurabi",
+              "falsch": [
+                "Nebukadnezar II.",
+                "Sargon von Akkad",
+                "Assurbanipal"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Nach welchem Grundsatz richten sich viele Strafen im Codex Hammurabi?",
+              "antwort": "„Auge um Auge“",
+              "falsch": [
+                "„Gnade vor Recht“",
+                "„Im Zweifel für den Angeklagten“",
+                "„Gleiches Recht für alle“"
+              ],
+              "erklaerung": "Die Strafe hing allerdings auch vom Stand von Täter und Opfer ab."
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches mesopotamische Zahlensystem steckt in den 60 Minuten einer Stunde?",
+              "antwort": "Das Sechzigersystem",
+              "falsch": [
+                "Das Zehnersystem",
+                "Das Zwölfersystem",
+                "Das Zwanzigersystem"
+              ],
+              "erklaerung": "Auch die 360 Grad des Kreises gehen darauf zurück."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Nil, Indus, Gelber Fluss",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ägypten am Nil",
+                "text": "Die jährliche Nilflut brachte fruchtbaren Schlamm auf die Felder und ernährte Ägypten. Die Große Pyramide von Gizeh entstand als Grab für Pharao Cheops (Chufu). Hieroglyphen konnten erst nach dem Fund des Steins von Rosette entziffert werden, der denselben Text in Hieroglyphen, Demotisch und Griechisch trägt."
+              },
+              {
+                "ueberschrift": "Die Induskultur",
+                "text": "Im heutigen Pakistan und Nordwestindien blühte die Induskultur mit Städten wie Harappa und Mohenjo-Daro. Sie hatten rechtwinklige Straßenraster und gemauerte Abwasserkanäle. Ihre Schrift ist bis heute nicht entziffert – als einzige der großen Flusskulturen."
+              },
+              {
+                "ueberschrift": "China am Gelben Fluss",
+                "text": "In der Shang-Dynastie ritzte man Fragen an die Ahnen in Orakelknochen – sie tragen die ältesten Zeugnisse chinesischer Schrift. Qin Shi Huangdi einte China und nannte sich „Erster Kaiser“. Bei seinem Grabmal entdeckten Bauern 1974 die Terrakotta-Armee."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Was brachte die jährliche Nilflut auf die Felder Ägyptens?",
+              "antwort": "Fruchtbaren Schlamm",
+              "falsch": [
+                "Salzhaltigen Sand",
+                "Grobes Geröll",
+                "Vulkanische Asche"
+              ],
+              "erklaerung": "Die Ägypter nannten ihr Land darum Kemet, „das schwarze Land“."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Für welchen Pharao wurde die Große Pyramide von Gizeh gebaut?",
+              "antwort": "Für Cheops (Chufu)",
+              "falsch": [
+                "Für Chephren (Chafre)",
+                "Für Mykerinos (Menkaure)",
+                "Für Djoser"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Fund machte die Entzifferung der Hieroglyphen möglich?",
+              "antwort": "Der Stein von Rosette",
+              "falsch": [
+                "Die Narmer-Palette",
+                "Der Papyrus Ebers",
+                "Die Königsliste von Abydos"
+              ],
+              "erklaerung": "Er trägt denselben Text in Hieroglyphen, Demotisch und Griechisch."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche zwei Städte sind die bekanntesten der Induskultur?",
+              "antwort": "Harappa und Mohenjo-Daro",
+              "falsch": [
+                "Ur und Uruk",
+                "Memphis und Theben",
+                "Ninive und Assur"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Was zeichnete die Städte der Induskultur baulich besonders aus?",
+              "antwort": "Straßenraster und Abwasserkanäle",
+              "falsch": [
+                "Pyramiden und Obelisken",
+                "Zikkurate und Tempelbezirke",
+                "Aquädukte und Amphitheater"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Schrift einer der großen Flusskulturen ist bis heute nicht entziffert?",
+              "antwort": "Die Indusschrift",
+              "falsch": [
+                "Die ägyptischen Hieroglyphen",
+                "Die Keilschrift",
+                "Die Orakelknochenschrift"
+              ],
+              "erklaerung": "Die Texte sind sehr kurz, und eine zweisprachige Inschrift fehlt."
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Wozu dienten Orakelknochen in der Shang-Dynastie?",
+              "antwort": "Zum Befragen der Ahnen",
+              "falsch": [
+                "Zum Berechnen der Steuern",
+                "Zum Aufzeichnen von Handelsgeschäften",
+                "Als Grabbeigaben für Krieger"
+              ],
+              "erklaerung": "Sie tragen die ältesten Zeugnisse der chinesischen Schrift."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Herrscher einte China und nannte sich „Erster Kaiser“?",
+              "antwort": "Qin Shi Huangdi",
+              "falsch": [
+                "Han Wudi",
+                "Kublai Khan",
+                "Kaiser Yongle"
+              ],
+              "erklaerung": "Von seiner Dynastie Qin leitet sich wohl der Name „China“ ab."
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "Was entdeckten Bauern 1974 beim Grabmal des ersten chinesischen Kaisers?",
+              "antwort": "Die Terrakotta-Armee",
+              "falsch": [
+                "Die Jade-Armee",
+                "Die Bronze-Reiterei",
+                "Die Steinerne Garde"
+              ],
+              "erklaerung": "Tausende lebensgroße Tonsoldaten sollten den Kaiser im Jenseits schützen."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Zeitleiste der Frühzeit",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schrift, Pyramiden, Gesetze",
+                "text": "Die ersten Schriftzeugnisse, die Keilschrift-Tafeln von Uruk, entstanden um 3200 v. Chr. Die Große Pyramide von Gizeh wurde um 2560 v. Chr. fertig. Hammurabis Gesetze stammen aus der Zeit um 1750 v. Chr."
+              },
+              {
+                "ueberschrift": "China und das Ende des alten Ägypten",
+                "text": "Die Orakelknochen der Shang-Dynastie stammen aus der Zeit um 1200 v. Chr. Im Jahr 221 v. Chr. einte Qin Shi Huangdi China. Mit dem Tod Kleopatras 30 v. Chr. wurde Ägypten römische Provinz – das Ende des Pharaonenreichs."
+              },
+              {
+                "ueberschrift": "Die Wiederentdeckung",
+                "text": "1822 gelang Jean-François Champollion mithilfe des Steins von Rosette die Entzifferung der Hieroglyphen. 1922 fand Howard Carter das fast unberührte Grab des Tutanchamun im Tal der Könige."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Wann entstanden in Mesopotamien die ersten Schriftzeugnisse?",
+              "antwort": "Um 3200 v. Chr.",
+              "falsch": [
+                "Um 4500 v. Chr.",
+                "Um 3900 v. Chr.",
+                "Um 2700 v. Chr."
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Wann wurde die Große Pyramide von Gizeh fertiggestellt?",
+              "antwort": "Um 2560 v. Chr.",
+              "falsch": [
+                "Um 2900 v. Chr.",
+                "Um 2200 v. Chr.",
+                "Um 1900 v. Chr."
+              ],
+              "erklaerung": "Sie war über 3800 Jahre lang das höchste Bauwerk der Welt."
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Zeit stammt der Codex Hammurabi?",
+              "antwort": "Um 1750 v. Chr.",
+              "falsch": [
+                "Um 2300 v. Chr.",
+                "Um 1450 v. Chr.",
+                "Um 950 v. Chr."
+              ]
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Zeit stammen die Orakelknochen der Shang-Dynastie?",
+              "antwort": "Um 1200 v. Chr.",
+              "falsch": [
+                "Um 1900 v. Chr.",
+                "Um 800 v. Chr.",
+                "Um 600 v. Chr."
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr einte Qin Shi Huangdi China?",
+              "antwort": "221 v. Chr.",
+              "falsch": [
+                "256 v. Chr.",
+                "206 v. Chr.",
+                "202 v. Chr."
+              ],
+              "erklaerung": "Er vereinheitlichte Schrift, Maße, Gewichte und Münzen."
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Wann wurde Ägypten nach dem Tod Kleopatras römische Provinz?",
+              "antwort": "30 v. Chr.",
+              "falsch": [
+                "31 v. Chr.",
+                "47 v. Chr.",
+                "51 v. Chr."
+              ],
+              "erklaerung": "Kleopatra lebte zeitlich näher an der Mondlandung als am Bau der Großen Pyramide."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Wann entzifferte Champollion die Hieroglyphen?",
+              "antwort": "1822",
+              "falsch": [
+                "1799",
+                "1809",
+                "1836"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Wann entdeckte Howard Carter das Grab des Tutanchamun?",
+              "antwort": "1922",
+              "falsch": [
+                "1907",
+                "1912",
+                "1932"
+              ],
+              "erklaerung": "Genau 100 Jahre nach Champollions Durchbruch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Griechen & Römer",
+      "haustyp": "bibliothek",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Was bedeutet „Demokratie“ wörtlich?",
+          "antwort": "„Herrschaft des Volkes“ – von griechisch dēmos (Volk) und kratos (Macht)."
+        },
+        {
+          "frage": "Was meint man mit „Antike“?",
+          "antwort": "Die Epoche der Griechen und Römer, grob vom 8. Jh. v. Chr. bis zum Ende Westroms 476."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Athen & Alexander",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Demokratie in Athen",
+                "text": "Mit den Reformen des Kleisthenes Ende des 6. Jahrhunderts v. Chr. entstand in Athen die Demokratie. In der Volksversammlung stimmten nur freie männliche Bürger ab – Frauen, Sklaven und Zugezogene blieben ausgeschlossen. Beim Scherbengericht (Ostrakismos) konnten die Bürger einen Mächtigen per beschrifteter Tonscherbe für zehn Jahre verbannen."
+              },
+              {
+                "ueberschrift": "Perser und Peloponnes",
+                "text": "Bei Marathon schlugen die Athener den ersten persischen Angriff auf Griechenland zurück. Im Peloponnesischen Krieg kämpften Athen und Sparta um die Vorherrschaft; Athen unterlag."
+              },
+              {
+                "ueberschrift": "Alexander und der Hellenismus",
+                "text": "Alexander der Große aus Makedonien war Schüler des Aristoteles. Er eroberte das Perserreich bis nach Indien und gründete in Ägypten Alexandria, das mit seiner Bibliothek zum Zentrum der Gelehrsamkeit wurde. Die folgende Epoche, in der sich griechische Kultur im Osten ausbreitete, heißt Hellenismus."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer gilt mit seinen Reformen als Begründer der athenischen Demokratie?",
+              "antwort": "Kleisthenes",
+              "falsch": [
+                "Perikles",
+                "Drakon",
+                "Peisistratos"
+              ],
+              "erklaerung": "Er teilte die Bürgerschaft neu in zehn Phylen ein und brach so die Macht der Adelsfamilien."
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer durfte in der Athener Volksversammlung abstimmen?",
+              "antwort": "Nur freie männliche Bürger",
+              "falsch": [
+                "Alle Einwohner Athens",
+                "Nur die Adligen",
+                "Alle freien Männer und Frauen"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie hieß das Verfahren, mit dem Athener einen Mitbürger per Tonscherbe verbannten?",
+              "antwort": "Scherbengericht (Ostrakismos)",
+              "falsch": [
+                "Losverfahren",
+                "Areopag-Urteil",
+                "Volksgericht (Heliaia)"
+              ],
+              "erklaerung": "Griechisch ostrakon heißt „Tonscherbe“."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Schlacht wehrten die Athener den ersten persischen Angriff ab?",
+              "antwort": "Bei Marathon",
+              "falsch": [
+                "Bei Salamis",
+                "Bei den Thermopylen",
+                "Bei Plataiai"
+              ],
+              "erklaerung": "Der Legende nach lief ein Bote die gut 40 km nach Athen – Vorbild des Marathonlaufs."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "In welchem Krieg unterlag Athen gegen Sparta?",
+              "antwort": "Im Peloponnesischen Krieg",
+              "falsch": [
+                "In den Perserkriegen",
+                "Im Trojanischen Krieg",
+                "Im Lamischen Krieg"
+              ],
+              "erklaerung": "Er dauerte von 431 bis 404 v. Chr."
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Philosoph unterrichtete den jungen Alexander den Großen?",
+              "antwort": "Aristoteles",
+              "falsch": [
+                "Platon",
+                "Sokrates",
+                "Diogenes"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Großreich eroberte Alexander der Große?",
+              "antwort": "Das Perserreich",
+              "falsch": [
+                "Das Römische Reich",
+                "Das Assyrische Reich",
+                "Das Reich von Karthago"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche von Alexander gegründete Stadt wurde durch ihre Bibliothek berühmt?",
+              "antwort": "Alexandria",
+              "falsch": [
+                "Pergamon",
+                "Antiochia",
+                "Seleukia"
+              ]
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Epoche nach Alexander, in der sich griechische Kultur im Osten verbreitete?",
+              "antwort": "Hellenismus",
+              "falsch": [
+                "Klassik",
+                "Archaik",
+                "Spätantike"
+              ],
+              "erklaerung": "Griechisch wurde zur gemeinsamen Verkehrssprache von Ägypten bis Persien."
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Rom: Republik bis Kaiserzeit",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Punische Kriege",
+                "text": "In drei Punischen Kriegen rang Rom mit Karthago um die Herrschaft im westlichen Mittelmeer. Der karthagische Feldherr Hannibal zog dabei mit Kriegselefanten über die Alpen nach Italien."
+              },
+              {
+                "ueberschrift": "Caesar und Augustus",
+                "text": "49 v. Chr. überschritt Caesar mit seinem Heer den Grenzfluss Rubikon und löste den Bürgerkrieg aus. An den Iden des März wurde er von Senatoren ermordet. Sein Großneffe Octavian erhielt 27 v. Chr. den Ehrentitel Augustus; unter ihm begann die lange Friedenszeit der Pax Romana."
+              },
+              {
+                "ueberschrift": "Germanien und das Ende Westroms",
+                "text": "Der Cherusker Arminius vernichtete in der Varusschlacht drei Legionen des Statthalters Varus. Später sicherte der Limes, eine Grenzanlage aus Wall, Graben und Wachtürmen, die römischen Provinzen in Germanien. Der germanische Heerführer Odoaker setzte 476 den letzten weströmischen Kaiser ab."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Gegen welche Stadt führte Rom die Punischen Kriege?",
+              "antwort": "Gegen Karthago",
+              "falsch": [
+                "Gegen Korinth",
+                "Gegen Tyros",
+                "Gegen Alexandria"
+              ],
+              "erklaerung": "„Punier“ war der römische Name für die Karthager."
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Feldherr zog mit Kriegselefanten über die Alpen nach Italien?",
+              "antwort": "Hannibal",
+              "falsch": [
+                "Hamilkar Barkas",
+                "Pyrrhus",
+                "Scipio"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Welchen Grenzfluss überschritt Caesar 49 v. Chr. und löste so den Bürgerkrieg aus?",
+              "antwort": "Den Rubikon",
+              "falsch": [
+                "Den Tiber",
+                "Den Arno",
+                "Den Po"
+              ],
+              "erklaerung": "Dazu soll er gesagt haben: „Der Würfel ist gefallen.“"
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "An welchem Tag wurde Caesar ermordet?",
+              "antwort": "An den Iden des März",
+              "falsch": [
+                "An den Kalenden des März",
+                "An den Nonen des März",
+                "An den Iden des April"
+              ],
+              "erklaerung": "Das war der 15. März."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Welchen Ehrentitel erhielt Octavian 27 v. Chr.?",
+              "antwort": "Augustus",
+              "falsch": [
+                "Magnus",
+                "Africanus",
+                "Germanicus"
+              ],
+              "erklaerung": "„Augustus“ bedeutet „der Erhabene“; der Monat August ist nach ihm benannt."
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die lange Friedenszeit, die unter Augustus begann?",
+              "antwort": "Pax Romana",
+              "falsch": [
+                "Pax Hellenica",
+                "Pax Mongolica",
+                "Concordia Romana"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Cherusker vernichtete drei Legionen des Varus?",
+              "antwort": "Arminius",
+              "falsch": [
+                "Marbod",
+                "Vercingetorix",
+                "Segestes"
+              ],
+              "erklaerung": "Im 19. Jahrhundert wurde er als „Hermann“ zum deutschen Nationalhelden stilisiert."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Grenzanlage, die Roms Provinzen in Germanien sicherte?",
+              "antwort": "Der Limes",
+              "falsch": [
+                "Der Hadrianswall",
+                "Die Via Appia",
+                "Das Danewerk"
+              ],
+              "erklaerung": "Der Obergermanisch-Raetische Limes ist heute UNESCO-Welterbe."
+            },
+            {
+              "id": "g2r2k9",
+              "typ": "karteikarte",
+              "frage": "Welcher germanische Heerführer setzte den letzten weströmischen Kaiser ab?",
+              "antwort": "Odoaker",
+              "falsch": [
+                "Alarich",
+                "Theoderich",
+                "Geiserich"
+              ],
+              "erklaerung": "Der abgesetzte Kaiser war der junge Romulus Augustulus."
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Zeitleiste der Antike",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gründung und Griechen",
+                "text": "Der Sage nach wurde Rom 753 v. Chr. gegründet. 490 v. Chr. siegten die Athener bei Marathon über die Perser. Alexander der Große starb 323 v. Chr. in Babylon, erst 32 Jahre alt."
+              },
+              {
+                "ueberschrift": "Roms Aufstieg",
+                "text": "146 v. Chr. zerstörten die Römer Karthago und beendeten damit die Punischen Kriege. 44 v. Chr. wurde Caesar ermordet. Im Jahr 9 n. Chr. verlor Varus seine drei Legionen gegen Arminius."
+              },
+              {
+                "ueberschrift": "Pompeji und das Ende",
+                "text": "79 n. Chr. begrub ein Ausbruch des Vesuvs die Stadt Pompeji unter Asche. 476 n. Chr. endete mit der Absetzung des letzten Kaisers das Weströmische Reich. Achtung beim Rechnen: Auf 1 v. Chr. folgt direkt 1 n. Chr. – ein Jahr 0 gibt es nicht."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Wann wurde Rom der Sage nach gegründet?",
+              "antwort": "753 v. Chr.",
+              "falsch": [
+                "776 v. Chr.",
+                "509 v. Chr.",
+                "814 v. Chr."
+              ],
+              "erklaerung": "Merkspruch: „Sieben-fünf-drei – Rom schlüpft aus dem Ei.“"
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr fand die Schlacht bei Marathon statt?",
+              "antwort": "490 v. Chr.",
+              "falsch": [
+                "480 v. Chr.",
+                "479 v. Chr.",
+                "499 v. Chr."
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Wann starb Alexander der Große?",
+              "antwort": "323 v. Chr.",
+              "falsch": [
+                "336 v. Chr.",
+                "331 v. Chr.",
+                "356 v. Chr."
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Wann zerstörten die Römer Karthago?",
+              "antwort": "146 v. Chr.",
+              "falsch": [
+                "202 v. Chr.",
+                "241 v. Chr.",
+                "149 v. Chr."
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr wurde Caesar ermordet?",
+              "antwort": "44 v. Chr.",
+              "falsch": [
+                "49 v. Chr.",
+                "31 v. Chr.",
+                "27 v. Chr."
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr fand die Varusschlacht statt?",
+              "antwort": "9 n. Chr.",
+              "falsch": [
+                "4 n. Chr.",
+                "14 n. Chr.",
+                "16 n. Chr."
+              ],
+              "erklaerung": "Der genaue Ort ist umstritten; viele Forscher vermuten ihn bei Kalkriese nahe Osnabrück."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Wann begrub der Vesuv die Stadt Pompeji?",
+              "antwort": "79 n. Chr.",
+              "falsch": [
+                "62 n. Chr.",
+                "64 n. Chr.",
+                "70 n. Chr."
+              ],
+              "erklaerung": "Die Asche konservierte Häuser, Wandbilder und sogar Brote."
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr endete das Weströmische Reich?",
+              "antwort": "476 n. Chr.",
+              "falsch": [
+                "395 n. Chr.",
+                "410 n. Chr.",
+                "455 n. Chr."
+              ],
+              "erklaerung": "Das Oströmische Reich bestand noch fast 1000 Jahre weiter."
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "rechnung",
+              "frage": "Wie viele Jahre liegen zwischen der sagenhaften Gründung Roms (753 v. Chr.) und dem Ende Westroms (476 n. Chr.)?",
+              "antwort": "753 + 476 − 1 (kein Jahr 0) = 1228 Jahre",
+              "erklaerung": "Ohne Jahr 0 muss man beim Rechnen über die Zeitenwende ein Jahr abziehen.",
+              "ergebnis": 1228,
+              "einheit": "Jahre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Mittelalter",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Welchen Zeitraum umfasst das Mittelalter grob?",
+          "antwort": "Etwa 500 bis 1500 – vom Ende Westroms bis zu Buchdruck, Entdeckungen und Reformation."
+        },
+        {
+          "frage": "Warum sprechen Historiker ungern vom „finsteren“ Mittelalter?",
+          "antwort": "Weil die Epoche auch Städte, Universitäten, Kathedralen und Handel hervorbrachte."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Kaiser, Reich & Kirche",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Karl der Große und Otto I.",
+                "text": "Der Frankenkönig Karl der Große wurde an Weihnachten in Rom vom Papst zum Kaiser gekrönt; seine Lieblingspfalz und Grabstätte war Aachen. Der ostfränkisch-deutsche König Otto I. erneuerte das Kaisertum und gilt als Begründer des Heiligen Römischen Reiches. Seit dem 15. Jahrhundert trug es den Zusatz „Deutscher Nation“."
+              },
+              {
+                "ueberschrift": "Lehnswesen und Goldene Bulle",
+                "text": "Im Lehnswesen gab ein Herr Land als Lehen und erhielt dafür Treue und Kriegsdienst. Die Goldene Bulle Kaiser Karls IV. legte fest, dass sieben Kurfürsten den König wählen."
+              },
+              {
+                "ueberschrift": "Kaiser gegen Papst",
+                "text": "Im Investiturstreit stritten Kaiser und Papst darüber, wer Bischöfe einsetzen darf. Der gebannte König Heinrich IV. zog im Winter nach Canossa, um Papst Gregor VII. um Lösung vom Bann zu bitten. Schon zuvor hatten sich die Kirchen von Rom und Konstantinopel im Morgenländischen Schisma getrennt. Das christlich-orthodoxe Byzantinische Reich endete erst mit der osmanischen Eroberung Konstantinopels."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Frankenkönig wurde an Weihnachten in Rom vom Papst zum Kaiser gekrönt?",
+              "antwort": "Karl der Große",
+              "falsch": [
+                "Pippin der Jüngere",
+                "Chlodwig I.",
+                "Ludwig der Fromme"
+              ],
+              "erklaerung": "Franzosen nennen ihn Charlemagne und sehen in ihm ebenfalls einen Gründervater."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Stadt war Karls des Großen Lieblingspfalz und Grabstätte?",
+              "antwort": "Aachen",
+              "falsch": [
+                "Paderborn",
+                "Ingelheim",
+                "Regensburg"
+              ]
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Mit welchem ostfränkischen König beginnt nach üblicher Zählung das Heilige Römische Reich?",
+              "antwort": "Otto I. (der Große)",
+              "falsch": [
+                "Heinrich I. (der Vogler)",
+                "Konrad I.",
+                "Ludwig der Deutsche"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Ordnung, in der ein Herr Land gegen Treue und Kriegsdienst vergab?",
+              "antwort": "Das Lehnswesen",
+              "falsch": [
+                "Das Zunftwesen",
+                "Der Merkantilismus",
+                "Der Gottesfrieden"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Streit zwischen Kaiser und Papst um die Einsetzung von Bischöfen?",
+              "antwort": "Der Investiturstreit",
+              "falsch": [
+                "Der Bilderstreit",
+                "Der Filioque-Streit",
+                "Der Armutsstreit"
+              ],
+              "erklaerung": "Er wurde 1122 mit dem Wormser Konkordat beigelegt."
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Wohin zog Heinrich IV. im Winter, um sich vom Kirchenbann zu lösen?",
+              "antwort": "Nach Canossa",
+              "falsch": [
+                "Nach Rom",
+                "Nach Avignon",
+                "Nach Worms"
+              ],
+              "erklaerung": "„Nach Canossa gehen“ heißt bis heute: sich demütigend unterwerfen."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Gesetz Karls IV. bestimmte, dass sieben Kurfürsten den König wählen?",
+              "antwort": "Die Goldene Bulle",
+              "falsch": [
+                "Das Wormser Konkordat",
+                "Der Sachsenspiegel",
+                "Der Ewige Landfriede"
+              ],
+              "erklaerung": "Benannt nach dem goldenen Siegel (lateinisch bulla) der Urkunde."
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Trennung der Kirchen von Rom und Konstantinopel?",
+              "antwort": "Das Morgenländische Schisma",
+              "falsch": [
+                "Das Abendländische Schisma",
+                "Der Arianische Streit",
+                "Der Nestorianische Streit"
+              ],
+              "erklaerung": "Seitdem gehen katholische und orthodoxe Kirche getrennte Wege."
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Welches Reich endete mit der osmanischen Eroberung Konstantinopels?",
+              "antwort": "Das Byzantinische Reich",
+              "falsch": [
+                "Das Weströmische Reich",
+                "Das Reich der Seldschuken",
+                "Das Bulgarenreich"
+              ],
+              "erklaerung": "Es war das Oströmische Reich; die Osmanen machten die Stadt – das heutige Istanbul – zu ihrer Hauptstadt."
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Kreuzzüge, Pest & Hanse",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Kreuzzüge",
+                "text": "1095 rief Papst Urban II. in Clermont zum Ersten Kreuzzug auf. 1099 eroberten die Kreuzfahrer Jerusalem und richteten dabei ein Blutbad unter Muslimen und Juden an."
+              },
+              {
+                "ueberschrift": "Magna Carta",
+                "text": "Englische Barone zwangen König Johann Ohneland, die Magna Carta zu besiegeln. Sie legte fest, dass auch der König an das Recht gebunden ist – etwa darf kein freier Mann ohne rechtmäßiges Urteil eingesperrt werden."
+              },
+              {
+                "ueberschrift": "Der Schwarze Tod",
+                "text": "Die Pest wird durch das Bakterium Yersinia pestis ausgelöst und vor allem durch Flöhe übertragen, etwa von Ratten. Zwischen 1347 und 1351 starb etwa ein Drittel der Bevölkerung Europas. Vielerorts wurden Juden zu Sündenböcken gemacht und in Pogromen ermordet."
+              },
+              {
+                "ueberschrift": "Die Hanse",
+                "text": "Die Hanse war ein Bund norddeutscher Kaufleute und Städte, der den Handel an Nord- und Ostsee beherrschte. Ihr Haupt war Lübeck, die „Königin der Hanse“; Kontore lagen etwa in London, Brügge, Bergen und Nowgorod."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Papst rief zum Ersten Kreuzzug auf?",
+              "antwort": "Urban II.",
+              "falsch": [
+                "Gregor VII.",
+                "Innozenz III.",
+                "Eugen III."
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Stadt eroberten die Kreuzfahrer 1099?",
+              "antwort": "Jerusalem",
+              "falsch": [
+                "Konstantinopel",
+                "Akkon",
+                "Antiochia"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher englische König musste die Magna Carta besiegeln?",
+              "antwort": "Johann Ohneland",
+              "falsch": [
+                "Richard Löwenherz",
+                "Heinrich II.",
+                "Eduard I."
+              ],
+              "erklaerung": "Seinen Beinamen erhielt er, weil er als jüngster Sohn zunächst kein Land erben sollte."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Welchen Grundsatz verankerte die Magna Carta?",
+              "antwort": "Auch der König steht unter dem Recht",
+              "falsch": [
+                "Der König steht über dem Recht",
+                "Der Papst steht über dem König",
+                "Das Parlament wählt den König"
+              ],
+              "erklaerung": "Sie gilt als frühe Wurzel von Rechtsstaat und Grundrechten."
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Welches Bakterium löst die Pest aus?",
+              "antwort": "Yersinia pestis",
+              "falsch": [
+                "Vibrio cholerae",
+                "Mycobacterium tuberculosis",
+                "Bacillus anthracis"
+              ],
+              "erklaerung": "Benannt nach Alexandre Yersin, der es 1894 entdeckte."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Wodurch wurde die Pest vor allem übertragen?",
+              "antwort": "Durch Flöhe, etwa von Ratten",
+              "falsch": [
+                "Durch verunreinigtes Trinkwasser",
+                "Durch Mückenstiche",
+                "Durch verdorbenes Getreide"
+              ],
+              "erklaerung": "Die Lungenpest ging zusätzlich direkt von Mensch zu Mensch."
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Anteil der Bevölkerung Europas starb etwa am Schwarzen Tod?",
+              "antwort": "Etwa ein Drittel",
+              "falsch": [
+                "Etwa ein Zwanzigstel",
+                "Etwa ein Zehntel",
+                "Etwa zwei Drittel"
+              ],
+              "erklaerung": "Manche Schätzungen reichen bis zur Hälfte."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Was war die Hanse?",
+              "antwort": "Ein Bund von Kaufleuten und Städten",
+              "falsch": [
+                "Ein Bund von Fürsten und Bischöfen",
+                "Ein Orden von Kreuzrittern",
+                "Eine Zunft von Handwerkern"
+              ]
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "Welche Stadt wurde „Königin der Hanse“ genannt?",
+              "antwort": "Lübeck",
+              "falsch": [
+                "Hamburg",
+                "Danzig",
+                "Köln"
+              ],
+              "erklaerung": "Das Holstentor ist bis heute ihr Wahrzeichen."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Zeitleiste des Mittelalters",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Kaiser werden gekrönt",
+                "text": "Karl der Große wurde im Jahr 800 zum Kaiser gekrönt, Otto I. im Jahr 962. Damit beginnt nach üblicher Zählung das Heilige Römische Reich, das bis 1806 bestand."
+              },
+              {
+                "ueberschrift": "Kirche und Recht",
+                "text": "1054 trennten sich die Kirchen von Rom und Konstantinopel. 1077 stand Heinrich IV. als Büßer vor der Burg Canossa. 1215 wurde in England die Magna Carta besiegelt."
+              },
+              {
+                "ueberschrift": "Krisen und Wendepunkte",
+                "text": "1347 erreichte die Pest über Handelsschiffe Europa. 1356 erließ Karl IV. die Goldene Bulle. 1453 eroberten die Osmanen unter Sultan Mehmed II. Konstantinopel – oft als Ende des Mittelalters genannt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr wurde Karl der Große zum Kaiser gekrönt?",
+              "antwort": "800",
+              "falsch": [
+                "768",
+                "814",
+                "843"
+              ],
+              "erklaerung": "Eine runde Zahl, die man sich leicht merkt: Weihnachten 800."
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr wurde Otto I. zum Kaiser gekrönt?",
+              "antwort": "962",
+              "falsch": [
+                "936",
+                "955",
+                "973"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr trennten sich die Kirchen von Rom und Konstantinopel?",
+              "antwort": "1054",
+              "falsch": [
+                "1043",
+                "1071",
+                "1095"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr ging Heinrich IV. nach Canossa?",
+              "antwort": "1077",
+              "falsch": [
+                "1066",
+                "1076",
+                "1122"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr wurde die Magna Carta besiegelt?",
+              "antwort": "1215",
+              "falsch": [
+                "1189",
+                "1204",
+                "1265"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr erreichte der Schwarze Tod Europa?",
+              "antwort": "1347",
+              "falsch": [
+                "1315",
+                "1337",
+                "1381"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr wurde die Goldene Bulle erlassen?",
+              "antwort": "1356",
+              "falsch": [
+                "1338",
+                "1346",
+                "1365"
+              ]
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr eroberten die Osmanen Konstantinopel?",
+              "antwort": "1453",
+              "falsch": [
+                "1204",
+                "1439",
+                "1461"
+              ],
+              "erklaerung": "Viele griechische Gelehrte flohen nach Italien und förderten die Renaissance."
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "rechnung",
+              "frage": "Wie viele Jahre bestand das Heilige Römische Reich, gerechnet von Ottos Kaiserkrönung 962 bis 1806?",
+              "antwort": "1806 − 962 = 844 Jahre",
+              "erklaerung": "Es endete, als Franz II. unter dem Druck Napoleons die Kaiserkrone niederlegte.",
+              "ergebnis": 844,
+              "einheit": "Jahre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Entdeckungen & Reformation",
+      "haustyp": "observatorium",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Warum suchten Europäer im 15. Jahrhundert neue Seewege nach Asien?",
+          "antwort": "Gewürze und Seide waren begehrt, die Landwege aber teuer und von Zwischenhändlern kontrolliert."
+        },
+        {
+          "frage": "Was bedeutet „Reformation“?",
+          "antwort": "Die Erneuerungsbewegung des 16. Jahrhunderts, aus der die evangelischen Kirchen hervorgingen."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Neue Welten, neues Denken",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Über die Ozeane",
+                "text": "Kolumbus segelte im Auftrag der spanischen Krone nach Westen und hielt die erreichten Inseln für Indien. Vasco da Gama fand für Portugal den Seeweg um Afrika nach Indien. Im Vertrag von Tordesillas teilten Spanien und Portugal die neu entdeckten Gebiete der Welt untereinander auf."
+              },
+              {
+                "ueberschrift": "Weltumsegelung und Eroberung",
+                "text": "Magellans Expedition umrundete 1519–1522 als erste die Erde; Magellan selbst wurde unterwegs getötet, Juan Sebastián Elcano brachte das letzte Schiff zurück. Hernán Cortés zerstörte das Reich der Azteken. Der „Kolumbianische Austausch“ brachte Pflanzen, Tiere und Krankheiten zwischen Alter und Neuer Welt in Umlauf – Kartoffeln nach Europa, Pocken nach Amerika."
+              },
+              {
+                "ueberschrift": "Renaissance, Druck und Himmel",
+                "text": "„Renaissance“ heißt „Wiedergeburt“ – gemeint ist die Wiederentdeckung der Antike, die in Florenz begann. Johannes Gutenberg erfand in Mainz den Buchdruck mit beweglichen Metalllettern. 1543 veröffentlichte Nikolaus Kopernikus sein Werk, nach dem die Erde um die Sonne kreist."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "In wessen Auftrag segelte Kolumbus nach Westen?",
+              "antwort": "Im Auftrag der spanischen Krone",
+              "falsch": [
+                "Im Auftrag der portugiesischen Krone",
+                "Im Auftrag der Republik Genua",
+                "Im Auftrag des Papstes"
+              ],
+              "erklaerung": "Isabella von Kastilien und Ferdinand von Aragón finanzierten die Reise."
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Seefahrer erreichte als erster Europäer auf dem Seeweg um Afrika Indien?",
+              "antwort": "Vasco da Gama",
+              "falsch": [
+                "Bartolomeu Dias",
+                "Pedro Álvares Cabral",
+                "Heinrich der Seefahrer"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "In welchem Vertrag teilten Spanien und Portugal die neu entdeckte Welt auf?",
+              "antwort": "Im Vertrag von Tordesillas",
+              "falsch": [
+                "Im Frieden von Utrecht",
+                "Im Vertrag von Granada",
+                "Im Vertrag von Lissabon"
+              ],
+              "erklaerung": "Deshalb spricht man in Brasilien heute Portugiesisch."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Wer brachte nach Magellans Tod das letzte Schiff der ersten Weltumsegelung heim?",
+              "antwort": "Juan Sebastián Elcano",
+              "falsch": [
+                "Antonio Pigafetta",
+                "Francis Drake",
+                "Amerigo Vespucci"
+              ],
+              "erklaerung": "Von über 200 Männern kehrten nur 18 auf der „Victoria“ zurück."
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Konquistador zerstörte das Reich der Azteken?",
+              "antwort": "Hernán Cortés",
+              "falsch": [
+                "Francisco Pizarro",
+                "Hernando de Soto",
+                "Vasco Núñez de Balboa"
+              ]
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Was bezeichnet der „Kolumbianische Austausch“?",
+              "antwort": "Austausch von Pflanzen, Tieren und Krankheiten",
+              "falsch": [
+                "Handel mit Sklaven, Zucker und Rum",
+                "Tausch von Gold gegen Glasperlen",
+                "Austausch von Gesandten und Geiseln"
+              ],
+              "erklaerung": "Mais, Kartoffeln und Tomaten kamen nach Europa – Pocken und Masern nach Amerika."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das Wort „Renaissance“?",
+              "antwort": "„Wiedergeburt“",
+              "falsch": [
+                "„Aufklärung“",
+                "„Blütezeit“",
+                "„Goldenes Zeitalter“"
+              ],
+              "erklaerung": "Gemeint ist die Wiederentdeckung der antiken Kunst und Bildung."
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Was war das Neue an Gutenbergs Buchdruck?",
+              "antwort": "Bewegliche Lettern aus Metall",
+              "falsch": [
+                "Geschnitzte Druckstöcke aus Holz",
+                "Gravierte Platten aus Kupfer",
+                "Papier aus Leinenlumpen"
+              ],
+              "erklaerung": "Die Buchstaben ließen sich immer wieder neu zu Seiten zusammensetzen."
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "Wer veröffentlichte 1543 ein Werk, nach dem die Erde um die Sonne kreist?",
+              "antwort": "Nikolaus Kopernikus",
+              "falsch": [
+                "Galileo Galilei",
+                "Johannes Kepler",
+                "Tycho Brahe"
+              ],
+              "erklaerung": "Dieses heliozentrische Weltbild löste das geozentrische nach und nach ab."
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Reformation & Krieg",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Luther",
+                "text": "Martin Luthers 95 Thesen richteten sich vor allem gegen den Ablasshandel, also den Freikauf von Sündenstrafen. Der Überlieferung nach schlug er sie an die Tür der Schlosskirche in Wittenberg. Versteckt auf der Wartburg übersetzte er das Neue Testament ins Deutsche."
+              },
+              {
+                "ueberschrift": "Druck und neue Kirchen",
+                "text": "Gedruckte Flugschriften verbreiteten Luthers Ideen billig und schnell – ohne Gutenbergs Erfindung wäre die Reformation kaum so erfolgreich gewesen. In Genf wirkte der Reformator Johannes Calvin. Der Augsburger Religionsfrieden legte fest, dass der Landesherr die Konfession seiner Untertanen bestimmt: „Wessen Land, dessen Religion“."
+              },
+              {
+                "ueberschrift": "Dreißigjähriger Krieg",
+                "text": "Der Prager Fenstersturz, bei dem Protestanten kaiserliche Statthalter aus einem Fenster warfen, löste den Dreißigjährigen Krieg aus. Der Westfälische Frieden wurde in Münster und Osnabrück ausgehandelt. Er erkannte die Unabhängigkeit der Schweiz und der Niederlande vom Reich an."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Gegen welche kirchliche Praxis richteten sich Luthers 95 Thesen vor allem?",
+              "antwort": "Gegen den Ablasshandel",
+              "falsch": [
+                "Gegen die Heiligenverehrung",
+                "Gegen das Zölibat",
+                "Gegen die Kindertaufe"
+              ],
+              "erklaerung": "Dem Ablassprediger Johann Tetzel wird der Werbespruch zugeschrieben: „Wenn das Geld im Kasten klingt, die Seele aus dem Fegefeuer springt.“"
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "An welche Kirche soll Luther seine Thesen geschlagen haben?",
+              "antwort": "An die Schlosskirche in Wittenberg",
+              "falsch": [
+                "An die Stadtkirche in Wittenberg",
+                "An den Dom zu Erfurt",
+                "An die Thomaskirche in Leipzig"
+              ],
+              "erklaerung": "Ob der Thesenanschlag wirklich so stattfand, ist unter Historikern umstritten."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Was tat Luther, als er sich auf der Wartburg versteckte?",
+              "antwort": "Er übersetzte das Neue Testament",
+              "falsch": [
+                "Er schrieb die 95 Thesen",
+                "Er verfasste das Augsburger Bekenntnis",
+                "Er schrieb den Großen Katechismus"
+              ],
+              "erklaerung": "Seine Bibelübersetzung prägte die deutsche Schriftsprache stark."
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Was half der Reformation, sich schnell zu verbreiten?",
+              "antwort": "Gedruckte Flugschriften",
+              "falsch": [
+                "Handgeschriebene Bibeln",
+                "Predigten der Bischöfe",
+                "Päpstliche Bullen"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Reformator wirkte in Genf?",
+              "antwort": "Johannes Calvin",
+              "falsch": [
+                "Ulrich Zwingli",
+                "Philipp Melanchthon",
+                "Thomas Müntzer"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Grundsatz des Augsburger Religionsfriedens band die Konfession an den Landesherrn?",
+              "antwort": "„Wessen Land, dessen Religion“",
+              "falsch": [
+                "„Ein Kaiser, ein Glaube“",
+                "„Jedem sein eigener Glaube“",
+                "„Dem Papst die ganze Kirche“"
+              ],
+              "erklaerung": "Lateinisch: „cuius regio, eius religio“."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Ereignis löste den Dreißigjährigen Krieg aus?",
+              "antwort": "Der Prager Fenstersturz",
+              "falsch": [
+                "Die Schlacht am Weißen Berg",
+                "Der Sacco di Roma",
+                "Die Bartholomäusnacht"
+              ],
+              "erklaerung": "Die Männer überlebten den Sturz in den Burggraben."
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "In welchen Städten wurde der Westfälische Frieden ausgehandelt?",
+              "antwort": "In Münster und Osnabrück",
+              "falsch": [
+                "In Köln und Aachen",
+                "In Augsburg und Nürnberg",
+                "In Prag und Wien"
+              ]
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "karteikarte",
+              "frage": "Welche zwei Länder wurden im Westfälischen Frieden als unabhängig vom Reich anerkannt?",
+              "antwort": "Die Schweiz und die Niederlande",
+              "falsch": [
+                "Böhmen und Schlesien",
+                "Schweden und Dänemark",
+                "Savoyen und Lothringen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Zeitleiste der Wende",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Druck und Seefahrt",
+                "text": "Um 1450 entwickelte Gutenberg in Mainz den Buchdruck. 1492 erreichte Kolumbus die Karibik, 1498 landete Vasco da Gama in Indien."
+              },
+              {
+                "ueberschrift": "Reformation",
+                "text": "1517 veröffentlichte Luther seine 95 Thesen – der 31. Oktober ist heute Reformationstag. 1521 weigerte er sich vor dem Reichstag zu Worms, seine Schriften zu widerrufen. 1555 brachte der Augsburger Religionsfrieden einen Ausgleich zwischen Katholiken und Lutheranern."
+              },
+              {
+                "ueberschrift": "Der große Krieg",
+                "text": "1618 begann mit dem Prager Fenstersturz der Dreißigjährige Krieg. 1648 beendete ihn der Westfälische Frieden."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Wann entwickelte Gutenberg den Buchdruck mit beweglichen Lettern?",
+              "antwort": "Um 1450",
+              "falsch": [
+                "Um 1370",
+                "Um 1400",
+                "Um 1500"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr erreichte Kolumbus Amerika?",
+              "antwort": "1492",
+              "falsch": [
+                "1488",
+                "1494",
+                "1502"
+              ],
+              "erklaerung": "Im selben Jahr endete mit dem Fall Granadas die muslimische Herrschaft in Spanien."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr erreichte Vasco da Gama Indien?",
+              "antwort": "1498",
+              "falsch": [
+                "1488",
+                "1494",
+                "1510"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr veröffentlichte Luther seine 95 Thesen?",
+              "antwort": "1517",
+              "falsch": [
+                "1515",
+                "1519",
+                "1525"
+              ]
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Wann weigerte sich Luther vor dem Reichstag zu Worms, zu widerrufen?",
+              "antwort": "1521",
+              "falsch": [
+                "1519",
+                "1524",
+                "1530"
+              ],
+              "erklaerung": "Danach wurde die Reichsacht über ihn verhängt."
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr wurde der Augsburger Religionsfrieden geschlossen?",
+              "antwort": "1555",
+              "falsch": [
+                "1530",
+                "1546",
+                "1563"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr begann der Dreißigjährige Krieg?",
+              "antwort": "1618",
+              "falsch": [
+                "1608",
+                "1620",
+                "1630"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr wurde der Westfälische Frieden geschlossen?",
+              "antwort": "1648",
+              "falsch": [
+                "1635",
+                "1645",
+                "1660"
+              ],
+              "erklaerung": "Er gilt oft als Geburtsstunde des modernen Systems souveräner Staaten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Zeitalter der Revolutionen",
+      "haustyp": "studiohaus",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Welche Ideen trieben die Revolutionen um 1800 an?",
+          "antwort": "Die Ideen der Aufklärung: Freiheit, Gleichheit, Menschenrechte und Volkssouveränität."
+        },
+        {
+          "frage": "Was unterscheidet die Industrielle Revolution von politischen Revolutionen?",
+          "antwort": "Sie veränderte nicht die Regierung, sondern Arbeit, Technik und Alltag – über Jahrzehnte hinweg."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Amerika, Frankreich, Napoleon",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Amerikas Unabhängigkeit",
+                "text": "Bei der Boston Tea Party 1773 warfen Kolonisten aus Protest gegen britische Steuern Tee ins Hafenbecken. Die Unabhängigkeitserklärung der USA verfasste im Wesentlichen Thomas Jefferson."
+              },
+              {
+                "ueberschrift": "Die Französische Revolution",
+                "text": "Am 14. Juli stürmten Pariser die Bastille – heute Frankreichs Nationalfeiertag. Im August verkündete die Nationalversammlung die Erklärung der Menschen- und Bürgerrechte. 1793–94 herrschte unter Maximilien de Robespierre die „Terreur“, in der Tausende hingerichtet wurden."
+              },
+              {
+                "ueberschrift": "Napoleon und der Wiener Kongress",
+                "text": "Napoleons Code civil schuf ein einheitliches bürgerliches Recht und prägt viele Rechtsordnungen bis heute. In der Völkerschlacht bei Leipzig 1813 verlor er die Herrschaft über Deutschland, bei Waterloo wurde er endgültig besiegt. Den Wiener Kongress, der Europa neu ordnete, leitete der österreichische Staatsmann Fürst Metternich."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Protest von 1773, bei dem Kolonisten Tee ins Hafenbecken warfen?",
+              "antwort": "Boston Tea Party",
+              "falsch": [
+                "Massaker von Boston",
+                "Gaspee-Affäre",
+                "Stamp-Act-Unruhen"
+              ],
+              "erklaerung": "Der Leitspruch der Kolonisten: „Keine Besteuerung ohne Vertretung.“"
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer verfasste im Wesentlichen die amerikanische Unabhängigkeitserklärung?",
+              "antwort": "Thomas Jefferson",
+              "falsch": [
+                "Benjamin Franklin",
+                "John Adams",
+                "George Washington"
+              ],
+              "erklaerung": "Er wurde später dritter Präsident der USA."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Welches Ereignis am 14. Juli gilt als Beginn der Französischen Revolution?",
+              "antwort": "Der Sturm auf die Bastille",
+              "falsch": [
+                "Der Ballhausschwur",
+                "Der Zug nach Versailles",
+                "Der Sturm auf die Tuilerien"
+              ],
+              "erklaerung": "Die Bastille war ein Gefängnis und Symbol königlicher Willkür."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Welches Dokument verkündete im August Grundrechte für alle Bürger Frankreichs?",
+              "antwort": "Erklärung der Menschen- und Bürgerrechte",
+              "falsch": [
+                "Erklärung der Rechte der Frau und Bürgerin",
+                "Verfassung des Direktoriums",
+                "Edikt von Nantes"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Wer führte 1793–94 die Schreckensherrschaft der Jakobiner an?",
+              "antwort": "Maximilien de Robespierre",
+              "falsch": [
+                "Georges Danton",
+                "Jean-Paul Marat",
+                "Emmanuel Joseph Sieyès"
+              ],
+              "erklaerung": "1794 landete er selbst unter der Guillotine."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches Gesetzbuch Napoleons prägt bis heute viele Rechtsordnungen?",
+              "antwort": "Der Code civil",
+              "falsch": [
+                "Das Preußische Allgemeine Landrecht",
+                "Der Sachsenspiegel",
+                "Die Constitutio Criminalis Carolina"
+              ],
+              "erklaerung": "Im Rheinland galt er noch bis zur Einführung des BGB im Jahr 1900."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "In welcher Schlacht verlor Napoleon 1813 die Herrschaft über Deutschland?",
+              "antwort": "Völkerschlacht bei Leipzig",
+              "falsch": [
+                "Schlacht bei Austerlitz",
+                "Schlacht bei Jena und Auerstedt",
+                "Schlacht bei Wagram"
+              ],
+              "erklaerung": "An sie erinnert das Völkerschlachtdenkmal in Leipzig."
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Wo wurde Napoleon endgültig besiegt?",
+              "antwort": "Bei Waterloo",
+              "falsch": [
+                "Bei Trafalgar",
+                "Bei Borodino",
+                "Bei Ligny"
+              ],
+              "erklaerung": "Danach wurde er auf die Atlantikinsel St. Helena verbannt, wo er 1821 starb."
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher österreichische Staatsmann leitete den Wiener Kongress?",
+              "antwort": "Fürst Metternich",
+              "falsch": [
+                "Fürst Hardenberg",
+                "Fürst Talleyrand",
+                "Fürst Schwarzenberg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Paulskirche & Fabriken",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Märzrevolution",
+                "text": "Schwarz-Rot-Gold war schon beim Hambacher Fest 1832 das Zeichen der Einheits- und Freiheitsbewegung. Während der Märzrevolution trat in der Frankfurter Paulskirche die erste gesamtdeutsche Nationalversammlung zusammen. 1849 lehnte der preußische König Friedrich Wilhelm IV. die ihm angebotene Kaiserkrone ab, und die Revolution scheiterte."
+              },
+              {
+                "ueberschrift": "Dampf und Fabriken",
+                "text": "Die Industrielle Revolution begann in Großbritannien. James Watt verbesserte die Dampfmaschine entscheidend und machte sie zum Antrieb für Fabriken, Bergwerke und später Eisenbahnen."
+              },
+              {
+                "ueberschrift": "Die soziale Frage",
+                "text": "Lange Arbeitstage, Kinderarbeit und Elendsquartiere – die Not der Arbeiterschaft nannte man die „soziale Frage“. 1844 wurde der Aufstand der schlesischen Weber zum Symbol dieses Elends. Marx und Engels riefen im Kommunistischen Manifest: „Proletarier aller Länder, vereinigt euch!“ Bismarck antwortete in den 1880er-Jahren mit der Sozialversicherung: Kranken-, Unfall- sowie Invaliditäts- und Altersversicherung."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Farben wurden zum Zeichen der deutschen Einheits- und Freiheitsbewegung?",
+              "antwort": "Schwarz-Rot-Gold",
+              "falsch": [
+                "Schwarz-Weiß-Rot",
+                "Schwarz-Gelb",
+                "Schwarz-Weiß"
+              ],
+              "erklaerung": "Beim Hambacher Fest 1832 wehten sie schon massenhaft."
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Wo tagte die erste gesamtdeutsche Nationalversammlung?",
+              "antwort": "In der Frankfurter Paulskirche",
+              "falsch": [
+                "Im Frankfurter Römer",
+                "Im Berliner Stadtschloss",
+                "In der Erfurter Augustinerkirche"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Was lehnte Friedrich Wilhelm IV. von Preußen 1849 ab?",
+              "antwort": "Die angebotene Kaiserkrone",
+              "falsch": [
+                "Das Amt des Reichsverwesers",
+                "Den Vorsitz im Deutschen Bund",
+                "Die Ehrenpräsidentschaft der Nationalversammlung"
+              ],
+              "erklaerung": "Er spottete, sie habe den „Ludergeruch der Revolution“."
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "In welchem Land begann die Industrielle Revolution?",
+              "antwort": "In Großbritannien",
+              "falsch": [
+                "In Frankreich",
+                "In den Niederlanden",
+                "In Belgien"
+              ],
+              "erklaerung": "Kohle, Kapital, Kolonialhandel und Erfindergeist kamen dort zusammen."
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer verbesserte die Dampfmaschine entscheidend?",
+              "antwort": "James Watt",
+              "falsch": [
+                "George Stephenson",
+                "Richard Arkwright",
+                "Isambard Kingdom Brunel"
+              ],
+              "erklaerung": "Die Leistungseinheit Watt ist nach ihm benannt."
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie nannte man die Not der Arbeiterschaft im 19. Jahrhundert?",
+              "antwort": "Die soziale Frage",
+              "falsch": [
+                "Die deutsche Frage",
+                "Die orientalische Frage",
+                "Die Verfassungsfrage"
+              ]
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Aufstand von 1844 wurde zum Symbol für das Elend der Arbeiter?",
+              "antwort": "Der schlesische Weberaufstand",
+              "falsch": [
+                "Der Badische Aufstand",
+                "Der Lyoner Seidenweberaufstand",
+                "Der Bauernkrieg"
+              ],
+              "erklaerung": "Gerhart Hauptmann machte ihn zum Thema seines Dramas „Die Weber“."
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Schrift endet mit „Proletarier aller Länder, vereinigt euch!“?",
+              "antwort": "Das Kommunistische Manifest",
+              "falsch": [
+                "Das Kapital",
+                "Das Erfurter Programm",
+                "Die Lage der arbeitenden Klasse in England"
+              ],
+              "erklaerung": "Verfasst von Karl Marx und Friedrich Engels."
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "Womit antwortete Bismarck in den 1880er-Jahren auf die soziale Frage?",
+              "antwort": "Mit der Sozialversicherung",
+              "falsch": [
+                "Mit dem Achtstundentag",
+                "Mit der Gewerbefreiheit",
+                "Mit einem allgemeinen Mindestlohn"
+              ],
+              "erklaerung": "Er wollte damit auch der Sozialdemokratie das Wasser abgraben."
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Zeitleiste der Umbrüche",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Technik und Unabhängigkeit",
+                "text": "1769 ließ James Watt seine verbesserte Dampfmaschine patentieren. Am 4. Juli 1776 erklärten die 13 amerikanischen Kolonien ihre Unabhängigkeit. 1789 begann mit dem Sturm auf die Bastille die Französische Revolution."
+              },
+              {
+                "ueberschrift": "Napoleons Zeit",
+                "text": "1804 krönte sich Napoleon in Paris selbst zum Kaiser der Franzosen. 1806 legte Franz II. die Krone nieder – das Heilige Römische Reich endete. 1815 wurde Napoleon bei Waterloo besiegt, und der Wiener Kongress schloss seine Arbeit ab."
+              },
+              {
+                "ueberschrift": "Eisenbahn und Revolution",
+                "text": "1835 fuhr zwischen Nürnberg und Fürth die erste deutsche Eisenbahn mit der Lokomotive „Adler“. 1848 brachen in vielen Staaten Europas Revolutionen aus, in Deutschland die Märzrevolution."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr ließ James Watt seine verbesserte Dampfmaschine patentieren?",
+              "antwort": "1769",
+              "falsch": [
+                "1712",
+                "1754",
+                "1790"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr erklärten die USA ihre Unabhängigkeit?",
+              "antwort": "1776",
+              "falsch": [
+                "1773",
+                "1775",
+                "1783"
+              ],
+              "erklaerung": "Der 4. Juli ist seither Nationalfeiertag der USA."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr begann die Französische Revolution?",
+              "antwort": "1789",
+              "falsch": [
+                "1787",
+                "1791",
+                "1793"
+              ]
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr krönte sich Napoleon zum Kaiser?",
+              "antwort": "1804",
+              "falsch": [
+                "1799",
+                "1802",
+                "1807"
+              ],
+              "erklaerung": "Er setzte sich die Krone im Beisein des Papstes selbst auf."
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr endete das Heilige Römische Reich?",
+              "antwort": "1806",
+              "falsch": [
+                "1803",
+                "1805",
+                "1810"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr wurde Napoleon bei Waterloo besiegt?",
+              "antwort": "1815",
+              "falsch": [
+                "1812",
+                "1813",
+                "1814"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr fuhr die erste deutsche Eisenbahn?",
+              "antwort": "1835",
+              "falsch": [
+                "1825",
+                "1830",
+                "1839"
+              ],
+              "erklaerung": "Die Strecke Nürnberg–Fürth war nur rund 6 km lang."
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "In welchem Jahr brach in Deutschland die Märzrevolution aus?",
+              "antwort": "1848",
+              "falsch": [
+                "1830",
+                "1832",
+                "1844"
+              ],
+              "erklaerung": "Im selben Jahr erschien auch das Kommunistische Manifest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Reichsgründung & Imperialismus",
+      "haustyp": "bibliothek",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Wer gilt als „Reichsgründer“ von 1871?",
+          "antwort": "Otto von Bismarck"
+        },
+        {
+          "frage": "Welcher Kaiser entließ Bismarck 1890?",
+          "antwort": "Wilhelm II."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Der Weg zum Kaiserreich",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "„Eisen und Blut“",
+                "text": "1862 wurde Otto von Bismarck preußischer Ministerpräsident. Im selben Jahr erklärte er, die großen Fragen der Zeit würden nicht durch Reden und Mehrheitsbeschlüsse entschieden, sondern „durch Eisen und Blut“. Die deutsche Einigung sollte unter preußischer Führung und ohne Österreich erfolgen – die kleindeutsche Lösung."
+              },
+              {
+                "ueberschrift": "Drei Einigungskriege",
+                "text": "1864 kämpften Preußen und Österreich gemeinsam im Deutsch-Dänischen Krieg um Schleswig und Holstein. 1866 besiegte Preußen Österreich in der Schlacht bei Königgrätz und gründete 1867 den Norddeutschen Bund. Den Anlass zum Krieg mit Frankreich lieferte 1870 die von Bismarck zugespitzte Emser Depesche."
+              },
+              {
+                "ueberschrift": "Die Reichsgründung 1871",
+                "text": "Am 18. Januar 1871 wurde im Spiegelsaal von Versailles das Deutsche Kaiserreich ausgerufen; König Wilhelm I. von Preußen wurde Deutscher Kaiser. Im Frieden von Frankfurt musste Frankreich Elsass-Lothringen abtreten und hohe Kriegsentschädigungen zahlen. Diese Demütigung belastete das deutsch-französische Verhältnis über Jahrzehnte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Formel beschrieb Bismarck 1862, wie die großen Fragen der Zeit entschieden würden?",
+              "antwort": "„Durch Eisen und Blut“",
+              "falsch": [
+                "„Durch Reden und Mehrheitsbeschlüsse“",
+                "„Durch Gold und Handel“",
+                "„Durch Recht und Verträge“"
+              ],
+              "erklaerung": "Das Zitat prägte sein Bild als „Eiserner Kanzler“."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Einigung Deutschlands unter preußischer Führung ohne Österreich?",
+              "antwort": "Die kleindeutsche Lösung",
+              "falsch": [
+                "Die großdeutsche Lösung",
+                "Die Trias-Lösung",
+                "Die mitteleuropäische Lösung"
+              ],
+              "erklaerung": "Die großdeutsche Lösung hätte Österreich einbezogen."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "In welchem Krieg kämpften Preußen und Österreich 1864 gemeinsam um Schleswig und Holstein?",
+              "antwort": "Im Deutsch-Dänischen Krieg",
+              "falsch": [
+                "Im Krimkrieg",
+                "Im Deutschen Krieg von 1866",
+                "Im Deutsch-Französischen Krieg"
+              ]
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Schlacht entschied 1866 den Krieg zwischen Preußen und Österreich?",
+              "antwort": "Die Schlacht bei Königgrätz",
+              "falsch": [
+                "Die Schlacht bei Sedan",
+                "Die Völkerschlacht bei Leipzig",
+                "Die Schlacht bei Solferino"
+              ],
+              "erklaerung": "Danach schied Österreich aus der deutschen Politik aus."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Welchen Bund gründete Preußen 1867 nach dem Sieg über Österreich?",
+              "antwort": "Den Norddeutschen Bund",
+              "falsch": [
+                "Den Deutschen Bund",
+                "Den Deutschen Zollverein",
+                "Den Rheinbund"
+              ]
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches von Bismarck zugespitzte Telegramm wurde 1870 zum Anlass für den Krieg mit Frankreich?",
+              "antwort": "Die Emser Depesche",
+              "falsch": [
+                "Die Krüger-Depesche",
+                "Die Zimmermann-Depesche",
+                "Die Gasteiner Depesche"
+              ],
+              "erklaerung": "Bismarck kürzte den Text so, dass er wie ein Affront wirkte."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Wo wurde am 18. Januar 1871 das Deutsche Kaiserreich ausgerufen?",
+              "antwort": "Im Spiegelsaal von Versailles",
+              "falsch": [
+                "Im Berliner Stadtschloss",
+                "In der Frankfurter Paulskirche",
+                "Im Schloss Sanssouci"
+              ],
+              "erklaerung": "Ausgerechnet im Schloss des besiegten Gegners."
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches Gebiet musste Frankreich 1871 an das Deutsche Reich abtreten?",
+              "antwort": "Elsass-Lothringen",
+              "falsch": [
+                "Savoyen und Nizza",
+                "Burgund",
+                "Luxemburg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Bismarcks Innenpolitik",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wahlrecht und Kulturkampf",
+                "text": "Den Reichstag wählten ab 1871 alle Männer ab 25 Jahren in allgemeiner, gleicher und geheimer Wahl. In den 1870er-Jahren kämpfte Bismarck im sogenannten Kulturkampf gegen den Einfluss der katholischen Kirche. Eine bleibende Folge ist die standesamtliche Zivilehe, die ein Reichsgesetz 1875 für das ganze Reich vorschrieb; es trat am 1. Januar 1876 in Kraft."
+              },
+              {
+                "ueberschrift": "Zuckerbrot und Peitsche",
+                "text": "Mit dem Sozialistengesetz von 1878 verbot Bismarck sozialdemokratische Vereine, Versammlungen und Zeitungen; es galt bis 1890. Gleichzeitig wollte er die Arbeiter durch staatliche Sozialversicherungen an den Staat binden. Diese Doppelstrategie nennt man „Zuckerbrot und Peitsche“."
+              },
+              {
+                "ueberschrift": "Die Sozialversicherungen",
+                "text": "1883 führte das Reich als erste Sozialversicherung die Krankenversicherung ein, 1884 folgte die Unfallversicherung. 1889 kam die Invaliditäts- und Altersversicherung hinzu, der Vorläufer der heutigen Rentenversicherung. Deutschland gilt damit als Pionier des modernen Sozialstaats."
+              },
+              {
+                "ueberschrift": "Das Dreikaiserjahr",
+                "text": "1888 regierten in Deutschland nacheinander drei Kaiser: Wilhelm I., Friedrich III. und Wilhelm II. Friedrich III. war schwer krank und starb nach nur 99 Tagen. Der junge Wilhelm II. entließ Bismarck 1890, weil er selbst regieren wollte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Wer durfte ab 1871 den Reichstag wählen?",
+              "antwort": "Alle Männer ab 25 Jahren",
+              "falsch": [
+                "Alle Männer und Frauen ab 21 Jahren",
+                "Nur Männer mit Grundbesitz",
+                "Alle Männer ab 21 Jahren"
+              ],
+              "erklaerung": "Frauen erhielten das Wahlrecht erst 1918."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Bismarcks Konflikt mit der katholischen Kirche in den 1870er-Jahren?",
+              "antwort": "Der Kulturkampf",
+              "falsch": [
+                "Der Verfassungskonflikt",
+                "Der Investiturstreit",
+                "Der Gewerkschaftsstreit"
+              ]
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Welche Form der Eheschließung schrieb ein Reichsgesetz von 1875 vor?",
+              "antwort": "Die standesamtliche Zivilehe",
+              "falsch": [
+                "Die Pflicht zur kirchlichen Trauung",
+                "Die Ehe nur mit Erlaubnis des Landesherrn",
+                "Die Ehe ausschließlich vor einem Notar"
+              ],
+              "erklaerung": "Das Gesetz trat am 1. Januar 1876 in Kraft; seitdem zählt rechtlich nur die Trauung vor dem Standesamt."
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Welches Gesetz von 1878 richtete sich gegen die Sozialdemokratie?",
+              "antwort": "Das Sozialistengesetz",
+              "falsch": [
+                "Das Ermächtigungsgesetz",
+                "Das Kanzelgesetz",
+                "Das Jesuitengesetz"
+              ],
+              "erklaerung": "Es galt bis 1890."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Schlagwort beschreibt man Bismarcks Politik gegenüber der Arbeiterbewegung?",
+              "antwort": "„Zuckerbrot und Peitsche“",
+              "falsch": [
+                "„Teile und herrsche“",
+                "„Brot und Spiele“",
+                "„Leben und leben lassen“"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Sozialversicherung führte das Reich 1883 als erste ein?",
+              "antwort": "Die Krankenversicherung",
+              "falsch": [
+                "Die Arbeitslosenversicherung",
+                "Die Unfallversicherung",
+                "Die Pflegeversicherung"
+              ],
+              "erklaerung": "1884 folgte die Unfallversicherung."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche Versicherung von 1889 gilt als Vorläufer der heutigen Rentenversicherung?",
+              "antwort": "Die Invaliditäts- und Altersversicherung",
+              "falsch": [
+                "Die Unfallversicherung",
+                "Die Arbeitslosenversicherung",
+                "Die Pflegeversicherung"
+              ]
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Warum heißt das Jahr 1888 in Deutschland „Dreikaiserjahr“?",
+              "antwort": "Drei Kaiser regierten nacheinander",
+              "falsch": [
+                "Drei Kaiser schlossen ein Bündnis",
+                "Drei Kaiser wurden gleichzeitig gekrönt",
+                "Drei Kaiser schlossen Frieden"
+              ],
+              "erklaerung": "Friedrich III. starb nach nur 99 Tagen."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Kolonien & Weltpolitik",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Wettlauf um Afrika",
+                "text": "Auf Einladung Bismarcks tagte 1884/85 die Berliner Konferenz, auch Kongokonferenz genannt. Die europäischen Mächte legten dort Regeln für die Aufteilung Afrikas fest – ohne afrikanische Vertreter. Deutschland erwarb unter anderem Deutsch-Südwestafrika (heute Namibia) und Deutsch-Ostafrika (heute vor allem Tansania)."
+              },
+              {
+                "ueberschrift": "Koloniale Gewalt",
+                "text": "In Deutsch-Südwestafrika führten deutsche Truppen 1904–1908 einen Vernichtungskrieg gegen die Herero und Nama, der als erster Völkermord des 20. Jahrhunderts gilt. In Deutsch-Ostafrika wurde der Maji-Maji-Aufstand 1905–1907 brutal niedergeschlagen. Insgesamt kamen dabei weit über 100.000 Menschen ums Leben."
+              },
+              {
+                "ueberschrift": "„Platz an der Sonne“",
+                "text": "Unter Wilhelm II. strebte das Reich nach „Weltpolitik“. Bernhard von Bülow forderte 1897 im Reichstag einen „Platz an der Sonne“ für Deutschland. Ab 1898 trieb Admiral Alfred von Tirpitz den Bau einer großen Kriegsflotte voran; das Wettrüsten zur See belastete das Verhältnis zu Großbritannien."
+              },
+              {
+                "ueberschrift": "Blick in die Welt",
+                "text": "In den USA tobte 1861–1865 der Bürgerkrieg zwischen Nord- und Südstaaten. Lincolns Emanzipationsproklamation von 1863 erklärte die Sklaven in den abtrünnigen Südstaaten für frei; endgültig abgeschafft wurde die Sklaverei 1865. In Japan leitete die Meiji-Restauration ab 1868 eine rasche Modernisierung nach westlichem Vorbild ein."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Worüber berieten die Mächte auf der Berliner Konferenz 1884/85?",
+              "antwort": "Über Regeln zur Aufteilung Afrikas",
+              "falsch": [
+                "Über die Aufteilung Chinas",
+                "Über ein Bündnis gegen Russland",
+                "Über die Grenzen auf dem Balkan"
+              ],
+              "erklaerung": "Afrikanische Vertreter saßen nicht mit am Tisch."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die deutsche Kolonie auf dem Gebiet des heutigen Namibia?",
+              "antwort": "Deutsch-Südwestafrika",
+              "falsch": [
+                "Kamerun",
+                "Togo",
+                "Deutsch-Neuguinea"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Gegen welche Völker führten deutsche Truppen 1904–1908 einen Vernichtungskrieg?",
+              "antwort": "Gegen die Herero und Nama",
+              "falsch": [
+                "Gegen die Zulu und Xhosa",
+                "Gegen die Massai und Kikuyu",
+                "Gegen die Ashanti und Fante"
+              ],
+              "erklaerung": "Er gilt als erster Völkermord des 20. Jahrhunderts."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Kolonie fand 1905–1907 der Maji-Maji-Aufstand statt?",
+              "antwort": "In Deutsch-Ostafrika",
+              "falsch": [
+                "In Kamerun",
+                "In Togo",
+                "In Deutsch-Neuguinea"
+              ],
+              "erklaerung": "Das Gebiet gehört heute größtenteils zu Tansania."
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Wer forderte 1897 im Reichstag einen „Platz an der Sonne“ für Deutschland?",
+              "antwort": "Bernhard von Bülow",
+              "falsch": [
+                "Leo von Caprivi",
+                "Theobald von Bethmann Hollweg",
+                "Chlodwig zu Hohenlohe-Schillingsfürst"
+              ]
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Wer trieb ab 1898 den Aufbau der deutschen Kriegsflotte voran?",
+              "antwort": "Alfred von Tirpitz",
+              "falsch": [
+                "Helmuth von Moltke",
+                "Alfred von Schlieffen",
+                "Erich Ludendorff"
+              ],
+              "erklaerung": "Das Flottenwettrüsten belastete das Verhältnis zu Großbritannien."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Was erklärte Lincolns Emanzipationsproklamation von 1863?",
+              "antwort": "Die Sklaven der abtrünnigen Südstaaten für frei",
+              "falsch": [
+                "Die Abspaltung der Südstaaten für rechtmäßig",
+                "Den Bürgerkrieg für beendet",
+                "Das Frauenwahlrecht für gültig"
+              ],
+              "erklaerung": "Endgültig abgeschafft wurde die Sklaverei 1865 mit dem 13. Verfassungszusatz."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Was leitete die Meiji-Restauration ab 1868 in Japan ein?",
+              "antwort": "Eine rasche Modernisierung",
+              "falsch": [
+                "Eine Abschottung vom Westen",
+                "Die Herrschaft der Shogune",
+                "Eine Rückkehr zum Feudalismus"
+              ],
+              "erklaerung": "Japan wurde in wenigen Jahrzehnten zur Industrie- und Großmacht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Erster Weltkrieg & Weimar",
+      "haustyp": "studiohaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "In welchem Jahr begann der Erste Weltkrieg?",
+          "antwort": "1914"
+        },
+        {
+          "frage": "Wie heißt die erste deutsche Demokratie von 1919 bis 1933?",
+          "antwort": "Weimarer Republik"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Der Große Krieg",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Attentat von Sarajevo",
+                "text": "Am 28. Juni 1914 erschoss der bosnisch-serbische Nationalist Gavrilo Princip in Sarajevo den österreichischen Thronfolger Erzherzog Franz Ferdinand. Anfang Juli sicherte Deutschland Österreich-Ungarn bedingungslose Unterstützung zu – den sogenannten „Blankoscheck“. Durch die Bündnisse weitete sich der Konflikt binnen Wochen zum Weltkrieg aus."
+              },
+              {
+                "ueberschrift": "Stellungskrieg im Westen",
+                "text": "Der Schlieffen-Plan sah vor, Frankreich über das neutrale Belgien rasch zu besiegen; der Einmarsch in Belgien brachte Großbritannien in den Krieg, und der Plan scheiterte im Herbst 1914. Danach erstarrte die Westfront im Stellungskrieg der Schützengräben. Die rund zehnmonatige Schlacht um Verdun 1916 wurde zum Symbol der verlustreichen Materialschlacht."
+              },
+              {
+                "ueberschrift": "Neue Waffen, neue Gegner",
+                "text": "1915 setzte Deutschland bei Ypern erstmals in großem Stil Giftgas (Chlorgas) ein. Der uneingeschränkte U-Boot-Krieg trug 1917 entscheidend zum Kriegseintritt der USA bei. Hinzu kam die Zimmermann-Depesche, in der Deutschland Mexiko ein Bündnis gegen die USA anbot."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer wurde am 28. Juni 1914 in Sarajevo ermordet?",
+              "antwort": "Erzherzog Franz Ferdinand",
+              "falsch": [
+                "Kaiser Franz Joseph I.",
+                "Kronprinz Rudolf",
+                "Kaiserin Elisabeth"
+              ],
+              "erklaerung": "Er war der Thronfolger Österreich-Ungarns."
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer verübte das Attentat von Sarajevo?",
+              "antwort": "Gavrilo Princip",
+              "falsch": [
+                "Luigi Lucheni",
+                "Leon Czolgosz",
+                "Raoul Villain"
+              ]
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Was nennt man den deutschen „Blankoscheck“ vom Juli 1914?",
+              "antwort": "Bedingungslose Rückendeckung für Österreich-Ungarn",
+              "falsch": [
+                "Bedingungslose Rückendeckung für Serbien",
+                "Ein Friedensangebot an Frankreich",
+                "Eine Kriegsanleihe für Italien"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher deutsche Plan sah einen schnellen Sieg über Frankreich durch Belgien vor?",
+              "antwort": "Der Schlieffen-Plan",
+              "falsch": [
+                "Der Tirpitz-Plan",
+                "Der Young-Plan",
+                "Der Morgenthau-Plan"
+              ],
+              "erklaerung": "Der Einmarsch ins neutrale Belgien brachte Großbritannien in den Krieg."
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die erstarrte Kriegsführung in Schützengräben an der Westfront?",
+              "antwort": "Der Stellungskrieg",
+              "falsch": [
+                "Der Bewegungskrieg",
+                "Der Blitzkrieg",
+                "Der Partisanenkrieg"
+              ]
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche Schlacht von 1916 wurde zum Symbol der Materialschlacht?",
+              "antwort": "Die Schlacht um Verdun",
+              "falsch": [
+                "Die Schlacht an der Marne",
+                "Die Schlacht bei Tannenberg",
+                "Die Skagerrakschlacht"
+              ],
+              "erklaerung": "Sie dauerte rund zehn Monate."
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Waffe setzte Deutschland 1915 bei Ypern erstmals in großem Stil ein?",
+              "antwort": "Giftgas (Chlorgas)",
+              "falsch": [
+                "Panzer",
+                "Luftschiffe",
+                "U-Boote"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Was trug 1917 entscheidend zum Kriegseintritt der USA bei?",
+              "antwort": "Der uneingeschränkte U-Boot-Krieg",
+              "falsch": [
+                "Der Untergang der Titanic",
+                "Ein deutscher Angriff auf Kanada",
+                "Ein japanischer Angriff auf Hawaii"
+              ],
+              "erklaerung": "Hinzu kam die Zimmermann-Depesche an Mexiko."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Revolution & Versailles",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Revolutionen in Russland",
+                "text": "Die Februarrevolution 1917 beendete die Herrschaft von Zar Nikolaus II. In der Oktoberrevolution – nach westlichem Kalender im November – übernahmen die Bolschewiki unter Lenin die Macht. Mit dem Frieden von Brest-Litowsk schied Sowjetrussland im März 1918 aus dem Krieg aus."
+              },
+              {
+                "ueberschrift": "Novemberrevolution in Deutschland",
+                "text": "Anfang November 1918 meuterten Matrosen in Kiel, weil sie nicht zu einer letzten Seeschlacht auslaufen wollten; die Revolte erfasste das ganze Reich. Am 9. November 1918 rief Philipp Scheidemann vom Reichstag aus die Republik aus, kurz darauf Karl Liebknecht eine „sozialistische Republik“. Am 11. November trat der im Wald von Compiègne unterzeichnete Waffenstillstand in Kraft."
+              },
+              {
+                "ueberschrift": "Der Versailler Vertrag",
+                "text": "US-Präsident Woodrow Wilson hatte im Januar 1918 mit seinen Vierzehn Punkten ein Friedensprogramm vorgelegt. Der Versailler Vertrag wurde am 28. Juni 1919 unterzeichnet – genau fünf Jahre nach dem Attentat von Sarajevo. Artikel 231 wies Deutschland und seinen Verbündeten die Verantwortung für den Krieg zu und begründete so die Reparationen. 1920 nahm der Völkerbund seine Arbeit auf."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Herrschaft beendete die Februarrevolution 1917 in Russland?",
+              "antwort": "Die Herrschaft des Zaren",
+              "falsch": [
+                "Die Herrschaft der Bolschewiki",
+                "Die Herrschaft des Sultans",
+                "Die Herrschaft der Habsburger"
+              ],
+              "erklaerung": "Nikolaus II. musste im März 1917 abdanken."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Wer führte die Bolschewiki in der Oktoberrevolution 1917 an?",
+              "antwort": "Lenin",
+              "falsch": [
+                "Stalin",
+                "Kerenski",
+                "Rasputin"
+              ],
+              "erklaerung": "Nach westlichem Kalender fand sie im November statt."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Frieden schied Sowjetrussland 1918 aus dem Krieg aus?",
+              "antwort": "Der Frieden von Brest-Litowsk",
+              "falsch": [
+                "Der Frieden von Rapallo",
+                "Der Frieden von Bukarest",
+                "Der Frieden von Riga"
+              ]
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Wo begann Anfang November 1918 der Aufstand, der die Novemberrevolution auslöste?",
+              "antwort": "Bei den Matrosen in Kiel",
+              "falsch": [
+                "Bei den Arbeitern in Berlin",
+                "Bei den Soldaten in München",
+                "Bei den Bergleuten im Ruhrgebiet"
+              ],
+              "erklaerung": "Sie weigerten sich, zu einer letzten Seeschlacht auszulaufen."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer rief am 9. November 1918 vom Reichstag aus die Republik aus?",
+              "antwort": "Philipp Scheidemann",
+              "falsch": [
+                "Friedrich Ebert",
+                "Gustav Noske",
+                "Matthias Erzberger"
+              ],
+              "erklaerung": "Kurz darauf rief Karl Liebknecht eine „sozialistische Republik“ aus."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Wo wurde der Waffenstillstand vom 11. November 1918 unterzeichnet?",
+              "antwort": "Im Wald von Compiègne",
+              "falsch": [
+                "Im Spiegelsaal von Versailles",
+                "Im belgischen Spa",
+                "Im Schloss Fontainebleau"
+              ],
+              "erklaerung": "1940 ließ Hitler Frankreichs Waffenstillstand bewusst am selben Ort unterzeichnen."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie hieß US-Präsident Wilsons Friedensprogramm vom Januar 1918?",
+              "antwort": "Die Vierzehn Punkte",
+              "falsch": [
+                "Die Atlantik-Charta",
+                "Die Monroe-Doktrin",
+                "Der New Deal"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Artikel des Versailler Vertrags wies Deutschland die Kriegsschuld zu?",
+              "antwort": "Artikel 231",
+              "falsch": [
+                "Artikel 14",
+                "Artikel 48",
+                "Artikel 100"
+              ],
+              "erklaerung": "Er wurde „Kriegsschuldartikel“ genannt und begründete die Reparationen."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Die Weimarer Republik",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Eine Verfassung aus Weimar",
+                "text": "Die Nationalversammlung tagte 1919 in Weimar, weil Berlin zu unruhig war. Bei ihrer Wahl im Januar 1919 durften Frauen erstmals reichsweit wählen. Erster Reichspräsident wurde Friedrich Ebert (SPD). Artikel 48 der Verfassung erlaubte dem Präsidenten Notverordnungen – ab 1930 regierten Präsidialkabinette damit am Parlament vorbei."
+              },
+              {
+                "ueberschrift": "Krisenjahr 1923",
+                "text": "Weil Deutschland mit den Reparationen im Rückstand war, besetzten Frankreich und Belgien im Januar 1923 das Ruhrgebiet. Die Regierung bezahlte den passiven Widerstand mit der Notenpresse, und die Inflation geriet völlig außer Kontrolle. Im November 1923 ersetzte die Rentenmark das wertlose Geld: 1 Rentenmark entsprach 1 Billion Papiermark. Am 8./9. November 1923 scheiterte in München Hitlers Putschversuch."
+              },
+              {
+                "ueberschrift": "Goldene Zwanziger und Absturz",
+                "text": "Der Dawes-Plan von 1924 ordnete die Reparationen neu und brachte amerikanische Kredite ins Land. Außenminister Gustav Stresemann (1923–1929) setzte auf Verständigung mit Frankreich und erhielt 1926 den Friedensnobelpreis. Der New Yorker Börsenkrach, der am Donnerstag, dem 24. Oktober 1929 begann („Schwarzer Donnerstag“), löste die Weltwirtschaftskrise aus; in Deutschland ist dafür auch der Begriff „Schwarzer Freitag“ verbreitet."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Warum tagte die Nationalversammlung 1919 in Weimar statt in Berlin?",
+              "antwort": "Berlin war zu unruhig",
+              "falsch": [
+                "Berlin war von Frankreich besetzt",
+                "Berlin lag in Trümmern",
+                "Weimar war Preußens Hauptstadt"
+              ],
+              "erklaerung": "Weimar stand zudem für Goethe und Schiller."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Wer wurde 1919 erster Reichspräsident der Weimarer Republik?",
+              "antwort": "Friedrich Ebert",
+              "falsch": [
+                "Paul von Hindenburg",
+                "Philipp Scheidemann",
+                "Walther Rathenau"
+              ]
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Verfassungsartikel erlaubte dem Reichspräsidenten Notverordnungen?",
+              "antwort": "Artikel 48",
+              "falsch": [
+                "Artikel 1",
+                "Artikel 25",
+                "Artikel 109"
+              ],
+              "erklaerung": "Ab 1930 regierten Präsidialkabinette damit am Parlament vorbei."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Was trieb 1923 die Hyperinflation entscheidend an?",
+              "antwort": "Ruhrbesetzung und passiver Widerstand",
+              "falsch": [
+                "Goldwährung und hohe Zinsen",
+                "Die Einführung der Rentenmark",
+                "Dawes-Plan und US-Kredite"
+              ],
+              "erklaerung": "Die Geldentwertung hatte schon mit der Kriegsfinanzierung begonnen; 1923 bezahlte der Staat den Widerstand mit frisch gedrucktem Geld."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "rechnung",
+              "frage": "Bei der Währungsreform im November 1923 galt: 1 Rentenmark = 1 Billion Papiermark. Wie viele Rentenmark erhielt man für 500 Milliarden Papiermark?",
+              "antwort": "500 Mrd. : 1.000 Mrd. = 0,5 Rentenmark",
+              "ergebnis": 0.5,
+              "einheit": "Rentenmark",
+              "erklaerung": "Eine Billion sind 1.000 Milliarden."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Was versuchte Hitler am 8./9. November 1923 in München?",
+              "antwort": "Einen Putsch gegen die Republik",
+              "falsch": [
+                "Eine Wahl zum Reichspräsidenten",
+                "Einen Streik gegen die Ruhrbesetzung",
+                "Eine Rede vor dem Reichstag"
+              ],
+              "erklaerung": "In der anschließenden Haft schrieb er „Mein Kampf“."
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Außenminister stand ab 1923 für die Verständigung mit Frankreich?",
+              "antwort": "Gustav Stresemann",
+              "falsch": [
+                "Walther Rathenau",
+                "Joseph Wirth",
+                "Heinrich Brüning"
+              ],
+              "erklaerung": "Er erhielt 1926 den Friedensnobelpreis."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Ereignis im Oktober 1929 löste die Weltwirtschaftskrise aus?",
+              "antwort": "Der New Yorker Börsenkrach",
+              "falsch": [
+                "Die Hyperinflation in Deutschland",
+                "Die Pleite der Danat-Bank",
+                "Das Ende des Dawes-Plans"
+              ],
+              "erklaerung": "Er begann am Donnerstag, dem 24. Oktober 1929; in Deutschland spricht man oft vom „Schwarzen Freitag“."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "NS-Zeit & Zweiter Weltkrieg",
+      "haustyp": "bibliothek",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "An welchem Tag wurde Hitler zum Reichskanzler ernannt?",
+          "antwort": "Am 30. Januar 1933"
+        },
+        {
+          "frage": "An welchem Tag endete der Zweite Weltkrieg in Europa?",
+          "antwort": "Am 8. Mai 1945"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Weg in die Diktatur",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Machtübertragung",
+                "text": "Am 30. Januar 1933 ernannte Reichspräsident Paul von Hindenburg Adolf Hitler zum Reichskanzler. Den Reichstagsbrand vom 27. Februar 1933 nutzten die Nationalsozialisten, um mit der Reichstagsbrandverordnung wichtige Grundrechte außer Kraft zu setzen; sie blieb bis 1945 gültig. Tausende politische Gegner, vor allem Kommunisten, wurden verhaftet."
+              },
+              {
+                "ueberschrift": "Ermächtigung und Gleichschaltung",
+                "text": "Das Ermächtigungsgesetz vom März 1933 erlaubte der Regierung, Gesetze ohne den Reichstag zu erlassen. Als einzige Partei stimmte die SPD dagegen – die KPD-Abgeordneten waren bereits verhaftet oder geflohen. SPD-Chef Otto Wels sagte: „Freiheit und Leben kann man uns nehmen, die Ehre nicht.“ Anschließend wurden Länder, Parteien, Gewerkschaften, Verbände und Presse „gleichgeschaltet“."
+              },
+              {
+                "ueberschrift": "Terror und Alleinherrschaft",
+                "text": "Am 10. Mai 1933 verbrannten Studenten in vielen Universitätsstädten öffentlich Bücher unerwünschter Autoren. Schon im März 1933 entstand bei München das Konzentrationslager Dachau, das zum Vorbild späterer Lager wurde. Nach Hindenburgs Tod im August 1934 vereinte Hitler die Ämter von Reichskanzler und Reichspräsident und nannte sich „Führer und Reichskanzler“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer ernannte Hitler am 30. Januar 1933 zum Reichskanzler?",
+              "antwort": "Reichspräsident Paul von Hindenburg",
+              "falsch": [
+                "Reichspräsident Friedrich Ebert",
+                "Reichskanzler Franz von Papen",
+                "Reichskanzler Kurt von Schleicher"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Ereignis nutzten die Nationalsozialisten im Februar 1933, um Grundrechte aufzuheben?",
+              "antwort": "Den Reichstagsbrand",
+              "falsch": [
+                "Den Tod Hindenburgs",
+                "Die Ermordung Rathenaus",
+                "Den Börsenkrach von 1929"
+              ],
+              "erklaerung": "Die Reichstagsbrandverordnung blieb bis 1945 in Kraft."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Welches Gesetz vom März 1933 erlaubte der Regierung, Gesetze ohne Parlament zu erlassen?",
+              "antwort": "Das Ermächtigungsgesetz",
+              "falsch": [
+                "Das Sozialistengesetz",
+                "Das Reichsbürgergesetz",
+                "Das Republikschutzgesetz"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Partei stimmte als einzige im Reichstag gegen das Ermächtigungsgesetz?",
+              "antwort": "Die SPD",
+              "falsch": [
+                "Die KPD",
+                "Das Zentrum",
+                "Die DNVP"
+              ],
+              "erklaerung": "Otto Wels: „Freiheit und Leben kann man uns nehmen, die Ehre nicht.“"
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie nannten die Nationalsozialisten die Ausrichtung von Ländern, Verbänden und Presse auf ihre Linie?",
+              "antwort": "Die Gleichschaltung",
+              "falsch": [
+                "Die Machtergreifung",
+                "Der Anschluss",
+                "Die Volksgemeinschaft"
+              ]
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Was geschah am 10. Mai 1933 in vielen deutschen Universitätsstädten?",
+              "antwort": "Öffentliche Bücherverbrennungen",
+              "falsch": [
+                "Ein reichsweiter Generalstreik",
+                "Öffentliche Kundgebungen gegen Hitler",
+                "Die Schließung aller Universitäten"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Konzentrationslager wurde im März 1933 bei München errichtet?",
+              "antwort": "Dachau",
+              "falsch": [
+                "Buchenwald",
+                "Sachsenhausen",
+                "Bergen-Belsen"
+              ],
+              "erklaerung": "Es wurde zum Vorbild für spätere Lager."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche beiden Ämter vereinte Hitler nach Hindenburgs Tod 1934?",
+              "antwort": "Reichskanzler und Reichspräsident",
+              "falsch": [
+                "Reichskanzler und Reichswehrminister",
+                "Reichspräsident und Außenminister",
+                "Reichskanzler und Reichstagspräsident"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Verfolgung & Holocaust",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Entrechtung",
+                "text": "Die Nürnberger Gesetze von 1935 machten Juden zu Bürgern minderen Rechts und verboten Ehen zwischen Juden und Nichtjuden. In der Nacht vom 9. auf den 10. November 1938 zerstörten Nationalsozialisten bei den Novemberpogromen im ganzen Reich Synagogen, Geschäfte und Wohnungen. Hunderte Menschen wurden ermordet oder starben an den Folgen, rund 30.000 jüdische Männer wurden in Konzentrationslager verschleppt."
+              },
+              {
+                "ueberschrift": "Der Völkermord",
+                "text": "Der Holocaust, hebräisch Shoah („Katastrophe“), ist der systematische Mord an rund sechs Millionen europäischen Juden. Auf der Wannseekonferenz im Januar 1942 koordinierten hohe Beamte und SS-Führer die Umsetzung der sogenannten „Endlösung der Judenfrage“, also dieses Völkermords. Auschwitz-Birkenau war das größte Vernichtungslager; die Rote Armee befreite es am 27. Januar 1945, der in Deutschland seit 1996 Gedenktag für die Opfer des Nationalsozialismus und seit 2005 auch Internationaler Holocaust-Gedenktag der Vereinten Nationen ist. Auch Sinti und Roma wurden Opfer eines Völkermords."
+              },
+              {
+                "ueberschrift": "Widerstand und Erinnerung",
+                "text": "Die Münchner Studentengruppe Weiße Rose um die Geschwister Hans und Sophie Scholl verteilte 1942/43 Flugblätter gegen das Regime; beide wurden 1943 hingerichtet. Am 20. Juli 1944 scheiterte das Bombenattentat von Claus Schenk Graf von Stauffenberg auf Hitler. Das Tagebuch der jungen Anne Frank aus ihrem Amsterdamer Versteck wurde nach dem Krieg weltbekannt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Was legten die Nürnberger Gesetze von 1935 fest?",
+              "antwort": "Entrechtung der Juden und Eheverbot",
+              "falsch": [
+                "Wehrpflicht und Aufrüstung",
+                "Verbot aller Parteien außer der NSDAP",
+                "Abschaffung der Länderparlamente"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Was geschah in der Nacht vom 9. auf den 10. November 1938?",
+              "antwort": "Reichsweite Pogrome gegen Juden",
+              "falsch": [
+                "Die Ermordung der SA-Führung",
+                "Der Einmarsch in Österreich",
+                "Die Unterzeichnung des Münchner Abkommens"
+              ],
+              "erklaerung": "Man spricht von den Novemberpogromen; im ganzen Reich brannten Synagogen."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Wofür steht der Begriff Holocaust (hebräisch Shoah)?",
+              "antwort": "Den Mord an rund sechs Millionen europäischen Juden",
+              "falsch": [
+                "Den Völkermord an den Armeniern",
+                "Den Völkermord in Ruanda 1994",
+                "Die Hungersnot in der Ukraine 1932/33"
+              ],
+              "erklaerung": "Shoah bedeutet „Katastrophe“."
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Was koordinierte die Wannseekonferenz im Januar 1942?",
+              "antwort": "Die Umsetzung der sogenannten „Endlösung“",
+              "falsch": [
+                "Die Planung des Angriffs auf die Sowjetunion",
+                "Die Rüstungsproduktion im Reich",
+                "Die Evakuierung der Großstädte"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Welches Vernichtungslager wurde am 27. Januar 1945 befreit?",
+              "antwort": "Auschwitz-Birkenau",
+              "falsch": [
+                "Majdanek",
+                "Sobibór",
+                "Treblinka"
+              ],
+              "erklaerung": "Der 27. Januar ist in Deutschland Gedenktag für die Opfer des Nationalsozialismus und international Holocaust-Gedenktag."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Minderheit wurde neben den Juden ebenfalls Opfer eines Völkermords?",
+              "antwort": "Die Sinti und Roma",
+              "falsch": [
+                "Die Sorben",
+                "Die Dänen in Schleswig",
+                "Die Friesen"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche Münchner Studentengruppe verteilte 1942/43 Flugblätter gegen das Regime?",
+              "antwort": "Die Weiße Rose",
+              "falsch": [
+                "Die Rote Kapelle",
+                "Der Kreisauer Kreis",
+                "Die Edelweißpiraten"
+              ],
+              "erklaerung": "Hans und Sophie Scholl wurden 1943 hingerichtet."
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Wer verübte am 20. Juli 1944 das Bombenattentat auf Hitler?",
+              "antwort": "Claus Schenk Graf von Stauffenberg",
+              "falsch": [
+                "Georg Elser",
+                "Dietrich Bonhoeffer",
+                "Helmuth James Graf von Moltke"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Krieg & Kriegsende",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Krieg beginnt",
+                "text": "Im August 1939 schlossen Deutschland und die Sowjetunion den Hitler-Stalin-Pakt; ein geheimes Zusatzprotokoll teilte Osteuropa in Interessensphären auf. Mit dem deutschen Überfall auf Polen am 1. September 1939 begann der Zweite Weltkrieg in Europa. Am 22. Juni 1941 griff Deutschland unter dem Decknamen „Unternehmen Barbarossa“ die Sowjetunion an."
+              },
+              {
+                "ueberschrift": "Weltkrieg und Wende",
+                "text": "Der japanische Angriff auf Pearl Harbor am 7. Dezember 1941 brachte die USA in den Krieg. Die Kapitulation der 6. Armee in Stalingrad Anfang 1943 gilt als Wendepunkt an der Ostfront. Am 6. Juni 1944, dem D-Day, landeten die Alliierten in der Normandie."
+              },
+              {
+                "ueberschrift": "Kriegsende und Aufarbeitung",
+                "text": "Am 8. Mai 1945 trat die bedingungslose Kapitulation der Wehrmacht in Kraft; Bundespräsident Richard von Weizsäcker nannte ihn 1985 einen „Tag der Befreiung“. Im August 1945 warfen die USA Atombomben auf Hiroshima und Nagasaki, am 2. September 1945 unterzeichnete Japan die Kapitulation. Ab November 1945 mussten sich die Hauptkriegsverbrecher in Nürnberg vor einem internationalen Militärgericht verantworten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Vertrag teilte im August 1939 Osteuropa in geheime Interessensphären auf?",
+              "antwort": "Der Hitler-Stalin-Pakt",
+              "falsch": [
+                "Das Münchner Abkommen",
+                "Der Antikominternpakt",
+                "Der Stahlpakt"
+              ],
+              "erklaerung": "Er wird auch Molotow-Ribbentrop-Pakt genannt."
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Angriff begann am 1. September 1939 der Zweite Weltkrieg?",
+              "antwort": "Dem Überfall auf Polen",
+              "falsch": [
+                "Dem Einmarsch in die Tschechoslowakei",
+                "Dem Angriff auf Frankreich",
+                "Dem Anschluss Österreichs"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Unter welchem Decknamen griff Deutschland im Juni 1941 die Sowjetunion an?",
+              "antwort": "„Unternehmen Barbarossa“",
+              "falsch": [
+                "„Unternehmen Seelöwe“",
+                "„Unternehmen Zitadelle“",
+                "„Unternehmen Weserübung“"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Angriff brachte die USA im Dezember 1941 in den Krieg?",
+              "antwort": "Japans Angriff auf Pearl Harbor",
+              "falsch": [
+                "Die Versenkung der Lusitania",
+                "Japans Angriff auf Midway",
+                "Der Untergang der Bismarck"
+              ]
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Welche Schlacht im Winter 1942/43 gilt als Wendepunkt an der Ostfront?",
+              "antwort": "Die Schlacht von Stalingrad",
+              "falsch": [
+                "Die Schlacht bei El Alamein",
+                "Die Schlacht um Monte Cassino",
+                "Die Ardennenoffensive"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Wo landeten die Alliierten am 6. Juni 1944 (D-Day)?",
+              "antwort": "In der Normandie",
+              "falsch": [
+                "In der Bretagne",
+                "Auf Sizilien",
+                "Bei Dünkirchen"
+              ],
+              "erklaerung": "Es war die größte Landungsoperation der Geschichte."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie nannte Bundespräsident Richard von Weizsäcker 1985 den 8. Mai 1945?",
+              "antwort": "Einen „Tag der Befreiung“",
+              "falsch": [
+                "Einen „Tag der Niederlage“",
+                "Einen „Tag der Versöhnung“",
+                "Einen „Tag der Schande“"
+              ]
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Auf welche Städte warfen die USA im August 1945 Atombomben?",
+              "antwort": "Auf Hiroshima und Nagasaki",
+              "falsch": [
+                "Auf Tokio und Osaka",
+                "Auf Kyoto und Nagoya",
+                "Auf Kobe und Yokohama"
+              ]
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "Wo mussten sich ab 1945 die Hauptkriegsverbrecher vor einem internationalen Gericht verantworten?",
+              "antwort": "In Nürnberg",
+              "falsch": [
+                "In Den Haag",
+                "In München",
+                "In Potsdam"
+              ],
+              "erklaerung": "Erstmals wurden dort „Verbrechen gegen die Menschlichkeit“ international angeklagt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Kalter Krieg & Teilung",
+      "haustyp": "observatorium",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "An welchem Tag begann der Bau der Berliner Mauer?",
+          "antwort": "Am 13. August 1961"
+        },
+        {
+          "frage": "Welcher US-Präsident sagte 1963 in West-Berlin „Ich bin ein Berliner“?",
+          "antwort": "John F. Kennedy"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Besatzung & zwei Staaten",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Fronten entstehen",
+                "text": "Auf der Potsdamer Konferenz im Sommer 1945 legten die USA, die Sowjetunion und Großbritannien die Grundzüge der Besatzungspolitik für Deutschland fest. 1946 sprach Winston Churchill von einem „Eisernen Vorhang“, der quer durch Europa niedergegangen sei. Mit der Truman-Doktrin von 1947 setzten die USA auf die Eindämmung des Kommunismus; der Marshallplan half ab 1948 beim Wiederaufbau Westeuropas."
+              },
+              {
+                "ueberschrift": "Blockade und Luftbrücke",
+                "text": "Im Juni 1948 wurde in den Westzonen die D-Mark eingeführt. Die Sowjetunion antwortete mit der Blockade aller Land- und Wasserwege nach West-Berlin. Die Westalliierten versorgten die Stadt fast ein Jahr lang über eine Luftbrücke; die Berliner nannten die Flugzeuge „Rosinenbomber“."
+              },
+              {
+                "ueberschrift": "Zwei deutsche Staaten",
+                "text": "Am 23. Mai 1949 wurde das Grundgesetz verkündet und die Bundesrepublik Deutschland gegründet; erster Bundeskanzler wurde Konrad Adenauer (CDU). Am 7. Oktober 1949 folgte im Osten die Gründung der Deutschen Demokratischen Republik (DDR)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche Konferenz legte im Sommer 1945 die Grundzüge der Besatzungspolitik fest?",
+              "antwort": "Die Potsdamer Konferenz",
+              "falsch": [
+                "Die Konferenz von Jalta",
+                "Die Konferenz von Teheran",
+                "Die Konferenz von Casablanca"
+              ]
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer sprach 1946 vom „Eisernen Vorhang“ quer durch Europa?",
+              "antwort": "Winston Churchill",
+              "falsch": [
+                "Harry S. Truman",
+                "Charles de Gaulle",
+                "Clement Attlee"
+              ],
+              "erklaerung": "Er hielt die Rede im amerikanischen Fulton."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche Strategie verkündeten die USA 1947 mit der Truman-Doktrin?",
+              "antwort": "Die Eindämmung des Kommunismus",
+              "falsch": [
+                "Die Entspannung mit der Sowjetunion",
+                "Die Rückkehr zur Isolation",
+                "Die Abschaffung aller Atomwaffen"
+              ],
+              "erklaerung": "Im Englischen heißt sie „Containment“."
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie hieß das US-Hilfsprogramm für den Wiederaufbau Westeuropas ab 1948?",
+              "antwort": "Der Marshallplan",
+              "falsch": [
+                "Der Morgenthau-Plan",
+                "Der Dawes-Plan",
+                "Der Schuman-Plan"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche Währung wurde im Juni 1948 in den Westzonen eingeführt?",
+              "antwort": "Die D-Mark",
+              "falsch": [
+                "Die Rentenmark",
+                "Die Reichsmark",
+                "Die Goldmark"
+              ],
+              "erklaerung": "Sie war der Auslöser der Berlin-Blockade."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie versorgten die Westalliierten West-Berlin während der Blockade 1948/49?",
+              "antwort": "Über eine Luftbrücke",
+              "falsch": [
+                "Über Lkw-Konvois durch die Sowjetzone",
+                "Über Schiffe auf Havel und Spree",
+                "Über einen Tunnel unter der Sektorengrenze"
+              ],
+              "erklaerung": "Die Berliner nannten die Flugzeuge „Rosinenbomber“."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Wer wurde 1949 erster Bundeskanzler der Bundesrepublik?",
+              "antwort": "Konrad Adenauer",
+              "falsch": [
+                "Ludwig Erhard",
+                "Theodor Heuss",
+                "Kurt Schumacher"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Staat wurde am 7. Oktober 1949 gegründet?",
+              "antwort": "Die Deutsche Demokratische Republik",
+              "falsch": [
+                "Die Bundesrepublik Deutschland",
+                "Die Volksrepublik China",
+                "Der Staat Israel"
+              ],
+              "erklaerung": "Die Bundesrepublik war bereits im Mai 1949 entstanden."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Blöcke, Krisen, Mauer",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Zwei Bündnisse",
+                "text": "1949 gründeten die USA, Kanada und westeuropäische Staaten die NATO. Nachdem die Bundesrepublik 1955 beigetreten war, gründete der Ostblock im selben Jahr den Warschauer Pakt."
+              },
+              {
+                "ueberschrift": "Aufstände im Osten",
+                "text": "Am 17. Juni 1953 protestierten in der DDR Hunderttausende, ausgelöst durch erhöhte Arbeitsnormen; sowjetische Panzer schlugen den Aufstand nieder. In der Bundesrepublik war der 17. Juni danach bis 1990 Feiertag. 1956 warfen sowjetische Truppen den Volksaufstand in Ungarn nieder, 1968 beendeten Truppen des Warschauer Pakts den Prager Frühling in der Tschechoslowakei."
+              },
+              {
+                "ueberschrift": "Die Mauer",
+                "text": "Noch im Juni 1961 erklärte SED-Chef Walter Ulbricht: „Niemand hat die Absicht, eine Mauer zu errichten.“ Zwei Monate später, am 13. August 1961, begann der Bau der Berliner Mauer. Die DDR-Führung nannte sie offiziell „antifaschistischen Schutzwall“."
+              },
+              {
+                "ueberschrift": "Am Rand des Atomkriegs",
+                "text": "Im Oktober 1962 entdeckten die USA sowjetische Atomraketen auf Kuba. Nach 13 Tagen höchster Spannung zog die Sowjetunion die Raketen ab, die USA sagten zu, Kuba nicht anzugreifen. Die Kubakrise gilt als gefährlichster Moment des Kalten Krieges."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Welches Militärbündnis gründeten westliche Staaten 1949?",
+              "antwort": "Die NATO",
+              "falsch": [
+                "Die OSZE",
+                "Die SEATO",
+                "Die EWG"
+              ]
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Bündnis gründete der Ostblock 1955?",
+              "antwort": "Den Warschauer Pakt",
+              "falsch": [
+                "Den Rat für gegenseitige Wirtschaftshilfe",
+                "Das Kominform",
+                "Den Balkanpakt"
+              ],
+              "erklaerung": "Kurz zuvor war die Bundesrepublik der NATO beigetreten."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Was löste den Aufstand vom 17. Juni 1953 in der DDR aus?",
+              "antwort": "Erhöhte Arbeitsnormen",
+              "falsch": [
+                "Der Bau der Berliner Mauer",
+                "Die Einführung der D-Mark",
+                "Die Gründung der Bundeswehr"
+              ],
+              "erklaerung": "Der 17. Juni war in der Bundesrepublik bis 1990 Feiertag."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "In welchem Land schlugen sowjetische Truppen 1956 einen Volksaufstand nieder?",
+              "antwort": "In Ungarn",
+              "falsch": [
+                "In der Tschechoslowakei",
+                "In Rumänien",
+                "In Jugoslawien"
+              ]
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer sagte im Juni 1961: „Niemand hat die Absicht, eine Mauer zu errichten“?",
+              "antwort": "Walter Ulbricht",
+              "falsch": [
+                "Erich Honecker",
+                "Wilhelm Pieck",
+                "Nikita Chruschtschow"
+              ],
+              "erklaerung": "Zwei Monate später begann der Mauerbau."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie nannte die DDR-Führung die Berliner Mauer offiziell?",
+              "antwort": "„Antifaschistischer Schutzwall“",
+              "falsch": [
+                "„Eiserner Vorhang“",
+                "„Demokratischer Grenzwall“",
+                "„Antiimperialistische Volksmauer“"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Was löste im Oktober 1962 die Kubakrise aus?",
+              "antwort": "Sowjetische Atomraketen auf Kuba",
+              "falsch": [
+                "Chinesische Atomraketen auf Kuba",
+                "Ein Spionageflug über der Sowjetunion",
+                "Sowjetische Atom-U-Boote vor New York"
+              ],
+              "erklaerung": "Sie gilt als gefährlichster Moment des Kalten Krieges."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Reformbewegung beendeten Truppen des Warschauer Pakts 1968?",
+              "antwort": "Den Prager Frühling",
+              "falsch": [
+                "Die Solidarność-Bewegung",
+                "Die Charta 77",
+                "Das Tauwetter unter Chruschtschow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Wettlauf & Weltbühne",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wettlauf ins All",
+                "text": "Am 4. Oktober 1957 brachte die Sowjetunion mit Sputnik 1 den ersten künstlichen Satelliten ins All – der „Sputnik-Schock“ erschütterte den Westen. Die USA gründeten daraufhin 1958 die Raumfahrtbehörde NASA. 1961 umkreiste Juri Gagarin als erster Mensch die Erde, 1969 landeten mit Apollo 11 erstmals Menschen auf dem Mond."
+              },
+              {
+                "ueberschrift": "Heiße Kriege im Kalten Krieg",
+                "text": "Im Koreakrieg 1950–1953 standen sich Ost und West erstmals in einem großen „heißen“ Krieg gegenüber. Der Vietnamkrieg endete 1975 mit dem Fall Saigons und dem Sieg des kommunistischen Nordens."
+              },
+              {
+                "ueberschrift": "Ende der Kolonialreiche",
+                "text": "1947 wurde Indien, auch dank Gandhis gewaltfreiem Widerstand, von Großbritannien unabhängig. 1960 erlangten allein 17 afrikanische Staaten ihre Unabhängigkeit, weshalb man es das „Afrikanische Jahr“ nennt."
+              },
+              {
+                "ueberschrift": "Entspannung",
+                "text": "Bundeskanzler Willy Brandt setzte mit seiner Ostpolitik auf Ausgleich mit dem Osten. Sein Kniefall vor dem Denkmal für den Aufstand im Warschauer Ghetto 1970 wurde zur Geste der Demut und Versöhnung; 1971 erhielt er den Friedensnobelpreis. In der KSZE-Schlussakte von Helsinki 1975 verpflichteten sich Ost und West auch auf die Achtung der Menschenrechte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Satellit löste 1957 im Westen einen Schock aus?",
+              "antwort": "Sputnik 1",
+              "falsch": [
+                "Explorer 1",
+                "Wostok 1",
+                "Telstar 1"
+              ],
+              "erklaerung": "Es war der erste künstliche Erdsatellit."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche Behörde gründeten die USA 1958 als Antwort auf den Sputnik-Schock?",
+              "antwort": "Die NASA",
+              "falsch": [
+                "Die ESA",
+                "Die CIA",
+                "Die NSA"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Wer umkreiste 1961 als erster Mensch die Erde?",
+              "antwort": "Juri Gagarin",
+              "falsch": [
+                "Neil Armstrong",
+                "Walentina Tereschkowa",
+                "Alan Shepard"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Krieg von 1950 bis 1953 war der erste große „heiße“ Konflikt des Kalten Krieges?",
+              "antwort": "Der Koreakrieg",
+              "falsch": [
+                "Der Suezkrieg",
+                "Der Algerienkrieg",
+                "Der Sechstagekrieg"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Krieg endete 1975 mit dem Fall Saigons?",
+              "antwort": "Der Vietnamkrieg",
+              "falsch": [
+                "Der Afghanistankrieg der Sowjetunion",
+                "Der Jom-Kippur-Krieg",
+                "Der Iran-Irak-Krieg"
+              ]
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Welches Land wurde 1947, auch dank Gandhis gewaltfreiem Widerstand, unabhängig?",
+              "antwort": "Indien",
+              "falsch": [
+                "Indonesien",
+                "Südafrika",
+                "Ceylon"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Warum nennt man 1960 das „Afrikanische Jahr“?",
+              "antwort": "17 afrikanische Staaten wurden unabhängig",
+              "falsch": [
+                "17 afrikanische Staaten gründeten einen Staatenbund",
+                "Die Apartheid in Südafrika endete",
+                "Die letzten Kolonialkriege in Afrika endeten"
+              ],
+              "erklaerung": "Die meisten davon standen zuvor unter französischer Herrschaft."
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Wofür steht Willy Brandts Kniefall in Warschau 1970?",
+              "antwort": "Für Demut und Versöhnung",
+              "falsch": [
+                "Für Dankbarkeit gegenüber der Sowjetunion",
+                "Für Trauer um deutsche Kriegstote",
+                "Für den Anspruch auf die Ostgebiete"
+              ],
+              "erklaerung": "1971 erhielt Brandt den Friedensnobelpreis."
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "Welches Dokument von 1975 verpflichtete Ost und West auch auf die Menschenrechte?",
+              "antwort": "Die KSZE-Schlussakte von Helsinki",
+              "falsch": [
+                "Die Charta der Vereinten Nationen",
+                "Der Grundlagenvertrag",
+                "Der Atomwaffensperrvertrag"
+              ],
+              "erklaerung": "Bürgerrechtler im Osten beriefen sich später darauf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Wende, Einheit & Europa",
+      "haustyp": "studiohaus",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "An welchem Tag fiel die Berliner Mauer?",
+          "antwort": "Am 9. November 1989"
+        },
+        {
+          "frage": "Welcher Feiertag erinnert an die Wiedervereinigung von 1990?",
+          "antwort": "Der Tag der Deutschen Einheit am 3. Oktober"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Aufbruch im Osten",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Polen und Moskau",
+                "text": "1980 entstand in Danzig (Gdańsk) mit Solidarność die erste unabhängige Gewerkschaft im Ostblock. Anführer der Streiks auf der Leninwerft war der Elektriker Lech Wałęsa, der 1990 Präsident Polens wurde. Ab 1985 reformierte Michail Gorbatschow die Sowjetunion unter den Schlagworten Glasnost (Offenheit) und Perestroika (Umbau)."
+              },
+              {
+                "ueberschrift": "Der Vorhang bekommt Löcher",
+                "text": "Im Mai 1989 begann Ungarn, seine Grenzanlagen zu Österreich abzubauen; im September ließ es DDR-Bürger offiziell in den Westen ausreisen. Tausende DDR-Flüchtlinge harrten in der westdeutschen Botschaft in Prag aus. Am 30. September 1989 verkündete Außenminister Hans-Dietrich Genscher vom Botschaftsbalkon ihre Ausreise – sein Satz ging im Jubel unter."
+              },
+              {
+                "ueberschrift": "Friedliche Revolution",
+                "text": "In Leipzig wuchsen die Montagsdemonstrationen im Herbst 1989 zur Massenbewegung; am 9. Oktober zogen rund 70.000 Menschen friedlich durch die Stadt. Ihr Ruf „Wir sind das Volk!“ wurde zum Motto der Friedlichen Revolution, später hieß es auch „Wir sind ein Volk!“. In der Tschechoslowakei stürzte im November 1989 die Samtene Revolution das kommunistische Regime."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die 1980 in Danzig gegründete unabhängige Gewerkschaft?",
+              "antwort": "Solidarność",
+              "falsch": [
+                "Charta 77",
+                "Neues Forum",
+                "Der FDGB"
+              ],
+              "erklaerung": "Sie war die erste unabhängige Gewerkschaft im Ostblock."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer führte 1980 die Streiks auf der Danziger Leninwerft an?",
+              "antwort": "Lech Wałęsa",
+              "falsch": [
+                "Wojciech Jaruzelski",
+                "Václav Havel",
+                "Karol Wojtyła"
+              ],
+              "erklaerung": "Er wurde 1990 Präsident Polens."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Unter welchen Schlagworten reformierte Gorbatschow die Sowjetunion?",
+              "antwort": "Glasnost und Perestroika",
+              "falsch": [
+                "Tauwetter und Koexistenz",
+                "Kollektivierung und Industrialisierung",
+                "Agitation und Propaganda"
+              ],
+              "erklaerung": "Sie bedeuten „Offenheit“ und „Umbau“."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Welches Land begann im Mai 1989 als erstes, seine Grenzanlagen zum Westen abzubauen?",
+              "antwort": "Ungarn",
+              "falsch": [
+                "Polen",
+                "Die Tschechoslowakei",
+                "Die DDR"
+              ]
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Von wo verkündete Genscher am 30. September 1989 die Ausreise der DDR-Flüchtlinge?",
+              "antwort": "Vom Balkon der Prager Botschaft",
+              "falsch": [
+                "Vom Balkon des Schöneberger Rathauses",
+                "Vom Brandenburger Tor",
+                "Vom Rednerpult des Bundestags"
+              ],
+              "erklaerung": "Sein Satz ging im Jubel unter."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt wurden die Montagsdemonstrationen 1989 zur Massenbewegung?",
+              "antwort": "In Leipzig",
+              "falsch": [
+                "In Dresden",
+                "In Ost-Berlin",
+                "In Rostock"
+              ],
+              "erklaerung": "Am 9. Oktober 1989 demonstrierten dort rund 70.000 Menschen friedlich."
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Ruf wurde 1989 zum Motto der Demonstrationen in der DDR?",
+              "antwort": "„Wir sind das Volk!“",
+              "falsch": [
+                "„Nie wieder Krieg!“",
+                "„Ich bin ein Berliner!“",
+                "„Mehr Demokratie wagen!“"
+              ],
+              "erklaerung": "Später hieß es auch „Wir sind ein Volk!“."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man den friedlichen Umbruch in der Tschechoslowakei 1989?",
+              "antwort": "Die Samtene Revolution",
+              "falsch": [
+                "Die Nelkenrevolution",
+                "Die Orange Revolution",
+                "Die Singende Revolution"
+              ],
+              "erklaerung": "Václav Havel wurde danach Präsident."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Mauerfall & Einheit",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der 9. November 1989",
+                "text": "Am Abend des 9. November 1989 verlas SED-Politbüromitglied Günter Schabowski auf einer Pressekonferenz eine neue Reiseregelung. Auf Nachfrage sagte er, sie gelte „sofort, unverzüglich“. Tausende Ost-Berliner strömten an die Grenze, und als erster Übergang öffnete am späten Abend die Bornholmer Straße."
+              },
+              {
+                "ueberschrift": "Der Weg zur Einheit",
+                "text": "Am 18. März 1990 fand die erste freie Volkskammerwahl der DDR statt. Mit der Wirtschafts-, Währungs- und Sozialunion erhielt die DDR am 1. Juli 1990 die D-Mark; Löhne und Renten wurden 1 : 1 umgestellt. Die Treuhandanstalt sollte die volkseigenen Betriebe privatisieren oder abwickeln."
+              },
+              {
+                "ueberschrift": "Einheit nach außen und innen",
+                "text": "Im Zwei-plus-Vier-Vertrag regelten die beiden deutschen Staaten und die vier Siegermächte im September 1990 die äußeren Fragen der Einheit; Deutschland erhielt die volle Souveränität. Am 3. Oktober 1990 trat die DDR nach Artikel 23 des Grundgesetzes der Bundesrepublik bei; Bundeskanzler war Helmut Kohl. Im Juni 1991 beschloss der Bundestag mit 338 zu 320 Stimmen, Parlament und Regierung nach Berlin zu verlegen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Wer verkündete am 9. November 1989 auf einer Pressekonferenz die neue Reiseregelung?",
+              "antwort": "Günter Schabowski",
+              "falsch": [
+                "Egon Krenz",
+                "Erich Honecker",
+                "Hans Modrow"
+              ],
+              "erklaerung": "Auf Nachfrage sagte er: „sofort, unverzüglich“."
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Berliner Grenzübergang öffnete am 9. November 1989 als erster?",
+              "antwort": "Die Bornholmer Straße",
+              "falsch": [
+                "Der Checkpoint Charlie",
+                "Die Invalidenstraße",
+                "Die Oberbaumbrücke"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Was fand am 18. März 1990 in der DDR statt?",
+              "antwort": "Die erste freie Volkskammerwahl",
+              "falsch": [
+                "Die Unterzeichnung des Einigungsvertrags",
+                "Der Beitritt zur Bundesrepublik",
+                "Die erste gesamtdeutsche Bundestagswahl"
+              ]
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Währung erhielt die DDR am 1. Juli 1990?",
+              "antwort": "Die D-Mark",
+              "falsch": [
+                "Der Euro",
+                "Die Rentenmark",
+                "Die Reichsmark"
+              ],
+              "erklaerung": "Löhne und Renten wurden 1 : 1 umgestellt."
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Behörde sollte die volkseigenen Betriebe der DDR privatisieren?",
+              "antwort": "Die Treuhandanstalt",
+              "falsch": [
+                "Die Bundesbank",
+                "Die Stasi-Unterlagen-Behörde",
+                "Das Bundeskartellamt"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Vertrag regelte 1990 mit den vier Siegermächten die äußeren Fragen der Einheit?",
+              "antwort": "Der Zwei-plus-Vier-Vertrag",
+              "falsch": [
+                "Der Einigungsvertrag",
+                "Der Grundlagenvertrag",
+                "Der Moskauer Vertrag"
+              ],
+              "erklaerung": "Deutschland erhielt damit die volle Souveränität."
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Nach welchem Grundgesetz-Artikel trat die DDR 1990 der Bundesrepublik bei?",
+              "antwort": "Artikel 23",
+              "falsch": [
+                "Artikel 146",
+                "Artikel 1",
+                "Artikel 20"
+              ]
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Was beschloss der Bundestag im Juni 1991 mit knapper Mehrheit?",
+              "antwort": "Den Umzug nach Berlin",
+              "falsch": [
+                "Den Verbleib in Bonn",
+                "Eine neue gemeinsame Verfassung",
+                "Den Abriss der Berliner Mauer"
+              ],
+              "erklaerung": "Die Abstimmung endete 338 zu 320."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Neue Weltordnung & Europa",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Ende der Sowjetunion",
+                "text": "Im Dezember 1991 löste sich die Sowjetunion auf; aus ihr gingen 15 unabhängige Staaten hervor. Gorbatschow trat am 25. Dezember 1991 als Präsident zurück. Damit war der Kalte Krieg endgültig vorbei."
+              },
+              {
+                "ueberschrift": "Europa wächst zusammen",
+                "text": "Das Schengener Abkommen von 1985 ebnete den Weg zu Reisen ohne Grenzkontrollen. Der Vertrag von Maastricht von 1992 gründete die Europäische Union und trat 1993 in Kraft. Am 1. Januar 2002 kam in zwölf EU-Staaten das Euro-Bargeld; ein Euro entsprach 1,95583 D-Mark. Am 1. Mai 2004 traten zehn Staaten bei, vor allem aus Mittel- und Osteuropa."
+              },
+              {
+                "ueberschrift": "Neue Konflikte",
+                "text": "Im Juli 1995 ermordeten bosnisch-serbische Truppen in Srebrenica rund 8.000 bosniakische Jungen und Männer; internationale Gerichte stuften das Massaker als Völkermord ein. Am 11. September 2001 verübte das Terrornetzwerk al-Qaida Anschläge in den USA, unter anderem auf das World Trade Center in New York. Daraufhin rief die NATO erstmals in ihrer Geschichte den Bündnisfall nach Artikel 5 aus."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Was geschah im Dezember 1991 mit der Sowjetunion?",
+              "antwort": "Sie löste sich auf",
+              "falsch": [
+                "Sie trat der NATO bei",
+                "Sie trat aus den Vereinten Nationen aus",
+                "Sie trat der Europäischen Gemeinschaft bei"
+              ],
+              "erklaerung": "Aus ihr gingen 15 unabhängige Staaten hervor; Gorbatschow trat am 25. Dezember 1991 zurück."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Abkommen von 1985 ebnete den Weg zu Reisen ohne Grenzkontrollen?",
+              "antwort": "Das Schengener Abkommen",
+              "falsch": [
+                "Die Römischen Verträge",
+                "Der Vertrag von Lissabon",
+                "Der Élysée-Vertrag"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Vertrag von 1992 gründete die Europäische Union?",
+              "antwort": "Der Vertrag von Maastricht",
+              "falsch": [
+                "Der Vertrag von Lissabon",
+                "Die Römischen Verträge",
+                "Der Vertrag von Nizza"
+              ],
+              "erklaerung": "In Kraft trat er 1993."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Was wurde am 1. Januar 2002 in zwölf EU-Staaten eingeführt?",
+              "antwort": "Das Euro-Bargeld",
+              "falsch": [
+                "Eine gemeinsame EU-Verfassung",
+                "Die Europäische Zentralbank",
+                "Der Europäische Haftbefehl"
+              ],
+              "erklaerung": "Als Buchgeld gab es den Euro schon seit 1999."
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "rechnung",
+              "frage": "Ein Euro entsprach 1,95583 D-Mark. Wie viele Euro erhielt man für 391,166 D-Mark?",
+              "antwort": "391,166 : 1,95583 = 200 Euro",
+              "ergebnis": 200,
+              "einheit": "Euro",
+              "erklaerung": "Faustregel: Der Euro war knapp zwei D-Mark wert."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Was geschah bei der EU-Osterweiterung am 1. Mai 2004?",
+              "antwort": "Zehn Staaten traten der EU bei",
+              "falsch": [
+                "Zehn Staaten führten den Euro ein",
+                "Großbritannien trat aus der EU aus",
+                "Die EU erhielt eine gemeinsame Verfassung"
+              ],
+              "erklaerung": "Darunter waren Polen, Tschechien und die baltischen Staaten."
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Massaker vom Juli 1995 stuften internationale Gerichte als Völkermord ein?",
+              "antwort": "Das Massaker von Srebrenica",
+              "falsch": [
+                "Das Massaker von Katyn",
+                "Das Massaker von My Lai",
+                "Das Massaker von Račak"
+              ]
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Was geschah am 11. September 2001 in den USA?",
+              "antwort": "Terroranschläge von al-Qaida",
+              "falsch": [
+                "Terroranschläge des IS",
+                "Ein Angriff Nordkoreas",
+                "Ein Börsencrash an der Wall Street"
+              ],
+              "erklaerung": "Ziel war unter anderem das World Trade Center in New York."
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "Was rief die NATO nach dem 11. September 2001 erstmals aus?",
+              "antwort": "Den Bündnisfall nach Artikel 5",
+              "falsch": [
+                "Den Verteidigungsfall nach Artikel 115a",
+                "Den Kriegszustand nach Artikel 10",
+                "Die Auflösung nach Artikel 13"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
