@@ -1,0 +1,41 @@
+{
+  "kachel": "mars_viertel_b",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 200,
+      "breite": 249,
+      "art": "thema"
+    },
+    {
+      "x": 923,
+      "unten": 364,
+      "breite": 250,
+      "art": "thema"
+    },
+    {
+      "x": 360,
+      "unten": 431,
+      "breite": 197,
+      "art": "thema"
+    },
+    {
+      "x": 626,
+      "unten": 519,
+      "breite": 193,
+      "art": "thema"
+    }
+  ],
+  "deko": [
+    {
+      "x": 618,
+      "unten": 246
+    },
+    {
+      "x": 774,
+      "unten": 435
+    }
+  ]
+}

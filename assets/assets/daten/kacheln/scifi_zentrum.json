@@ -1,0 +1,38 @@
+{
+  "kachel": "scifi_zentrum",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 582,
+      "unten": 200,
+      "breite": 251,
+      "art": "sonder"
+    },
+    {
+      "x": 1002,
+      "unten": 324,
+      "breite": 134,
+      "art": "thema"
+    },
+    {
+      "x": 202,
+      "unten": 363,
+      "breite": 156,
+      "art": "sonder"
+    },
+    {
+      "x": 707,
+      "unten": 375,
+      "breite": 244,
+      "art": "rathaus"
+    },
+    {
+      "x": 620,
+      "unten": 505,
+      "breite": 156,
+      "art": "sonder"
+    }
+  ],
+  "deko": []
+}

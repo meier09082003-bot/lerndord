@@ -1,0 +1,51 @@
+{
+  "kachel": "mars_zentrum",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 200,
+      "breite": 250,
+      "art": "sonder"
+    },
+    {
+      "x": 272,
+      "unten": 349,
+      "breite": 197,
+      "art": "thema"
+    },
+    {
+      "x": 601,
+      "unten": 353,
+      "breite": 178,
+      "art": "rathaus"
+    },
+    {
+      "x": 923,
+      "unten": 364,
+      "breite": 250,
+      "art": "sonder"
+    },
+    {
+      "x": 600,
+      "unten": 528,
+      "breite": 243,
+      "art": "sonder"
+    }
+  ],
+  "deko": [
+    {
+      "x": 771,
+      "unten": 437
+    },
+    {
+      "x": 738,
+      "unten": 279
+    },
+    {
+      "x": 402,
+      "unten": 282
+    }
+  ]
+}
