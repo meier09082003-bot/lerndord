@@ -81,7 +81,12 @@
         "de": "Sonnensystem, Sterne, Galaxien, Urknall, Schwarze Löcher, Raumfahrt und Teleskope.",
         "en": "The solar system, stars, galaxies, the Big Bang, black holes, spaceflight and telescopes."
       },
-      "bald": true
+      "gebaeude": 10,
+      "karten": 259,
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "erfindungen",

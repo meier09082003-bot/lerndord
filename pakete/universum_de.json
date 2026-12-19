@@ -1,0 +1,4062 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Sternhausen",
+    "fach": "Universum",
+    "kategorie": "natur",
+    "beschreibung": "Sonnensystem, Sterne, Galaxien, Urknall, Schwarze Löcher, Raumfahrt, Teleskope und die Frage nach Leben im All.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Kosmos",
+      "rolle": "Hüter der Sternwarte",
+      "begruessung": "Willkommen in Sternhausen! Hier schauen wir gemeinsam nach oben – und lernen, was dort los ist.",
+      "sprueche": [
+        "Wer nach den Sternen greift, braucht erst mal ein gutes Fernrohr.",
+        "Ein Lichtjahr ist eine Strecke, keine Zeit – merk dir das!",
+        "Jede Karte ist ein kleiner Schritt für dich."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "professorin",
+      "name": "Prof. Plutonia Umlauf",
+      "rolle": "Planetenforscherin am Observatorium",
+      "begruessung": "Willkommen im Sonnensystem – bitte nicht über die Asteroiden stolpern!",
+      "sprueche": [
+        "Pluto bleibt für mich ein Planet – zumindest im Herzen.",
+        "Jupiter hat die Schwerkraft, ich habe die Geduld.",
+        "Ein Jahr auf Merkur? Kaum Zeit für gute Vorsätze."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "erfinderin",
+      "name": "Dr. Helia Glutfeld",
+      "rolle": "Sonnenphysikerin und Fusionstüftlerin",
+      "begruessung": "Hereinspaziert – aber bitte nie ohne Schutzfilter in die Sonne schauen!",
+      "sprueche": [
+        "Ich bin ein echter Sonnenschein – mit 15 Millionen Grad im Kern.",
+        "Vier Protonen rein, ein Helium raus – und ein bisschen E = mc².",
+        "Sonnenflecken? Ich nenne sie Schönheitsflecken."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "handwerker",
+      "name": "Ebbe Flutmann",
+      "rolle": "Leuchtturmwärter und Mondbeobachter",
+      "begruessung": "Moin! Von hier oben sieht man Mond, Meer und Gezeiten am besten.",
+      "sprueche": [
+        "Der Mond zieht – und ich zieh mit.",
+        "Bei Springtide bleib ich lieber hier oben im Trockenen.",
+        "Eine Finsternis ist kein Grund zur Panik, nur zum Staunen."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "studentin",
+      "name": "Nova Funkel",
+      "rolle": "Astrophysik-Studentin im Sternenlabor",
+      "begruessung": "Hi! Hier im Labor erzählen wir die Lebensgeschichten der Sterne – von der Geburt bis zum großen Knall.",
+      "sprueche": [
+        "Mein Lieblingsmenü: Roter Riese, zum Nachtisch ein Weißer Zwerg.",
+        "Sternzeichen? Nein danke – ich bin Sternbild-Fan.",
+        "Ein Lichtjahr ist eine Strecke, keine Zeit. Merk ich mir für die Klausur."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "maskottchen",
+      "name": "Kater Andromiau",
+      "rolle": "Bibliothekskater der Galaxienabteilung",
+      "begruessung": "Miau! Willkommen in der Bibliothek der Galaxien – hier gibt es Milliarden Sterne zum Schnurren.",
+      "sprueche": [
+        "Milchstraße? Klingt lecker, ist aber eine Balkenspirale.",
+        "Ich bin mein eigener Superhaufen – aus Kissen.",
+        "Dunkle Materie sehe nicht mal ich mit meinen Katzenaugen."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "bibliothekarin",
+      "name": "Ursula Knall",
+      "rolle": "Hüterin der kosmischen Chronik",
+      "begruessung": "Willkommen in der Bibliothek, in der alles mit einem Knall beginnt – der eigentlich keiner war!",
+      "sprueche": [
+        "Bitte leise – hier ist es seit 13,8 Milliarden Jahren ruhig.",
+        "95 Prozent des Universums sind dunkel. Wie meine Leseecke.",
+        "Jedes Buch hat einen Anfang. Das Universum auch."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "professorin",
+      "name": "Prof. Lotte Loch",
+      "rolle": "Leiterin des Labors für Exoten",
+      "begruessung": "Treten Sie näher – aber bitte nicht über den Ereignishorizont!",
+      "sprueche": [
+        "Ich ziehe Studierende an wie Sagittarius A* die Sterne.",
+        "Pulsare sind pünktlicher als jeder Zug.",
+        "Was ins Loch fällt, bleibt im Loch – fast."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "handwerker",
+      "name": "Raketen-Rudi",
+      "rolle": "Schrauber im Raumfahrtmuseum",
+      "begruessung": "Moin! Hier riecht's nach Treibstoff und Geschichte.",
+      "sprueche": [
+        "Drei, zwei, eins … Mittagspause!",
+        "Ein kleiner Schraubenzieher für mich, ein großer Werkzeugkasten für die Menschheit.",
+        "Houston, ich hab da ein Problem – wo ist mein Hammer?"
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "studentin",
+      "name": "Stella Fernrohr",
+      "rolle": "Nachtschicht-Studentin der Sternwarte",
+      "begruessung": "Psst – erst die Augen an die Dunkelheit gewöhnen, dann geht's los!",
+      "sprueche": [
+        "Mehr Öffnung, mehr Licht, mehr Glück.",
+        "Lichtverschmutzung ist mein persönlicher Endgegner.",
+        "Mein Sonnenschein ist acht Lichtminuten entfernt."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "gaertnerin",
+      "name": "Goldi Löckchen",
+      "rolle": "Gärtnerin der habitablen Zone",
+      "begruessung": "Willkommen im Gewächshaus – nicht zu heiß, nicht zu kalt, genau richtig!",
+      "sprueche": [
+        "Wo Wasser ist, wächst Hoffnung.",
+        "Meine Bärtierchen überleben sogar meinen Gießplan.",
+        "Vielleicht gießt ja da draußen auch jemand."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Unser Sonnensystem",
+      "haustyp": "observatorium",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Seit welchem Jahr gilt Pluto offiziell als Zwergplanet?",
+          "antwort": "Seit 2006"
+        },
+        {
+          "frage": "Welcher ist der größte Planet des Sonnensystems?",
+          "antwort": "Jupiter"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Die acht Planeten",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Gesteinsplaneten",
+                "text": "Merkur ist der sonnennächste Planet und umrundet die Sonne in nur 88 Tagen – das kürzeste Jahr im Sonnensystem. Die Venus ist trotzdem heißer: Ihre dichte Kohlendioxid-Atmosphäre erzeugt einen Treibhauseffekt mit über 460 °C. Die Erde hat dank ihres großen Eisen-Nickel-Kerns mit etwa 5,5 g/cm³ die höchste mittlere Dichte aller Planeten. Auf dem Mars steht der Olympus Mons, mit rund 22 km der höchste bekannte Vulkan im Sonnensystem."
+              },
+              {
+                "ueberschrift": "Die Gas- und Eisriesen",
+                "text": "Auf Jupiter tobt der Große Rote Fleck, ein riesiger Wirbelsturm, der seit über 150 Jahren beobachtet wird und breiter ist als die Erde – auch wenn er seit Jahrzehnten schrumpft. Saturn ist so leicht, dass seine mittlere Dichte unter der von Wasser liegt. Uranus ist um etwa 98° gekippt und rollt gleichsam auf der Seite um die Sonne – vermutlich nach einer frühen Kollision. Neptun wurde 1846 entdeckt, nachdem Urbain Le Verrier seine Position aus Bahnstörungen des Uranus berechnet hatte; Johann Galle fand ihn an der Berliner Sternwarte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet hat mit nur 88 Tagen das kürzeste Jahr?",
+              "antwort": "Merkur",
+              "falsch": [
+                "Venus",
+                "Mars",
+                "Erde"
+              ],
+              "erklaerung": "Als sonnennächster Planet hat er die kürzeste und schnellste Bahn."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet hat die heißeste Oberfläche, obwohl Merkur näher an der Sonne liegt?",
+              "antwort": "Venus",
+              "falsch": [
+                "Mars",
+                "Erde",
+                "Jupiter"
+              ],
+              "erklaerung": "Ihre dichte Kohlendioxid-Atmosphäre erzeugt einen extremen Treibhauseffekt mit über 460 °C."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet hat die größte mittlere Dichte im Sonnensystem?",
+              "antwort": "Erde",
+              "falsch": [
+                "Merkur",
+                "Venus",
+                "Jupiter"
+              ],
+              "erklaerung": "Rund 5,5 g/cm³ – vor allem wegen des großen Eisen-Nickel-Kerns."
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Auf welchem Planeten steht der Olympus Mons, der höchste bekannte Vulkan im Sonnensystem?",
+              "antwort": "Mars",
+              "falsch": [
+                "Venus",
+                "Erde",
+                "Merkur"
+              ],
+              "erklaerung": "Er ist rund 22 km hoch – mehr als doppelt so hoch wie der Mount Everest."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Auf welchem Planeten tobt der Große Rote Fleck, ein seit über 150 Jahren beobachteter Riesensturm?",
+              "antwort": "Jupiter",
+              "falsch": [
+                "Saturn",
+                "Neptun",
+                "Uranus"
+              ],
+              "erklaerung": "Der Sturm ist breiter als die Erde, schrumpft aber seit Jahrzehnten."
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet hat eine geringere mittlere Dichte als Wasser?",
+              "antwort": "Saturn",
+              "falsch": [
+                "Jupiter",
+                "Uranus",
+                "Neptun"
+              ],
+              "erklaerung": "In einer gedachten riesigen Badewanne würde er schwimmen."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet ist um etwa 98° geneigt und rollt gleichsam auf der Seite um die Sonne?",
+              "antwort": "Uranus",
+              "falsch": [
+                "Neptun",
+                "Saturn",
+                "Mars"
+              ],
+              "erklaerung": "Vermutlich warf ihn eine gewaltige Kollision in der Frühzeit des Sonnensystems um."
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet wurde 1846 aufgrund mathematischer Berechnungen entdeckt?",
+              "antwort": "Neptun",
+              "falsch": [
+                "Uranus",
+                "Saturn",
+                "Jupiter"
+              ],
+              "erklaerung": "Le Verrier berechnete seine Position, Johann Galle fand ihn an der Berliner Sternwarte."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Monde & Zwergplaneten",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Galileischen Monde",
+                "text": "Die vier großen Jupitermonde entdeckte Galileo Galilei 1610. Io ist der vulkanisch aktivste Körper im Sonnensystem, weil Jupiters Gezeitenkräfte sein Inneres ständig durchkneten und aufheizen. Ganymed ist der größte Mond überhaupt; sein Durchmesser übertrifft sogar den des Planeten Merkur."
+              },
+              {
+                "ueberschrift": "Saturn- und Neptunmonde",
+                "text": "Titan ist der einzige Mond mit einer dichten Atmosphäre; auf seiner Oberfläche liegen Seen aus flüssigem Methan und Ethan. Am Südpol des Saturnmonds Enceladus schießen Fontänen aus Wasserdampf und Eis ins All, gespeist von einem Ozean unter der Eiskruste; die Sonde Cassini flog hindurch. Der Neptunmond Triton läuft rückläufig, also entgegen der Drehrichtung seines Planeten – vermutlich ein eingefangenes Objekt aus dem Kuipergürtel."
+              },
+              {
+                "ueberschrift": "Zwergplaneten",
+                "text": "Zwergplaneten umkreisen die Sonne und sind annähernd rund, haben ihre Bahn aber nicht von anderen Körpern freigeräumt. Ceres ist der größte Körper im Asteroidengürtel und dort der einzige Zwergplanet. Die Entdeckung der etwa plutogroßen, aber massereicheren Eris 2005 führte 2006 zur neuen Planetendefinition, durch die Pluto zum Zwergplaneten wurde. Plutos größter Mond Charon ist etwa halb so groß wie Pluto; beide wenden einander stets dieselbe Seite zu."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Jupitermond ist der vulkanisch aktivste Körper im Sonnensystem?",
+              "antwort": "Io",
+              "falsch": [
+                "Europa",
+                "Kallisto",
+                "Amalthea"
+              ],
+              "erklaerung": "Jupiters Gezeitenkräfte kneten sein Inneres ständig durch und heizen es auf."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Mond ist der größte im Sonnensystem und sogar größer als Merkur?",
+              "antwort": "Ganymed",
+              "falsch": [
+                "Titan",
+                "Kallisto",
+                "Erdmond"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Mond besitzt als einziger eine dichte Atmosphäre?",
+              "antwort": "Titan",
+              "falsch": [
+                "Europa",
+                "Rhea",
+                "Kallisto"
+              ],
+              "erklaerung": "Auf ihm gibt es Seen aus flüssigem Methan und Ethan."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Saturnmond schleudert an seinem Südpol Fontänen aus Wasserdampf und Eis ins All?",
+              "antwort": "Enceladus",
+              "falsch": [
+                "Mimas",
+                "Rhea",
+                "Iapetus"
+              ],
+              "erklaerung": "Die Fontänen werden aus einem Ozean unter der Eiskruste gespeist."
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Welcher große Mond umkreist seinen Planeten entgegen dessen Drehrichtung?",
+              "antwort": "Triton",
+              "falsch": [
+                "Nereide",
+                "Proteus",
+                "Oberon"
+              ],
+              "erklaerung": "Der Neptunmond ist wahrscheinlich ein eingefangenes Objekt aus dem Kuipergürtel."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Plutos größter Mond, der etwa halb so groß ist wie Pluto selbst?",
+              "antwort": "Charon",
+              "falsch": [
+                "Nix",
+                "Hydra",
+                "Kerberos"
+              ],
+              "erklaerung": "Pluto und Charon wenden einander stets dieselbe Seite zu."
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Zwergplanet ist das größte Objekt im Asteroidengürtel?",
+              "antwort": "Ceres",
+              "falsch": [
+                "Vesta",
+                "Pallas",
+                "Hygiea"
+              ]
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher 2005 entdeckte Zwergplanet löste die Debatte aus, die Pluto 2006 den Planetenstatus kostete?",
+              "antwort": "Eris",
+              "falsch": [
+                "Sedna",
+                "Quaoar",
+                "Makemake"
+              ],
+              "erklaerung": "Eris ist etwa so groß wie Pluto, aber massereicher."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Gürtel, Wolken & Kometen",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Asteroidengürtel",
+                "text": "Zwischen Mars und Jupiter liegt der Asteroidengürtel mit Millionen von Gesteinsbrocken. Zusammen haben sie nur etwa 3 Prozent der Mondmasse. Jupiters starke Schwerkraft störte die Bahnen dort so sehr, dass sich kein Planet bilden konnte."
+              },
+              {
+                "ueberschrift": "Die äußeren Bereiche",
+                "text": "Jenseits der Neptunbahn liegt der Kuipergürtel, ein Ring eisiger Körper, zu dem auch Pluto gehört. Noch viel weiter draußen vermutet man die Oortsche Wolke, eine kugelförmige Hülle aus Eiskörpern und die Quelle der langperiodischen Kometen. Die Heliopause markiert die Grenze, an der der Sonnenwind auf das interstellare Medium trifft; Voyager 1 durchquerte sie 2012 als erste Raumsonde."
+              },
+              {
+                "ueberschrift": "Kometen und Sternschnuppen",
+                "text": "Nähert sich ein Komet der Sonne, verdampft Eis und bildet um den Kern eine leuchtende Hülle, die Koma; der Schweif zeigt stets von der Sonne weg. Der Halleysche Komet kehrt etwa alle 76 Jahre zurück, zuletzt 1986, das nächste Mal 2061. Ein kleiner Brocken im All heißt Meteoroid, seine Leuchtspur in der Atmosphäre Meteor und ein Rest, der den Boden erreicht, Meteorit. Die Perseiden, ein Meteorstrom aus der Staubspur des Kometen Swift-Tuttle, erreichen um den 12. August ihren Höhepunkt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Zone zwischen Mars und Jupiter, in der unzählige Gesteinsbrocken kreisen?",
+              "antwort": "Asteroidengürtel",
+              "falsch": [
+                "Kuipergürtel",
+                "Van-Allen-Gürtel",
+                "Hills-Wolke"
+              ],
+              "erklaerung": "Jupiters Schwerkraft verhinderte, dass sich hier ein Planet bildete."
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Ring eisiger Körper jenseits der Neptunbahn, zu dem auch Pluto gehört?",
+              "antwort": "Kuipergürtel",
+              "falsch": [
+                "Asteroidengürtel",
+                "Van-Allen-Gürtel",
+                "Zodiakalwolke"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die vermutete kugelförmige Hülle aus Eiskörpern am äußersten Rand des Sonnensystems?",
+              "antwort": "Oortsche Wolke",
+              "falsch": [
+                "Kuipergürtel",
+                "Streuscheibe",
+                "Zodiakalwolke"
+              ],
+              "erklaerung": "Aus ihr stammen vermutlich die langperiodischen Kometen."
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Grenze, an der der Sonnenwind auf das interstellare Medium trifft?",
+              "antwort": "Heliopause",
+              "falsch": [
+                "Magnetopause",
+                "Terminationsschock",
+                "Tropopause"
+              ],
+              "erklaerung": "Voyager 1 durchquerte sie 2012 als erste Raumsonde."
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die leuchtende Hülle aus Gas und Staub um den Kern eines aktiven Kometen?",
+              "antwort": "Koma",
+              "falsch": [
+                "Ionenschweif",
+                "Staubschweif",
+                "Kometenkern"
+              ],
+              "erklaerung": "Der Schweif dagegen zeigt immer von der Sonne weg."
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man einen Brocken aus dem All, der den Erdboden erreicht?",
+              "antwort": "Meteorit",
+              "falsch": [
+                "Meteor",
+                "Meteoroid",
+                "Bolide"
+              ],
+              "erklaerung": "Im All heißt er Meteoroid, seine Leuchtspur in der Atmosphäre Meteor."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Komet kehrt etwa alle 76 Jahre in Sonnennähe zurück?",
+              "antwort": "Halleyscher Komet",
+              "falsch": [
+                "Komet Hale-Bopp",
+                "Komet Swift-Tuttle",
+                "Komet Encke"
+              ],
+              "erklaerung": "Zuletzt war er 1986 zu sehen, das nächste Mal 2061."
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Meteorstrom, der jedes Jahr um den 12. August seinen Höhepunkt erreicht?",
+              "antwort": "Perseiden",
+              "falsch": [
+                "Leoniden",
+                "Geminiden",
+                "Quadrantiden"
+              ],
+              "erklaerung": "Die Erde kreuzt dann die Staubspur des Kometen Swift-Tuttle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Die Sonne",
+      "haustyp": "labor",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Welcher Stern ist der Erde am nächsten?",
+          "antwort": "Die Sonne"
+        },
+        {
+          "frage": "Wie viel der Masse des Sonnensystems steckt etwa in der Sonne?",
+          "antwort": "Über 99 Prozent"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Aufbau der Sonne",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Innere",
+                "text": "Im Kern der Sonne herrschen rund 15 Millionen Grad; hier läuft die Kernfusion ab. Darüber liegt die Strahlungszone, in der Energie als Licht unzählige Male verschluckt und wieder ausgesandt wird und so sehr lange nach außen braucht – Schätzungen reichen von etwa 10.000 bis 170.000 Jahren. Im äußeren Drittel, der Konvektionszone, steigt heißes Gas auf und kühleres sinkt ab – wie in kochendem Wasser."
+              },
+              {
+                "ueberschrift": "Die sichtbare Oberfläche",
+                "text": "Die Photosphäre ist die sichtbare „Oberfläche“ der Sonne mit rund 5.500 °C. Sie zeigt ein körniges Muster, die Granulation: die Oberseiten von Konvektionszellen, meist rund 1.000 bis 1.500 km groß, die nur etwa 8 bis 20 Minuten bestehen."
+              },
+              {
+                "ueberschrift": "Die Sonnenatmosphäre",
+                "text": "Über der Photosphäre liegt die dünne, rötlich leuchtende Chromosphäre („Farbsphäre“). Ganz außen folgt die Korona, die mit über einer Million Grad weit heißer ist als die Oberfläche – warum, ist noch nicht vollständig geklärt. Protuberanzen sind gewaltige Plasmabögen, die von Magnetfeldern gehalten werden und weit über den Sonnenrand hinausragen. Chromosphäre, Korona und Protuberanzen sieht man mit bloßem Auge nur während einer totalen Sonnenfinsternis."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die innerste Zone der Sonne, in der bei rund 15 Millionen Grad die Kernfusion abläuft?",
+              "antwort": "Kern",
+              "falsch": [
+                "Strahlungszone",
+                "Konvektionszone",
+                "Tachokline"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Zone, durch die sich Energie über Jahrtausende als Strahlung nach außen arbeitet?",
+              "antwort": "Strahlungszone",
+              "falsch": [
+                "Konvektionszone",
+                "Übergangsregion",
+                "Heliosphäre"
+              ],
+              "erklaerung": "Licht wird dort unzählige Male verschluckt und wieder ausgesandt; Schätzungen reichen von etwa 10.000 bis 170.000 Jahren."
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die äußere Zone, in der heißes Gas wie in kochendem Wasser auf- und absteigt?",
+              "antwort": "Konvektionszone",
+              "falsch": [
+                "Strahlungszone",
+                "Übergangsregion",
+                "Chromosphäre"
+              ]
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die sichtbare „Oberfläche“ der Sonne mit rund 5.500 °C?",
+              "antwort": "Photosphäre",
+              "falsch": [
+                "Chromosphäre",
+                "Korona",
+                "Heliosphäre"
+              ],
+              "erklaerung": "Der Name bedeutet „Lichtkugel“."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das körnige Muster aus Konvektionszellen auf der Sonnenoberfläche?",
+              "antwort": "Granulation",
+              "falsch": [
+                "Fackeln",
+                "Spikulen",
+                "Filamente"
+              ],
+              "erklaerung": "Eine Zelle ist meist rund 1.000 bis 1.500 km groß und besteht nur etwa 8 bis 20 Minuten."
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die dünne, rötlich leuchtende Schicht direkt über der sichtbaren Oberfläche?",
+              "antwort": "Chromosphäre",
+              "falsch": [
+                "Korona",
+                "Übergangsregion",
+                "Ionosphäre"
+              ],
+              "erklaerung": "Ihr Name bedeutet „Farbsphäre“."
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die äußerste Sonnenatmosphäre, die mit über einer Million Grad heißer ist als die Oberfläche?",
+              "antwort": "Korona",
+              "falsch": [
+                "Chromosphäre",
+                "Übergangsregion",
+                "Magnetosphäre"
+              ],
+              "erklaerung": "Warum sie so heiß ist, gehört zu den großen offenen Fragen der Sonnenphysik."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißen gewaltige Plasmabögen, die vom Sonnenrand weit ins All ragen?",
+              "antwort": "Protuberanzen",
+              "falsch": [
+                "Spikulen",
+                "Fackeln",
+                "Sonnenflecken"
+              ],
+              "erklaerung": "Magnetfelder halten das Gas in diesen Bögen."
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Fusion & Lebenslauf",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wasserstoff wird Helium",
+                "text": "Im Sonnenkern verschmelzen Wasserstoffkerne (Protonen) zu Helium, vor allem über die Proton-Proton-Kette. Eigentlich stoßen sich die positiv geladenen Protonen ab, und nach klassischer Physik würden selbst 15 Millionen Grad nicht reichen. Erst der quantenmechanische Tunneleffekt macht die Fusion möglich."
+              },
+              {
+                "ueberschrift": "Masse wird Energie",
+                "text": "Ein Heliumkern ist rund 0,7 Prozent leichter als die vier Protonen, aus denen er entsteht. Dieser Massendefekt wird nach Einsteins E = mc² zu Energie. So verliert die Sonne jede Sekunde etwa 4 Millionen Tonnen Masse – rund 240 Millionen Tonnen pro Minute – und doch in ihrem ganzen Leben bisher nur einen winzigen Bruchteil. Dabei entstehen Neutrinos, fast masselose Teilchen, die den Kern ungehindert verlassen; jede Sekunde durchqueren rund 65 Milliarden davon jeden Quadratzentimeter auf der Erde."
+              },
+              {
+                "ueberschrift": "Das Ende der Sonne",
+                "text": "In etwa 5 Milliarden Jahren geht der Wasserstoff im Kern zur Neige, und die Sonne bläht sich zum Roten Riesen auf – nach Modellrechnungen etwa bis zur heutigen Erdbahn. Merkur und wohl auch Venus werden verschluckt; ob die Erde auch, ist unsicher. Zum Schluss bleibt ein Weißer Zwerg übrig, der unvorstellbar lange auskühlt. Eine Supernova wird die Sonne nicht: Dafür bräuchte ein Stern mindestens etwa achtmal so viel Masse."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Was geschieht bei der Kernfusion im Sonnenkern?",
+              "antwort": "Wasserstoff verschmilzt zu Helium",
+              "falsch": [
+                "Helium zerfällt zu Wasserstoff",
+                "Uran wird in leichtere Kerne gespalten",
+                "Kohlenstoff verbrennt mit Sauerstoff"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Woher stammt die Energie, die bei der Fusion frei wird?",
+              "antwort": "Aus dem Massendefekt nach E = mc²",
+              "falsch": [
+                "Aus der chemischen Verbrennung von Gas",
+                "Aus dem radioaktiven Zerfall von Uran",
+                "Aus der Reibung zusammenstoßender Atome"
+              ],
+              "erklaerung": "Ein Heliumkern ist rund 0,7 % leichter als die vier Protonen, aus denen er entsteht."
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Reaktionsfolge, die den Großteil der Sonnenenergie liefert?",
+              "antwort": "Die Proton-Proton-Kette",
+              "falsch": [
+                "Der CNO-Zyklus",
+                "Der Drei-Alpha-Prozess",
+                "Der r-Prozess"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie können Protonen trotz ihrer elektrischen Abstoßung im Sonnenkern verschmelzen?",
+              "antwort": "Durch den quantenmechanischen Tunneleffekt",
+              "falsch": [
+                "Allein durch die enorme Hitze",
+                "Durch die schnelle Rotation der Sonne",
+                "Durch das starke Magnetfeld der Sonne"
+              ],
+              "erklaerung": "Nach klassischer Physik wären selbst 15 Millionen Grad dafür zu kalt."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche fast masselosen Teilchen entweichen bei der Fusion ungehindert aus dem Sonnenkern?",
+              "antwort": "Neutrinos",
+              "falsch": [
+                "Photonen",
+                "Positronen",
+                "Neutronen"
+              ],
+              "erklaerung": "Jede Sekunde durchqueren rund 65 Milliarden davon jeden Quadratzentimeter auf der Erde."
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "rechnung",
+              "frage": "Die Sonne wandelt pro Sekunde etwa 4 Millionen Tonnen Masse in Energie um. Wie viele Millionen Tonnen sind das pro Minute?",
+              "antwort": "4 Mio. t × 60 = 240 Millionen Tonnen",
+              "ergebnis": 240,
+              "einheit": "Millionen Tonnen",
+              "erklaerung": "Trotzdem hat sie bisher nur einen winzigen Bruchteil ihrer Masse verloren."
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie weit könnte sich die Sonne als Roter Riese ausdehnen?",
+              "antwort": "Etwa bis zur heutigen Erdbahn",
+              "falsch": [
+                "Etwa bis zur heutigen Merkurbahn",
+                "Etwa bis zur heutigen Jupiterbahn",
+                "Etwa bis zur heutigen Saturnbahn"
+              ],
+              "erklaerung": "So sagen es Modellrechnungen: Merkur und wohl auch Venus werden verschluckt; ob die Erde auch, ist unsicher."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Was bleibt am Ende als Überrest der Sonne zurück?",
+              "antwort": "Ein Weißer Zwerg",
+              "falsch": [
+                "Ein Neutronenstern",
+                "Ein Schwarzes Loch",
+                "Ein Brauner Zwerg"
+              ],
+              "erklaerung": "Er kühlt danach über unvorstellbar lange Zeiträume aus."
+            },
+            {
+              "id": "g2r2k9",
+              "typ": "karteikarte",
+              "frage": "Warum wird die Sonne nicht als Supernova explodieren?",
+              "antwort": "Dafür ist ihre Masse zu gering",
+              "falsch": [
+                "Dafür ist ihre Masse zu groß",
+                "Dafür dreht sie sich zu langsam",
+                "Dafür ist ihr Magnetfeld zu schwach"
+              ],
+              "erklaerung": "Dazu bräuchte ein Stern mindestens etwa achtmal so viel Masse."
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Sonnenaktivität",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sonnenflecken und Zyklus",
+                "text": "Sonnenflecken sind Gebiete, in denen starke Magnetfelder den Wärmenachschub aus dem Inneren bremsen; sie sind um rund 1.500 bis 2.000 Grad kühler als ihre Umgebung und wirken deshalb dunkel. Ihre Zahl schwankt in einem Zyklus von etwa 11 Jahren, und mit jedem Zyklus polt sich das Magnetfeld der Sonne um. Von etwa 1645 bis 1715 gab es kaum Flecken – das Maunder-Minimum. Es fällt zeitlich in die Kleine Eiszeit; ob es zu deren Kälte beitrug, ist umstritten."
+              },
+              {
+                "ueberschrift": "Sonnenwind und Sonnenstürme",
+                "text": "Der Sonnenwind ist ein ständiger Strom geladener Teilchen, typischerweise etwa 400 km/s schnell; für die 150 Millionen km zur Erde braucht er so rund 375.000 Sekunden, gut vier Tage. Koronale Massenauswürfe schleudern zusätzlich riesige Plasmawolken ins All, die Satelliten und Stromnetze stören können. Der berühmteste Sonnensturm, das Carrington-Ereignis von 1859, störte Telegrafenleitungen in Europa und Nordamerika."
+              },
+              {
+                "ueberschrift": "Polarlichter",
+                "text": "Das Erdmagnetfeld lenkt die geladenen Teilchen zu den Polregionen, wo sie Atome der Hochatmosphäre zum Leuchten anregen. Das häufige Grün stammt von Sauerstoff, blaue und violette Töne von Stickstoff. Beim Carrington-Ereignis wurden Polarlichter sogar aus der Karibik gemeldet."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Warum erscheinen Sonnenflecken dunkel?",
+              "antwort": "Sie sind kühler als ihre Umgebung",
+              "falsch": [
+                "Sie sind heißer als ihre Umgebung",
+                "Sie sind Löcher in der Sonnenoberfläche",
+                "Sie sind Schatten vorbeiziehender Planeten"
+              ],
+              "erklaerung": "Starke Magnetfelder bremsen dort den Wärmenachschub aus dem Inneren."
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Was geschieht mit dem Magnetfeld der Sonne etwa alle 11 Jahre?",
+              "antwort": "Es polt sich um",
+              "falsch": [
+                "Es verdoppelt seine Stärke",
+                "Es erlischt vollständig",
+                "Es kippt um genau 90°"
+              ],
+              "erklaerung": "Ein vollständiger magnetischer Zyklus dauert daher etwa 22 Jahre."
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Phase von etwa 1645 bis 1715, in der kaum Sonnenflecken auftraten?",
+              "antwort": "Maunder-Minimum",
+              "falsch": [
+                "Dalton-Minimum",
+                "Spörer-Minimum",
+                "Wolf-Minimum"
+              ],
+              "erklaerung": "Zeitlich fällt sie in die Kleine Eiszeit – ob ein ursächlicher Zusammenhang besteht, ist umstritten."
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der ständige Strom geladener Teilchen, der von der Sonne ins All strömt?",
+              "antwort": "Sonnenwind",
+              "falsch": [
+                "Kosmische Strahlung",
+                "Zodiakallicht",
+                "Sonneneruption"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "rechnung",
+              "frage": "Der Sonnenwind legt die rund 150 Millionen km zur Erde mit etwa 400 km/s zurück. Wie viele Sekunden braucht er?",
+              "antwort": "150.000.000 km ÷ 400 km/s = 375.000 s (gut 4 Tage)",
+              "ergebnis": 375000,
+              "einheit": "s"
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißen gewaltige Plasmawolken, die aus der Korona ins All geschleudert werden?",
+              "antwort": "Koronale Massenauswürfe",
+              "falsch": [
+                "Koronale Löcher",
+                "Sonnenflecken",
+                "Spikulen"
+              ],
+              "erklaerung": "Treffen sie die Erde, können sie Satelliten und Stromnetze stören."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Gas erzeugt das häufige grüne Leuchten von Polarlichtern?",
+              "antwort": "Sauerstoff",
+              "falsch": [
+                "Stickstoff",
+                "Argon",
+                "Helium"
+              ],
+              "erklaerung": "Stickstoff liefert eher blaue und violette Töne."
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Warum treten Polarlichter vor allem in Polnähe auf?",
+              "antwort": "Das Erdmagnetfeld lenkt die Teilchen dorthin",
+              "falsch": [
+                "Dort ist die Atmosphäre am dünnsten",
+                "Dort ist es am kältesten",
+                "Dort scheint die Sonne am längsten"
+              ]
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der berühmte Sonnensturm von 1859, der Telegrafenleitungen in Europa und Nordamerika störte?",
+              "antwort": "Carrington-Ereignis",
+              "falsch": [
+                "Halloween-Sturm",
+                "Miyake-Ereignis",
+                "Tunguska-Ereignis"
+              ],
+              "erklaerung": "Polarlichter wurden damals sogar aus der Karibik gemeldet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Erde, Mond & Gezeiten",
+      "haustyp": "observatorium",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Wer betrat 1969 als erster Mensch den Mond?",
+          "antwort": "Neil Armstrong"
+        },
+        {
+          "frage": "Wie nennt man das regelmäßige Fallen und Steigen des Meeresspiegels?",
+          "antwort": "Ebbe und Flut"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Mond: Phasen & Herkunft",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gebundene Rotation und Monatslängen",
+                "text": "Der Mond dreht sich genau einmal um sich selbst, während er die Erde einmal umrundet – diese gebundene Rotation zeigt uns immer dieselbe Seite. Gemessen an den Fixsternen dauert ein Umlauf etwa 27,3 Tage. Von Vollmond zu Vollmond vergehen jedoch etwa 29,5 Tage, weil die Erde inzwischen ein Stück um die Sonne weitergewandert ist. Laser-Messungen an Reflektoren der Apollo-Missionen zeigen: Der Mond entfernt sich jedes Jahr um etwa 3,8 cm von der Erde."
+              },
+              {
+                "ueberschrift": "Mondphasen beobachten",
+                "text": "Von der Nordhalbkugel aus ist der zunehmende Mond rechts beleuchtet; auf der Südhalbkugel ist es umgekehrt. Der Vollmond steht der Sonne am Himmel gegenüber und geht deshalb etwa bei Sonnenuntergang auf. Bei einer schmalen Sichel schimmert der dunkle Teil oft grau: Er wird von Sonnenlicht beleuchtet, das die Erde zurückwirft (Erdlicht) – eine Erklärung, die schon Leonardo da Vinci fand."
+              },
+              {
+                "ueberschrift": "Die Entstehung des Mondes",
+                "text": "Nach der heute am meisten akzeptierten Theorie entstand der Mond vor rund 4,5 Milliarden Jahren durch einen Riesenaufprall. Ein etwa marsgroßer Protoplanet namens Theia stieß mit der jungen Erde zusammen. Aus den ins All geschleuderten Trümmern ballte sich der Mond zusammen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Warum sehen wir von der Erde aus immer dieselbe Seite des Mondes?",
+              "antwort": "Wegen seiner gebundenen Rotation",
+              "falsch": [
+                "Weil er sich gar nicht um sich selbst dreht",
+                "Wegen der Neigung seiner Bahn",
+                "Weil seine Rückseite nie beleuchtet ist"
+              ],
+              "erklaerung": "Er dreht sich genau einmal um sich selbst, während er die Erde einmal umrundet."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie lange dauert es von einem Vollmond bis zum nächsten?",
+              "antwort": "Etwa 29,5 Tage",
+              "falsch": [
+                "Etwa 27,3 Tage",
+                "Etwa 28,0 Tage",
+                "Etwa 31,0 Tage"
+              ],
+              "erklaerung": "Länger als ein Umlauf, weil die Erde inzwischen ein Stück um die Sonne gewandert ist."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie lange braucht der Mond für einen Umlauf um die Erde, gemessen an den Fixsternen?",
+              "antwort": "Etwa 27,3 Tage",
+              "falsch": [
+                "Etwa 29,5 Tage",
+                "Etwa 24,6 Tage",
+                "Etwa 26,0 Tage"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Um wie viel entfernt sich der Mond jedes Jahr von der Erde?",
+              "antwort": "Etwa 3,8 Zentimeter",
+              "falsch": [
+                "Etwa 3,8 Millimeter",
+                "Etwa 38 Zentimeter",
+                "Etwa 3,8 Meter"
+              ],
+              "erklaerung": "Gemessen wird das mit Laserstrahlen, die Reflektoren der Apollo-Missionen zurückwerfen."
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Auf welcher Seite ist der zunehmende Mond von der Nordhalbkugel aus beleuchtet?",
+              "antwort": "Auf der rechten Seite",
+              "falsch": [
+                "Auf der linken Seite",
+                "An der Oberseite",
+                "Gleichmäßig auf beiden Seiten"
+              ],
+              "erklaerung": "Auf der Südhalbkugel ist es genau umgekehrt."
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Wann geht der Vollmond ungefähr auf?",
+              "antwort": "Etwa bei Sonnenuntergang",
+              "falsch": [
+                "Etwa bei Sonnenaufgang",
+                "Etwa zur Mittagszeit",
+                "Etwa um Mitternacht"
+              ],
+              "erklaerung": "Er steht der Sonne am Himmel genau gegenüber."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Was lässt den dunklen Teil einer schmalen Mondsichel schwach grau schimmern?",
+              "antwort": "Von der Erde zurückgeworfenes Sonnenlicht",
+              "falsch": [
+                "Leuchtende Mineralien im Mondgestein",
+                "Von den Planeten zurückgeworfenes Sonnenlicht",
+                "Restwärme aus dem Mondinneren"
+              ],
+              "erklaerung": "Dieses Erdlicht erklärte schon Leonardo da Vinci."
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie entstand der Mond nach der heute am meisten akzeptierten Theorie?",
+              "antwort": "Durch einen Riesenaufprall auf die junge Erde",
+              "falsch": [
+                "Durch Abspaltung von der schnell rotierenden Erde",
+                "Durch Einfangen eines vorbeifliegenden Körpers",
+                "Durch Zusammenballung neben der Erde aus derselben Wolke"
+              ]
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der etwa marsgroße Protoplanet, der mit der jungen Erde kollidiert sein soll?",
+              "antwort": "Theia",
+              "falsch": [
+                "Selene",
+                "Gaia",
+                "Hyperion"
+              ],
+              "erklaerung": "In der griechischen Mythologie ist Theia die Mutter der Mondgöttin Selene."
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Finsternisse",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wann Finsternisse möglich sind",
+                "text": "Eine Sonnenfinsternis ist nur bei Neumond möglich, wenn der Mond zwischen Sonne und Erde steht; eine Mondfinsternis nur bei Vollmond, wenn der Mond in den Erdschatten tritt. Weil die Mondbahn um etwa 5° gegen die Erdbahn geneigt ist, zieht der Mond meist knapp über oder unter Sonne bzw. Erdschatten vorbei. Nach dem Saros-Zyklus von gut 18 Jahren wiederholen sich Finsternisse sehr ähnlich – das wussten schon babylonische Astronomen."
+              },
+              {
+                "ueberschrift": "Sonnenfinsternisse",
+                "text": "Die Sonne ist etwa 400-mal größer als der Mond, aber auch etwa 400-mal weiter entfernt – deshalb erscheinen beide fast gleich groß. Nur im Kernschatten, der Umbra, ist die Finsternis total; im Halbschatten, der Penumbra, ist sie partiell. Steht der Mond erdfern, wirkt er zu klein, und es bleibt ein heller Ring: eine ringförmige Sonnenfinsternis. In Deutschland war die bislang letzte totale Sonnenfinsternis am 11. August 1999 zu sehen, in einem Streifen über Süddeutschland; die Finsternis vom 12. August 2026 war hier nur partiell."
+              },
+              {
+                "ueberschrift": "Mondfinsternisse",
+                "text": "Bei einer totalen Mondfinsternis verschwindet der Mond nicht, sondern leuchtet kupferrot („Blutmond“). Die Erdatmosphäre lenkt rotes Licht in den Schatten hinein, während blaues Licht stärker gestreut wird. Man sieht gewissermaßen alle Sonnenauf- und -untergänge der Erde zugleich."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Bei welcher Mondphase kann eine Sonnenfinsternis eintreten?",
+              "antwort": "Nur bei Neumond",
+              "falsch": [
+                "Nur bei Vollmond",
+                "Nur bei Halbmond",
+                "Bei jeder Mondphase"
+              ],
+              "erklaerung": "Nur dann steht der Mond zwischen Sonne und Erde."
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Bei welcher Mondphase kann eine Mondfinsternis eintreten?",
+              "antwort": "Nur bei Vollmond",
+              "falsch": [
+                "Nur bei Neumond",
+                "Nur bei Halbmond",
+                "Bei jeder Mondphase"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Warum gibt es nicht bei jedem Neumond eine Sonnenfinsternis?",
+              "antwort": "Die Mondbahn ist um etwa 5° geneigt",
+              "falsch": [
+                "Die Mondbahn ist um etwa 45° geneigt",
+                "Der Mond ist dafür meist zu weit entfernt",
+                "Die Sonne steht bei Neumond unter dem Horizont"
+              ],
+              "erklaerung": "Meist zieht der Mond deshalb knapp über oder unter der Sonne vorbei."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Warum leuchtet der Mond bei einer totalen Mondfinsternis rötlich?",
+              "antwort": "Die Erdatmosphäre lenkt rotes Licht in den Schatten",
+              "falsch": [
+                "Die Sonne strahlt dann besonders rotes Licht ab",
+                "Der Mondboden besteht aus rotem Gestein",
+                "Das Mondgestein glüht im Erdschatten"
+              ],
+              "erklaerung": "Man sieht gewissermaßen alle Sonnenauf- und -untergänge der Erde zugleich."
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine Sonnenfinsternis, bei der ein heller Ring um den Mond sichtbar bleibt?",
+              "antwort": "Ringförmige Sonnenfinsternis",
+              "falsch": [
+                "Totale Sonnenfinsternis",
+                "Partielle Sonnenfinsternis",
+                "Halbschatten-Mondfinsternis"
+              ],
+              "erklaerung": "Der Mond steht dann erdfern und erscheint etwas zu klein."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Warum erscheinen Sonne und Mond am Himmel fast gleich groß?",
+              "antwort": "Die Sonne ist etwa 400-mal größer und weiter weg",
+              "falsch": [
+                "Beide sind ungefähr gleich groß",
+                "Die Sonne ist etwa 40-mal größer und weiter weg",
+                "Die Erdatmosphäre vergrößert den Mond"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Kernschatten, in dem eine Finsternis total ist?",
+              "antwort": "Umbra",
+              "falsch": [
+                "Penumbra",
+                "Antumbra",
+                "Albedo"
+              ],
+              "erklaerung": "Der umgebende Halbschatten heißt Penumbra."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Zeitraum von gut 18 Jahren, nach dem sich Finsternisse sehr ähnlich wiederholen?",
+              "antwort": "Saros-Zyklus",
+              "falsch": [
+                "Meton-Zyklus",
+                "Kallippischer Zyklus",
+                "Hale-Zyklus"
+              ],
+              "erklaerung": "Er war schon babylonischen Astronomen bekannt."
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "Wann war die bislang letzte totale Sonnenfinsternis in Deutschland zu sehen?",
+              "antwort": "Am 11. August 1999",
+              "falsch": [
+                "Am 12. August 2026",
+                "Am 29. März 2006",
+                "Am 20. März 2015"
+              ],
+              "erklaerung": "Die Finsternis vom 12. August 2026 war in Deutschland nur partiell."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Gezeiten & Jahreszeiten",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wie Gezeiten entstehen",
+                "text": "Die Gezeiten entstehen vor allem durch die Anziehung des Mondes; die Sonne trägt knapp halb so viel bei. Auf der mondzugewandten und auf der gegenüberliegenden Erdseite bildet sich je ein Flutberg, unter denen sich die Erde hindurchdreht. Deshalb gibt es an den meisten Küsten etwa zweimal täglich Hochwasser, im Abstand von rund 12 Stunden und 25 Minuten."
+              },
+              {
+                "ueberschrift": "Spring- und Nipptide",
+                "text": "Bei Voll- und Neumond stehen Sonne, Mond und Erde in einer Linie, und ihre Wirkungen addieren sich: Es entsteht die besonders starke Springtide. Bei Halbmond wirken Sonne und Mond im rechten Winkel zueinander, und es entsteht die schwache Nipptide. Langfristig bremst die Reibung der Gezeiten die Erdrotation – ein Tag wird pro Jahrhundert um etwa 2 Millisekunden länger."
+              },
+              {
+                "ueberschrift": "Jahreszeiten",
+                "text": "Die Jahreszeiten entstehen durch die Neigung der Erdachse um etwa 23,4°, nicht durch den Abstand zur Sonne. Tatsächlich ist die Erde der Sonne Anfang Januar am nächsten. Auf der Nordhalbkugel ist die Sommersonnenwende am 20. oder 21. Juni der Tag mit dem längsten Tageslicht."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Himmelskörper verursacht hauptsächlich die Gezeiten der Meere?",
+              "antwort": "Der Mond",
+              "falsch": [
+                "Die Sonne",
+                "Der Jupiter",
+                "Die Venus"
+              ],
+              "erklaerung": "Die Sonne trägt knapp halb so viel bei."
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Warum gibt es an den meisten Küsten etwa zweimal täglich Hochwasser?",
+              "antwort": "Auf beiden Erdseiten bildet sich ein Flutberg",
+              "falsch": [
+                "Der Mond umkreist die Erde zweimal täglich",
+                "Die Sonne zieht zweimal täglich am Meer",
+                "Der Wind dreht zweimal täglich"
+              ],
+              "erklaerung": "Die Erde dreht sich unter beiden Flutbergen hindurch."
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie lange dauert es ungefähr von einem Hochwasser bis zum nächsten?",
+              "antwort": "Etwa 12 Stunden und 25 Minuten",
+              "falsch": [
+                "Etwa 6 Stunden und 12 Minuten",
+                "Etwa 11 Stunden und 5 Minuten",
+                "Etwa 13 Stunden und 40 Minuten"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die besonders starke Tide bei Voll- und Neumond?",
+              "antwort": "Springtide",
+              "falsch": [
+                "Nipptide",
+                "Sturmflut",
+                "Tidenhub"
+              ],
+              "erklaerung": "Mit dem Frühling hat sie nichts zu tun – das Wasser „springt“ höher."
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die besonders schwache Tide bei Halbmond?",
+              "antwort": "Nipptide",
+              "falsch": [
+                "Springtide",
+                "Ebbe",
+                "Stauwasser"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie wirken die Gezeiten langfristig auf die Erdrotation?",
+              "antwort": "Sie bremsen sie allmählich ab",
+              "falsch": [
+                "Sie beschleunigen sie allmählich",
+                "Sie haben keinerlei Wirkung",
+                "Sie kehren sie langfristig um"
+              ],
+              "erklaerung": "Ein Tag wird pro Jahrhundert um etwa 2 Millisekunden länger."
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Was ist die Ursache der Jahreszeiten?",
+              "antwort": "Die Neigung der Erdachse",
+              "falsch": [
+                "Der wechselnde Abstand zur Sonne",
+                "Die schwankende Sonnenaktivität",
+                "Die Stellung des Mondes"
+              ],
+              "erklaerung": "Sie beträgt etwa 23,4°."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Wann im Jahr ist die Erde der Sonne am nächsten?",
+              "antwort": "Anfang Januar",
+              "falsch": [
+                "Anfang Juli",
+                "Ende März",
+                "Ende September"
+              ],
+              "erklaerung": "Der Abstand spielt für die Jahreszeiten also kaum eine Rolle."
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Tag mit dem längsten Tageslicht auf der Nordhalbkugel?",
+              "antwort": "Sommersonnenwende",
+              "falsch": [
+                "Frühlings-Tagundnachtgleiche",
+                "Wintersonnenwende",
+                "Herbst-Tagundnachtgleiche"
+              ],
+              "erklaerung": "Sie fällt auf den 20. oder 21. Juni."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Sterne und ihr Leben",
+      "haustyp": "labor",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Woraus bestehen Sterne hauptsächlich?",
+          "antwort": "Aus Wasserstoff und Helium"
+        },
+        {
+          "frage": "Wie heißt der hellste Stern am Nachthimmel?",
+          "antwort": "Sirius"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Farben & Klassen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Farbe und Temperatur",
+                "text": "Die Farbe eines Sterns verrät vor allem seine Oberflächentemperatur. Die heißesten Sterne leuchten bläulich-weiß, die kühlsten rot. Ein bekannter kühler Riese ist Beteigeuze, der rötliche Überriese an der Schulter des Orion, der nach heutigem Wissen eines Tages als Supernova explodieren wird."
+              },
+              {
+                "ueberschrift": "Spektralklassen",
+                "text": "Astronomen ordnen Sterne in die Spektralklassen O, B, A, F, G, K, M – von heiß nach kühl. Ein deutscher Merksatz lautet: „Offenbar benutzen Astronomen furchtbar gerne komische Merksätze.“ Die Sonne gehört zur Klasse G, genauer G2V. Am häufigsten sind kühle, lichtschwache Rote Zwerge: etwa drei Viertel aller Sterne der Milchstraße, doch mit bloßem Auge ist praktisch keiner davon zu sehen."
+              },
+              {
+                "ueberschrift": "Das Hertzsprung-Russell-Diagramm",
+                "text": "Das Hertzsprung-Russell-Diagramm trägt die Leuchtkraft der Sterne gegen ihre Temperatur auf. Die meisten Sterne liegen auf einem Band, der Hauptreihe: Dort verbringen sie den größten Teil ihres Lebens und verschmelzen im Kern Wasserstoff zu Helium. Je massereicher ein Stern ist, desto schneller verbraucht er seinen Brennstoff und desto kürzer lebt er."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Was verrät die Farbe eines Sterns vor allem?",
+              "antwort": "Seine Oberflächentemperatur",
+              "falsch": [
+                "Seine Entfernung",
+                "Sein Alter",
+                "Seine Rotationsgeschwindigkeit"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Farbe haben die heißesten Sterne?",
+              "antwort": "Bläulich-weiß",
+              "falsch": [
+                "Tiefrot",
+                "Gelb-orange",
+                "Gelblich-weiß"
+              ],
+              "erklaerung": "Die kühlsten Sterne leuchten dagegen rot."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Diagramm, das die Leuchtkraft von Sternen gegen ihre Temperatur aufträgt?",
+              "antwort": "Hertzsprung-Russell-Diagramm",
+              "falsch": [
+                "Hubble-Diagramm",
+                "Feynman-Diagramm",
+                "Minkowski-Diagramm"
+              ]
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Band im HR-Diagramm, auf dem Sterne den größten Teil ihres Lebens verbringen?",
+              "antwort": "Hauptreihe",
+              "falsch": [
+                "Riesenast",
+                "Instabilitätsstreifen",
+                "Horizontalast"
+              ],
+              "erklaerung": "Dort verschmelzen sie in ihrem Kern Wasserstoff zu Helium."
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie lautet die Reihenfolge der Spektralklassen von heiß nach kühl?",
+              "antwort": "O, B, A, F, G, K, M",
+              "falsch": [
+                "M, K, G, F, A, B, O",
+                "A, B, F, G, K, M, O",
+                "O, B, F, A, G, M, K"
+              ],
+              "erklaerung": "Merksatz: „Offenbar benutzen Astronomen furchtbar gerne komische Merksätze.“"
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Zu welcher Spektralklasse gehört die Sonne?",
+              "antwort": "Klasse G",
+              "falsch": [
+                "Klasse K",
+                "Klasse F",
+                "Klasse M"
+              ],
+              "erklaerung": "Genauer: G2V, ein gelber Hauptreihenstern."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Sterne sind in der Milchstraße am häufigsten?",
+              "antwort": "Rote Zwerge",
+              "falsch": [
+                "Gelbe Zwerge",
+                "Weiße Zwerge",
+                "Rote Riesen"
+              ],
+              "erklaerung": "Etwa drei Viertel aller Sterne gehören dazu, doch mit bloßem Auge ist praktisch keiner zu sehen."
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie hängt die Lebensdauer eines Sterns von seiner Masse ab?",
+              "antwort": "Je massereicher, desto kürzer",
+              "falsch": [
+                "Je massereicher, desto länger",
+                "Die Masse spielt keine Rolle",
+                "Nur sehr kleine Sterne leben kurz"
+              ],
+              "erklaerung": "Massereiche Sterne verbrauchen ihren Brennstoff viel schneller."
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der rötliche Überriese an der Schulter des Orion?",
+              "antwort": "Beteigeuze",
+              "falsch": [
+                "Rigel",
+                "Aldebaran",
+                "Antares"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Das Ende der Sterne",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sonnenähnliche Sterne",
+                "text": "Geht einem sonnenähnlichen Stern der Brennstoff aus, stößt er seine äußeren Schichten als Planetarischen Nebel ab – ein irreführender Name aus der Zeit früher Teleskope, in denen solche Nebel wie Planetenscheiben aussahen. Übrig bleibt ein Weißer Zwerg: etwa so groß wie die Erde, aber meist mit gut der halben Sonnenmasse, manche sogar mit mehr als einer. Mehr als etwa 1,4 Sonnenmassen, die Chandrasekhar-Grenze, kann ein Weißer Zwerg nicht tragen."
+              },
+              {
+                "ueberschrift": "Massereiche Sterne",
+                "text": "In massereichen Sternen verschmelzen immer schwerere Elemente, bis die Kette bei Eisen endet, denn dessen Fusion setzt keine Energie mehr frei. Dann kollabiert der Kern, und der Stern explodiert als Supernova. Den Überrest der Supernova von 1054 im Sternbild Stier, die chinesische Astronomen als „Gaststern“ verzeichneten, kennen wir heute als Krebsnebel; in seinem Zentrum sitzt ein Pulsar."
+              },
+              {
+                "ueberschrift": "Neutronensterne und Schwarze Löcher",
+                "text": "Der kollabierte Kern wird oft zum Neutronenstern: nur etwa 20 km groß und so dicht, dass ein Teelöffel seiner Materie Milliarden Tonnen wöge. Schnell rotierende Neutronensterne, die Strahlung wie ein Leuchtturm aussenden, heißen Pulsare; den ersten entdeckte Jocelyn Bell Burnell 1967. Ist der Kern selbst dafür zu massereich, entsteht ein Schwarzes Loch. Elemente schwerer als Eisen entstehen in alternden Riesensternen und bei Sternexplosionen; ein großer Teil des Goldes stammt vermutlich aus Verschmelzungen von Neutronensternen. 2017 wurde ein solches Ereignis erstmals zusammen mit Gravitationswellen beobachtet."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die leuchtende Gashülle, die ein sterbender sonnenähnlicher Stern abstößt?",
+              "antwort": "Planetarischer Nebel",
+              "falsch": [
+                "Dunkelwolke",
+                "Reflexionsnebel",
+                "Supernova-Überrest"
+              ],
+              "erklaerung": "Mit Planeten hat er nichts zu tun; in frühen Teleskopen sah er nur aus wie eine Planetenscheibe."
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie groß ist ein Weißer Zwerg ungefähr?",
+              "antwort": "Etwa so groß wie die Erde",
+              "falsch": [
+                "Etwa so groß wie Jupiter",
+                "Etwa so groß wie die Sonne",
+                "Etwa so groß wie eine Großstadt"
+              ],
+              "erklaerung": "Dabei hat er meist gut die halbe Masse der Sonne, manchmal sogar mehr."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Massegrenze von etwa 1,4 Sonnenmassen, die ein Weißer Zwerg nicht überschreiten kann?",
+              "antwort": "Chandrasekhar-Grenze",
+              "falsch": [
+                "Roche-Grenze",
+                "Eddington-Grenze",
+                "Tolman-Oppenheimer-Volkoff-Grenze"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Bei welchem Element endet die Fusionskette im Kern massereicher Sterne?",
+              "antwort": "Bei Eisen",
+              "falsch": [
+                "Bei Kohlenstoff",
+                "Bei Gold",
+                "Bei Uran"
+              ],
+              "erklaerung": "Die Fusion von Eisen setzt keine Energie mehr frei – der Kern kollabiert."
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der extrem dichte Sternüberrest, der fast nur aus Neutronen besteht?",
+              "antwort": "Neutronenstern",
+              "falsch": [
+                "Weißer Zwerg",
+                "Brauner Zwerg",
+                "Roter Zwerg"
+              ],
+              "erklaerung": "Er misst nur etwa 20 km; ein Teelöffel seiner Materie wöge Milliarden Tonnen."
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißen schnell rotierende Neutronensterne, die Strahlung wie ein Leuchtturm aussenden?",
+              "antwort": "Pulsare",
+              "falsch": [
+                "Quasare",
+                "Blasare",
+                "Cepheiden"
+              ],
+              "erklaerung": "Jocelyn Bell Burnell entdeckte den ersten 1967."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Was entsteht, wenn der kollabierende Kern selbst für einen Neutronenstern zu massereich ist?",
+              "antwort": "Ein Schwarzes Loch",
+              "falsch": [
+                "Ein Weißer Zwerg",
+                "Ein Brauner Zwerg",
+                "Ein Roter Riese"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Überrest der Supernova, die 1054 im Sternbild Stier beobachtet wurde?",
+              "antwort": "Krebsnebel",
+              "falsch": [
+                "Schleiernebel",
+                "Ringnebel",
+                "Orionnebel"
+              ],
+              "erklaerung": "Chinesische Astronomen verzeichneten sie als „Gaststern“; im Zentrum sitzt ein Pulsar."
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "karteikarte",
+              "frage": "Woher stammt vermutlich ein großer Teil des Goldes im Universum?",
+              "antwort": "Aus Verschmelzungen von Neutronensternen",
+              "falsch": [
+                "Aus dem Urknall selbst",
+                "Aus der Kernfusion in sonnenähnlichen Sternen",
+                "Aus dem Zerfall von Uran"
+              ],
+              "erklaerung": "2017 wurde ein solches Ereignis erstmals zusammen mit Gravitationswellen beobachtet."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Sternbilder & Lichtjahre",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Lichtjahr und Parsec",
+                "text": "Ein Lichtjahr ist ein Längenmaß: die Strecke, die Licht in einem Jahr zurücklegt. Mit rund 300.000 km/s und etwa 31,5 Millionen Sekunden pro Jahr ergibt das ungefähr 9,45 Billionen Kilometer (genauer 9,46). Fachleute nutzen oft das Parsec, das auf der Parallaxe beruht und etwa 3,26 Lichtjahren entspricht. Der sonnennächste Stern, Proxima Centauri, ist etwa 4,2 Lichtjahre entfernt."
+              },
+              {
+                "ueberschrift": "Sternbilder",
+                "text": "Für die Astronomie ist ein Sternbild eine von 88 Himmelsregionen, deren Grenzen die Internationale Astronomische Union 1928 beschloss und 1930 veröffentlichte. Der Polarstern steht heute fast genau in Richtung des Himmelsnordpols. Am Sommerhimmel fällt das Sommerdreieck aus den hellen Sternen Wega, Deneb und Atair auf."
+              },
+              {
+                "ueberschrift": "Sternbild oder Sternzeichen?",
+                "text": "Die Tierkreiszeichen der Astrologie wurden vor rund 2.000 Jahren festgelegt. Seither hat die Präzession – das kreiselartige Taumeln der Erdachse in etwa 26.000 Jahren – den Himmel verschoben, sodass Zeichen und Sternbilder nicht mehr übereinstimmen. Außerdem zieht die Sonne auch durch den Schlangenträger, der als Tierkreiszeichen fehlt. Durch die Präzession rückt in rund 12.000 Jahren Wega in die Nähe des Himmelsnordpols – wenn auch nicht so nah wie heute der Polarstern."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Was ist ein Lichtjahr?",
+              "antwort": "Die Strecke, die Licht in einem Jahr zurücklegt",
+              "falsch": [
+                "Die Zeit, die Licht von der Sonne zur Erde braucht",
+                "Die Strecke, die Licht an einem Tag zurücklegt",
+                "Die Strecke von der Erde zur Sonne"
+              ],
+              "erklaerung": "Es ist also ein Längenmaß, keine Zeitangabe."
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "rechnung",
+              "frage": "Licht legt etwa 300.000 km pro Sekunde zurück, ein Jahr hat etwa 31,5 Millionen Sekunden. Wie viele Billionen Kilometer sind ein Lichtjahr ungefähr?",
+              "antwort": "300.000 km/s × 31.500.000 s ≈ 9,45 Billionen km",
+              "ergebnis": 9.45,
+              "einheit": "Billionen km",
+              "erklaerung": "Der genaue Wert liegt bei etwa 9,46 Billionen km."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der sonnennächste Stern?",
+              "antwort": "Proxima Centauri",
+              "falsch": [
+                "Alpha Centauri A",
+                "Barnards Pfeilstern",
+                "Sirius"
+              ],
+              "erklaerung": "Er ist etwa 4,2 Lichtjahre entfernt."
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die auf der Parallaxe beruhende Entfernungseinheit von etwa 3,26 Lichtjahren?",
+              "antwort": "Parsec",
+              "falsch": [
+                "Astronomische Einheit",
+                "Bogensekunde",
+                "Lichtminute"
+              ],
+              "erklaerung": "Der Name steht für „Parallaxensekunde“."
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Was ist ein Sternbild nach heutiger astronomischer Definition?",
+              "antwort": "Eine von 88 festgelegten Himmelsregionen",
+              "falsch": [
+                "Eine von 12 Tierkreisregionen am Himmel",
+                "Eine Gruppe von Sternen gleicher Entfernung",
+                "Eine Gruppe von Sternen gleichen Alters"
+              ],
+              "erklaerung": "Die Internationale Astronomische Union beschloss die Grenzen 1928; veröffentlicht wurden sie 1930."
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Warum passen die astrologischen Sternzeichen nicht mehr zu den Sternbildern?",
+              "antwort": "Wegen der Präzession der Erdachse",
+              "falsch": [
+                "Wegen der Ausdehnung des Universums",
+                "Wegen der Neigung der Mondbahn",
+                "Wegen der Abbremsung der Erdrotation"
+              ],
+              "erklaerung": "Die Erdachse taumelt in etwa 26.000 Jahren einmal herum wie ein Kreisel."
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Durch welches Sternbild zieht die Sonne, das in der Astrologie als Tierkreiszeichen fehlt?",
+              "antwort": "Schlangenträger",
+              "falsch": [
+                "Herkules",
+                "Pegasus",
+                "Großer Bär"
+              ],
+              "erklaerung": "Die Sonne steht etwa von Ende November bis Mitte Dezember darin."
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Stern zeigt heute fast genau die Richtung zum Himmelsnordpol an?",
+              "antwort": "Polarstern",
+              "falsch": [
+                "Wega",
+                "Sirius",
+                "Thuban"
+              ],
+              "erklaerung": "Durch die Präzession rückt in rund 12.000 Jahren Wega in die Nähe des Himmelsnordpols."
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "Welche drei hellen Sterne bilden das Sommerdreieck?",
+              "antwort": "Wega, Deneb und Atair",
+              "falsch": [
+                "Arktur, Spica und Regulus",
+                "Beteigeuze, Sirius und Prokyon",
+                "Wega, Arktur und Kapella"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Galaxien & Milchstraße",
+      "haustyp": "bibliothek",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Wie heißt unsere Heimatgalaxie?",
+          "antwort": "Milchstraße"
+        },
+        {
+          "frage": "Was ist eine Galaxie?",
+          "antwort": "Ein riesiges System aus Sternen, Gas und Staub"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Unsere Milchstraße",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Form und Größe",
+                "text": "Die Milchstraße ist eine Balkenspiralgalaxie; ihre Scheibe misst nach dem gängigen Richtwert etwa 100.000 Lichtjahre, manche neuere Schätzungen fallen größer aus. Die Sonne liegt im Orion-Arm, etwa 26.000 Lichtjahre vom Zentrum entfernt, und braucht für einen Umlauf nach gängigen Schätzungen etwa 230 Millionen Jahre. Weil wir von innen auf die Scheibe blicken, sehen wir die Milchstraße als helles Band am Himmel."
+              },
+              {
+                "ueberschrift": "Zentrum und Halo",
+                "text": "Im Zentrum sitzt das supermassereiche Schwarze Loch Sagittarius A* mit etwa vier Millionen Sonnenmassen; 2022 wurde das erste Bild davon veröffentlicht. Die Scheibe ist von einem kugelförmigen Halo aus alten Sternen und Kugelsternhaufen umgeben."
+              },
+              {
+                "ueberschrift": "Unsichtbare Masse",
+                "text": "Sterne in den Außenbereichen der Milchstraße kreisen viel schneller, als es die sichtbare Materie erlaubt. Daraus schließt man auf Dunkle Materie, die einen Großteil der Masse der Galaxis ausmacht. Die Astronomin Vera Rubin machte solche Rotationskurven von Galaxien in den 1970er-Jahren berühmt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Galaxientyp ist die Milchstraße?",
+              "antwort": "Eine Balkenspiralgalaxie",
+              "falsch": [
+                "Eine elliptische Galaxie",
+                "Eine irreguläre Galaxie",
+                "Eine linsenförmige Galaxie"
+              ],
+              "erklaerung": "Durch ihr Zentrum zieht sich ein balkenförmiger Bereich aus Sternen."
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie groß ist der Durchmesser der Milchstraßenscheibe etwa?",
+              "antwort": "Etwa 100.000 Lichtjahre",
+              "falsch": [
+                "Etwa 1.000 Lichtjahre",
+                "Etwa 10.000 Lichtjahre",
+                "Etwa 1 Million Lichtjahre"
+              ],
+              "erklaerung": "Das ist der gängige Richtwert; manche neuere Schätzungen fallen größer aus."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie weit ist die Sonne etwa vom Zentrum der Milchstraße entfernt?",
+              "antwort": "Etwa 26.000 Lichtjahre",
+              "falsch": [
+                "Etwa 2.600 Lichtjahre",
+                "Etwa 50.000 Lichtjahre",
+                "Etwa 260.000 Lichtjahre"
+              ]
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie lange braucht die Sonne für einen Umlauf um das Zentrum der Milchstraße?",
+              "antwort": "Etwa 230 Millionen Jahre",
+              "falsch": [
+                "Etwa 23.000 Jahre",
+                "Etwa 23 Millionen Jahre",
+                "Etwa 2,3 Milliarden Jahre"
+              ],
+              "erklaerung": "Seit dem Aussterben der Dinosaurier hat sie also gut ein Viertel einer Runde geschafft."
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das supermassereiche Schwarze Loch im Zentrum der Milchstraße?",
+              "antwort": "Sagittarius A*",
+              "falsch": [
+                "Cygnus X-1",
+                "M87*",
+                "Centaurus A"
+              ],
+              "erklaerung": "Es hat etwa vier Millionen Sonnenmassen; 2022 wurde das erste Bild davon veröffentlicht."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die kugelförmige Region aus alten Sternen und Kugelsternhaufen um die Scheibe?",
+              "antwort": "Halo",
+              "falsch": [
+                "Zentraler Balken",
+                "Akkretionsscheibe",
+                "Spiralarm"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Worauf schließt man aus der hohen Umlaufgeschwindigkeit der Sterne am Rand der Milchstraße?",
+              "antwort": "Auf Dunkle Materie",
+              "falsch": [
+                "Auf Dunkle Energie",
+                "Auf Antimaterie",
+                "Auf kosmische Strahlung"
+              ],
+              "erklaerung": "Vera Rubin machte solche Rotationskurven in den 1970er-Jahren berühmt."
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Warum sehen wir die Milchstraße als helles Band am Himmel?",
+              "antwort": "Wir blicken von innen auf ihre Scheibe",
+              "falsch": [
+                "Wir blicken von außen auf ihren Rand",
+                "Sie ist in Wahrheit ein dünner Ring",
+                "Wir sehen nur einen ihrer Spiralarme"
+              ]
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "In welchem Spiralarm der Milchstraße liegt die Sonne?",
+              "antwort": "Im Orion-Arm",
+              "falsch": [
+                "Im Perseus-Arm",
+                "Im Sagittarius-Arm",
+                "Im Scutum-Centaurus-Arm"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Galaxientypen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Hubble-Sequenz",
+                "text": "Edwin Hubble ordnete Galaxien nach ihrer Form in elliptische, linsenförmige, spiralförmige und irreguläre Galaxien; die Hubble-Sequenz heißt wegen ihrer Form auch Stimmgabeldiagramm. Elliptische Galaxien enthalten vor allem alte Sterne und kaum Gas. Linsenförmige Galaxien haben eine Scheibe, aber keine Spiralarme, und irreguläre Galaxien zeigen keine regelmäßige Struktur."
+              },
+              {
+                "ueberschrift": "Spiralen und Verschmelzungen",
+                "text": "In Spiralgalaxien entstehen neue Sterne vor allem in den gasreichen Spiralarmen. Große elliptische Galaxien entstehen nach heutiger Vorstellung häufig, wenn Galaxien miteinander verschmelzen. Quasare sind extrem leuchtkräftige Kerne ferner Galaxien, gespeist von Materie, die in ein supermassereiches Schwarzes Loch stürzt; sie überstrahlen oft ihre ganze Galaxie."
+              },
+              {
+                "ueberschrift": "Kleine Nachbarn",
+                "text": "Die Große und die Kleine Magellansche Wolke sind Begleitgalaxien der Milchstraße. Sie sind am Südhimmel mit bloßem Auge sichtbar und nach Ferdinand Magellan benannt, auf dessen Weltumsegelung sie beschrieben wurden."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Schema, das Galaxien nach ihrer Form in elliptische, spiralförmige und weitere Typen einteilt?",
+              "antwort": "Hubble-Sequenz",
+              "falsch": [
+                "Messier-Katalog",
+                "Harvard-Klassifikation",
+                "Hertzsprung-Russell-Diagramm"
+              ],
+              "erklaerung": "Wegen seiner Form heißt es auch Stimmgabeldiagramm."
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Galaxientyp enthält vor allem alte Sterne und kaum Gas?",
+              "antwort": "Elliptische Galaxien",
+              "falsch": [
+                "Spiralgalaxien",
+                "Irreguläre Galaxien",
+                "Starburst-Galaxien"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißen Galaxien ohne erkennbare regelmäßige Struktur?",
+              "antwort": "Irreguläre Galaxien",
+              "falsch": [
+                "Elliptische Galaxien",
+                "Linsenförmige Galaxien",
+                "Ringgalaxien"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißen scheibenförmige Galaxien ohne Spiralarme?",
+              "antwort": "Linsenförmige Galaxien",
+              "falsch": [
+                "Elliptische Galaxien",
+                "Irreguläre Galaxien",
+                "Balkenspiralgalaxien"
+              ],
+              "erklaerung": "Sie stehen in der Hubble-Sequenz zwischen elliptischen und Spiralgalaxien."
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißen extrem leuchtkräftige Kerne ferner Galaxien, die von Schwarzen Löchern gespeist werden?",
+              "antwort": "Quasare",
+              "falsch": [
+                "Pulsare",
+                "Magnetare",
+                "Cepheiden"
+              ],
+              "erklaerung": "Sie überstrahlen oft ihre gesamte Galaxie."
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die beiden Begleitgalaxien der Milchstraße, die am Südhimmel mit bloßem Auge sichtbar sind?",
+              "antwort": "Magellansche Wolken",
+              "falsch": [
+                "Plejaden",
+                "Hyaden",
+                "Kohlensack"
+              ],
+              "erklaerung": "Benannt sind sie nach Magellan, auf dessen Weltumsegelung sie beschrieben wurden."
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Wo entstehen in Spiralgalaxien vor allem neue Sterne?",
+              "antwort": "In den Spiralarmen",
+              "falsch": [
+                "Im Halo",
+                "Im Zentrum, nahe dem Schwarzen Loch",
+                "In den Kugelsternhaufen"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie entstehen große elliptische Galaxien nach heutiger Vorstellung häufig?",
+              "antwort": "Durch Verschmelzung von Galaxien",
+              "falsch": [
+                "Durch Zerfall großer Spiralarme",
+                "Durch Kollaps eines Schwarzen Lochs",
+                "Durch Abkühlung irregulärer Galaxien"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Lokale Gruppe & Haufen",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Lokale Gruppe",
+                "text": "Die Milchstraße gehört zur Lokalen Gruppe, die mehr als 50 meist kleine Galaxien umfasst. Die nächstgelegene große Spiralgalaxie ist die Andromedagalaxie, etwa 2,5 Millionen Lichtjahre entfernt und mit bloßem Auge sichtbar; die dritte große Spiralgalaxie der Gruppe ist die Dreiecksgalaxie (M33). Dass Andromeda eine eigene Galaxie und kein Nebel in der Milchstraße ist, zeigte Edwin Hubble Mitte der 1920er-Jahre mithilfe veränderlicher Sterne, der Cepheiden. Milchstraße und Andromeda könnten in ferner Zukunft zu „Milkomeda“ verschmelzen; eine Studie von 2025 schätzt die Wahrscheinlichkeit dafür in den nächsten 10 Milliarden Jahren aber nur auf etwa 50 Prozent."
+              },
+              {
+                "ueberschrift": "Haufen und Superhaufen",
+                "text": "Der nächste große Galaxienhaufen ist der Virgo-Haufen mit über tausend Galaxien in gut 50 Millionen Lichtjahren Entfernung. 2014 wurde der Superhaufen Laniakea kartiert, zu dem auch die Milchstraße gezählt wird; der hawaiische Name bedeutet „unermesslicher Himmel“. Massereiche Haufen wirken als Gravitationslinsen: Sie krümmen das Licht dahinterliegender Galaxien, die dadurch verzerrt oder mehrfach erscheinen."
+              },
+              {
+                "ueberschrift": "Das expandierende Universum",
+                "text": "Das Licht ferner Galaxien ist zu längeren Wellenlängen verschoben – die Rotverschiebung. Sie zeigt, dass sich das Universum ausdehnt: Je weiter eine Galaxie entfernt ist, desto schneller entfernt sie sich. Dieser Zusammenhang heißt heute Hubble-Lemaître-Gesetz."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Galaxiengruppe, zu der die Milchstraße gehört?",
+              "antwort": "Lokale Gruppe",
+              "falsch": [
+                "Sculptor-Gruppe",
+                "M81-Gruppe",
+                "Hydra-Haufen"
+              ],
+              "erklaerung": "Sie umfasst mehr als 50 meist kleine Galaxien."
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches ist die nächstgelegene große Spiralgalaxie?",
+              "antwort": "Andromedagalaxie",
+              "falsch": [
+                "Whirlpool-Galaxie",
+                "Sombrero-Galaxie",
+                "Feuerrad-Galaxie"
+              ],
+              "erklaerung": "Sie ist etwa 2,5 Millionen Lichtjahre entfernt und mit bloßem Auge sichtbar."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie wird das Ergebnis einer möglichen künftigen Verschmelzung von Milchstraße und Andromeda scherzhaft genannt?",
+              "antwort": "Milkomeda",
+              "falsch": [
+                "Antennen-Galaxien",
+                "Andromeda II",
+                "Mäuse-Galaxien"
+              ],
+              "erklaerung": "Eine Studie von 2025 schätzt die Wahrscheinlichkeit dafür in den nächsten 10 Milliarden Jahren nur auf etwa 50 Prozent."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche dritte große Spiralgalaxie gehört neben Milchstraße und Andromeda zur Lokalen Gruppe?",
+              "antwort": "Dreiecksgalaxie",
+              "falsch": [
+                "Bodes Galaxie",
+                "Whirlpool-Galaxie",
+                "Sombrero-Galaxie"
+              ],
+              "erklaerung": "Sie liegt im Sternbild Dreieck und trägt die Katalognummer M33."
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der nächste große Galaxienhaufen?",
+              "antwort": "Virgo-Haufen",
+              "falsch": [
+                "Coma-Haufen",
+                "Fornax-Haufen",
+                "Perseus-Haufen"
+              ],
+              "erklaerung": "Er umfasst über tausend Galaxien in gut 50 Millionen Lichtjahren Entfernung."
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der 2014 kartierte Superhaufen, zu dem die Milchstraße gezählt wird?",
+              "antwort": "Laniakea",
+              "falsch": [
+                "Shapley-Superhaufen",
+                "Perseus-Pisces-Superhaufen",
+                "Coma-Superhaufen"
+              ],
+              "erklaerung": "Der hawaiische Name bedeutet „unermesslicher Himmel“."
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Was zeigt die Rotverschiebung ferner Galaxien?",
+              "antwort": "Dass sich das Universum ausdehnt",
+              "falsch": [
+                "Dass sich das Universum zusammenzieht",
+                "Dass ferne Galaxien kühler sind",
+                "Dass Galaxien vor allem rote Sterne enthalten"
+              ],
+              "erklaerung": "Je weiter eine Galaxie entfernt ist, desto schneller entfernt sie sich."
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Wodurch erscheinen Galaxien hinter massereichen Haufen verzerrt oder mehrfach?",
+              "antwort": "Durch Gravitationslinsen",
+              "falsch": [
+                "Durch interstellaren Staub",
+                "Durch die Erdatmosphäre",
+                "Durch Dunkle Energie"
+              ],
+              "erklaerung": "Die Masse des Haufens krümmt das Licht – wie Einsteins Relativitätstheorie vorhersagt."
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "Wer zeigte Mitte der 1920er-Jahre, dass der „Andromedanebel“ eine eigenständige Galaxie ist?",
+              "antwort": "Edwin Hubble",
+              "falsch": [
+                "Harlow Shapley",
+                "Henrietta Leavitt",
+                "Georges Lemaître"
+              ],
+              "erklaerung": "Er nutzte dafür veränderliche Sterne, sogenannte Cepheiden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Urknall & Kosmologie",
+      "haustyp": "bibliothek",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Hat der Urknall laut geknallt?",
+          "antwort": "Nein – er war keine Explosion an einem Ort, sondern die Ausdehnung des Raumes selbst."
+        },
+        {
+          "frage": "Warum ist der Nachthimmel dunkel, obwohl es unzählige Sterne gibt?",
+          "antwort": "Weil das Universum ein endliches Alter hat und sich ausdehnt."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Der Urknall",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ein Anfang mit Namen",
+                "text": "1931 schlug der belgische Priester und Physiker Georges Lemaître vor, das Universum sei aus einem winzigen „Uratom“ hervorgegangen. Den Namen „Big Bang“ prägte 1949 ausgerechnet ein Gegner, der Astronom Fred Hoyle, in einer Radiosendung. Hoyle vertrat die Steady-State-Theorie: ein ewiges Universum ohne Anfang, in dem ständig neue Materie entsteht."
+              },
+              {
+                "ueberschrift": "Keine Explosion",
+                "text": "Der Urknall war keine Explosion an einem Ort im Raum, sondern die Ausdehnung des Raumes selbst – überall zugleich. Im ersten winzigen Sekundenbruchteil blähte sich das All nach gängiger Theorie bei der kosmischen Inflation extrem schnell auf; die Idee stammt von Alan Guth (1980/81)."
+              },
+              {
+                "ueberschrift": "Die ersten Atome",
+                "text": "In den ersten Minuten entstanden fast ausschließlich Wasserstoff- und Heliumkerne, dazu Spuren von Lithium. Nach heutigem Stand ist das Universum etwa 13,8 Milliarden Jahre alt. Nach der Freisetzung der Hintergrundstrahlung folgte das Dunkle Zeitalter: eine Epoche ganz ohne Sterne, bis die ersten Sterne zu leuchten begannen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher belgische Priester und Physiker schlug 1931 ein „Uratom“ als Anfang des Universums vor?",
+              "antwort": "Georges Lemaître",
+              "falsch": [
+                "Alexander Friedmann",
+                "Arthur Eddington",
+                "Willem de Sitter"
+              ],
+              "erklaerung": "Schon 1927 hatte er aus Einsteins Gleichungen ein expandierendes Universum abgeleitet."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Astronom prägte 1949 in einer Radiosendung den Namen „Big Bang“?",
+              "antwort": "Fred Hoyle",
+              "falsch": [
+                "George Gamow",
+                "Arthur Eddington",
+                "Carl Sagan"
+              ],
+              "erklaerung": "Ausgerechnet ein Gegner der Theorie gab ihr den bis heute gängigen Namen."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Modell eines ewigen Universums ohne Anfang, in dem ständig neue Materie entsteht?",
+              "antwort": "Steady-State-Theorie",
+              "falsch": [
+                "Big-Crunch-Theorie",
+                "Multiversum-Theorie",
+                "Theorie des ermüdeten Lichts"
+              ],
+              "erklaerung": "Spätestens die Entdeckung der Hintergrundstrahlung 1965 brachte sie weitgehend zu Fall."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Was dehnt sich beim Urknall nach heutiger Vorstellung eigentlich aus?",
+              "antwort": "der Raum selbst – überall zugleich",
+              "falsch": [
+                "die Materie von einem Mittelpunkt aus",
+                "ein heißer Gasball in einen leeren Raum",
+                "die Zeit, während der Raum gleich bleibt"
+              ],
+              "erklaerung": "Deshalb gibt es keinen Mittelpunkt, von dem aus alles wegfliegt."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die nach gängiger Theorie extrem schnelle Ausdehnung des Alls im ersten winzigen Sekundenbruchteil?",
+              "antwort": "kosmische Inflation",
+              "falsch": [
+                "Rekombination",
+                "Reionisation",
+                "primordiale Nukleosynthese"
+              ],
+              "erklaerung": "Die Idee stammt von Alan Guth (1980/81)."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche Elemente entstanden in den ersten Minuten nach dem Urknall fast ausschließlich?",
+              "antwort": "Wasserstoff und Helium",
+              "falsch": [
+                "Wasserstoff und Kohlenstoff",
+                "Helium und Sauerstoff",
+                "Kohlenstoff und Eisen"
+              ],
+              "erklaerung": "Der Masse nach etwa drei Viertel Wasserstoff und ein Viertel Helium."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie alt ist das Universum nach heutigem Stand?",
+              "antwort": "etwa 13,8 Milliarden Jahre",
+              "falsch": [
+                "etwa 4,6 Milliarden Jahre",
+                "etwa 10 Milliarden Jahre",
+                "etwa 20 Milliarden Jahre"
+              ]
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Epoche nach Freisetzung der Hintergrundstrahlung, bevor die ersten Sterne leuchteten?",
+              "antwort": "Dunkles Zeitalter",
+              "falsch": [
+                "Quark-Ära",
+                "Reionisationsepoche",
+                "Planck-Ära"
+              ],
+              "erklaerung": "Es gab Wasserstoff und Helium, aber noch keine Lichtquellen."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Echo und Expansion",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Nachglühen",
+                "text": "Etwa 380.000 Jahre nach dem Urknall war das All so weit abgekühlt, dass neutrale Atome entstanden und Licht sich frei ausbreiten konnte – das All wurde durchsichtig. Dieses Licht erreicht uns heute als kosmische Hintergrundstrahlung mit einer Temperatur von etwa 2,7 Kelvin. Vorhergesagt hatten sie Ralph Alpher und Robert Herman schon 1948."
+              },
+              {
+                "ueberschrift": "Zufallsfund und Präzisionskarte",
+                "text": "1964/65 stießen Arno Penzias und Robert Wilson mit einer Antenne der Bell Labs zufällig auf ein Rauschen aus allen Richtungen – die Hintergrundstrahlung. Satelliten wie COBE, WMAP und zuletzt die ESA-Mission Planck (2009–2013) kartierten sie immer genauer. Die Karten zeigen winzige Temperaturschwankungen von etwa einem Hunderttausendstel, die Keime späterer Galaxien."
+              },
+              {
+                "ueberschrift": "Das fliehende Universum",
+                "text": "1929 zeigte Edwin Hubble, dass sich Galaxien umso schneller von uns entfernen, je weiter sie weg sind. Erkennbar ist das an der Rotverschiebung ihrer Spektrallinien. Seit einer Empfehlung der Internationalen Astronomischen Union (IAU) von 2018 heißt die Beziehung Hubble-Lemaître-Gesetz: v = H₀ · d, wobei H₀ rund 70 km/s pro Megaparsec beträgt; je nach Messmethode ergeben sich etwa 67 bis 73 – diese ungeklärte Abweichung heißt Hubble-Spannung."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche beiden Forscher entdeckten 1964/65 zufällig die kosmische Hintergrundstrahlung?",
+              "antwort": "Arno Penzias und Robert Wilson",
+              "falsch": [
+                "Ralph Alpher und Robert Herman",
+                "Robert Dicke und Jim Peebles",
+                "George Smoot und John Mather"
+              ],
+              "erklaerung": "Zunächst hielten sie unter anderem Taubenkot in der Antenne für die Ursache; 1978 erhielten sie den Nobelpreis."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Temperatur hat die kosmische Hintergrundstrahlung heute?",
+              "antwort": "etwa 2,7 Kelvin",
+              "falsch": [
+                "etwa 27 Kelvin",
+                "etwa 0,3 Kelvin",
+                "etwa 273 Kelvin"
+              ],
+              "erklaerung": "Das sind rund minus 270 Grad Celsius."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Wann wurde das All durchsichtig, sodass die Hintergrundstrahlung freigesetzt wurde?",
+              "antwort": "etwa 380.000 Jahre nach dem Urknall",
+              "falsch": [
+                "etwa 3 Minuten nach dem Urknall",
+                "etwa 380 Millionen Jahre nach dem Urknall",
+                "etwa 1 Milliarde Jahre nach dem Urknall"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche ESA-Mission kartierte die Hintergrundstrahlung von 2009 bis 2013 besonders genau?",
+              "antwort": "der Planck-Satellit",
+              "falsch": [
+                "der Herschel-Satellit",
+                "der Gaia-Satellit",
+                "der Euclid-Satellit"
+              ],
+              "erklaerung": "Benannt nach dem deutschen Physiker Max Planck."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Was zeigen Karten der Hintergrundstrahlung als Keime späterer Galaxien?",
+              "antwort": "winzige Temperaturschwankungen",
+              "falsch": [
+                "winzige Lichtpunkte ferner Sterne",
+                "große Lücken ganz ohne Strahlung",
+                "scharfe Spektrallinien des Wasserstoffs"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Astronom zeigte 1929, dass sich Galaxien umso schneller entfernen, je weiter sie weg sind?",
+              "antwort": "Edwin Hubble",
+              "falsch": [
+                "Harlow Shapley",
+                "Arthur Eddington",
+                "Heber Curtis"
+              ]
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Woran erkennt man im Spektrum einer Galaxie, dass sie sich von uns entfernt?",
+              "antwort": "an der Rotverschiebung ihrer Linien",
+              "falsch": [
+                "an der Blauverschiebung ihrer Linien",
+                "an der Verbreiterung ihrer Linien",
+                "am Verschwinden ihrer Linien"
+              ],
+              "erklaerung": "Die Expansion dehnt die Wellenlängen."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Hubble-Gesetz seit einer Empfehlung der IAU von 2018?",
+              "antwort": "Hubble-Lemaître-Gesetz",
+              "falsch": [
+                "Hubble-Einstein-Gesetz",
+                "Hubble-Friedmann-Gesetz",
+                "Lemaître-Hoyle-Gesetz"
+              ],
+              "erklaerung": "Lemaître hatte den Zusammenhang schon 1927 beschrieben."
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "rechnung",
+              "frage": "Nach dem Hubble-Lemaître-Gesetz gilt v = H₀ · d. Wie schnell entfernt sich eine Galaxie in 200 Megaparsec Entfernung, wenn H₀ = 70 km/s pro Mpc?",
+              "antwort": "70 km/s/Mpc · 200 Mpc = 14.000 km/s",
+              "erklaerung": "Je nach Messmethode ergeben sich für H₀ Werte zwischen etwa 67 und 73 – diese ungeklärte Abweichung heißt Hubble-Spannung.",
+              "ergebnis": 14000,
+              "einheit": "km/s"
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Das dunkle Universum",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Unsichtbare Masse",
+                "text": "1933 bemerkte Fritz Zwicky, dass sich die Galaxien im Coma-Haufen viel zu schnell bewegen – er vermutete „dunkle Materie“. In den 1970er-Jahren zeigte Vera Rubin, dass die Außenbereiche von Spiralgalaxien zu schnell rotieren, um nur von sichtbarer Masse zusammengehalten zu werden. Auch der Gravitationslinseneffekt verrät Dunkle Materie: Ihre Schwerkraft lenkt das Licht ferner Galaxien ab. Besonders anschaulich zeigt das der Bullet-Cluster („Geschosshaufen“), zwei zusammengestoßene Galaxienhaufen, bei denen die Masse vom sichtbaren Gas getrennt ist."
+              },
+              {
+                "ueberschrift": "Beschleunigte Expansion",
+                "text": "1998 fanden zwei Forscherteams mithilfe von Supernovae vom Typ Ia heraus, dass sich die Expansion des Universums beschleunigt. Die unbekannte Ursache nennt man Dunkle Energie. Als einfachste Erklärung gilt die kosmologische Konstante Λ, die Einstein schon 1917 in seine Gleichungen eingefügt hatte."
+              },
+              {
+                "ueberschrift": "Die kosmische Bilanz",
+                "text": "Nach den Messungen des Planck-Satelliten entfallen nur etwa 5 Prozent des gesamten Energieinhalts des Universums auf gewöhnliche Materie. Etwa 27 Prozent sind Dunkle Materie und etwa 68 Prozent Dunkle Energie."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Astronom schloss 1933 aus den Bewegungen im Coma-Galaxienhaufen auf „dunkle Materie“?",
+              "antwort": "Fritz Zwicky",
+              "falsch": [
+                "Walter Baade",
+                "Harlow Shapley",
+                "Arthur Eddington"
+              ],
+              "erklaerung": "Der Schweizer forschte am Caltech in Kalifornien."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche US-Astronomin lieferte in den 1970er-Jahren mit Rotationskurven von Galaxien starke Belege für Dunkle Materie?",
+              "antwort": "Vera Rubin",
+              "falsch": [
+                "Henrietta Leavitt",
+                "Cecilia Payne-Gaposchkin",
+                "Annie Jump Cannon"
+              ],
+              "erklaerung": "Nach ihr ist das Vera-C.-Rubin-Observatorium in Chile benannt."
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Zusammenstoß zweier Galaxienhaufen gilt als besonders anschaulicher Beleg für Dunkle Materie?",
+              "antwort": "der Bullet-Cluster („Geschosshaufen“)",
+              "falsch": [
+                "der Coma-Haufen",
+                "der Virgo-Haufen",
+                "die Antennen-Galaxien"
+              ],
+              "erklaerung": "Das Gas der Haufen wurde abgebremst, die per Linseneffekt kartierte Masse flog weiter."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Effekt verrät Dunkle Materie, weil ihre Schwerkraft das Licht ferner Galaxien ablenkt?",
+              "antwort": "Gravitationslinseneffekt",
+              "falsch": [
+                "Doppler-Effekt",
+                "Compton-Effekt",
+                "Zeeman-Effekt"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Mit welchen Objekten entdeckte man 1998 die beschleunigte Expansion des Universums?",
+              "antwort": "Supernovae vom Typ Ia",
+              "falsch": [
+                "Supernovae vom Typ II",
+                "Cepheiden",
+                "Pulsare"
+              ],
+              "erklaerung": "Dafür gab es 2011 den Physik-Nobelpreis für Perlmutter, Schmidt und Riess."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche Größe aus Einsteins Gleichungen gilt als einfachste Erklärung der Dunklen Energie?",
+              "antwort": "kosmologische Konstante (Λ)",
+              "falsch": [
+                "Gravitationskonstante (G)",
+                "Hubble-Konstante (H₀)",
+                "Planck-Konstante (h)"
+              ],
+              "erklaerung": "Einstein führte sie 1917 ein, um ein statisches Universum zu erhalten."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Welchen Anteil am Energieinhalt des Universums hat gewöhnliche Materie?",
+              "antwort": "etwa 5 Prozent",
+              "falsch": [
+                "etwa 1 Prozent",
+                "etwa 15 Prozent",
+                "etwa 50 Prozent"
+              ],
+              "erklaerung": "Alles, was wir sehen – Sterne, Gas, Planeten und wir selbst."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Welchen Anteil am Energieinhalt des Universums hat Dunkle Materie?",
+              "antwort": "etwa 27 Prozent",
+              "falsch": [
+                "etwa 12 Prozent",
+                "etwa 45 Prozent",
+                "etwa 55 Prozent"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "Welchen Anteil am Energieinhalt des Universums hat Dunkle Energie?",
+              "antwort": "etwa 68 Prozent",
+              "falsch": [
+                "etwa 18 Prozent",
+                "etwa 40 Prozent",
+                "etwa 90 Prozent"
+              ],
+              "erklaerung": "Merkhilfe: 5 + 27 + 68 = 100."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Schwarze Löcher & Exoten",
+      "haustyp": "labor",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Saugen Schwarze Löcher alles in ihrer Umgebung ein?",
+          "antwort": "Nein – aus sicherer Entfernung ziehen sie wie jede andere Masse."
+        },
+        {
+          "frage": "Was würde mit der Erdbahn passieren, wenn die Sonne zu einem gleich schweren Schwarzen Loch würde?",
+          "antwort": "Nichts – die Erde würde weiterkreisen, nur wäre es dunkel und kalt."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Am Ereignishorizont",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Grenze ohne Rückkehr",
+                "text": "Ein Schwarzes Loch ist so stark konzentrierte Masse, dass innerhalb einer Grenze, des Ereignishorizonts, nicht einmal Licht entkommen kann. Die erste exakte Lösung der Einstein-Gleichungen, die so ein Objekt beschreibt, fand Karl Schwarzschild 1916. Im Zentrum sagt die Theorie eine Singularität voraus – einen Punkt unendlicher Dichte."
+              },
+              {
+                "ueberschrift": "Größe und Entstehung",
+                "text": "Der Schwarzschild-Radius wächst proportional zur Masse; als Faustregel gilt etwa 3 Kilometer pro Sonnenmasse. Stellare Schwarze Löcher entstehen, wenn ein sehr massereicher Stern am Ende seines Lebens kollabiert. Als erster überzeugender Kandidat galt ab den 1970er-Jahren Cygnus X-1, ein Röntgen-Doppelsternsystem im Sternbild Schwan."
+              },
+              {
+                "ueberschrift": "Seltsame Effekte",
+                "text": "Nahe einem Schwarzen Loch ziehen Gezeitenkräfte einfallende Körper in die Länge – die Spaghettifizierung. Ein ferner Beobachter sieht ein hineinfallendes Objekt immer langsamer und röter werden. Stephen Hawking sagte 1974 voraus, dass Schwarze Löcher eine schwache Strahlung abgeben und so über unvorstellbar lange Zeiten „verdampfen“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Grenze, hinter der nicht einmal Licht einem Schwarzen Loch entkommt?",
+              "antwort": "Ereignishorizont",
+              "falsch": [
+                "Photonensphäre",
+                "Ergosphäre",
+                "Roche-Grenze"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer fand 1916 die erste exakte Lösung der Einstein-Gleichungen, die ein Schwarzes Loch beschreibt?",
+              "antwort": "Karl Schwarzschild",
+              "falsch": [
+                "Albert Einstein",
+                "Roy Kerr",
+                "Subrahmanyan Chandrasekhar"
+              ],
+              "erklaerung": "Er berechnete sie als Soldat im Ersten Weltkrieg und starb noch im selben Jahr."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man den Punkt unendlicher Dichte, den die Theorie im Zentrum eines Schwarzen Lochs vorhersagt?",
+              "antwort": "Singularität",
+              "falsch": [
+                "Wurmloch",
+                "Weißes Loch",
+                "Neutronenkern"
+              ],
+              "erklaerung": "Vermutlich zeigt sie nur, wo die bekannte Physik an ihre Grenzen stößt."
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "rechnung",
+              "frage": "Faustregel: Der Schwarzschild-Radius beträgt etwa 3 km pro Sonnenmasse. Wie groß ist er bei einem Schwarzen Loch mit 10 Sonnenmassen?",
+              "antwort": "3 km · 10 = 30 km",
+              "erklaerung": "Die Erde müsste man dafür auf etwa 9 Millimeter zusammenpressen.",
+              "ergebnis": 30,
+              "einheit": "km"
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Röntgen-Doppelsternsystem im Sternbild Schwan galt ab den 1970er-Jahren als erster überzeugender Kandidat für ein Schwarzes Loch?",
+              "antwort": "Cygnus X-1",
+              "falsch": [
+                "Cygnus A",
+                "Scorpius X-1",
+                "Vela X-1"
+              ],
+              "erklaerung": "Stephen Hawking wettete mit Kip Thorne dagegen – und gab die Wette 1990 verloren."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Langziehen eines Körpers durch Gezeitenkräfte nahe einem Schwarzen Loch?",
+              "antwort": "Spaghettifizierung",
+              "falsch": [
+                "Zeitdilatation",
+                "Lense-Thirring-Effekt",
+                "Gravitationsrotverschiebung"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Was sieht ein ferner Beobachter, wenn ein Objekt auf den Ereignishorizont zufällt?",
+              "antwort": "Es wird immer langsamer und röter.",
+              "falsch": [
+                "Es wird immer schneller und blauer.",
+                "Es verschwindet schlagartig im Horizont.",
+                "Es leuchtet immer heller und weißer."
+              ],
+              "erklaerung": "Grund ist die extreme Zeitdehnung im starken Schwerefeld."
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche 1974 vorhergesagte Strahlung lässt Schwarze Löcher langsam „verdampfen“?",
+              "antwort": "Hawking-Strahlung",
+              "falsch": [
+                "Tscherenkow-Strahlung",
+                "Synchrotronstrahlung",
+                "Bremsstrahlung"
+              ],
+              "erklaerung": "Bei großen Schwarzen Löchern ist sie viel zu schwach, um sie zu messen."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Monster im Zentrum",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sagittarius A*",
+                "text": "Im Zentrum der Milchstraße sitzt das supermassereiche Schwarze Loch Sagittarius A* mit etwa 4 Millionen Sonnenmassen; benannt ist es nach dem Sternbild Schütze (lateinisch Sagittarius), in dem das Zentrum von der Erde aus liegt. Seine Masse wurde aus den Bahnen von Sternen bestimmt, die es eng umkreisen, etwa dem Stern S2. Für diesen Nachweis erhielten Reinhard Genzel vom Max-Planck-Institut für extraterrestrische Physik und Andrea Ghez 2020 den Physik-Nobelpreis."
+              },
+              {
+                "ueberschrift": "Das erste Foto",
+                "text": "2019 veröffentlichte das Event Horizon Telescope, ein weltweiter Verbund von Radioteleskopen, das erste Bild eines Schwarzen Lochs: den „Schatten“ von M87* in der Galaxie Messier 87. 2022 folgte das Bild von Sagittarius A*."
+              },
+              {
+                "ueberschrift": "Quasare",
+                "text": "Strömt Materie in ein supermassereiches Schwarzes Loch, sammelt sie sich in einer heißen, rotierenden Akkretionsscheibe. Besonders aktive Galaxienkerne leuchten dann heller als ganze Galaxien – man nennt sie Quasare. Das Kunstwort steht für „quasistellare Radioquelle“, weil sie im Teleskop wie Sterne aussehen. Als erster wurde 1963 der Quasar 3C 273 als extrem fernes Objekt erkannt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet der Name des Sternbilds „Sagittarius“, nach dem Sagittarius A* benannt ist?",
+              "antwort": "der Schütze",
+              "falsch": [
+                "der Pfeil",
+                "der Skorpion",
+                "der Steinbock"
+              ],
+              "erklaerung": "Von der Erde aus gesehen liegt das Zentrum der Milchstraße in diesem Sternbild."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Masse hat Sagittarius A* ungefähr?",
+              "antwort": "etwa 4 Millionen Sonnenmassen",
+              "falsch": [
+                "etwa 400 Sonnenmassen",
+                "etwa 4.000 Sonnenmassen",
+                "etwa 4 Milliarden Sonnenmassen"
+              ]
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Woraus wurde die Masse von Sagittarius A* bestimmt?",
+              "antwort": "aus den Bahnen eng umlaufender Sterne",
+              "falsch": [
+                "aus der Stärke seiner Röntgenstrahlung",
+                "aus der Rotverschiebung seines Lichts",
+                "aus seiner Hawking-Strahlung"
+              ],
+              "erklaerung": "Der Stern S2 braucht für einen Umlauf nur etwa 16 Jahre."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche zwei Astronomen erhielten 2020 den Physik-Nobelpreis für die Entdeckung des supermassereichen Objekts im Zentrum der Milchstraße?",
+              "antwort": "Reinhard Genzel und Andrea Ghez",
+              "falsch": [
+                "Kip Thorne und Rainer Weiss",
+                "Michel Mayor und Didier Queloz",
+                "Saul Perlmutter und Adam Riess"
+              ],
+              "erklaerung": "Die andere Hälfte des Preises ging an den Theoretiker Roger Penrose."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Welcher weltweite Verbund von Radioteleskopen veröffentlichte 2019 das erste Bild eines Schwarzen Lochs?",
+              "antwort": "das Event Horizon Telescope",
+              "falsch": [
+                "das Very Large Array",
+                "das Square Kilometre Array",
+                "das Deep Space Network"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Schwarze Loch war auf dem ersten Foto von 2019 zu sehen?",
+              "antwort": "M87* in der Galaxie Messier 87",
+              "falsch": [
+                "Sagittarius A* in der Milchstraße",
+                "M31* in der Andromedagalaxie",
+                "Cygnus X-1 in der Milchstraße"
+              ],
+              "erklaerung": "Es hat rund 6,5 Milliarden Sonnenmassen."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die heiße, rotierende Scheibe aus Materie, die in ein Schwarzes Loch strömt?",
+              "antwort": "Akkretionsscheibe",
+              "falsch": [
+                "protoplanetare Scheibe",
+                "Photonenring",
+                "Trümmerscheibe"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Quasar wurde 1963 als erster als extrem fernes Objekt erkannt?",
+              "antwort": "3C 273",
+              "falsch": [
+                "Cygnus A",
+                "Centaurus A",
+                "Virgo A"
+              ],
+              "erklaerung": "Maarten Schmidt deutete seine Spektrallinien als starke Rotverschiebung."
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Wofür steht das Kunstwort „Quasar“?",
+              "antwort": "quasistellare Radioquelle",
+              "falsch": [
+                "quasistellare Röntgenquelle",
+                "quantenartige Sternquelle",
+                "quasistatische Radioquelle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Pulsare & Wellen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Neutronensterne und Pulsare",
+                "text": "Ein Neutronenstern ist der extrem dichte Rest einer Supernova: rund 1 bis 2 Sonnenmassen auf nur etwa 20 Kilometer Durchmesser. Dreht er sich schnell und sendet gebündelte Strahlung aus, die wie der Kegel eines Leuchtturms über die Erde streicht, nennt man ihn Pulsar. Ein berühmtes Beispiel sitzt im Krebsnebel, dem Überrest einer Supernova, die chinesische Astronomen 1054 beobachteten. Neutronensterne mit extrem starkem Magnetfeld heißen Magnetare."
+              },
+              {
+                "ueberschrift": "Kleine grüne Männchen",
+                "text": "Den ersten Pulsar entdeckte 1967 die Doktorandin Jocelyn Bell Burnell in Cambridge. Weil die Pulse so regelmäßig waren, bekam das Signal scherzhaft den Namen LGM-1 – „Little Green Men“."
+              },
+              {
+                "ueberschrift": "Wellen in der Raumzeit",
+                "text": "Albert Einstein sagte Gravitationswellen 1916 voraus. Am 14. September 2015 wies das LIGO-Observatorium in den USA sie erstmals direkt nach; die Quelle waren zwei verschmelzende Schwarze Löcher. 2017 beobachtete man auch die Verschmelzung zweier Neutronensterne samt Lichtblitz, einer Kilonova, in der schwere Elemente wie Gold entstehen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Welchen Durchmesser hat ein Neutronenstern typischerweise?",
+              "antwort": "etwa 20 Kilometer",
+              "falsch": [
+                "etwa 2 Kilometer",
+                "etwa 200 Kilometer",
+                "etwa 2.000 Kilometer"
+              ],
+              "erklaerung": "Ein Teelöffel seiner Materie wöge grob geschätzt eine Milliarde Tonnen oder mehr."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "In welchem Nebel, dem Überrest der 1054 beobachteten Supernova, sitzt ein bekannter Pulsar?",
+              "antwort": "im Krebsnebel",
+              "falsch": [
+                "im Orionnebel",
+                "im Ringnebel",
+                "im Pferdekopfnebel"
+              ],
+              "erklaerung": "Er dreht sich etwa 30-mal pro Sekunde."
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt ein Neutronenstern mit extrem starkem Magnetfeld?",
+              "antwort": "Magnetar",
+              "falsch": [
+                "Blazar",
+                "Weißer Zwerg",
+                "Brauner Zwerg"
+              ]
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Doktorandin entdeckte 1967 den ersten Pulsar?",
+              "antwort": "Jocelyn Bell Burnell",
+              "falsch": [
+                "Vera Rubin",
+                "Carolyn Porco",
+                "Henrietta Leavitt"
+              ],
+              "erklaerung": "Den Nobelpreis 1974 erhielt unter anderem ihr Doktorvater Antony Hewish – das wurde viel kritisiert."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Welchen scherzhaften Namen bekam das erste Pulsarsignal?",
+              "antwort": "LGM-1 („Little Green Men“)",
+              "falsch": [
+                "ET-1 („Extra-Terrestrial“)",
+                "SOS-1 („Save Our Souls“)",
+                "UFO-1 („Unidentified Flying Object“)"
+              ]
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Welches Observatorium wies 2015 erstmals Gravitationswellen direkt nach?",
+              "antwort": "LIGO in den USA",
+              "falsch": [
+                "Virgo in Italien",
+                "GEO600 in Deutschland",
+                "KAGRA in Japan"
+              ],
+              "erklaerung": "Dafür gab es 2017 den Physik-Nobelpreis."
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Ereignis erzeugte die 2015 erstmals gemessenen Gravitationswellen?",
+              "antwort": "zwei verschmelzende Schwarze Löcher",
+              "falsch": [
+                "zwei verschmelzende Neutronensterne",
+                "eine Supernova in der Milchstraße",
+                "ein Gammablitz in einer fernen Galaxie"
+              ],
+              "erklaerung": "Einstein hatte solche Wellen schon 1916 vorhergesagt."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man den Lichtblitz bei der Verschmelzung zweier Neutronensterne?",
+              "antwort": "Kilonova",
+              "falsch": [
+                "Hypernova",
+                "Nova",
+                "Mikronova"
+              ],
+              "erklaerung": "In ihr entstehen schwere Elemente wie Gold und Platin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Raumfahrt-Geschichte",
+      "haustyp": "werkstatt",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Wo beginnt eigentlich der Weltraum?",
+          "antwort": "Meist zieht man die Grenze bei 100 Kilometern Höhe, der Kármán-Linie."
+        },
+        {
+          "frage": "Warum starten Raketen bevorzugt nach Osten?",
+          "antwort": "Sie nutzen den Schwung der Erddrehung."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Wettlauf ins All",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Sputnik-Schock",
+                "text": "Am 4. Oktober 1957 startete die Sowjetunion mit Sputnik 1 den ersten künstlichen Satelliten. Im Westen löste das den „Sputnik-Schock“ aus; die USA gründeten 1958 die Raumfahrtbehörde NASA. Schon im November 1957 umkreiste die Hündin Laika an Bord von Sputnik 2 als erstes Lebewesen die Erde. Hinter den sowjetischen Erfolgen stand der geheim gehaltene Chefkonstrukteur Sergei Koroljow."
+              },
+              {
+                "ueberschrift": "Menschen im Orbit",
+                "text": "Am 12. April 1961 umrundete Juri Gagarin mit Wostok 1 die Erde – der Flug dauerte nur etwa 108 Minuten. Wenige Wochen später flog Alan Shepard als erster Amerikaner ins All. 1963 folgte mit Valentina Tereschkowa die erste Frau, 1965 stieg Alexei Leonow zum ersten Weltraumspaziergang aus."
+              },
+              {
+                "ueberschrift": "Ziel Mond",
+                "text": "Im Mai 1961 gab US-Präsident John F. Kennedy das Ziel aus, noch im selben Jahrzehnt Menschen auf den Mond und sicher zurück zu bringen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche US-Behörde wurde 1958 als Reaktion auf den Sputnik-Schock gegründet?",
+              "antwort": "die NASA",
+              "falsch": [
+                "die ESA",
+                "die NOAA",
+                "das JPL"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Lebewesen umkreiste 1957 als erstes die Erde?",
+              "antwort": "die Hündin Laika",
+              "falsch": [
+                "die Hündin Strelka",
+                "der Schimpanse Ham",
+                "der Affe Albert II"
+              ],
+              "erklaerung": "Eine Rückkehr war bei Sputnik 2 nicht vorgesehen; Laika starb nach heutigem Wissen schon nach wenigen Stunden an Überhitzung."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Wer war der geheim gehaltene Chefkonstrukteur des sowjetischen Raumfahrtprogramms?",
+              "antwort": "Sergei Koroljow",
+              "falsch": [
+                "Konstantin Ziolkowski",
+                "Hermann Oberth",
+                "Juri Kondratjuk"
+              ],
+              "erklaerung": "Sein Name wurde erst nach seinem Tod 1966 öffentlich bekannt."
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Raumschiff umrundete Juri Gagarin 1961 die Erde?",
+              "antwort": "Wostok 1",
+              "falsch": [
+                "Sojus 1",
+                "Woschod 1",
+                "Mercury 3"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie lange dauerte Juri Gagarins Flug um die Erde?",
+              "antwort": "etwa 108 Minuten",
+              "falsch": [
+                "etwa 15 Minuten",
+                "etwa 8 Stunden",
+                "etwa 25 Stunden"
+              ],
+              "erklaerung": "Eine einzige Erdumrundung – gelandet ist er am Fallschirm, getrennt von seiner Kapsel."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer flog 1963 als erste Frau ins All?",
+              "antwort": "Valentina Tereschkowa",
+              "falsch": [
+                "Swetlana Sawizkaja",
+                "Sally Ride",
+                "Eileen Collins"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Wer unternahm 1965 den ersten Weltraumspaziergang?",
+              "antwort": "Alexei Leonow",
+              "falsch": [
+                "Ed White",
+                "German Titow",
+                "Wladimir Komarow"
+              ],
+              "erklaerung": "Sein Anzug blähte sich so auf, dass er kaum zurück in die Luftschleuse kam."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Welcher US-Präsident gab 1961 das Ziel einer Mondlandung noch im selben Jahrzehnt aus?",
+              "antwort": "John F. Kennedy",
+              "falsch": [
+                "Dwight D. Eisenhower",
+                "Lyndon B. Johnson",
+                "Richard Nixon"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Mond & Shuttle",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Apollo",
+                "text": "Die Riesenrakete Saturn V brachte die Apollo-Astronauten zum Mond; ihre Entwicklung leitete der deutschstämmige Ingenieur Wernher von Braun. Bei Apollo 11 landeten Neil Armstrong und Buzz Aldrin am 20. Juli 1969 mit der Mondfähre „Eagle“, während Michael Collins im Kommandomodul „Columbia“ den Mond umkreiste."
+              },
+              {
+                "ueberschrift": "Höhen und Tiefen",
+                "text": "1970 musste Apollo 13 nach der Explosion eines Sauerstofftanks abgebrochen werden; die Crew kehrte dennoch sicher zurück. Im Apollo-Programm betraten insgesamt zwölf Menschen den Mond. Apollo 17 war im Dezember 1972 die letzte Mondlandung des Programms."
+              },
+              {
+                "ueberschrift": "Das Space Shuttle",
+                "text": "Den ersten Space-Shuttle-Flug absolvierte 1981 der Orbiter Columbia. 1986 zerbrach die Challenger kurz nach dem Start, 2003 verunglückte die Columbia beim Wiedereintritt."
+              },
+              {
+                "ueberschrift": "Deutsche im All",
+                "text": "1978 flog Sigmund Jähn aus der DDR mit einem sowjetischen Sojus-Raumschiff als erster Deutscher ins All. Ulf Merbold folgte 1983 als erster Westdeutscher an Bord eines Space Shuttles."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Rakete brachte die Apollo-Astronauten zum Mond?",
+              "antwort": "die Saturn V",
+              "falsch": [
+                "die Titan II",
+                "die Atlas V",
+                "die Saturn IB"
+              ],
+              "erklaerung": "Mit rund 110 Metern Höhe ist sie eine der größten je gestarteten Raketen."
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher deutschstämmige Ingenieur leitete die Entwicklung der Saturn V?",
+              "antwort": "Wernher von Braun",
+              "falsch": [
+                "Hermann Oberth",
+                "Walter Dornberger",
+                "Krafft Ehricke"
+              ]
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die Mondlandefähre von Apollo 11?",
+              "antwort": "Eagle",
+              "falsch": [
+                "Falcon",
+                "Spider",
+                "Intrepid"
+              ],
+              "erklaerung": "„The Eagle has landed“, funkte Armstrong nach der Landung."
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Apollo-11-Astronaut blieb im Kommandomodul im Mondorbit?",
+              "antwort": "Michael Collins",
+              "falsch": [
+                "Buzz Aldrin",
+                "Jim Lovell",
+                "Gene Cernan"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Apollo-Mission musste 1970 nach der Explosion eines Sauerstofftanks abgebrochen werden?",
+              "antwort": "Apollo 13",
+              "falsch": [
+                "Apollo 12",
+                "Apollo 14",
+                "Apollo 15"
+              ]
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie viele Menschen haben im Apollo-Programm den Mond betreten?",
+              "antwort": "zwölf Menschen",
+              "falsch": [
+                "sechs Menschen",
+                "achtzehn Menschen",
+                "vierundzwanzig Menschen"
+              ],
+              "erklaerung": "Sechs Landungen mit je zwei Astronauten auf der Oberfläche."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche Mission war im Dezember 1972 die letzte Mondlandung des Apollo-Programms?",
+              "antwort": "Apollo 17",
+              "falsch": [
+                "Apollo 15",
+                "Apollo 16",
+                "Apollo 18"
+              ]
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Orbiter flog 1981 den ersten Space-Shuttle-Flug?",
+              "antwort": "Columbia",
+              "falsch": [
+                "Challenger",
+                "Discovery",
+                "Enterprise"
+              ],
+              "erklaerung": "Genau 20 Jahre nach Gagarins Flug, am 12. April 1981."
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "Wer flog 1978 als erster Deutscher ins All?",
+              "antwort": "Sigmund Jähn",
+              "falsch": [
+                "Ulf Merbold",
+                "Reinhard Furrer",
+                "Thomas Reiter"
+              ],
+              "erklaerung": "Er startete von Baikonur aus zur sowjetischen Raumstation Saljut 6."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Stationen & Sonden",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Häuser im Orbit",
+                "text": "Die erste Raumstation der Welt war die sowjetische Saljut 1 von 1971. Von 1986 bis 2001 umkreiste die Station Mir die Erde. Den Grundstein der Internationalen Raumstation ISS legte 1998 das russische Modul Sarja; im November 2000 zog die erste Langzeitbesatzung ein."
+              },
+              {
+                "ueberschrift": "Hubble",
+                "text": "Das Weltraumteleskop Hubble startete 1990 – und lieferte zunächst unscharfe Bilder, weil sein Hauptspiegel minimal falsch geschliffen war. 1993 bauten Astronauten bei einer Shuttle-Mission eine Korrekturoptik ein."
+              },
+              {
+                "ueberschrift": "Boten ins Sonnensystem",
+                "text": "Die Raumsonde Voyager 1 startete 1977 und erreichte 2012 als erstes von Menschen gebautes Objekt den interstellaren Raum. Beide Voyager-Sonden tragen eine vergoldete Schallplatte mit Bildern und Klängen der Erde, die „Golden Record“. 2014 setzte die ESA-Sonde Rosetta den Lander Philae auf einem Kometen ab."
+              },
+              {
+                "ueberschrift": "Auf dem Mars",
+                "text": "1997 fuhr mit Sojourner der erste Rover über den Mars. 2021 flog dort der Mini-Hubschrauber Ingenuity als erstes motorisiertes Fluggerät auf einem anderen Planeten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die erste Raumstation der Welt (1971)?",
+              "antwort": "Saljut 1",
+              "falsch": [
+                "Skylab",
+                "Saljut 7",
+                "Tiangong 1"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche Raumstation umkreiste die Erde von 1986 bis 2001?",
+              "antwort": "Mir",
+              "falsch": [
+                "Skylab",
+                "Saljut 7",
+                "Tiangong 2"
+              ],
+              "erklaerung": "Der Name bedeutet auf Russisch „Frieden“ – und auch „Welt“."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie hieß das erste Modul der ISS, gestartet 1998?",
+              "antwort": "Sarja",
+              "falsch": [
+                "Unity",
+                "Swesda",
+                "Columbus"
+              ],
+              "erklaerung": "Der russische Name bedeutet „Morgenröte“."
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Welches Problem hatte das Hubble-Weltraumteleskop nach seinem Start 1990?",
+              "antwort": "einen falsch geschliffenen Hauptspiegel",
+              "falsch": [
+                "eine falsch berechnete Umlaufbahn",
+                "einen undichten Kühlmitteltank",
+                "eine verklemmte Schutzklappe"
+              ],
+              "erklaerung": "Der Spiegelrand war nur um rund 2 Mikrometer zu flach – ein Bruchteil der Dicke eines Haares."
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Welche Raumsonde erreichte 2012 als erstes von Menschen gebautes Objekt den interstellaren Raum?",
+              "antwort": "Voyager 1",
+              "falsch": [
+                "Voyager 2",
+                "Pioneer 10",
+                "New Horizons"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche Botschaft tragen die Voyager-Sonden für mögliche Außerirdische mit?",
+              "antwort": "eine vergoldete Schallplatte",
+              "falsch": [
+                "eine Titankapsel mit Erdproben",
+                "ein Mikrofilm mit Lexikontexten",
+                "ein Funkfeuer mit Primzahlen"
+              ],
+              "erklaerung": "Darauf sind unter anderem gesprochene Grüße in 55 Sprachen und Musik von Bach bis Chuck Berry."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie hieß der Lander, den die ESA-Sonde Rosetta 2014 auf einem Kometen absetzte?",
+              "antwort": "Philae",
+              "falsch": [
+                "Huygens",
+                "Beagle 2",
+                "MASCOT"
+              ],
+              "erklaerung": "Der Komet heißt 67P/Tschurjumow-Gerassimenko."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie hieß der erste Rover, der 1997 über den Mars fuhr?",
+              "antwort": "Sojourner",
+              "falsch": [
+                "Spirit",
+                "Opportunity",
+                "Curiosity"
+              ]
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Mini-Hubschrauber flog 2021 als erstes motorisiertes Fluggerät auf einem anderen Planeten?",
+              "antwort": "Ingenuity",
+              "falsch": [
+                "Dragonfly",
+                "Zhurong",
+                "Phoenix"
+              ],
+              "erklaerung": "Er reiste mit dem Rover Perseverance zum Mars."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Teleskope & Beobachtung",
+      "haustyp": "observatorium",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Kommt es bei einem Teleskop vor allem auf die Vergrößerung an?",
+          "antwort": "Nein – entscheidend ist die Öffnung, also wie viel Licht es sammelt."
+        },
+        {
+          "frage": "Warum funkeln Sterne, Planeten aber kaum?",
+          "antwort": "Sterne sind punktförmig, daher stört die Luftunruhe ihr Licht stärker."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Linsen & Spiegel",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die ersten Fernrohre",
+                "text": "1608 beantragte der Brillenmacher Hans Lipperhey in den Niederlanden ein Patent auf das Fernrohr. Galileo Galilei entdeckte 1610 mit einem selbst gebauten Teleskop die vier großen Jupitermonde. Außerdem sah er, dass die Venus vollständige Phasen wie der Mond zeigt – ein starkes Argument dafür, dass sie die Sonne umkreist."
+              },
+              {
+                "ueberschrift": "Refraktor oder Reflektor",
+                "text": "Ein Refraktor sammelt das Licht mit Linsen, ein Reflektor mit einem Hohlspiegel. Linsen brechen verschiedene Farben unterschiedlich stark und erzeugen farbige Ränder – die chromatische Aberration. Deshalb baute Isaac Newton 1668 das erste brauchbare Spiegelteleskop. Die größten Teleskope sind Spiegelteleskope, denn sehr große Linsen würden unter ihrem eigenen Gewicht durchhängen."
+              },
+              {
+                "ueberschrift": "Gegen Flimmern und Streulicht",
+                "text": "Luftunruhe in der Atmosphäre lässt Sterne flimmern; die adaptive Optik gleicht das mit blitzschnell verformbaren Spiegeln aus. Ein weiterer Feind der Beobachtung ist die Lichtverschmutzung: die Aufhellung des Nachthimmels durch künstliche Beleuchtung."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Brillenmacher beantragte 1608 in den Niederlanden ein Patent auf das Fernrohr?",
+              "antwort": "Hans Lipperhey",
+              "falsch": [
+                "Christiaan Huygens",
+                "Antoni van Leeuwenhoek",
+                "Willebrord Snellius"
+              ],
+              "erklaerung": "Er bekam es nicht – andere beanspruchten die Erfindung ebenfalls."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Was entdeckte Galileo Galilei 1610 mit seinem Fernrohr am Jupiter?",
+              "antwort": "die vier großen Jupitermonde",
+              "falsch": [
+                "die Ringe des Jupiter",
+                "den Großen Roten Fleck",
+                "die Abplattung des Planeten"
+              ],
+              "erklaerung": "Io, Europa, Ganymed und Kallisto heißen deshalb Galileische Monde."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche Beobachtung Galileis an der Venus sprach für das heliozentrische Weltbild?",
+              "antwort": "ihre vollständigen Phasen wie beim Mond",
+              "falsch": [
+                "ihre dichte Wolkendecke",
+                "ihre rückläufige Eigendrehung",
+                "ihre Krater und Gebirge"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Womit sammelt ein Reflektor das Licht?",
+              "antwort": "mit einem Hohlspiegel",
+              "falsch": [
+                "mit einer Sammellinse",
+                "mit einem Prisma",
+                "mit einem Wölbspiegel"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Abbildungsfehler von Linsen, der farbige Ränder erzeugt?",
+              "antwort": "chromatische Aberration",
+              "falsch": [
+                "sphärische Aberration",
+                "Astigmatismus",
+                "Vignettierung"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer baute 1668 das erste brauchbare Spiegelteleskop?",
+              "antwort": "Isaac Newton",
+              "falsch": [
+                "Johannes Kepler",
+                "William Herschel",
+                "Christiaan Huygens"
+              ],
+              "erklaerung": "Er wollte damit die Farbfehler der Linsenfernrohre umgehen."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Warum sind die größten Teleskope Spiegel- und keine Linsenteleskope?",
+              "antwort": "Große Linsen hängen unter ihrem Gewicht durch.",
+              "falsch": [
+                "Große Linsen vergrößern zu stark.",
+                "Große Linsen beschlagen in kalten Nächten.",
+                "Große Linsen spiegeln das Licht zurück."
+              ],
+              "erklaerung": "Ein Spiegel lässt sich von hinten abstützen, eine Linse nur am Rand."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Technik gleicht das Flimmern der Atmosphäre mit verformbaren Spiegeln aus?",
+              "antwort": "adaptive Optik",
+              "falsch": [
+                "Interferometrie",
+                "Spektroskopie",
+                "Koronografie"
+              ]
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Aufhellung des Nachthimmels durch künstliche Beleuchtung?",
+              "antwort": "Lichtverschmutzung",
+              "falsch": [
+                "Luftunruhe",
+                "Zodiakallicht",
+                "Extinktion"
+              ],
+              "erklaerung": "Sternwarten baut man deshalb fern von Städten, etwa in der chilenischen Atacama-Wüste."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Licht entschlüsseln",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Spektren",
+                "text": "1814 katalogisierte der deutsche Optiker Joseph von Fraunhofer Hunderte dunkle Linien im Sonnenspektrum, die Fraunhofer-Linien. Um 1859 erkannten Gustav Kirchhoff und Robert Bunsen in Heidelberg, dass jedes Element seine eigenen Linien hat – so verrät die Spektralanalyse die chemische Zusammensetzung eines Sterns. 1868 fand man auf diese Weise im Sonnenspektrum ein unbekanntes Element: Helium, das erst 1895 auch auf der Erde nachgewiesen wurde."
+              },
+              {
+                "ueberschrift": "Radioastronomie",
+                "text": "Anfang der 1930er-Jahre entdeckte der US-Ingenieur Karl Jansky zufällig Radiowellen aus der Milchstraße und begründete damit die Radioastronomie. In Deutschland steht seit 1972 in Effelsberg in der Eifel ein Radioteleskop mit 100 Metern Durchmesser."
+              },
+              {
+                "ueberschrift": "James Webb",
+                "text": "Das James-Webb-Weltraumteleskop startete am 25. Dezember 2021 mit einer europäischen Ariane-5-Rakete. Es beobachtet vor allem im Infraroten und ist am Lagrange-Punkt L2 stationiert, rund 1,5 Millionen Kilometer von der Erde entfernt. Sein 6,5-Meter-Hauptspiegel besteht aus 18 vergoldeten Sechseck-Segmenten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die dunklen Linien im Sonnenspektrum, die ein deutscher Optiker 1814 katalogisierte?",
+              "antwort": "Fraunhofer-Linien",
+              "falsch": [
+                "Kirchhoff-Linien",
+                "Lyman-Linien",
+                "Newton-Linien"
+              ]
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Was verrät die Spektralanalyse vor allem über einen Stern?",
+              "antwort": "seine chemische Zusammensetzung",
+              "falsch": [
+                "seine genaue Entfernung",
+                "seine Masse",
+                "seinen Durchmesser"
+              ],
+              "erklaerung": "Grundlage sind die Arbeiten von Kirchhoff und Bunsen in Heidelberg um 1859."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Element wurde 1868 zuerst im Sonnenspektrum entdeckt, bevor man es auf der Erde fand?",
+              "antwort": "Helium",
+              "falsch": [
+                "Neon",
+                "Argon",
+                "Wasserstoff"
+              ],
+              "erklaerung": "Der Name kommt von „Helios“, griechisch für Sonne."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Wer entdeckte Anfang der 1930er-Jahre Radiowellen aus der Milchstraße?",
+              "antwort": "Karl Jansky",
+              "falsch": [
+                "Grote Reber",
+                "Heinrich Hertz",
+                "Guglielmo Marconi"
+              ],
+              "erklaerung": "Nach ihm ist eine Einheit der Radioastronomie benannt, das Jansky."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Wo steht Deutschlands großes 100-Meter-Radioteleskop?",
+              "antwort": "in Effelsberg in der Eifel",
+              "falsch": [
+                "auf dem Brocken im Harz",
+                "in Sonneberg in Thüringen",
+                "auf dem Wendelstein in Bayern"
+              ]
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "In welchem Wellenlängenbereich beobachtet das James-Webb-Teleskop vor allem?",
+              "antwort": "im Infraroten",
+              "falsch": [
+                "im Röntgenbereich",
+                "im Radiobereich",
+                "im Ultravioletten"
+              ],
+              "erklaerung": "So blickt es durch Staubwolken und erfasst das stark rotverschobene Licht früher Galaxien."
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Wo ist das James-Webb-Teleskop stationiert?",
+              "antwort": "am Lagrange-Punkt L2",
+              "falsch": [
+                "am Lagrange-Punkt L1",
+                "in einer niedrigen Erdumlaufbahn",
+                "auf der Mondrückseite"
+              ]
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Woraus besteht der Hauptspiegel des James-Webb-Teleskops?",
+              "antwort": "aus 18 vergoldeten Sechseck-Segmenten",
+              "falsch": [
+                "aus 36 versilberten Sechseck-Segmenten",
+                "aus einem einzigen vergoldeten Glasspiegel",
+                "aus 7 runden Aluminium-Segmenten"
+              ]
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Rakete startete das James-Webb-Teleskop 2021?",
+              "antwort": "mit einer europäischen Ariane 5",
+              "falsch": [
+                "mit einer amerikanischen Falcon 9",
+                "mit einer russischen Sojus",
+                "mit einer amerikanischen Atlas V"
+              ],
+              "erklaerung": "Gestartet wurde vom Weltraumbahnhof Kourou in Französisch-Guayana."
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Entfernungen messen",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Kosmische Maßstäbe",
+                "text": "Die Astronomische Einheit (AE) ist die mittlere Entfernung zwischen Erde und Sonne, rund 150 Millionen Kilometer. Ein Lichtjahr ist die Strecke, die Licht in einem Jahr zurücklegt: etwa 9,5 Billionen Kilometer. Bei rund 300.000 km/s Lichtgeschwindigkeit braucht Sonnenlicht gut 8 Minuten bis zur Erde, das Licht vom Mond nur etwa 1,3 Sekunden."
+              },
+              {
+                "ueberschrift": "Das Parsec",
+                "text": "Das Parsec ist eine Kurzform von „Parallaxensekunde“: die Entfernung, aus der der Erdbahnradius von 1 AE unter einem Winkel von einer Bogensekunde erscheint. Ein Parsec sind etwa 3,26 Lichtjahre. Die erste gemessene Sternparallaxe veröffentlichte 1838 der deutsche Astronom Friedrich Wilhelm Bessel. Aus der Parallaxe p in Bogensekunden folgt die Entfernung einfach als d = 1/p in Parsec."
+              },
+              {
+                "ueberschrift": "Sterne vermessen",
+                "text": "Der sonnennächste Stern Proxima Centauri ist etwa 4,2 Lichtjahre entfernt. Die ESA-Mission Gaia vermaß ab 2013 die Positionen und Parallaxen von mehr als einer Milliarde Sternen und schuf so eine riesige 3D-Karte der Milchstraße."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Was ist eine Astronomische Einheit (AE)?",
+              "antwort": "die mittlere Entfernung Erde–Sonne",
+              "falsch": [
+                "die mittlere Entfernung Erde–Mond",
+                "die mittlere Entfernung Sonne–Neptun",
+                "der Durchmesser der Sonne"
+              ],
+              "erklaerung": "Rund 150 Millionen Kilometer."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie lange braucht Licht vom Mond zur Erde?",
+              "antwort": "etwa 1,3 Sekunden",
+              "falsch": [
+                "etwa 0,1 Sekunden",
+                "etwa 13 Sekunden",
+                "etwa 8 Minuten"
+              ],
+              "erklaerung": "Deshalb gab es bei Funkgesprächen mit den Apollo-Astronauten spürbare Pausen."
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "rechnung",
+              "frage": "Die Sonne ist rund 150.000.000 km entfernt, Licht legt etwa 300.000 km pro Sekunde zurück. Wie viele Sekunden braucht das Sonnenlicht zur Erde?",
+              "antwort": "150.000.000 km : 300.000 km/s = 500 s",
+              "erklaerung": "Das sind gut 8 Minuten – wir sehen die Sonne also immer ein wenig in der Vergangenheit.",
+              "ergebnis": 500,
+              "einheit": "s"
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Wofür steht die Einheit Parsec?",
+              "antwort": "Parallaxensekunde",
+              "falsch": [
+                "Parallelsekunde",
+                "Planetensekunde",
+                "Parametersekunde"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Wer veröffentlichte 1838 als Erster eine gemessene Sternparallaxe?",
+              "antwort": "Friedrich Wilhelm Bessel",
+              "falsch": [
+                "Carl Friedrich Gauß",
+                "Johannes Kepler",
+                "William Herschel"
+              ],
+              "erklaerung": "Er vermaß in Königsberg den Stern 61 Cygni."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "rechnung",
+              "frage": "Ein Stern zeigt eine Parallaxe von 0,25 Bogensekunden. Wie weit ist er nach d = 1/p entfernt?",
+              "antwort": "d = 1 : 0,25 = 4 Parsec",
+              "erklaerung": "Das sind etwa 13 Lichtjahre.",
+              "ergebnis": 4,
+              "einheit": "pc"
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie weit ist Proxima Centauri, der sonnennächste Stern, entfernt?",
+              "antwort": "etwa 4,2 Lichtjahre",
+              "falsch": [
+                "etwa 0,4 Lichtjahre",
+                "etwa 8,6 Lichtjahre",
+                "etwa 42 Lichtjahre"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche ESA-Mission vermaß die Parallaxen von mehr als einer Milliarde Sternen?",
+              "antwort": "Gaia",
+              "falsch": [
+                "Hipparcos",
+                "Euclid",
+                "Herschel"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Leben im All?",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Muss außerirdisches Leben aus kleinen grünen Männchen bestehen?",
+          "antwort": "Nein – als ersten Fund erwarten Forscher am ehesten Mikroben."
+        },
+        {
+          "frage": "Warum suchen Forscher im All vor allem nach Wasser?",
+          "antwort": "Alles Leben, das wir kennen, braucht flüssiges Wasser."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Bewohnbare Welten",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Goldlöckchen-Zone",
+                "text": "Als habitable Zone bezeichnet man den Abstandsbereich um einen Stern, in dem auf der Oberfläche eines Planeten flüssiges Wasser möglich ist – nicht zu heiß, nicht zu kalt. Nach dem Märchen heißt sie auch Goldlöckchen-Zone. Wasser gilt als Schlüssel, weil alle bekannten Lebewesen es als Lösungsmittel für ihre Biochemie brauchen."
+              },
+              {
+                "ueberschrift": "Ozeanmonde",
+                "text": "Der Jupitermond Europa besitzt unter seinem glatten, von Rissen durchzogenen Eispanzer vermutlich einen globalen Salzwasserozean. Um solche Eismonde zu erforschen, brach 2023 die ESA-Sonde JUICE zum Jupiter auf. Der Saturnmond Enceladus schleudert an seinem Südpol Wasserfontänen ins All, wie die Sonde Cassini 2005 zeigte. Auf dem Saturnmond Titan gibt es Seen aus flüssigem Methan und Ethan."
+              },
+              {
+                "ueberschrift": "Der Mars",
+                "text": "1976 führten die NASA-Lander Viking 1 und 2 die ersten biologischen Experimente auf dem Mars durch – mit uneindeutigem Ergebnis. 1996 sorgte der in der Antarktis gefundene Mars-Meteorit ALH84001 mit angeblichen Mikrofossilien für Aufsehen. Der Rover Perseverance landete 2021 im Jezero-Krater, einem ehemaligen Seebecken, um nach Spuren früheren Lebens zu suchen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Abstandsbereich um einen Stern, in dem flüssiges Wasser auf einer Planetenoberfläche möglich ist?",
+              "antwort": "habitable Zone",
+              "falsch": [
+                "Frostgrenze",
+                "Roche-Grenze",
+                "Hill-Sphäre"
+              ]
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Welchen märchenhaften Spitznamen trägt die habitable Zone?",
+              "antwort": "Goldlöckchen-Zone",
+              "falsch": [
+                "Schneewittchen-Zone",
+                "Dornröschen-Zone",
+                "Rotkäppchen-Zone"
+              ],
+              "erklaerung": "Wie der Brei im Märchen: nicht zu heiß und nicht zu kalt."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Jupitermond hat einen glatten, von Rissen durchzogenen Eispanzer, unter dem vermutlich ein globaler Ozean liegt?",
+              "antwort": "Europa",
+              "falsch": [
+                "Io",
+                "Himalia",
+                "Amalthea"
+              ],
+              "erklaerung": "Auch unter Ganymed und Kallisto werden Ozeane vermutet – doch bei Europa liegt das Wasser wohl direkt auf Gesteinsboden."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche ESA-Sonde brach 2023 zu den Eismonden des Jupiter auf?",
+              "antwort": "JUICE",
+              "falsch": [
+                "Europa Clipper",
+                "Juno",
+                "Galileo"
+              ],
+              "erklaerung": "Der Name steht für „JUpiter ICy moons Explorer“."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Auf welchem Saturnmond gibt es Seen aus flüssigem Methan und Ethan?",
+              "antwort": "Titan",
+              "falsch": [
+                "Enceladus",
+                "Mimas",
+                "Rhea"
+              ]
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche NASA-Lander führten 1976 die ersten biologischen Experimente auf dem Mars durch?",
+              "antwort": "Viking 1 und 2",
+              "falsch": [
+                "Spirit und Opportunity",
+                "Mars 2 und 3",
+                "Mariner 6 und 7"
+              ],
+              "erklaerung": "Die Ergebnisse blieben uneindeutig und werden bis heute diskutiert."
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Mars-Meteorit sorgte 1996 mit angeblichen Mikrofossilien für Aufsehen?",
+              "antwort": "ALH84001",
+              "falsch": [
+                "Murchison",
+                "Allende",
+                "NWA 7034"
+              ],
+              "erklaerung": "Die meisten Fachleute halten die Strukturen heute für nicht biologisch."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "In welchem ehemaligen Seebecken landete 2021 der Rover Perseverance, um nach Lebensspuren zu suchen?",
+              "antwort": "im Jezero-Krater",
+              "falsch": [
+                "im Gale-Krater",
+                "im Gusev-Krater",
+                "in der Utopia-Ebene"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Exoplaneten aufspüren",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Erste Funde",
+                "text": "Die ersten bestätigten Exoplaneten fanden Aleksander Wolszczan und Dale Frail 1992 – ausgerechnet um einen Pulsar. 1995 entdeckten Michel Mayor und Didier Queloz mit 51 Pegasi b den ersten Planeten um einen sonnenähnlichen Stern und erhielten dafür 2019 den Physik-Nobelpreis. Er gehört zu den „heißen Jupitern“: Gasriesen, die ihren Stern extrem eng umkreisen."
+              },
+              {
+                "ueberschrift": "Nachweismethoden",
+                "text": "Die Transitmethode misst winzige Helligkeitsabfälle, wenn ein Planet vor seinem Stern vorbeizieht; mit ihr fand das NASA-Weltraumteleskop Kepler ab 2009 Tausende Exoplaneten. Die Radialgeschwindigkeitsmethode erkennt Planeten daran, dass ihr Stern im Spektrum leicht hin und her wackelt."
+              },
+              {
+                "ueberschrift": "Spannende Systeme",
+                "text": "Das Sternsystem TRAPPIST-1 besitzt sieben etwa erdgroße Planeten. Um den sonnennächsten Stern kreist Proxima Centauri b in der habitablen Zone. Als mögliche Biosignatur in einer Planetenatmosphäre gilt etwa das gleichzeitige Vorkommen von Sauerstoff und Methan, die ohne ständigen Nachschub miteinander reagieren und verschwinden würden."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Um welche Art von Objekt kreisten die ersten bestätigten Exoplaneten, entdeckt 1992?",
+              "antwort": "um einen Pulsar",
+              "falsch": [
+                "um einen Weißen Zwerg",
+                "um einen Roten Riesen",
+                "um einen Braunen Zwerg"
+              ],
+              "erklaerung": "Gefunden von Aleksander Wolszczan und Dale Frail."
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet war 1995 der erste nachgewiesene Exoplanet um einen sonnenähnlichen Stern?",
+              "antwort": "51 Pegasi b",
+              "falsch": [
+                "HD 209458 b",
+                "Kepler-22b",
+                "Gliese 581 c"
+              ],
+              "erklaerung": "Michel Mayor und Didier Queloz erhielten dafür 2019 den Nobelpreis."
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man Gasriesen, die ihren Stern extrem eng umkreisen?",
+              "antwort": "heiße Jupiter",
+              "falsch": [
+                "Super-Erden",
+                "Mini-Neptune",
+                "Braune Zwerge"
+              ]
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Methode misst winzige Helligkeitsabfälle, wenn ein Planet vor seinem Stern vorbeizieht?",
+              "antwort": "Transitmethode",
+              "falsch": [
+                "Mikrolinsenmethode",
+                "Astrometrie",
+                "Direktabbildung"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Methode erkennt Planeten am leichten Hin-und-her-Wackeln ihres Sterns im Spektrum?",
+              "antwort": "Radialgeschwindigkeitsmethode",
+              "falsch": [
+                "Mikrolinsenmethode",
+                "Direktabbildung",
+                "Parallaxenmethode"
+              ],
+              "erklaerung": "Der Planet zieht den Stern mal zu uns hin, mal von uns weg – die Linien verschieben sich."
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches NASA-Weltraumteleskop fand ab 2009 mit der Transitmethode Tausende Exoplaneten?",
+              "antwort": "Kepler",
+              "falsch": [
+                "TESS",
+                "Spitzer",
+                "Hubble"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Sternsystem besitzt sieben etwa erdgroße Planeten?",
+              "antwort": "TRAPPIST-1",
+              "falsch": [
+                "Kepler-90",
+                "Gliese 581",
+                "Tau Ceti"
+              ],
+              "erklaerung": "Mehrere davon liegen in der habitablen Zone ihres kühlen Zwergsterns."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Planet in der habitablen Zone des sonnennächsten Sterns?",
+              "antwort": "Proxima Centauri b",
+              "falsch": [
+                "Alpha Centauri Bb",
+                "Proxima Centauri c",
+                "Barnards Stern b"
+              ]
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Welche Gaskombination in einer Planetenatmosphäre gilt als mögliche Biosignatur?",
+              "antwort": "Sauerstoff und Methan zugleich",
+              "falsch": [
+                "Stickstoff und Argon zugleich",
+                "Wasserstoff und Helium zugleich",
+                "Kohlendioxid und Wasserdampf zugleich"
+              ],
+              "erklaerung": "Beide reagieren miteinander und müssten ständig nachgeliefert werden – etwa von Lebewesen."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Ist da jemand?",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Rechnen und Rätseln",
+                "text": "1961 stellte Frank Drake eine Formel auf, die die Zahl kommunizierender Zivilisationen in der Milchstraße abschätzt – die Drake-Gleichung. Schon 1950 soll Enrico Fermi beim Mittagessen sinngemäß gefragt haben: „Wo sind sie denn alle?“ Der Widerspruch zwischen der vermuteten Häufigkeit außerirdischer Zivilisationen und dem Fehlen jeder Spur heißt Fermi-Paradoxon. Eine mögliche Erklärung ist der „Große Filter“: eine fast unüberwindbare Hürde irgendwo auf dem Weg zu technischen Zivilisationen."
+              },
+              {
+                "ueberschrift": "Lauschen und Senden",
+                "text": "1960 suchte Drake mit dem Projekt Ozma erstmals systematisch nach außerirdischen Radiosignalen. 1977 fing das Radioteleskop Big Ear ein starkes, rätselhaftes Signal auf, das als Wow!-Signal berühmt wurde. 1974 schickte man vom Arecibo-Teleskop eine Bildbotschaft zum Kugelsternhaufen M13, die Arecibo-Botschaft."
+              },
+              {
+                "ueberschrift": "Zähes Leben",
+                "text": "Extremophile sind Lebewesen, die unter extremen Bedingungen wie großer Hitze, Kälte oder Säure gedeihen. An Schwarzen Rauchern, heißen Quellen der Tiefsee, leben ganze Gemeinschaften ohne Sonnenlicht – ein Vorbild für mögliches Leben in den Ozeanen von Eismonden. Bärtierchen überlebten 2007 sogar ungeschützt das Vakuum des Weltalls."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Welche Formel schätzt die Zahl kommunizierender Zivilisationen in der Milchstraße ab?",
+              "antwort": "Drake-Gleichung",
+              "falsch": [
+                "Sagan-Gleichung",
+                "Kardaschow-Gleichung",
+                "Hubble-Gleichung"
+              ],
+              "erklaerung": "Viele ihrer Faktoren sind bis heute völlig unbekannt."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Widerspruch zwischen der vermuteten Häufigkeit außerirdischer Zivilisationen und dem Fehlen jeder Spur?",
+              "antwort": "Fermi-Paradoxon",
+              "falsch": [
+                "Olbers-Paradoxon",
+                "Zwillingsparadoxon",
+                "Großvater-Paradoxon"
+              ],
+              "erklaerung": "„Wo sind sie denn alle?“, soll Enrico Fermi 1950 beim Mittagessen gefragt haben."
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Welche Hypothese erklärt das Fermi-Paradoxon mit einer fast unüberwindbaren Hürde auf dem Weg zu technischen Zivilisationen?",
+              "antwort": "der Große Filter",
+              "falsch": [
+                "die Zoo-Hypothese",
+                "die Dunkle-Wald-Hypothese",
+                "die Panspermie-Hypothese"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie hieß Frank Drakes erste systematische Suche nach außerirdischen Radiosignalen 1960?",
+              "antwort": "Projekt Ozma",
+              "falsch": [
+                "Projekt Phoenix",
+                "Projekt Cyclops",
+                "Projekt Blue Book"
+              ],
+              "erklaerung": "Benannt nach der Prinzessin aus dem Land Oz."
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Welches rätselhafte Radiosignal fing das Teleskop Big Ear 1977 auf?",
+              "antwort": "das Wow!-Signal",
+              "falsch": [
+                "das Lorimer-Signal",
+                "das BLC1-Signal",
+                "das Eureka-Signal"
+              ],
+              "erklaerung": "Der Astronom Jerry Ehman schrieb „Wow!“ an den Rand des Ausdrucks."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche Radiobotschaft wurde 1974 zum Kugelsternhaufen M13 gesendet?",
+              "antwort": "die Arecibo-Botschaft",
+              "falsch": [
+                "die Pioneer-Botschaft",
+                "die Cosmic-Call-Botschaft",
+                "die Green-Bank-Botschaft"
+              ],
+              "erklaerung": "Sie braucht mehr als 20.000 Jahre bis dorthin."
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man Lebewesen, die unter extremen Bedingungen wie Hitze oder Säure gedeihen?",
+              "antwort": "Extremophile",
+              "falsch": [
+                "Mesophile",
+                "Heterotrophe",
+                "Saprophyten"
+              ]
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "An welchen heißen Tiefseequellen leben Gemeinschaften ganz ohne Sonnenlicht?",
+              "antwort": "an Schwarzen Rauchern",
+              "falsch": [
+                "an Geysiren",
+                "an Korallenriffen",
+                "an Manganknollen"
+              ],
+              "erklaerung": "Ihre Energie stammt aus chemischen Verbindungen statt aus Licht."
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "Welche winzigen Tiere überlebten 2007 ungeschützt das Vakuum des Weltalls?",
+              "antwort": "Bärtierchen",
+              "falsch": [
+                "Fadenwürmer",
+                "Wasserflöhe",
+                "Springschwänze"
+              ],
+              "erklaerung": "Sie trocknen aus und fallen in eine Art Scheintod."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

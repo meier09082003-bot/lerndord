@@ -1,0 +1,4062 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Star Haven",
+    "fach": "The Universe",
+    "kategorie": "natur",
+    "beschreibung": "The solar system, stars, galaxies, the Big Bang, black holes, spaceflight, telescopes and the question of life in space.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Cosmo",
+      "rolle": "Keeper of the observatory",
+      "begruessung": "Welcome to Star Haven! Let's look up together – and learn what's going on out there.",
+      "sprueche": [
+        "Reach for the stars – but bring a good telescope.",
+        "A light-year is a distance, not a time. Remember that!",
+        "Every card is one small step for you."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "professorin",
+      "name": "Professor Plutonia Orbit",
+      "rolle": "Planetary scientist at the observatory",
+      "begruessung": "Welcome to the solar system – mind the asteroids on your way in!",
+      "sprueche": [
+        "Pluto is still a planet in my heart.",
+        "Jupiter has the gravity, I have the patience.",
+        "A year on Mercury? Barely time for New Year’s resolutions."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "erfinderin",
+      "name": "Dr Helia Blazewell",
+      "rolle": "Solar physicist and fusion tinkerer",
+      "begruessung": "Come on in – but never look at the Sun without a proper filter!",
+      "sprueche": [
+        "I’m a real ray of sunshine – 15 million degrees at the core.",
+        "Four protons in, one helium out – plus a little E = mc².",
+        "Sunspots? I call them beauty marks."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "handwerker",
+      "name": "Tiderick Moonwell",
+      "rolle": "Lighthouse keeper and moon watcher",
+      "begruessung": "Ahoy! Up here you get the best view of the Moon, the sea and the tides.",
+      "sprueche": [
+        "The Moon pulls – and I go with the flow.",
+        "At spring tide I stay high and dry up here.",
+        "An eclipse is no reason to panic – only to marvel."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "studentin",
+      "name": "Nova Twinkle",
+      "rolle": "Astrophysics student in the star lab",
+      "begruessung": "Hi! In this lab we tell the life stories of stars – from birth to the final blast.",
+      "sprueche": [
+        "My favourite meal: a red giant, with a white dwarf for dessert.",
+        "Star signs? No thanks – I’m into constellations.",
+        "A light-year is a distance, not a time. Noting that for the exam."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "maskottchen",
+      "name": "Andromeow",
+      "rolle": "Library cat of the galaxy section",
+      "begruessung": "Meow! Welcome to the galaxy library – billions of stars to purr over.",
+      "sprueche": [
+        "The Milky Way? Sounds tasty, but it’s a barred spiral.",
+        "I am my own supercluster – of cushions.",
+        "Not even my cat’s eyes can see dark matter."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "bibliothekarin",
+      "name": "Bea Bang",
+      "rolle": "Keeper of the Cosmic Chronicle",
+      "begruessung": "Welcome to the library where everything begins with a bang – which wasn't really one!",
+      "sprueche": [
+        "Quiet, please – it's been calm in here for 13.8 billion years.",
+        "95 percent of the universe is dark. Just like my reading corner.",
+        "Every book has a beginning. So does the universe."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "professorin",
+      "name": "Prof. Holly Horizon",
+      "rolle": "Head of the Exotic Objects Lab",
+      "begruessung": "Step closer – but please not past the event horizon!",
+      "sprueche": [
+        "I attract students the way Sagittarius A* attracts stars.",
+        "Pulsars are more punctual than any train.",
+        "What falls into the hole stays in the hole – almost."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "handwerker",
+      "name": "Rocket Ron",
+      "rolle": "Space-history mechanic",
+      "begruessung": "Hi there! It smells of rocket fuel and history in here.",
+      "sprueche": [
+        "Three, two, one … lunch break!",
+        "One small screwdriver for me, one giant toolbox for mankind.",
+        "Houston, I've had a problem – where's my hammer?"
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "studentin",
+      "name": "Stella Scope",
+      "rolle": "Night-shift student at the observatory",
+      "begruessung": "Shh – let your eyes adjust to the dark first, then we'll begin!",
+      "sprueche": [
+        "More aperture, more light, more luck.",
+        "Light pollution is my personal final boss.",
+        "My sunshine is eight light-minutes away."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "gaertnerin",
+      "name": "Goldie Locks",
+      "rolle": "Gardener of the Habitable Zone",
+      "begruessung": "Welcome to the greenhouse – not too hot, not too cold, just right!",
+      "sprueche": [
+        "Where there's water, there's hope.",
+        "My tardigrades even survive my watering schedule.",
+        "Maybe someone out there is watering plants too."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Our Solar System",
+      "haustyp": "observatorium",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Since which year has Pluto officially been a dwarf planet?",
+          "antwort": "Since 2006"
+        },
+        {
+          "frage": "Which is the largest planet in the solar system?",
+          "antwort": "Jupiter"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "The Eight Planets",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The rocky planets",
+                "text": "Mercury is the planet closest to the Sun and orbits it in just 88 days – the shortest year in the solar system. Venus is nevertheless hotter: its dense carbon dioxide atmosphere creates a greenhouse effect of over 460 °C. Thanks to its large iron-nickel core, Earth has the highest average density of all planets, about 5.5 g/cm³. Mars is home to Olympus Mons, at about 22 km the tallest known volcano in the solar system."
+              },
+              {
+                "ueberschrift": "The gas and ice giants",
+                "text": "Jupiter hosts the Great Red Spot, a giant storm that has been observed for over 150 years and is wider than Earth – although it has been shrinking for decades. Saturn is so light that its average density is lower than that of water. Uranus is tilted by about 98° and rolls around the Sun on its side – probably after an early collision. Neptune was discovered in 1846 after Urbain Le Verrier had calculated its position from disturbances in Uranus’s orbit; Johann Galle found it at the Berlin Observatory."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Which planet has the shortest year, at only 88 days?",
+              "antwort": "Mercury",
+              "falsch": [
+                "Venus",
+                "Mars",
+                "Earth"
+              ],
+              "erklaerung": "As the planet closest to the Sun, it has the shortest and fastest orbit."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Which planet has the hottest surface, even though Mercury is closer to the Sun?",
+              "antwort": "Venus",
+              "falsch": [
+                "Mars",
+                "Earth",
+                "Jupiter"
+              ],
+              "erklaerung": "Its dense carbon dioxide atmosphere creates an extreme greenhouse effect of over 460 °C."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Which planet has the highest average density in the solar system?",
+              "antwort": "Earth",
+              "falsch": [
+                "Mercury",
+                "Venus",
+                "Jupiter"
+              ],
+              "erklaerung": "About 5.5 g/cm³ – mainly because of its large iron-nickel core."
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "On which planet is Olympus Mons, the tallest known volcano in the solar system?",
+              "antwort": "Mars",
+              "falsch": [
+                "Venus",
+                "Earth",
+                "Mercury"
+              ],
+              "erklaerung": "It is about 22 km high – more than twice the height of Mount Everest."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "On which planet does the Great Red Spot, a giant storm observed for over 150 years, rage?",
+              "antwort": "Jupiter",
+              "falsch": [
+                "Saturn",
+                "Neptune",
+                "Uranus"
+              ],
+              "erklaerung": "The storm is wider than Earth but has been shrinking for decades."
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Which planet has a lower average density than water?",
+              "antwort": "Saturn",
+              "falsch": [
+                "Jupiter",
+                "Uranus",
+                "Neptune"
+              ],
+              "erklaerung": "In an imaginary giant bathtub, it would float."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Which planet is tilted by about 98°, rolling around the Sun on its side?",
+              "antwort": "Uranus",
+              "falsch": [
+                "Neptune",
+                "Saturn",
+                "Mars"
+              ],
+              "erklaerung": "A huge collision in the early solar system probably knocked it over."
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Which planet was discovered in 1846 on the basis of mathematical calculations?",
+              "antwort": "Neptune",
+              "falsch": [
+                "Uranus",
+                "Saturn",
+                "Jupiter"
+              ],
+              "erklaerung": "Le Verrier calculated its position, and Johann Galle found it at the Berlin Observatory."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Moons & Dwarf Planets",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Galilean moons",
+                "text": "Galileo Galilei discovered Jupiter’s four large moons in 1610. Io is the most volcanically active body in the solar system, because Jupiter’s tidal forces constantly knead and heat its interior. Ganymede is the largest moon of all; its diameter even exceeds that of the planet Mercury."
+              },
+              {
+                "ueberschrift": "Moons of Saturn and Neptune",
+                "text": "Titan is the only moon with a dense atmosphere; its surface has lakes of liquid methane and ethane. At the south pole of Saturn’s moon Enceladus, jets of water vapour and ice shoot into space, fed by an ocean beneath the ice crust; the Cassini probe flew through them. Neptune’s moon Triton orbits retrograde, against its planet’s direction of rotation – probably a captured Kuiper belt object."
+              },
+              {
+                "ueberschrift": "Dwarf planets",
+                "text": "Dwarf planets orbit the Sun and are nearly round, but have not cleared their orbits of other bodies. Ceres is the largest body in the asteroid belt and the only dwarf planet there. The discovery in 2005 of Eris – about Pluto’s size but more massive – led in 2006 to the new definition of a planet, which made Pluto a dwarf planet. Pluto’s largest moon, Charon, is about half Pluto’s size; the two always turn the same face towards each other."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Which moon of Jupiter is the most volcanically active body in the solar system?",
+              "antwort": "Io",
+              "falsch": [
+                "Europa",
+                "Callisto",
+                "Amalthea"
+              ],
+              "erklaerung": "Jupiter’s tidal forces constantly knead and heat its interior."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Which moon is the largest in the solar system and even bigger than Mercury?",
+              "antwort": "Ganymede",
+              "falsch": [
+                "Titan",
+                "Callisto",
+                "The Moon"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Which is the only moon with a dense atmosphere?",
+              "antwort": "Titan",
+              "falsch": [
+                "Europa",
+                "Rhea",
+                "Callisto"
+              ],
+              "erklaerung": "It has lakes of liquid methane and ethane."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Which moon of Saturn shoots jets of water vapour and ice into space from its south pole?",
+              "antwort": "Enceladus",
+              "falsch": [
+                "Mimas",
+                "Rhea",
+                "Iapetus"
+              ],
+              "erklaerung": "The jets are fed by an ocean beneath the ice crust."
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Which large moon orbits its planet against the planet’s direction of rotation?",
+              "antwort": "Triton",
+              "falsch": [
+                "Nereid",
+                "Proteus",
+                "Oberon"
+              ],
+              "erklaerung": "Neptune’s moon is probably a captured Kuiper belt object."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the name of Pluto’s largest moon, about half the size of Pluto itself?",
+              "antwort": "Charon",
+              "falsch": [
+                "Nix",
+                "Hydra",
+                "Kerberos"
+              ],
+              "erklaerung": "Pluto and Charon always turn the same face towards each other."
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Which dwarf planet is the largest object in the asteroid belt?",
+              "antwort": "Ceres",
+              "falsch": [
+                "Vesta",
+                "Pallas",
+                "Hygiea"
+              ]
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Which dwarf planet, discovered in 2005, triggered the debate that cost Pluto its planet status in 2006?",
+              "antwort": "Eris",
+              "falsch": [
+                "Sedna",
+                "Quaoar",
+                "Makemake"
+              ],
+              "erklaerung": "Eris is about the same size as Pluto but more massive."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Belts, Clouds & Comets",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The asteroid belt",
+                "text": "Between Mars and Jupiter lies the asteroid belt with millions of rocky bodies. Together they have only about 3 per cent of the Moon’s mass. Jupiter’s strong gravity disturbed the orbits there so much that no planet could form."
+              },
+              {
+                "ueberschrift": "The outer regions",
+                "text": "Beyond Neptune’s orbit lies the Kuiper belt, a ring of icy bodies that includes Pluto. Much farther out, astronomers suspect the Oort cloud, a spherical shell of icy bodies and the source of long-period comets. The heliopause marks the boundary where the solar wind meets the interstellar medium; Voyager 1 became the first probe to cross it, in 2012."
+              },
+              {
+                "ueberschrift": "Comets and shooting stars",
+                "text": "When a comet approaches the Sun, ice evaporates and forms a glowing envelope around the nucleus, the coma; the tail always points away from the Sun. Halley’s Comet returns about every 76 years – last in 1986, next in 2061. A small body in space is called a meteoroid, its streak of light in the atmosphere a meteor, and a piece that reaches the ground a meteorite. The Perseids, a meteor shower from the dust trail of comet Swift–Tuttle, peak around 12 August."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "What is the name of the zone between Mars and Jupiter where countless rocky bodies orbit?",
+              "antwort": "Asteroid belt",
+              "falsch": [
+                "Kuiper belt",
+                "Van Allen belt",
+                "Hills cloud"
+              ],
+              "erklaerung": "Jupiter’s gravity prevented a planet from forming here."
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "What is the name of the ring of icy bodies beyond Neptune’s orbit that includes Pluto?",
+              "antwort": "Kuiper belt",
+              "falsch": [
+                "Asteroid belt",
+                "Van Allen belt",
+                "Zodiacal cloud"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the name of the suspected spherical shell of icy bodies at the outermost edge of the solar system?",
+              "antwort": "Oort cloud",
+              "falsch": [
+                "Kuiper belt",
+                "Scattered disc",
+                "Zodiacal cloud"
+              ],
+              "erklaerung": "It is thought to be the source of long-period comets."
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the name of the boundary where the solar wind meets the interstellar medium?",
+              "antwort": "Heliopause",
+              "falsch": [
+                "Magnetopause",
+                "Termination shock",
+                "Tropopause"
+              ],
+              "erklaerung": "Voyager 1 became the first probe to cross it, in 2012."
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "What is the glowing envelope of gas and dust around the nucleus of an active comet called?",
+              "antwort": "Coma",
+              "falsch": [
+                "Ion tail",
+                "Dust tail",
+                "Comet nucleus"
+              ],
+              "erklaerung": "The tail, by contrast, always points away from the Sun."
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "What do you call a piece of space rock that reaches the ground?",
+              "antwort": "Meteorite",
+              "falsch": [
+                "Meteor",
+                "Meteoroid",
+                "Bolide"
+              ],
+              "erklaerung": "In space it is a meteoroid; its streak of light in the atmosphere is a meteor."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Which comet returns to the inner solar system about every 76 years?",
+              "antwort": "Halley’s Comet",
+              "falsch": [
+                "Comet Hale–Bopp",
+                "Comet Swift–Tuttle",
+                "Comet Encke"
+              ],
+              "erklaerung": "It was last seen in 1986 and will return in 2061."
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "What is the meteor shower that peaks every year around 12 August called?",
+              "antwort": "Perseids",
+              "falsch": [
+                "Leonids",
+                "Geminids",
+                "Quadrantids"
+              ],
+              "erklaerung": "Earth then crosses the dust trail of comet Swift–Tuttle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "The Sun",
+      "haustyp": "labor",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Which star is closest to Earth?",
+          "antwort": "The Sun"
+        },
+        {
+          "frage": "Roughly how much of the solar system’s mass is in the Sun?",
+          "antwort": "Over 99 per cent"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Inside the Sun",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The interior",
+                "text": "The Sun’s core reaches about 15 million degrees; this is where nuclear fusion takes place. Above it lies the radiative zone, where energy is absorbed and re-emitted as light countless times and so takes a very long time to work its way out – estimates range from about 10,000 to 170,000 years. In the outer third, the convection zone, hot gas rises and cooler gas sinks – like boiling water."
+              },
+              {
+                "ueberschrift": "The visible surface",
+                "text": "The photosphere is the Sun’s visible “surface”, at about 5,500 °C. It shows a grainy pattern called granulation: the tops of convection cells, typically about 1,000 to 1,500 km across, which last only about 8 to 20 minutes."
+              },
+              {
+                "ueberschrift": "The solar atmosphere",
+                "text": "Above the photosphere lies the thin, reddish chromosphere (“colour sphere”). Outermost is the corona, which at over a million degrees is far hotter than the surface – why is still not fully understood. Prominences are huge arches of plasma held by magnetic fields that reach far beyond the Sun’s edge. The chromosphere, corona and prominences can be seen with the naked eye only during a total solar eclipse."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the innermost zone of the Sun, where fusion runs at about 15 million degrees, called?",
+              "antwort": "Core",
+              "falsch": [
+                "Radiative zone",
+                "Convection zone",
+                "Tachocline"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the name of the zone through which energy works its way out as radiation over thousands of years?",
+              "antwort": "Radiative zone",
+              "falsch": [
+                "Convection zone",
+                "Transition region",
+                "Heliosphere"
+              ],
+              "erklaerung": "Light is absorbed and re-emitted there countless times; estimates range from about 10,000 to 170,000 years."
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the outer zone in which hot gas rises and sinks like boiling water called?",
+              "antwort": "Convection zone",
+              "falsch": [
+                "Radiative zone",
+                "Transition region",
+                "Chromosphere"
+              ]
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "What is the Sun’s visible “surface”, at about 5,500 °C, called?",
+              "antwort": "Photosphere",
+              "falsch": [
+                "Chromosphere",
+                "Corona",
+                "Heliosphere"
+              ],
+              "erklaerung": "The name means “sphere of light”."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the grainy pattern of convection cells on the Sun’s surface called?",
+              "antwort": "Granulation",
+              "falsch": [
+                "Faculae",
+                "Spicules",
+                "Filaments"
+              ],
+              "erklaerung": "A cell is typically about 1,000 to 1,500 km across and lasts only about 8 to 20 minutes."
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "What is the thin, reddish glowing layer just above the visible surface called?",
+              "antwort": "Chromosphere",
+              "falsch": [
+                "Corona",
+                "Transition region",
+                "Ionosphere"
+              ],
+              "erklaerung": "Its name means “colour sphere”."
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "What is the name of the Sun’s outermost atmosphere, which at over a million degrees is hotter than the surface?",
+              "antwort": "Corona",
+              "falsch": [
+                "Chromosphere",
+                "Transition region",
+                "Magnetosphere"
+              ],
+              "erklaerung": "Why it is so hot is one of the big open questions in solar physics."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "What are huge arches of plasma reaching far out from the Sun’s edge called?",
+              "antwort": "Prominences",
+              "falsch": [
+                "Spicules",
+                "Faculae",
+                "Sunspots"
+              ],
+              "erklaerung": "Magnetic fields hold the gas in these arches."
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Fusion & Life Cycle",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Hydrogen becomes helium",
+                "text": "In the Sun’s core, hydrogen nuclei (protons) fuse into helium, mainly via the proton–proton chain. The positively charged protons actually repel each other, and according to classical physics even 15 million degrees would not be enough. Only quantum tunnelling makes fusion possible."
+              },
+              {
+                "ueberschrift": "Mass becomes energy",
+                "text": "A helium nucleus is about 0.7 per cent lighter than the four protons it is made from. Following Einstein’s E = mc², this mass defect becomes energy. The Sun thus loses about 4 million tonnes of mass every second – some 240 million tonnes per minute – yet so far only a tiny fraction over its whole life. Fusion also produces neutrinos, almost massless particles that leave the core unhindered; every second about 65 billion of them pass through each square centimetre on Earth."
+              },
+              {
+                "ueberschrift": "The end of the Sun",
+                "text": "In about 5 billion years the hydrogen in the core will run low, and the Sun will swell into a red giant – according to models, out to about Earth’s present orbit. Mercury and probably Venus will be swallowed; whether Earth will be too is uncertain. In the end a white dwarf remains, cooling for an unimaginably long time. The Sun will not become a supernova: a star needs at least about eight times as much mass for that."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "What happens during nuclear fusion in the Sun’s core?",
+              "antwort": "Hydrogen fuses into helium",
+              "falsch": [
+                "Helium splits into hydrogen",
+                "Uranium splits into lighter nuclei",
+                "Carbon burns with oxygen"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Where does the energy released by fusion come from?",
+              "antwort": "From the mass defect, via E = mc²",
+              "falsch": [
+                "From the chemical burning of gas",
+                "From the radioactive decay of uranium",
+                "From friction between colliding atoms"
+              ],
+              "erklaerung": "A helium nucleus is about 0.7 % lighter than the four protons it is made from."
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "What is the sequence of reactions that supplies most of the Sun’s energy called?",
+              "antwort": "The proton–proton chain",
+              "falsch": [
+                "The CNO cycle",
+                "The triple-alpha process",
+                "The r-process"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "How can protons fuse in the Sun’s core despite their electrical repulsion?",
+              "antwort": "Through quantum tunnelling",
+              "falsch": [
+                "Through the enormous heat alone",
+                "Through the Sun’s rapid rotation",
+                "Through the Sun’s strong magnetic field"
+              ],
+              "erklaerung": "According to classical physics, even 15 million degrees would be too cold."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Which almost massless particles escape unhindered from the Sun’s core during fusion?",
+              "antwort": "Neutrinos",
+              "falsch": [
+                "Photons",
+                "Positrons",
+                "Neutrons"
+              ],
+              "erklaerung": "Every second about 65 billion of them pass through each square centimetre on Earth."
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "rechnung",
+              "frage": "The Sun converts about 4 million tonnes of mass into energy every second. How many million tonnes is that per minute?",
+              "antwort": "4 million t × 60 = 240 million tonnes",
+              "ergebnis": 240,
+              "einheit": "million tonnes",
+              "erklaerung": "Even so, it has lost only a tiny fraction of its mass so far."
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "How far could the Sun expand as a red giant?",
+              "antwort": "Out to about Earth’s present orbit",
+              "falsch": [
+                "Out to about Mercury’s present orbit",
+                "Out to about Jupiter’s present orbit",
+                "Out to about Saturn’s present orbit"
+              ],
+              "erklaerung": "So models suggest: Mercury and probably Venus will be swallowed; whether Earth will be too is uncertain."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "What will remain of the Sun at the very end?",
+              "antwort": "A white dwarf",
+              "falsch": [
+                "A neutron star",
+                "A black hole",
+                "A brown dwarf"
+              ],
+              "erklaerung": "It then cools over unimaginably long periods."
+            },
+            {
+              "id": "g2r2k9",
+              "typ": "karteikarte",
+              "frage": "Why will the Sun not explode as a supernova?",
+              "antwort": "Its mass is too small for that",
+              "falsch": [
+                "Its mass is too large for that",
+                "It rotates too slowly for that",
+                "Its magnetic field is too weak for that"
+              ],
+              "erklaerung": "A star needs at least about eight times as much mass for that."
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Solar Activity",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sunspots and the cycle",
+                "text": "Sunspots are regions where strong magnetic fields block the flow of heat from the interior; they are about 1,500 to 2,000 degrees cooler than their surroundings and therefore look dark. Their number rises and falls in a cycle of about 11 years, and with each cycle the Sun’s magnetic field flips its polarity. From about 1645 to 1715 there were hardly any spots – the Maunder Minimum. It falls within the Little Ice Age; whether it contributed to the cold is debated."
+              },
+              {
+                "ueberschrift": "Solar wind and solar storms",
+                "text": "The solar wind is a constant stream of charged particles, typically moving at about 400 km/s; it therefore needs about 375,000 seconds – just over four days – to cover the 150 million km to Earth. Coronal mass ejections also hurl huge clouds of plasma into space that can disrupt satellites and power grids. The most famous solar storm, the Carrington Event of 1859, disrupted telegraph lines across Europe and North America."
+              },
+              {
+                "ueberschrift": "Auroras",
+                "text": "Earth’s magnetic field channels the charged particles towards the polar regions, where they make atoms in the upper atmosphere glow. The common green comes from oxygen, blue and violet hues from nitrogen. During the Carrington Event, auroras were even reported from the Caribbean."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Why do sunspots look dark?",
+              "antwort": "They are cooler than their surroundings",
+              "falsch": [
+                "They are hotter than their surroundings",
+                "They are holes in the Sun’s surface",
+                "They are shadows of passing planets"
+              ],
+              "erklaerung": "Strong magnetic fields block the flow of heat from the interior there."
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "What happens to the Sun’s magnetic field about every 11 years?",
+              "antwort": "It flips its polarity",
+              "falsch": [
+                "It doubles in strength",
+                "It disappears completely",
+                "It tilts by exactly 90°"
+              ],
+              "erklaerung": "A complete magnetic cycle therefore lasts about 22 years."
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the name of the period from about 1645 to 1715, when hardly any sunspots appeared?",
+              "antwort": "Maunder Minimum",
+              "falsch": [
+                "Dalton Minimum",
+                "Spörer Minimum",
+                "Wolf Minimum"
+              ],
+              "erklaerung": "It falls within the Little Ice Age – whether the two are causally linked is debated."
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the constant stream of charged particles flowing from the Sun into space called?",
+              "antwort": "Solar wind",
+              "falsch": [
+                "Cosmic rays",
+                "Zodiacal light",
+                "Solar flare"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "rechnung",
+              "frage": "The solar wind covers the roughly 150 million km to Earth at about 400 km/s. How many seconds does it take?",
+              "antwort": "150,000,000 km ÷ 400 km/s = 375,000 s (just over 4 days)",
+              "ergebnis": 375000,
+              "einheit": "s"
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "What are huge clouds of plasma hurled from the corona into space called?",
+              "antwort": "Coronal mass ejections",
+              "falsch": [
+                "Coronal holes",
+                "Sunspots",
+                "Spicules"
+              ],
+              "erklaerung": "If they hit Earth, they can disrupt satellites and power grids."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Which gas produces the common green glow of auroras?",
+              "antwort": "Oxygen",
+              "falsch": [
+                "Nitrogen",
+                "Argon",
+                "Helium"
+              ],
+              "erklaerung": "Nitrogen produces more blue and violet hues."
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Why do auroras occur mainly near the poles?",
+              "antwort": "Earth’s magnetic field channels the particles there",
+              "falsch": [
+                "The atmosphere is thinnest there",
+                "It is coldest there",
+                "The Sun shines longest there"
+              ]
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "What is the name of the famous solar storm of 1859 that disrupted telegraph lines across Europe and North America?",
+              "antwort": "Carrington Event",
+              "falsch": [
+                "Halloween storm",
+                "Miyake event",
+                "Tunguska event"
+              ],
+              "erklaerung": "Auroras were even reported from the Caribbean."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Earth, Moon & Tides",
+      "haustyp": "observatorium",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Who was the first person to walk on the Moon, in 1969?",
+          "antwort": "Neil Armstrong"
+        },
+        {
+          "frage": "What do we call the regular fall and rise of the sea level?",
+          "antwort": "The tides (ebb and flood)"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "The Moon: Phases & Origin",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Tidal locking and the length of a month",
+                "text": "The Moon turns exactly once on its axis while orbiting Earth once – this tidal locking always shows us the same side. Measured against the stars, one orbit takes about 27.3 days. From one full moon to the next, however, takes about 29.5 days, because Earth has meanwhile moved on along its orbit around the Sun. Laser measurements using reflectors left by the Apollo missions show that the Moon moves about 3.8 cm farther from Earth every year."
+              },
+              {
+                "ueberschrift": "Watching the phases",
+                "text": "Seen from the Northern Hemisphere, a waxing Moon is lit on the right-hand side; in the Southern Hemisphere it is the other way round. The full moon stands opposite the Sun in the sky and therefore rises around sunset. With a thin crescent, the dark part often glows faintly grey: it is lit by sunlight reflected from Earth (earthshine) – an explanation already found by Leonardo da Vinci."
+              },
+              {
+                "ueberschrift": "How the Moon formed",
+                "text": "According to the most widely accepted theory, the Moon formed about 4.5 billion years ago from a giant impact. A roughly Mars-sized protoplanet called Theia collided with the young Earth. The Moon then clumped together from the debris thrown into space."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Why do we always see the same side of the Moon from Earth?",
+              "antwort": "Because of tidal locking",
+              "falsch": [
+                "Because it does not rotate at all",
+                "Because of the tilt of its orbit",
+                "Because its far side is never lit"
+              ],
+              "erklaerung": "It turns exactly once on its axis while orbiting Earth once."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "How long is it from one full moon to the next?",
+              "antwort": "About 29.5 days",
+              "falsch": [
+                "About 27.3 days",
+                "About 28.0 days",
+                "About 31.0 days"
+              ],
+              "erklaerung": "Longer than one orbit, because Earth has meanwhile moved on around the Sun."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "How long does the Moon take to orbit Earth once, measured against the stars?",
+              "antwort": "About 27.3 days",
+              "falsch": [
+                "About 29.5 days",
+                "About 24.6 days",
+                "About 26.0 days"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "By how much does the Moon move away from Earth each year?",
+              "antwort": "About 3.8 centimetres",
+              "falsch": [
+                "About 3.8 millimetres",
+                "About 38 centimetres",
+                "About 3.8 metres"
+              ],
+              "erklaerung": "This is measured with laser beams bounced off reflectors left by the Apollo missions."
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Seen from the Northern Hemisphere, which side of a waxing Moon is lit?",
+              "antwort": "The right-hand side",
+              "falsch": [
+                "The left-hand side",
+                "The top",
+                "Both sides equally"
+              ],
+              "erklaerung": "In the Southern Hemisphere it is exactly the other way round."
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "At about what time does the full moon rise?",
+              "antwort": "Around sunset",
+              "falsch": [
+                "Around sunrise",
+                "Around midday",
+                "Around midnight"
+              ],
+              "erklaerung": "It stands directly opposite the Sun in the sky."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "What makes the dark part of a thin crescent Moon glow faintly grey?",
+              "antwort": "Sunlight reflected by Earth",
+              "falsch": [
+                "Glowing minerals in the lunar rock",
+                "Sunlight reflected by the planets",
+                "Leftover heat from the Moon’s interior"
+              ],
+              "erklaerung": "Leonardo da Vinci already explained this “earthshine”."
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "According to the most widely accepted theory, how did the Moon form?",
+              "antwort": "From a giant impact on the young Earth",
+              "falsch": [
+                "By splitting off from the fast-spinning Earth",
+                "By capturing a passing body",
+                "By clumping together next to Earth from the same cloud"
+              ]
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "What is the roughly Mars-sized protoplanet thought to have collided with the young Earth called?",
+              "antwort": "Theia",
+              "falsch": [
+                "Selene",
+                "Gaia",
+                "Hyperion"
+              ],
+              "erklaerung": "In Greek mythology, Theia is the mother of the moon goddess Selene."
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Eclipses",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "When eclipses can happen",
+                "text": "A solar eclipse is only possible at new moon, when the Moon stands between the Sun and Earth; a lunar eclipse only at full moon, when the Moon enters Earth’s shadow. Because the Moon’s orbit is tilted by about 5° to Earth’s orbit, the Moon usually passes just above or below the Sun or Earth’s shadow. After the Saros cycle of just over 18 years, eclipses repeat in a very similar way – something Babylonian astronomers already knew."
+              },
+              {
+                "ueberschrift": "Solar eclipses",
+                "text": "The Sun is about 400 times larger than the Moon but also about 400 times farther away – which is why both appear almost the same size. Only within the full shadow, the umbra, is the eclipse total; in the partial shadow, the penumbra, it is partial. When the Moon is far from Earth it looks too small, and a bright ring remains: an annular solar eclipse. The most recent total solar eclipse visible in Germany took place on 11 August 1999, along a strip across southern Germany; the eclipse of 12 August 2026 was only partial there."
+              },
+              {
+                "ueberschrift": "Lunar eclipses",
+                "text": "During a total lunar eclipse the Moon does not disappear but glows copper-red (a “blood moon”). Earth’s atmosphere bends red light into the shadow, while blue light is scattered more strongly. In a sense, you are seeing all of Earth’s sunrises and sunsets at once."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "At which phase of the Moon can a solar eclipse occur?",
+              "antwort": "Only at new moon",
+              "falsch": [
+                "Only at full moon",
+                "Only at half moon",
+                "At any phase"
+              ],
+              "erklaerung": "Only then does the Moon stand between the Sun and Earth."
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "At which phase of the Moon can a lunar eclipse occur?",
+              "antwort": "Only at full moon",
+              "falsch": [
+                "Only at new moon",
+                "Only at half moon",
+                "At any phase"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Why is there not a solar eclipse at every new moon?",
+              "antwort": "The Moon’s orbit is tilted by about 5°",
+              "falsch": [
+                "The Moon’s orbit is tilted by about 45°",
+                "The Moon is usually too far away for it",
+                "The Sun is below the horizon at new moon"
+              ],
+              "erklaerung": "So the Moon usually passes just above or below the Sun."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Why does the Moon glow reddish during a total lunar eclipse?",
+              "antwort": "Earth’s atmosphere bends red light into the shadow",
+              "falsch": [
+                "The Sun then emits especially red light",
+                "The lunar surface is made of red rock",
+                "The lunar rock glows in Earth’s shadow"
+              ],
+              "erklaerung": "In a sense, you are seeing all of Earth’s sunrises and sunsets at once."
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "What is a solar eclipse that leaves a bright ring visible around the Moon called?",
+              "antwort": "Annular solar eclipse",
+              "falsch": [
+                "Total solar eclipse",
+                "Partial solar eclipse",
+                "Penumbral lunar eclipse"
+              ],
+              "erklaerung": "The Moon is then far from Earth and appears slightly too small."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Why do the Sun and the Moon appear almost the same size in the sky?",
+              "antwort": "The Sun is about 400 times larger and farther away",
+              "falsch": [
+                "Both are roughly the same size",
+                "The Sun is about 40 times larger and farther away",
+                "Earth’s atmosphere magnifies the Moon"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "What is the full shadow, in which an eclipse is total, called?",
+              "antwort": "Umbra",
+              "falsch": [
+                "Penumbra",
+                "Antumbra",
+                "Albedo"
+              ],
+              "erklaerung": "The surrounding partial shadow is called the penumbra."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "What is the name of the period of just over 18 years after which eclipses repeat in a very similar way?",
+              "antwort": "Saros cycle",
+              "falsch": [
+                "Metonic cycle",
+                "Callippic cycle",
+                "Hale cycle"
+              ],
+              "erklaerung": "It was already known to Babylonian astronomers."
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "When was the most recent total solar eclipse visible in Germany?",
+              "antwort": "On 11 August 1999",
+              "falsch": [
+                "On 12 August 2026",
+                "On 29 March 2006",
+                "On 20 March 2015"
+              ],
+              "erklaerung": "The eclipse of 12 August 2026 was only partial in Germany."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Tides & Seasons",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "How tides arise",
+                "text": "Tides are caused mainly by the Moon’s pull; the Sun contributes a little less than half as much. A tidal bulge forms both on the side of Earth facing the Moon and on the opposite side, and Earth rotates beneath them. That is why most coasts have high water about twice a day, roughly 12 hours and 25 minutes apart."
+              },
+              {
+                "ueberschrift": "Spring and neap tides",
+                "text": "At full and new moon, the Sun, Moon and Earth are in line and their effects add up: the especially strong spring tide occurs. At half moon, the Sun and Moon pull at right angles, producing the weak neap tide. In the long run, tidal friction slows Earth’s rotation – a day grows longer by about 2 milliseconds per century."
+              },
+              {
+                "ueberschrift": "Seasons",
+                "text": "The seasons are caused by the tilt of Earth’s axis of about 23.4°, not by the distance from the Sun. In fact, Earth is closest to the Sun in early January. In the Northern Hemisphere, the summer solstice, on 20 or 21 June, is the day with the most daylight."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Which celestial body is the main cause of ocean tides?",
+              "antwort": "The Moon",
+              "falsch": [
+                "The Sun",
+                "Jupiter",
+                "Venus"
+              ],
+              "erklaerung": "The Sun contributes a little less than half as much."
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Why do most coasts have high water about twice a day?",
+              "antwort": "A tidal bulge forms on both sides of Earth",
+              "falsch": [
+                "The Moon orbits Earth twice a day",
+                "The Sun pulls on the sea twice a day",
+                "The wind changes direction twice a day"
+              ],
+              "erklaerung": "Earth rotates beneath both bulges."
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Roughly how long is it from one high tide to the next?",
+              "antwort": "About 12 hours and 25 minutes",
+              "falsch": [
+                "About 6 hours and 12 minutes",
+                "About 11 hours and 5 minutes",
+                "About 13 hours and 40 minutes"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the especially strong tide at full and new moon called?",
+              "antwort": "Spring tide",
+              "falsch": [
+                "Neap tide",
+                "Storm surge",
+                "Tidal range"
+              ],
+              "erklaerung": "It has nothing to do with the season – the water “springs” higher."
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "What is the especially weak tide at half moon called?",
+              "antwort": "Neap tide",
+              "falsch": [
+                "Spring tide",
+                "Ebb tide",
+                "Slack water"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the long-term effect of the tides on Earth’s rotation?",
+              "antwort": "They gradually slow it down",
+              "falsch": [
+                "They gradually speed it up",
+                "They have no effect at all",
+                "They will reverse it in the long run"
+              ],
+              "erklaerung": "A day grows longer by about 2 milliseconds per century."
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "What causes the seasons?",
+              "antwort": "The tilt of Earth’s axis",
+              "falsch": [
+                "The changing distance from the Sun",
+                "Fluctuating solar activity",
+                "The position of the Moon"
+              ],
+              "erklaerung": "It amounts to about 23.4°."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "When in the year is Earth closest to the Sun?",
+              "antwort": "In early January",
+              "falsch": [
+                "In early July",
+                "In late March",
+                "In late September"
+              ],
+              "erklaerung": "So distance plays hardly any role in the seasons."
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "karteikarte",
+              "frage": "What is the day with the most daylight in the Northern Hemisphere called?",
+              "antwort": "Summer solstice",
+              "falsch": [
+                "Spring equinox",
+                "Winter solstice",
+                "Autumn equinox"
+              ],
+              "erklaerung": "It falls on 20 or 21 June."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Stars and Their Lives",
+      "haustyp": "labor",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "What are stars mainly made of?",
+          "antwort": "Hydrogen and helium"
+        },
+        {
+          "frage": "What is the brightest star in the night sky?",
+          "antwort": "Sirius"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Colours & Classes",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Colour and temperature",
+                "text": "A star’s colour reveals above all its surface temperature. The hottest stars shine bluish white, the coolest red. A well-known cool giant is Betelgeuse, the reddish supergiant at Orion’s shoulder, which, as far as we know, will one day explode as a supernova."
+              },
+              {
+                "ueberschrift": "Spectral classes",
+                "text": "Astronomers sort stars into the spectral classes O, B, A, F, G, K, M – from hot to cool. A classic mnemonic is “Oh Be A Fine Girl/Guy, Kiss Me”. The Sun belongs to class G, more precisely G2V. The most common are cool, faint red dwarfs: about three quarters of all stars in the Milky Way, yet practically none of them can be seen with the naked eye."
+              },
+              {
+                "ueberschrift": "The Hertzsprung–Russell diagram",
+                "text": "The Hertzsprung–Russell diagram plots the luminosity of stars against their temperature. Most stars lie on a band called the main sequence: there they spend most of their lives, fusing hydrogen into helium in their cores. The more massive a star, the faster it uses up its fuel and the shorter it lives."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "What does a star’s colour mainly reveal?",
+              "antwort": "Its surface temperature",
+              "falsch": [
+                "Its distance",
+                "Its age",
+                "Its rotation speed"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "What colour are the hottest stars?",
+              "antwort": "Bluish white",
+              "falsch": [
+                "Deep red",
+                "Yellowish orange",
+                "Yellowish white"
+              ],
+              "erklaerung": "The coolest stars, by contrast, shine red."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the diagram that plots the luminosity of stars against their temperature called?",
+              "antwort": "Hertzsprung–Russell diagram",
+              "falsch": [
+                "Hubble diagram",
+                "Feynman diagram",
+                "Minkowski diagram"
+              ]
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "What is the band in the HR diagram where stars spend most of their lives called?",
+              "antwort": "Main sequence",
+              "falsch": [
+                "Giant branch",
+                "Instability strip",
+                "Horizontal branch"
+              ],
+              "erklaerung": "There they fuse hydrogen into helium in their cores."
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the order of the spectral classes from hot to cool?",
+              "antwort": "O, B, A, F, G, K, M",
+              "falsch": [
+                "M, K, G, F, A, B, O",
+                "A, B, F, G, K, M, O",
+                "O, B, F, A, G, M, K"
+              ],
+              "erklaerung": "Mnemonic: “Oh Be A Fine Girl/Guy, Kiss Me.”"
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Which spectral class does the Sun belong to?",
+              "antwort": "Class G",
+              "falsch": [
+                "Class K",
+                "Class F",
+                "Class M"
+              ],
+              "erklaerung": "More precisely G2V, a yellow main-sequence star."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Which stars are the most common in the Milky Way?",
+              "antwort": "Red dwarfs",
+              "falsch": [
+                "Yellow dwarfs",
+                "White dwarfs",
+                "Red giants"
+              ],
+              "erklaerung": "About three quarters of all stars are red dwarfs, yet practically none can be seen with the naked eye."
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "How does a star’s lifetime depend on its mass?",
+              "antwort": "The more massive, the shorter",
+              "falsch": [
+                "The more massive, the longer",
+                "Mass makes no difference",
+                "Only very small stars live briefly"
+              ],
+              "erklaerung": "Massive stars burn through their fuel much faster."
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "What is the reddish supergiant at Orion’s shoulder called?",
+              "antwort": "Betelgeuse",
+              "falsch": [
+                "Rigel",
+                "Aldebaran",
+                "Antares"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "How Stars End",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sun-like stars",
+                "text": "When a Sun-like star runs out of fuel, it sheds its outer layers as a planetary nebula – a misleading name from the days of early telescopes, in which such nebulae looked like planetary discs. What remains is a white dwarf: about the size of Earth, but usually with a little over half the Sun’s mass, some even with more than one solar mass. A white dwarf cannot support more than about 1.4 solar masses, the Chandrasekhar limit."
+              },
+              {
+                "ueberschrift": "Massive stars",
+                "text": "In massive stars, ever heavier elements fuse until the chain ends at iron, because fusing iron no longer releases energy. The core then collapses and the star explodes as a supernova. The remnant of the supernova of 1054 in the constellation Taurus, recorded by Chinese astronomers as a “guest star”, is today known as the Crab Nebula; a pulsar sits at its centre."
+              },
+              {
+                "ueberschrift": "Neutron stars and black holes",
+                "text": "The collapsed core often becomes a neutron star: only about 20 km across and so dense that a teaspoon of its matter would weigh billions of tonnes. Rapidly spinning neutron stars that send out radiation like a lighthouse are called pulsars; Jocelyn Bell Burnell discovered the first one in 1967. If the core is too massive even for that, a black hole forms. Elements heavier than iron form in ageing giant stars and in stellar explosions; a large share of the gold probably comes from neutron star mergers. In 2017 such an event was observed together with gravitational waves for the first time."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "What is the glowing shell of gas shed by a dying Sun-like star called?",
+              "antwort": "Planetary nebula",
+              "falsch": [
+                "Dark nebula",
+                "Reflection nebula",
+                "Supernova remnant"
+              ],
+              "erklaerung": "It has nothing to do with planets; in early telescopes it merely looked like a planet’s disc."
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Roughly how big is a white dwarf?",
+              "antwort": "About the size of Earth",
+              "falsch": [
+                "About the size of Jupiter",
+                "About the size of the Sun",
+                "About the size of a large city"
+              ],
+              "erklaerung": "Yet it usually has a little over half the Sun’s mass, sometimes even more."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "What is the name of the mass limit of about 1.4 solar masses that a white dwarf cannot exceed?",
+              "antwort": "Chandrasekhar limit",
+              "falsch": [
+                "Roche limit",
+                "Eddington limit",
+                "Tolman–Oppenheimer–Volkoff limit"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "At which element does the fusion chain in the cores of massive stars end?",
+              "antwort": "At iron",
+              "falsch": [
+                "At carbon",
+                "At gold",
+                "At uranium"
+              ],
+              "erklaerung": "Fusing iron no longer releases energy – the core collapses."
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "What is the extremely dense stellar remnant made almost entirely of neutrons called?",
+              "antwort": "Neutron star",
+              "falsch": [
+                "White dwarf",
+                "Brown dwarf",
+                "Red dwarf"
+              ],
+              "erklaerung": "It is only about 20 km across; a teaspoon of its matter would weigh billions of tonnes."
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "What are rapidly spinning neutron stars that send out radiation like a lighthouse called?",
+              "antwort": "Pulsars",
+              "falsch": [
+                "Quasars",
+                "Blazars",
+                "Cepheids"
+              ],
+              "erklaerung": "Jocelyn Bell Burnell discovered the first one in 1967."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "What forms when the collapsing core is too massive even for a neutron star?",
+              "antwort": "A black hole",
+              "falsch": [
+                "A white dwarf",
+                "A brown dwarf",
+                "A red giant"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "What is the remnant of the supernova observed in 1054 in the constellation Taurus called?",
+              "antwort": "Crab Nebula",
+              "falsch": [
+                "Veil Nebula",
+                "Ring Nebula",
+                "Orion Nebula"
+              ],
+              "erklaerung": "Chinese astronomers recorded it as a “guest star”; a pulsar sits at its centre."
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "karteikarte",
+              "frage": "Where does a large share of the gold in the universe probably come from?",
+              "antwort": "From neutron star mergers",
+              "falsch": [
+                "From the Big Bang itself",
+                "From fusion in Sun-like stars",
+                "From the decay of uranium"
+              ],
+              "erklaerung": "In 2017 such an event was observed together with gravitational waves for the first time."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Constellations & Light-Years",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Light-year and parsec",
+                "text": "A light-year is a unit of length: the distance light travels in one year. At about 300,000 km/s and roughly 31.5 million seconds per year, that comes to about 9.45 trillion kilometres (more precisely 9.46). Professionals often use the parsec, which is based on parallax and equals about 3.26 light-years. The nearest star to the Sun, Proxima Centauri, is about 4.2 light-years away."
+              },
+              {
+                "ueberschrift": "Constellations",
+                "text": "In astronomy, a constellation is one of 88 regions of the sky whose boundaries the International Astronomical Union adopted in 1928 and published in 1930. Today Polaris lies almost exactly in the direction of the north celestial pole. In the summer sky, the Summer Triangle of the bright stars Vega, Deneb and Altair stands out."
+              },
+              {
+                "ueberschrift": "Constellation or star sign?",
+                "text": "The zodiac signs of astrology were fixed about 2,000 years ago. Since then, precession – the top-like wobble of Earth’s axis over about 26,000 years – has shifted the sky, so that signs and constellations no longer match. In addition, the Sun also passes through Ophiuchus, which is missing as a zodiac sign. Because of precession, Vega will move close to the north celestial pole in about 12,000 years – though not as close as Polaris is today."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "What is a light-year?",
+              "antwort": "The distance light travels in one year",
+              "falsch": [
+                "The time light takes to travel from the Sun to Earth",
+                "The distance light travels in one day",
+                "The distance from Earth to the Sun"
+              ],
+              "erklaerung": "So it is a unit of length, not of time."
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "rechnung",
+              "frage": "Light travels about 300,000 km per second, and a year has about 31.5 million seconds. Roughly how many trillion kilometres is one light-year?",
+              "antwort": "300,000 km/s × 31,500,000 s ≈ 9.45 trillion km",
+              "ergebnis": 9.45,
+              "einheit": "trillion km",
+              "erklaerung": "The exact value is about 9.46 trillion km."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the nearest star to the Sun?",
+              "antwort": "Proxima Centauri",
+              "falsch": [
+                "Alpha Centauri A",
+                "Barnard’s Star",
+                "Sirius"
+              ],
+              "erklaerung": "It is about 4.2 light-years away."
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the name of the parallax-based unit of distance equal to about 3.26 light-years?",
+              "antwort": "Parsec",
+              "falsch": [
+                "Astronomical unit",
+                "Arcsecond",
+                "Light-minute"
+              ],
+              "erklaerung": "The name stands for “parallax second”."
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "What is a constellation according to today’s astronomical definition?",
+              "antwort": "One of 88 defined regions of the sky",
+              "falsch": [
+                "One of 12 zodiac regions of the sky",
+                "A group of stars at the same distance",
+                "A group of stars of the same age"
+              ],
+              "erklaerung": "The International Astronomical Union adopted the boundaries in 1928; they were published in 1930."
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Why do the astrological star signs no longer match the constellations?",
+              "antwort": "Because of the precession of Earth’s axis",
+              "falsch": [
+                "Because of the expansion of the universe",
+                "Because of the tilt of the Moon’s orbit",
+                "Because Earth’s rotation is slowing down"
+              ],
+              "erklaerung": "Earth’s axis wobbles round once in about 26,000 years, like a spinning top."
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Which constellation does the Sun pass through that is missing as a sign of the astrological zodiac?",
+              "antwort": "Ophiuchus",
+              "falsch": [
+                "Hercules",
+                "Pegasus",
+                "Ursa Major"
+              ],
+              "erklaerung": "The Sun is in it from about late November to mid-December."
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Which star today marks almost exactly the direction of the north celestial pole?",
+              "antwort": "Polaris",
+              "falsch": [
+                "Vega",
+                "Sirius",
+                "Thuban"
+              ],
+              "erklaerung": "Because of precession, Vega will move close to the north celestial pole in about 12,000 years."
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "Which three bright stars form the Summer Triangle?",
+              "antwort": "Vega, Deneb and Altair",
+              "falsch": [
+                "Arcturus, Spica and Regulus",
+                "Betelgeuse, Sirius and Procyon",
+                "Vega, Arcturus and Capella"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Galaxies & the Milky Way",
+      "haustyp": "bibliothek",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "What is our home galaxy called?",
+          "antwort": "The Milky Way"
+        },
+        {
+          "frage": "What is a galaxy?",
+          "antwort": "A huge system of stars, gas and dust"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Our Milky Way",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Shape and size",
+                "text": "The Milky Way is a barred spiral galaxy; by the usual reference figure its disc is about 100,000 light-years across, though some recent estimates are larger. The Sun lies in the Orion Arm, about 26,000 light-years from the centre, and, by common estimates, takes about 230 million years to complete one orbit. Because we view the disc from the inside, we see the Milky Way as a bright band across the sky."
+              },
+              {
+                "ueberschrift": "Centre and halo",
+                "text": "At the centre sits the supermassive black hole Sagittarius A*, with about four million solar masses; the first image of it was published in 2022. The disc is surrounded by a spherical halo of old stars and globular clusters."
+              },
+              {
+                "ueberschrift": "Invisible mass",
+                "text": "Stars in the outer regions of the Milky Way orbit much faster than the visible matter allows. From this, astronomers infer dark matter, which makes up most of the galaxy’s mass. The astronomer Vera Rubin made such galaxy rotation curves famous in the 1970s."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "What type of galaxy is the Milky Way?",
+              "antwort": "A barred spiral galaxy",
+              "falsch": [
+                "An elliptical galaxy",
+                "An irregular galaxy",
+                "A lenticular galaxy"
+              ],
+              "erklaerung": "A bar-shaped region of stars runs through its centre."
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Roughly how large is the diameter of the Milky Way’s disc?",
+              "antwort": "About 100,000 light-years",
+              "falsch": [
+                "About 1,000 light-years",
+                "About 10,000 light-years",
+                "About 1 million light-years"
+              ],
+              "erklaerung": "This is the usual reference figure; some recent estimates are larger."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Roughly how far is the Sun from the centre of the Milky Way?",
+              "antwort": "About 26,000 light-years",
+              "falsch": [
+                "About 2,600 light-years",
+                "About 50,000 light-years",
+                "About 260,000 light-years"
+              ]
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "How long does the Sun take to orbit the centre of the Milky Way once?",
+              "antwort": "About 230 million years",
+              "falsch": [
+                "About 23,000 years",
+                "About 23 million years",
+                "About 2.3 billion years"
+              ],
+              "erklaerung": "So since the dinosaurs died out, it has completed a little over a quarter of a lap."
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the supermassive black hole at the centre of the Milky Way called?",
+              "antwort": "Sagittarius A*",
+              "falsch": [
+                "Cygnus X-1",
+                "M87*",
+                "Centaurus A"
+              ],
+              "erklaerung": "It has about four million solar masses; the first image of it was published in 2022."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "What is the spherical region of old stars and globular clusters around the disc called?",
+              "antwort": "Halo",
+              "falsch": [
+                "Central bar",
+                "Accretion disc",
+                "Spiral arm"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "What do astronomers infer from the high orbital speed of stars at the edge of the Milky Way?",
+              "antwort": "Dark matter",
+              "falsch": [
+                "Dark energy",
+                "Antimatter",
+                "Cosmic rays"
+              ],
+              "erklaerung": "Vera Rubin made such rotation curves famous in the 1970s."
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Why do we see the Milky Way as a bright band across the sky?",
+              "antwort": "We view its disc from the inside",
+              "falsch": [
+                "We see its edge from outside",
+                "It is actually a thin ring",
+                "We see only one of its spiral arms"
+              ]
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "In which spiral arm of the Milky Way does the Sun lie?",
+              "antwort": "In the Orion Arm",
+              "falsch": [
+                "In the Perseus Arm",
+                "In the Sagittarius Arm",
+                "In the Scutum–Centaurus Arm"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Types of Galaxies",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Hubble sequence",
+                "text": "Edwin Hubble sorted galaxies by shape into elliptical, lenticular, spiral and irregular galaxies; because of its shape, the Hubble sequence is also called the tuning-fork diagram. Elliptical galaxies contain mostly old stars and hardly any gas. Lenticular galaxies have a disc but no spiral arms, and irregular galaxies show no regular structure."
+              },
+              {
+                "ueberschrift": "Spirals and mergers",
+                "text": "In spiral galaxies, new stars form mainly in the gas-rich spiral arms. According to current understanding, large elliptical galaxies often form when galaxies merge. Quasars are extremely luminous cores of distant galaxies, powered by matter falling into a supermassive black hole; they often outshine their entire galaxy."
+              },
+              {
+                "ueberschrift": "Small neighbours",
+                "text": "The Large and Small Magellanic Clouds are satellite galaxies of the Milky Way. They are visible to the naked eye in the southern sky and are named after Ferdinand Magellan, on whose circumnavigation of the globe they were described."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "What is the scheme that sorts galaxies by shape into elliptical, spiral and other types called?",
+              "antwort": "Hubble sequence",
+              "falsch": [
+                "Messier catalogue",
+                "Harvard classification",
+                "Hertzsprung–Russell diagram"
+              ],
+              "erklaerung": "Because of its shape, it is also called the tuning-fork diagram."
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Which type of galaxy contains mostly old stars and hardly any gas?",
+              "antwort": "Elliptical galaxies",
+              "falsch": [
+                "Spiral galaxies",
+                "Irregular galaxies",
+                "Starburst galaxies"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "What are galaxies without any recognisable regular structure called?",
+              "antwort": "Irregular galaxies",
+              "falsch": [
+                "Elliptical galaxies",
+                "Lenticular galaxies",
+                "Ring galaxies"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "What are disc-shaped galaxies without spiral arms called?",
+              "antwort": "Lenticular galaxies",
+              "falsch": [
+                "Elliptical galaxies",
+                "Irregular galaxies",
+                "Barred spiral galaxies"
+              ],
+              "erklaerung": "In the Hubble sequence they sit between elliptical and spiral galaxies."
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "What are the extremely luminous cores of distant galaxies powered by black holes called?",
+              "antwort": "Quasars",
+              "falsch": [
+                "Pulsars",
+                "Magnetars",
+                "Cepheids"
+              ],
+              "erklaerung": "They often outshine their entire galaxy."
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "What are the two satellite galaxies of the Milky Way visible to the naked eye in the southern sky called?",
+              "antwort": "Magellanic Clouds",
+              "falsch": [
+                "Pleiades",
+                "Hyades",
+                "Coalsack"
+              ],
+              "erklaerung": "They are named after Magellan, on whose circumnavigation they were described."
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Where in spiral galaxies do new stars mainly form?",
+              "antwort": "In the spiral arms",
+              "falsch": [
+                "In the halo",
+                "In the centre, near the black hole",
+                "In the globular clusters"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "According to current understanding, how do large elliptical galaxies often form?",
+              "antwort": "Through mergers of galaxies",
+              "falsch": [
+                "Through the break-up of large spiral arms",
+                "Through the collapse of a black hole",
+                "Through the cooling of irregular galaxies"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Local Group & Clusters",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Local Group",
+                "text": "The Milky Way belongs to the Local Group, which contains more than 50 mostly small galaxies. The nearest large spiral galaxy is the Andromeda Galaxy, about 2.5 million light-years away and visible to the naked eye; the group’s third large spiral galaxy is the Triangulum Galaxy (M33). In the mid-1920s Edwin Hubble showed, using variable stars called Cepheids, that Andromeda is a galaxy in its own right and not a nebula within the Milky Way. The Milky Way and Andromeda may merge into “Milkomeda” in the distant future; however, a 2025 study puts the probability of this within the next 10 billion years at only about 50 per cent."
+              },
+              {
+                "ueberschrift": "Clusters and superclusters",
+                "text": "The nearest large galaxy cluster is the Virgo Cluster, with over a thousand galaxies at a distance of just over 50 million light-years. In 2014 the Laniakea supercluster was mapped, to which the Milky Way is also assigned; the Hawaiian name means “immeasurable heaven”. Massive clusters act as gravitational lenses: they bend the light of galaxies behind them, which then appear distorted or multiplied."
+              },
+              {
+                "ueberschrift": "The expanding universe",
+                "text": "The light of distant galaxies is shifted to longer wavelengths – the redshift. It shows that the universe is expanding: the farther away a galaxy is, the faster it recedes. This relationship is now called the Hubble–Lemaître law."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "What is the group of galaxies to which the Milky Way belongs called?",
+              "antwort": "Local Group",
+              "falsch": [
+                "Sculptor Group",
+                "M81 Group",
+                "Hydra Cluster"
+              ],
+              "erklaerung": "It contains more than 50 mostly small galaxies."
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Which is the nearest large spiral galaxy?",
+              "antwort": "Andromeda Galaxy",
+              "falsch": [
+                "Whirlpool Galaxy",
+                "Sombrero Galaxy",
+                "Pinwheel Galaxy"
+              ],
+              "erklaerung": "It is about 2.5 million light-years away and visible to the naked eye."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the result of a possible future merger of the Milky Way and Andromeda jokingly called?",
+              "antwort": "Milkomeda",
+              "falsch": [
+                "Antennae Galaxies",
+                "Andromeda II",
+                "Mice Galaxies"
+              ],
+              "erklaerung": "A 2025 study puts the probability of this within the next 10 billion years at only about 50 per cent."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Besides the Milky Way and Andromeda, which third large spiral galaxy belongs to the Local Group?",
+              "antwort": "Triangulum Galaxy",
+              "falsch": [
+                "Bode’s Galaxy",
+                "Whirlpool Galaxy",
+                "Sombrero Galaxy"
+              ],
+              "erklaerung": "It lies in the constellation Triangulum and is catalogued as M33."
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "What is the nearest large galaxy cluster called?",
+              "antwort": "Virgo Cluster",
+              "falsch": [
+                "Coma Cluster",
+                "Fornax Cluster",
+                "Perseus Cluster"
+              ],
+              "erklaerung": "It contains over a thousand galaxies at just over 50 million light-years."
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the name of the supercluster, mapped in 2014, to which the Milky Way is assigned?",
+              "antwort": "Laniakea",
+              "falsch": [
+                "Shapley Supercluster",
+                "Perseus–Pisces Supercluster",
+                "Coma Supercluster"
+              ],
+              "erklaerung": "The Hawaiian name means “immeasurable heaven”."
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "What does the redshift of distant galaxies show?",
+              "antwort": "That the universe is expanding",
+              "falsch": [
+                "That the universe is contracting",
+                "That distant galaxies are cooler",
+                "That galaxies contain mainly red stars"
+              ],
+              "erklaerung": "The farther away a galaxy is, the faster it recedes."
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Why do galaxies behind massive clusters appear distorted or multiplied?",
+              "antwort": "Because of gravitational lensing",
+              "falsch": [
+                "Because of interstellar dust",
+                "Because of Earth’s atmosphere",
+                "Because of dark energy"
+              ],
+              "erklaerung": "The cluster’s mass bends the light – as Einstein’s theory of relativity predicts."
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "Who showed in the mid-1920s that the “Andromeda Nebula” is a separate galaxy?",
+              "antwort": "Edwin Hubble",
+              "falsch": [
+                "Harlow Shapley",
+                "Henrietta Leavitt",
+                "Georges Lemaître"
+              ],
+              "erklaerung": "He used variable stars called Cepheids."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Big Bang & Cosmology",
+      "haustyp": "bibliothek",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Did the Big Bang make a loud bang?",
+          "antwort": "No – it was not an explosion at one place but the expansion of space itself."
+        },
+        {
+          "frage": "Why is the night sky dark even though there are countless stars?",
+          "antwort": "Because the universe has a finite age and is expanding."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "The Big Bang",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "A beginning with a name",
+                "text": "In 1931 the Belgian priest and physicist Georges Lemaître proposed that the universe grew out of a tiny “primeval atom”. The name “Big Bang” was coined in 1949 by one of its opponents, the astronomer Fred Hoyle, on a radio broadcast. Hoyle favoured the steady-state theory: an eternal universe without a beginning in which new matter is constantly created."
+              },
+              {
+                "ueberschrift": "Not an explosion",
+                "text": "The Big Bang was not an explosion at one point in space but the expansion of space itself – everywhere at once. According to the leading theory, the universe swelled extremely fast in the first tiny fraction of a second during cosmic inflation, an idea proposed by Alan Guth in 1980/81."
+              },
+              {
+                "ueberschrift": "The first atoms",
+                "text": "Within the first few minutes, almost only hydrogen and helium nuclei formed, plus traces of lithium. According to current measurements the universe is about 13.8 billion years old. After the background radiation was released came the Dark Ages: an era without any stars, lasting until the first stars began to shine."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Which Belgian priest and physicist proposed a “primeval atom” as the origin of the universe in 1931?",
+              "antwort": "Georges Lemaître",
+              "falsch": [
+                "Alexander Friedmann",
+                "Arthur Eddington",
+                "Willem de Sitter"
+              ],
+              "erklaerung": "As early as 1927 he had derived an expanding universe from Einstein's equations."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Which astronomer coined the name “Big Bang” on a radio broadcast in 1949?",
+              "antwort": "Fred Hoyle",
+              "falsch": [
+                "George Gamow",
+                "Arthur Eddington",
+                "Carl Sagan"
+              ],
+              "erklaerung": "Of all people, an opponent of the theory gave it its lasting name."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the model of an eternal universe without a beginning, in which new matter is constantly created, called?",
+              "antwort": "steady-state theory",
+              "falsch": [
+                "Big Crunch theory",
+                "multiverse theory",
+                "tired-light theory"
+              ],
+              "erklaerung": "The discovery of the background radiation in 1965 largely brought it down."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "According to today's view, what actually expands in the Big Bang?",
+              "antwort": "space itself – everywhere at once",
+              "falsch": [
+                "matter, outward from a central point",
+                "a hot ball of gas into empty space",
+                "time, while space stays the same"
+              ],
+              "erklaerung": "That is why there is no centre from which everything flies away."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "According to the leading theory, what is the extremely rapid expansion of the universe in the first tiny fraction of a second called?",
+              "antwort": "cosmic inflation",
+              "falsch": [
+                "recombination",
+                "reionisation",
+                "primordial nucleosynthesis"
+              ],
+              "erklaerung": "The idea goes back to Alan Guth (1980/81)."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Which elements formed almost exclusively in the first minutes after the Big Bang?",
+              "antwort": "hydrogen and helium",
+              "falsch": [
+                "hydrogen and carbon",
+                "helium and oxygen",
+                "carbon and iron"
+              ],
+              "erklaerung": "By mass, roughly three quarters hydrogen and one quarter helium."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "According to current measurements, how old is the universe?",
+              "antwort": "about 13.8 billion years",
+              "falsch": [
+                "about 4.6 billion years",
+                "about 10 billion years",
+                "about 20 billion years"
+              ]
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the era after the release of the background radiation, before the first stars shone, called?",
+              "antwort": "the Dark Ages",
+              "falsch": [
+                "the quark epoch",
+                "the epoch of reionisation",
+                "the Planck epoch"
+              ],
+              "erklaerung": "There was hydrogen and helium, but no sources of light yet."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Echo and Expansion",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The afterglow",
+                "text": "About 380,000 years after the Big Bang the universe had cooled enough for neutral atoms to form, so light could travel freely – the universe became transparent. That light reaches us today as the cosmic microwave background, with a temperature of about 2.7 kelvin. Ralph Alpher and Robert Herman had predicted it as early as 1948."
+              },
+              {
+                "ueberschrift": "Lucky find and precision map",
+                "text": "In 1964/65 Arno Penzias and Robert Wilson, working with a Bell Labs antenna, stumbled upon a faint hiss coming from every direction – the background radiation. Satellites such as COBE, WMAP and finally ESA's Planck mission (2009–2013) mapped it in ever finer detail. The maps show tiny temperature fluctuations of about one part in 100,000, the seeds of later galaxies."
+              },
+              {
+                "ueberschrift": "The fleeing universe",
+                "text": "In 1929 Edwin Hubble showed that the farther away galaxies are, the faster they recede from us. This shows up as a redshift of their spectral lines. Since a recommendation by the International Astronomical Union (IAU) in 2018, the relation has been called the Hubble–Lemaître law: v = H₀ · d, with H₀ roughly 70 km/s per megaparsec; depending on the method, values of about 67 to 73 are found – this unresolved discrepancy is called the Hubble tension."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Which two researchers discovered the cosmic microwave background by chance in 1964/65?",
+              "antwort": "Arno Penzias and Robert Wilson",
+              "falsch": [
+                "Ralph Alpher and Robert Herman",
+                "Robert Dicke and Jim Peebles",
+                "George Smoot and John Mather"
+              ],
+              "erklaerung": "At first they suspected, among other things, pigeon droppings in the antenna; they won the Nobel Prize in 1978."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "What is the temperature of the cosmic microwave background today?",
+              "antwort": "about 2.7 kelvin",
+              "falsch": [
+                "about 27 kelvin",
+                "about 0.3 kelvin",
+                "about 273 kelvin"
+              ],
+              "erklaerung": "That is roughly minus 270 degrees Celsius."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "When did the universe become transparent, releasing the background radiation?",
+              "antwort": "about 380,000 years after the Big Bang",
+              "falsch": [
+                "about 3 minutes after the Big Bang",
+                "about 380 million years after the Big Bang",
+                "about 1 billion years after the Big Bang"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Which ESA mission mapped the background radiation in great detail from 2009 to 2013?",
+              "antwort": "the Planck satellite",
+              "falsch": [
+                "the Herschel satellite",
+                "the Gaia satellite",
+                "the Euclid satellite"
+              ],
+              "erklaerung": "Named after the German physicist Max Planck."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "What do maps of the background radiation show as the seeds of later galaxies?",
+              "antwort": "tiny temperature fluctuations",
+              "falsch": [
+                "tiny points of light from distant stars",
+                "large gaps with no radiation at all",
+                "sharp spectral lines of hydrogen"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Which astronomer showed in 1929 that the farther away galaxies are, the faster they recede?",
+              "antwort": "Edwin Hubble",
+              "falsch": [
+                "Harlow Shapley",
+                "Arthur Eddington",
+                "Heber Curtis"
+              ]
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "What in a galaxy's spectrum shows that it is moving away from us?",
+              "antwort": "the redshift of its lines",
+              "falsch": [
+                "the blueshift of its lines",
+                "the broadening of its lines",
+                "the disappearance of its lines"
+              ],
+              "erklaerung": "The expansion stretches the wavelengths."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "What has Hubble's law been called since an IAU recommendation in 2018?",
+              "antwort": "Hubble–Lemaître law",
+              "falsch": [
+                "Hubble–Einstein law",
+                "Hubble–Friedmann law",
+                "Lemaître–Hoyle law"
+              ],
+              "erklaerung": "Lemaître had described the relation as early as 1927."
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "rechnung",
+              "frage": "By the Hubble–Lemaître law, v = H₀ · d. How fast does a galaxy 200 megaparsecs away recede if H₀ = 70 km/s per Mpc?",
+              "antwort": "70 km/s/Mpc × 200 Mpc = 14,000 km/s",
+              "erklaerung": "Depending on the method, measured values of H₀ range from about 67 to 73 – this unresolved discrepancy is called the Hubble tension.",
+              "ergebnis": 14000,
+              "einheit": "km/s"
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "The Dark Universe",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Invisible mass",
+                "text": "In 1933 Fritz Zwicky noticed that the galaxies in the Coma Cluster move far too fast – he suspected “dark matter”. In the 1970s Vera Rubin showed that the outer parts of spiral galaxies rotate too fast to be held together by visible mass alone. Gravitational lensing also reveals dark matter: its gravity bends the light of distant galaxies. The Bullet Cluster, two colliding galaxy clusters in which the mass is separated from the visible gas, shows this especially vividly."
+              },
+              {
+                "ueberschrift": "Accelerating expansion",
+                "text": "In 1998 two research teams used type Ia supernovae to find that the expansion of the universe is accelerating. The unknown cause is called dark energy. The simplest explanation is the cosmological constant Λ, which Einstein had added to his equations back in 1917."
+              },
+              {
+                "ueberschrift": "The cosmic balance sheet",
+                "text": "According to the Planck satellite, ordinary matter makes up only about 5 percent of the total energy content of the universe. About 27 percent is dark matter and about 68 percent is dark energy."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Which astronomer inferred “dark matter” in 1933 from the motions in the Coma galaxy cluster?",
+              "antwort": "Fritz Zwicky",
+              "falsch": [
+                "Walter Baade",
+                "Harlow Shapley",
+                "Arthur Eddington"
+              ],
+              "erklaerung": "The Swiss astronomer worked at Caltech in California."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Which US astronomer provided strong evidence for dark matter in the 1970s with galaxy rotation curves?",
+              "antwort": "Vera Rubin",
+              "falsch": [
+                "Henrietta Leavitt",
+                "Cecilia Payne-Gaposchkin",
+                "Annie Jump Cannon"
+              ],
+              "erklaerung": "The Vera C. Rubin Observatory in Chile is named after her."
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Which collision of two galaxy clusters is considered especially vivid evidence for dark matter?",
+              "antwort": "the Bullet Cluster",
+              "falsch": [
+                "the Coma Cluster",
+                "the Virgo Cluster",
+                "the Antennae Galaxies"
+              ],
+              "erklaerung": "The clusters' gas was slowed down, while the mass mapped by lensing flew on."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Which effect reveals dark matter because its gravity bends the light of distant galaxies?",
+              "antwort": "gravitational lensing",
+              "falsch": [
+                "Doppler effect",
+                "Compton effect",
+                "Zeeman effect"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Which objects were used in 1998 to discover the accelerating expansion of the universe?",
+              "antwort": "type Ia supernovae",
+              "falsch": [
+                "type II supernovae",
+                "Cepheid variables",
+                "pulsars"
+              ],
+              "erklaerung": "This earned Perlmutter, Schmidt and Riess the 2011 Nobel Prize in Physics."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Which quantity from Einstein's equations is the simplest explanation for dark energy?",
+              "antwort": "the cosmological constant (Λ)",
+              "falsch": [
+                "the gravitational constant (G)",
+                "the Hubble constant (H₀)",
+                "the Planck constant (h)"
+              ],
+              "erklaerung": "Einstein introduced it in 1917 to obtain a static universe."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "What share of the universe's energy content is ordinary matter?",
+              "antwort": "about 5 percent",
+              "falsch": [
+                "about 1 percent",
+                "about 15 percent",
+                "about 50 percent"
+              ],
+              "erklaerung": "Everything we can see – stars, gas, planets and ourselves."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "What share of the universe's energy content is dark matter?",
+              "antwort": "about 27 percent",
+              "falsch": [
+                "about 12 percent",
+                "about 45 percent",
+                "about 55 percent"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "What share of the universe's energy content is dark energy?",
+              "antwort": "about 68 percent",
+              "falsch": [
+                "about 18 percent",
+                "about 40 percent",
+                "about 90 percent"
+              ],
+              "erklaerung": "Memory hook: 5 + 27 + 68 = 100."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Black Holes & Exotic Objects",
+      "haustyp": "labor",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Do black holes suck in everything around them?",
+          "antwort": "No – from a safe distance they pull like any other mass."
+        },
+        {
+          "frage": "What would happen to Earth's orbit if the Sun turned into a black hole of the same mass?",
+          "antwort": "Nothing – Earth would keep orbiting, it would just be dark and cold."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "At the Event Horizon",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The point of no return",
+                "text": "A black hole is mass so densely concentrated that inside a boundary, the event horizon, not even light can escape. Karl Schwarzschild found the first exact solution of Einstein's equations describing such an object in 1916. At the centre, theory predicts a singularity – a point of infinite density."
+              },
+              {
+                "ueberschrift": "Size and origin",
+                "text": "The Schwarzschild radius grows in proportion to mass; as a rule of thumb it is about 3 kilometres per solar mass. Stellar black holes form when a very massive star collapses at the end of its life. The first convincing candidate, from the 1970s on, was Cygnus X-1, an X-ray binary in the constellation Cygnus (the Swan)."
+              },
+              {
+                "ueberschrift": "Strange effects",
+                "text": "Near a black hole, tidal forces stretch infalling bodies – spaghettification. A distant observer sees an infalling object become ever slower and redder. In 1974 Stephen Hawking predicted that black holes emit faint radiation and thus “evaporate” over unimaginably long times."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the boundary called beyond which not even light can escape a black hole?",
+              "antwort": "event horizon",
+              "falsch": [
+                "photon sphere",
+                "ergosphere",
+                "Roche limit"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Who found the first exact solution of Einstein's equations describing a black hole in 1916?",
+              "antwort": "Karl Schwarzschild",
+              "falsch": [
+                "Albert Einstein",
+                "Roy Kerr",
+                "Subrahmanyan Chandrasekhar"
+              ],
+              "erklaerung": "He worked it out as a soldier in the First World War and died the same year."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the point of infinite density that theory predicts at the centre of a black hole called?",
+              "antwort": "singularity",
+              "falsch": [
+                "wormhole",
+                "white hole",
+                "neutron core"
+              ],
+              "erklaerung": "It probably just marks where known physics breaks down."
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "rechnung",
+              "frage": "Rule of thumb: the Schwarzschild radius is about 3 km per solar mass. How large is it for a black hole of 10 solar masses?",
+              "antwort": "3 km × 10 = 30 km",
+              "erklaerung": "Earth would have to be squeezed to about 9 millimetres.",
+              "ergebnis": 30,
+              "einheit": "km"
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Which X-ray binary in the constellation Cygnus became the first convincing black-hole candidate in the 1970s?",
+              "antwort": "Cygnus X-1",
+              "falsch": [
+                "Cygnus A",
+                "Scorpius X-1",
+                "Vela X-1"
+              ],
+              "erklaerung": "Stephen Hawking bet Kip Thorne against it – and conceded the bet in 1990."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "What is the stretching of a body by tidal forces near a black hole called?",
+              "antwort": "spaghettification",
+              "falsch": [
+                "time dilation",
+                "frame dragging",
+                "gravitational redshift"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "What does a distant observer see when an object falls towards the event horizon?",
+              "antwort": "It becomes ever slower and redder.",
+              "falsch": [
+                "It becomes ever faster and bluer.",
+                "It vanishes abruptly into the horizon.",
+                "It glows ever brighter and whiter."
+              ],
+              "erklaerung": "The reason is the extreme time dilation in the strong gravitational field."
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Which radiation, predicted in 1974, makes black holes slowly “evaporate”?",
+              "antwort": "Hawking radiation",
+              "falsch": [
+                "Cherenkov radiation",
+                "synchrotron radiation",
+                "bremsstrahlung"
+              ],
+              "erklaerung": "For large black holes it is far too faint to measure."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Monsters at the Centre",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sagittarius A*",
+                "text": "At the centre of the Milky Way sits the supermassive black hole Sagittarius A*, with about 4 million solar masses; it is named after the constellation Sagittarius, the Archer, in which the centre lies as seen from Earth. Its mass was determined from the orbits of stars circling it closely, such as the star S2. For this evidence Reinhard Genzel of the Max Planck Institute for Extraterrestrial Physics and Andrea Ghez received the 2020 Nobel Prize in Physics."
+              },
+              {
+                "ueberschrift": "The first picture",
+                "text": "In 2019 the Event Horizon Telescope, a worldwide network of radio telescopes, published the first image of a black hole: the “shadow” of M87* in the galaxy Messier 87. An image of Sagittarius A* followed in 2022."
+              },
+              {
+                "ueberschrift": "Quasars",
+                "text": "When matter flows into a supermassive black hole, it gathers in a hot, rotating accretion disc. Especially active galactic nuclei then outshine entire galaxies – they are called quasars. The word is short for “quasi-stellar radio source”, because they look like stars in a telescope. The first to be recognised as an extremely distant object, in 1963, was the quasar 3C 273."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "What does the name of the constellation “Sagittarius”, after which Sagittarius A* is named, mean?",
+              "antwort": "the Archer",
+              "falsch": [
+                "the Arrow",
+                "the Scorpion",
+                "the Sea Goat"
+              ],
+              "erklaerung": "Seen from Earth, the centre of the Milky Way lies in this constellation."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Roughly what mass does Sagittarius A* have?",
+              "antwort": "about 4 million solar masses",
+              "falsch": [
+                "about 400 solar masses",
+                "about 4,000 solar masses",
+                "about 4 billion solar masses"
+              ]
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "How was the mass of Sagittarius A* determined?",
+              "antwort": "from the orbits of closely circling stars",
+              "falsch": [
+                "from the strength of its X-ray emission",
+                "from the redshift of its light",
+                "from its Hawking radiation"
+              ],
+              "erklaerung": "The star S2 completes one orbit in only about 16 years."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Which two astronomers received the 2020 Nobel Prize in Physics for discovering the supermassive object at the centre of the Milky Way?",
+              "antwort": "Reinhard Genzel and Andrea Ghez",
+              "falsch": [
+                "Kip Thorne and Rainer Weiss",
+                "Michel Mayor and Didier Queloz",
+                "Saul Perlmutter and Adam Riess"
+              ],
+              "erklaerung": "The other half of the prize went to the theorist Roger Penrose."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Which worldwide network of radio telescopes published the first image of a black hole in 2019?",
+              "antwort": "the Event Horizon Telescope",
+              "falsch": [
+                "the Very Large Array",
+                "the Square Kilometre Array",
+                "the Deep Space Network"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Which black hole was shown in the first picture from 2019?",
+              "antwort": "M87* in the galaxy Messier 87",
+              "falsch": [
+                "Sagittarius A* in the Milky Way",
+                "M31* in the Andromeda Galaxy",
+                "Cygnus X-1 in the Milky Way"
+              ],
+              "erklaerung": "It has about 6.5 billion solar masses."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "What is the hot, rotating disc of matter flowing into a black hole called?",
+              "antwort": "accretion disc",
+              "falsch": [
+                "protoplanetary disc",
+                "photon ring",
+                "debris disc"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Which quasar was the first to be recognised as an extremely distant object, in 1963?",
+              "antwort": "3C 273",
+              "falsch": [
+                "Cygnus A",
+                "Centaurus A",
+                "Virgo A"
+              ],
+              "erklaerung": "Maarten Schmidt interpreted its spectral lines as a large redshift."
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "What does the word “quasar” stand for?",
+              "antwort": "quasi-stellar radio source",
+              "falsch": [
+                "quasi-stellar X-ray source",
+                "quantum stellar source",
+                "quasi-static radio source"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Pulsars & Waves",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Neutron stars and pulsars",
+                "text": "A neutron star is the extremely dense remnant of a supernova: roughly 1 to 2 solar masses packed into a diameter of only about 20 kilometres. If it spins quickly and emits beamed radiation that sweeps across Earth like a lighthouse beam, it is called a pulsar. A famous example sits in the Crab Nebula, the remnant of a supernova observed by Chinese astronomers in 1054. Neutron stars with an extremely strong magnetic field are called magnetars."
+              },
+              {
+                "ueberschrift": "Little green men",
+                "text": "The first pulsar was discovered in 1967 by the doctoral student Jocelyn Bell Burnell in Cambridge. Because the pulses were so regular, the signal was jokingly named LGM-1 – “Little Green Men”."
+              },
+              {
+                "ueberschrift": "Ripples in spacetime",
+                "text": "Albert Einstein predicted gravitational waves in 1916. On 14 September 2015 the LIGO observatory in the USA detected them directly for the first time; the source was two merging black holes. In 2017 astronomers also observed the merger of two neutron stars together with a flash of light, a kilonova, in which heavy elements such as gold are formed."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "What is the typical diameter of a neutron star?",
+              "antwort": "about 20 kilometres",
+              "falsch": [
+                "about 2 kilometres",
+                "about 200 kilometres",
+                "about 2,000 kilometres"
+              ],
+              "erklaerung": "A teaspoon of its matter would weigh roughly a billion tonnes or more."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "In which nebula, the remnant of the supernova seen in 1054, does a famous pulsar sit?",
+              "antwort": "the Crab Nebula",
+              "falsch": [
+                "the Orion Nebula",
+                "the Ring Nebula",
+                "the Horsehead Nebula"
+              ],
+              "erklaerung": "It spins about 30 times per second."
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "What is a neutron star with an extremely strong magnetic field called?",
+              "antwort": "magnetar",
+              "falsch": [
+                "blazar",
+                "white dwarf",
+                "brown dwarf"
+              ]
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Which doctoral student discovered the first pulsar in 1967?",
+              "antwort": "Jocelyn Bell Burnell",
+              "falsch": [
+                "Vera Rubin",
+                "Carolyn Porco",
+                "Henrietta Leavitt"
+              ],
+              "erklaerung": "The 1974 Nobel Prize went, among others, to her supervisor Antony Hewish – a much-criticised decision."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "What joking name was the first pulsar signal given?",
+              "antwort": "LGM-1 (“Little Green Men”)",
+              "falsch": [
+                "ET-1 (“Extra-Terrestrial”)",
+                "SOS-1 (“Save Our Souls”)",
+                "UFO-1 (“Unidentified Flying Object”)"
+              ]
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Which observatory made the first direct detection of gravitational waves in 2015?",
+              "antwort": "LIGO in the USA",
+              "falsch": [
+                "Virgo in Italy",
+                "GEO600 in Germany",
+                "KAGRA in Japan"
+              ],
+              "erklaerung": "It earned the 2017 Nobel Prize in Physics."
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "What event produced the gravitational waves first measured in 2015?",
+              "antwort": "two merging black holes",
+              "falsch": [
+                "two merging neutron stars",
+                "a supernova in the Milky Way",
+                "a gamma-ray burst in a distant galaxy"
+              ],
+              "erklaerung": "Einstein had predicted such waves back in 1916."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "What is the flash of light from the merger of two neutron stars called?",
+              "antwort": "kilonova",
+              "falsch": [
+                "hypernova",
+                "nova",
+                "micronova"
+              ],
+              "erklaerung": "Heavy elements such as gold and platinum are formed in it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "History of Spaceflight",
+      "haustyp": "werkstatt",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Where does space actually begin?",
+          "antwort": "The boundary is usually set at 100 kilometres altitude, the Kármán line."
+        },
+        {
+          "frage": "Why do rockets prefer to launch eastwards?",
+          "antwort": "They use the momentum of Earth's rotation."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "The Space Race",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Sputnik crisis",
+                "text": "On 4 October 1957 the Soviet Union launched Sputnik 1, the first artificial satellite. In the West this triggered the “Sputnik crisis”; in 1958 the USA founded its space agency NASA. As early as November 1957 the dog Laika, aboard Sputnik 2, became the first living creature to orbit Earth. Behind the Soviet successes stood the secret chief designer Sergei Korolev."
+              },
+              {
+                "ueberschrift": "People in orbit",
+                "text": "On 12 April 1961 Yuri Gagarin orbited Earth in Vostok 1 – the flight lasted only about 108 minutes. A few weeks later Alan Shepard became the first American in space. In 1963 Valentina Tereshkova became the first woman in space, and in 1965 Alexei Leonov left his spacecraft for the first spacewalk."
+              },
+              {
+                "ueberschrift": "Destination Moon",
+                "text": "In May 1961 US President John F. Kennedy set the goal of landing people on the Moon and returning them safely before the decade was out."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Which US agency was founded in 1958 in response to the Sputnik crisis?",
+              "antwort": "NASA",
+              "falsch": [
+                "ESA",
+                "NOAA",
+                "JPL"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Which living creature was the first to orbit Earth, in 1957?",
+              "antwort": "the dog Laika",
+              "falsch": [
+                "the dog Strelka",
+                "the chimpanzee Ham",
+                "the monkey Albert II"
+              ],
+              "erklaerung": "Sputnik 2 was never meant to return; according to what is known today, Laika died of overheating after only a few hours."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Who was the secret chief designer of the Soviet space programme?",
+              "antwort": "Sergei Korolev",
+              "falsch": [
+                "Konstantin Tsiolkovsky",
+                "Hermann Oberth",
+                "Yuri Kondratyuk"
+              ],
+              "erklaerung": "His name was only made public after his death in 1966."
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "In which spacecraft did Yuri Gagarin orbit Earth in 1961?",
+              "antwort": "Vostok 1",
+              "falsch": [
+                "Soyuz 1",
+                "Voskhod 1",
+                "Mercury 3"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "How long did Yuri Gagarin's flight around Earth last?",
+              "antwort": "about 108 minutes",
+              "falsch": [
+                "about 15 minutes",
+                "about 8 hours",
+                "about 25 hours"
+              ],
+              "erklaerung": "A single orbit – he landed by parachute, separately from his capsule."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Who became the first woman in space in 1963?",
+              "antwort": "Valentina Tereshkova",
+              "falsch": [
+                "Svetlana Savitskaya",
+                "Sally Ride",
+                "Eileen Collins"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Who made the first spacewalk in 1965?",
+              "antwort": "Alexei Leonov",
+              "falsch": [
+                "Ed White",
+                "Gherman Titov",
+                "Vladimir Komarov"
+              ],
+              "erklaerung": "His suit ballooned so much that he barely made it back into the airlock."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Which US president set the goal in 1961 of landing people on the Moon before the decade was out?",
+              "antwort": "John F. Kennedy",
+              "falsch": [
+                "Dwight D. Eisenhower",
+                "Lyndon B. Johnson",
+                "Richard Nixon"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Moon & Shuttle",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Apollo",
+                "text": "The giant Saturn V rocket carried the Apollo astronauts to the Moon; its development was led by the German-born engineer Wernher von Braun. On Apollo 11, Neil Armstrong and Buzz Aldrin landed on 20 July 1969 in the lunar module “Eagle”, while Michael Collins orbited the Moon in the command module “Columbia”."
+              },
+              {
+                "ueberschrift": "Highs and lows",
+                "text": "In 1970 Apollo 13 had to be aborted after an oxygen tank exploded; the crew still returned safely. Twelve people in total walked on the Moon during the Apollo programme. Apollo 17, in December 1972, was the programme's last Moon landing."
+              },
+              {
+                "ueberschrift": "The Space Shuttle",
+                "text": "The first Space Shuttle flight was made in 1981 by the orbiter Columbia. In 1986 Challenger broke apart shortly after launch, and in 2003 Columbia was lost during re-entry."
+              },
+              {
+                "ueberschrift": "Germans in space",
+                "text": "In 1978 Sigmund Jähn from East Germany became the first German in space, aboard a Soviet Soyuz spacecraft. Ulf Merbold followed in 1983 as the first West German, aboard a Space Shuttle."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Which rocket carried the Apollo astronauts to the Moon?",
+              "antwort": "the Saturn V",
+              "falsch": [
+                "the Titan II",
+                "the Atlas V",
+                "the Saturn IB"
+              ],
+              "erklaerung": "At about 110 metres tall it is one of the largest rockets ever launched."
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Which German-born engineer led the development of the Saturn V?",
+              "antwort": "Wernher von Braun",
+              "falsch": [
+                "Hermann Oberth",
+                "Walter Dornberger",
+                "Krafft Ehricke"
+              ]
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "What was the name of the Apollo 11 lunar module?",
+              "antwort": "Eagle",
+              "falsch": [
+                "Falcon",
+                "Spider",
+                "Intrepid"
+              ],
+              "erklaerung": "“The Eagle has landed”, Armstrong radioed after touchdown."
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Which Apollo 11 astronaut stayed in the command module in lunar orbit?",
+              "antwort": "Michael Collins",
+              "falsch": [
+                "Buzz Aldrin",
+                "Jim Lovell",
+                "Gene Cernan"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Which Apollo mission had to be aborted in 1970 after an oxygen tank exploded?",
+              "antwort": "Apollo 13",
+              "falsch": [
+                "Apollo 12",
+                "Apollo 14",
+                "Apollo 15"
+              ]
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "How many people walked on the Moon during the Apollo programme?",
+              "antwort": "twelve people",
+              "falsch": [
+                "six people",
+                "eighteen people",
+                "twenty-four people"
+              ],
+              "erklaerung": "Six landings, each with two astronauts on the surface."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Which mission was the last Moon landing of the Apollo programme, in December 1972?",
+              "antwort": "Apollo 17",
+              "falsch": [
+                "Apollo 15",
+                "Apollo 16",
+                "Apollo 18"
+              ]
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Which orbiter flew the first Space Shuttle mission in 1981?",
+              "antwort": "Columbia",
+              "falsch": [
+                "Challenger",
+                "Discovery",
+                "Enterprise"
+              ],
+              "erklaerung": "Exactly 20 years after Gagarin's flight, on 12 April 1981."
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "Who became the first German in space in 1978?",
+              "antwort": "Sigmund Jähn",
+              "falsch": [
+                "Ulf Merbold",
+                "Reinhard Furrer",
+                "Thomas Reiter"
+              ],
+              "erklaerung": "He launched from Baikonur to the Soviet space station Salyut 6."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Stations & Probes",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Homes in orbit",
+                "text": "The world's first space station was the Soviet Salyut 1 in 1971. From 1986 to 2001 the Mir station circled Earth. The foundation of the International Space Station was laid in 1998 by the Russian module Zarya; in November 2000 the first long-term crew moved in."
+              },
+              {
+                "ueberschrift": "Hubble",
+                "text": "The Hubble Space Telescope launched in 1990 – and at first delivered blurry images because its main mirror had been ground very slightly wrong. In 1993 astronauts on a Shuttle mission installed corrective optics."
+              },
+              {
+                "ueberschrift": "Messengers to the solar system",
+                "text": "The probe Voyager 1 launched in 1977 and in 2012 became the first human-made object to reach interstellar space. Both Voyager probes carry a gold-plated record with pictures and sounds of Earth, the “Golden Record”. In 2014 ESA's Rosetta probe set down the lander Philae on a comet."
+              },
+              {
+                "ueberschrift": "On Mars",
+                "text": "In 1997 Sojourner became the first rover to drive across Mars. In 2021 the mini-helicopter Ingenuity made the first powered flight on another planet there."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "What was the name of the world's first space station (1971)?",
+              "antwort": "Salyut 1",
+              "falsch": [
+                "Skylab",
+                "Salyut 7",
+                "Tiangong 1"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Which space station orbited Earth from 1986 to 2001?",
+              "antwort": "Mir",
+              "falsch": [
+                "Skylab",
+                "Salyut 7",
+                "Tiangong 2"
+              ],
+              "erklaerung": "In Russian the name means “peace” – and also “world”."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "What was the name of the first ISS module, launched in 1998?",
+              "antwort": "Zarya",
+              "falsch": [
+                "Unity",
+                "Zvezda",
+                "Columbus"
+              ],
+              "erklaerung": "The Russian name means “dawn”."
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "What problem did the Hubble Space Telescope have after its launch in 1990?",
+              "antwort": "a wrongly ground main mirror",
+              "falsch": [
+                "a miscalculated orbit",
+                "a leaking coolant tank",
+                "a jammed protective cover"
+              ],
+              "erklaerung": "The edge of the mirror was only about 2 micrometres too flat – a fraction of the thickness of a hair."
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Which probe became the first human-made object to reach interstellar space in 2012?",
+              "antwort": "Voyager 1",
+              "falsch": [
+                "Voyager 2",
+                "Pioneer 10",
+                "New Horizons"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "What message do the Voyager probes carry for possible aliens?",
+              "antwort": "a gold-plated record",
+              "falsch": [
+                "a titanium capsule of Earth samples",
+                "a microfilm of encyclopedia texts",
+                "a radio beacon sending prime numbers"
+              ],
+              "erklaerung": "It includes spoken greetings in 55 languages and music from Bach to Chuck Berry."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "What was the name of the lander that ESA's Rosetta probe set down on a comet in 2014?",
+              "antwort": "Philae",
+              "falsch": [
+                "Huygens",
+                "Beagle 2",
+                "MASCOT"
+              ],
+              "erklaerung": "The comet is 67P/Churyumov–Gerasimenko."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "What was the name of the first rover to drive across Mars, in 1997?",
+              "antwort": "Sojourner",
+              "falsch": [
+                "Spirit",
+                "Opportunity",
+                "Curiosity"
+              ]
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "Which mini-helicopter made the first powered flight on another planet in 2021?",
+              "antwort": "Ingenuity",
+              "falsch": [
+                "Dragonfly",
+                "Zhurong",
+                "Phoenix"
+              ],
+              "erklaerung": "It travelled to Mars with the Perseverance rover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Telescopes & Observation",
+      "haustyp": "observatorium",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Is magnification the most important thing about a telescope?",
+          "antwort": "No – what matters is the aperture, i.e. how much light it collects."
+        },
+        {
+          "frage": "Why do stars twinkle but planets hardly do?",
+          "antwort": "Stars are point-like, so air turbulence disturbs their light more."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Lenses & Mirrors",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The first telescopes",
+                "text": "In 1608 the spectacle maker Hans Lipperhey applied for a patent on the telescope in the Netherlands. In 1610 Galileo Galilei used a self-built telescope to discover the four large moons of Jupiter. He also saw that Venus shows a full set of phases like the Moon – strong evidence that it orbits the Sun."
+              },
+              {
+                "ueberschrift": "Refractor or reflector",
+                "text": "A refractor collects light with lenses, a reflector with a concave mirror. Lenses bend different colours by different amounts and produce coloured fringes – chromatic aberration. That is why Isaac Newton built the first practical reflecting telescope in 1668. The largest telescopes are reflectors, because very large lenses would sag under their own weight."
+              },
+              {
+                "ueberschrift": "Against twinkling and stray light",
+                "text": "Turbulence in the atmosphere makes stars twinkle; adaptive optics compensates for this with mirrors that change shape in a split second. Another enemy of observing is light pollution: the brightening of the night sky by artificial lighting."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Which spectacle maker applied for a patent on the telescope in the Netherlands in 1608?",
+              "antwort": "Hans Lipperhey",
+              "falsch": [
+                "Christiaan Huygens",
+                "Antonie van Leeuwenhoek",
+                "Willebrord Snellius"
+              ],
+              "erklaerung": "He did not get it – others claimed the invention too."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "What did Galileo Galilei discover at Jupiter with his telescope in 1610?",
+              "antwort": "the four large moons of Jupiter",
+              "falsch": [
+                "the rings of Jupiter",
+                "the Great Red Spot",
+                "the planet's flattening"
+              ],
+              "erklaerung": "Io, Europa, Ganymede and Callisto are therefore called the Galilean moons."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Which observation of Venus by Galileo supported the heliocentric model?",
+              "antwort": "its full set of phases, like the Moon's",
+              "falsch": [
+                "its thick cloud cover",
+                "its retrograde rotation",
+                "its craters and mountains"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "What does a reflector use to collect light?",
+              "antwort": "a concave mirror",
+              "falsch": [
+                "a converging lens",
+                "a prism",
+                "a convex mirror"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the lens defect that produces coloured fringes called?",
+              "antwort": "chromatic aberration",
+              "falsch": [
+                "spherical aberration",
+                "astigmatism",
+                "vignetting"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Who built the first practical reflecting telescope in 1668?",
+              "antwort": "Isaac Newton",
+              "falsch": [
+                "Johannes Kepler",
+                "William Herschel",
+                "Christiaan Huygens"
+              ],
+              "erklaerung": "He wanted to avoid the colour errors of lens telescopes."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Why are the largest telescopes reflectors rather than refractors?",
+              "antwort": "Large lenses sag under their own weight.",
+              "falsch": [
+                "Large lenses magnify too strongly.",
+                "Large lenses fog up on cold nights.",
+                "Large lenses reflect the light back."
+              ],
+              "erklaerung": "A mirror can be supported from behind, a lens only at its edge."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Which technique compensates for atmospheric twinkling with deformable mirrors?",
+              "antwort": "adaptive optics",
+              "falsch": [
+                "interferometry",
+                "spectroscopy",
+                "coronagraphy"
+              ]
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "What is the brightening of the night sky by artificial lighting called?",
+              "antwort": "light pollution",
+              "falsch": [
+                "atmospheric turbulence",
+                "zodiacal light",
+                "extinction"
+              ],
+              "erklaerung": "That is why observatories are built far from cities, for example in Chile's Atacama Desert."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Decoding Light",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Spectra",
+                "text": "In 1814 the German optician Joseph von Fraunhofer catalogued hundreds of dark lines in the solar spectrum, the Fraunhofer lines. Around 1859 Gustav Kirchhoff and Robert Bunsen in Heidelberg realised that every element has its own lines – so spectral analysis reveals the chemical composition of a star. In 1868 an unknown element was found this way in the Sun's spectrum: helium, which was only detected on Earth in 1895."
+              },
+              {
+                "ueberschrift": "Radio astronomy",
+                "text": "In the early 1930s the US engineer Karl Jansky discovered radio waves from the Milky Way by chance, founding radio astronomy. In Germany, a radio telescope 100 metres across has stood at Effelsberg in the Eifel since 1972."
+              },
+              {
+                "ueberschrift": "James Webb",
+                "text": "The James Webb Space Telescope launched on 25 December 2021 on a European Ariane 5 rocket. It observes mainly in the infrared and is stationed at the Lagrange point L2, about 1.5 million kilometres from Earth. Its 6.5-metre main mirror consists of 18 gold-coated hexagonal segments."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "What are the dark lines in the solar spectrum that a German optician catalogued in 1814 called?",
+              "antwort": "Fraunhofer lines",
+              "falsch": [
+                "Kirchhoff lines",
+                "Lyman lines",
+                "Newton lines"
+              ]
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "What does spectral analysis mainly reveal about a star?",
+              "antwort": "its chemical composition",
+              "falsch": [
+                "its exact distance",
+                "its mass",
+                "its diameter"
+              ],
+              "erklaerung": "It is based on the work of Kirchhoff and Bunsen in Heidelberg around 1859."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Which element was first discovered in the solar spectrum in 1868, before it was found on Earth?",
+              "antwort": "helium",
+              "falsch": [
+                "neon",
+                "argon",
+                "hydrogen"
+              ],
+              "erklaerung": "The name comes from “Helios”, Greek for Sun."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Who discovered radio waves from the Milky Way in the early 1930s?",
+              "antwort": "Karl Jansky",
+              "falsch": [
+                "Grote Reber",
+                "Heinrich Hertz",
+                "Guglielmo Marconi"
+              ],
+              "erklaerung": "A unit used in radio astronomy, the jansky, is named after him."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Where is Germany's large 100-metre radio telescope located?",
+              "antwort": "at Effelsberg in the Eifel",
+              "falsch": [
+                "on the Brocken in the Harz",
+                "at Sonneberg in Thuringia",
+                "on the Wendelstein in Bavaria"
+              ]
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "In which wavelength range does the James Webb telescope mainly observe?",
+              "antwort": "in the infrared",
+              "falsch": [
+                "in X-rays",
+                "in radio waves",
+                "in the ultraviolet"
+              ],
+              "erklaerung": "This lets it see through dust clouds and catch the strongly redshifted light of early galaxies."
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Where is the James Webb telescope stationed?",
+              "antwort": "at the Lagrange point L2",
+              "falsch": [
+                "at the Lagrange point L1",
+                "in low Earth orbit",
+                "on the far side of the Moon"
+              ]
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "What does the James Webb telescope's main mirror consist of?",
+              "antwort": "18 gold-coated hexagonal segments",
+              "falsch": [
+                "36 silver-coated hexagonal segments",
+                "a single gold-coated glass mirror",
+                "7 round aluminium segments"
+              ]
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Which rocket launched the James Webb telescope in 2021?",
+              "antwort": "a European Ariane 5",
+              "falsch": [
+                "an American Falcon 9",
+                "a Russian Soyuz",
+                "an American Atlas V"
+              ],
+              "erklaerung": "It lifted off from the Kourou spaceport in French Guiana."
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Measuring Distances",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Cosmic yardsticks",
+                "text": "The astronomical unit (AU) is the mean distance between Earth and the Sun, about 150 million kilometres. A light-year is the distance light travels in one year: about 9.5 trillion kilometres. At a speed of light of about 300,000 km/s, sunlight takes just over 8 minutes to reach Earth, light from the Moon only about 1.3 seconds."
+              },
+              {
+                "ueberschrift": "The parsec",
+                "text": "The parsec is short for “parallax second”: the distance from which the radius of Earth's orbit, 1 AU, appears at an angle of one arcsecond. One parsec is about 3.26 light-years. The first measured stellar parallax was published in 1838 by the German astronomer Friedrich Wilhelm Bessel. From the parallax p in arcseconds, the distance is simply d = 1/p in parsecs."
+              },
+              {
+                "ueberschrift": "Surveying the stars",
+                "text": "Proxima Centauri, the nearest star to the Sun, is about 4.2 light-years away. From 2013 ESA's Gaia mission measured the positions and parallaxes of more than a billion stars, creating a huge 3D map of the Milky Way."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "What is an astronomical unit (AU)?",
+              "antwort": "the mean Earth–Sun distance",
+              "falsch": [
+                "the mean Earth–Moon distance",
+                "the mean Sun–Neptune distance",
+                "the diameter of the Sun"
+              ],
+              "erklaerung": "About 150 million kilometres."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "How long does light take to travel from the Moon to Earth?",
+              "antwort": "about 1.3 seconds",
+              "falsch": [
+                "about 0.1 seconds",
+                "about 13 seconds",
+                "about 8 minutes"
+              ],
+              "erklaerung": "That is why there were noticeable pauses in radio exchanges with the Apollo astronauts."
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "rechnung",
+              "frage": "The Sun is about 150,000,000 km away and light travels about 300,000 km per second. How many seconds does sunlight take to reach Earth?",
+              "antwort": "150,000,000 km ÷ 300,000 km/s = 500 s",
+              "erklaerung": "That is just over 8 minutes – so we always see the Sun slightly in the past.",
+              "ergebnis": 500,
+              "einheit": "s"
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "What does the unit parsec stand for?",
+              "antwort": "parallax second",
+              "falsch": [
+                "parallel second",
+                "planetary second",
+                "parameter second"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Who was the first to publish a measured stellar parallax, in 1838?",
+              "antwort": "Friedrich Wilhelm Bessel",
+              "falsch": [
+                "Carl Friedrich Gauss",
+                "Johannes Kepler",
+                "William Herschel"
+              ],
+              "erklaerung": "Working in Königsberg, he measured the star 61 Cygni."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "rechnung",
+              "frage": "A star shows a parallax of 0.25 arcseconds. Using d = 1/p, how far away is it?",
+              "antwort": "d = 1 ÷ 0.25 = 4 parsecs",
+              "erklaerung": "That is about 13 light-years.",
+              "ergebnis": 4,
+              "einheit": "pc"
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "How far away is Proxima Centauri, the nearest star to the Sun?",
+              "antwort": "about 4.2 light-years",
+              "falsch": [
+                "about 0.4 light-years",
+                "about 8.6 light-years",
+                "about 42 light-years"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Which ESA mission measured the parallaxes of more than a billion stars?",
+              "antwort": "Gaia",
+              "falsch": [
+                "Hipparcos",
+                "Euclid",
+                "Herschel"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Life in Space?",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Does alien life have to mean little green men?",
+          "antwort": "No – researchers expect microbes to be the most likely first find."
+        },
+        {
+          "frage": "Why do researchers search space mainly for water?",
+          "antwort": "All life we know needs liquid water."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Habitable Worlds",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Goldilocks zone",
+                "text": "The habitable zone is the range of distances around a star in which liquid water is possible on a planet's surface – not too hot, not too cold. After the fairy tale, it is also called the Goldilocks zone. Water is seen as the key because all known life needs it as the solvent for its biochemistry."
+              },
+              {
+                "ueberschrift": "Ocean moons",
+                "text": "Jupiter's moon Europa probably has a global saltwater ocean beneath its smooth, crack-covered ice shell. To explore such icy moons, ESA's JUICE probe set off for Jupiter in 2023. Saturn's moon Enceladus shoots fountains of water into space from its south pole, as the Cassini probe showed in 2005. On Saturn's moon Titan there are lakes of liquid methane and ethane."
+              },
+              {
+                "ueberschrift": "Mars",
+                "text": "In 1976 NASA's Viking 1 and 2 landers carried out the first biological experiments on Mars – with ambiguous results. In 1996 the Martian meteorite ALH84001, found in Antarctica, caused a stir with supposed microfossils. The rover Perseverance landed in 2021 in Jezero Crater, a former lake basin, to look for signs of past life."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the range of distances around a star where liquid water is possible on a planet's surface called?",
+              "antwort": "the habitable zone",
+              "falsch": [
+                "the frost line",
+                "the Roche limit",
+                "the Hill sphere"
+              ]
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "What fairy-tale nickname does the habitable zone have?",
+              "antwort": "the Goldilocks zone",
+              "falsch": [
+                "the Snow White zone",
+                "the Sleeping Beauty zone",
+                "the Little Red Riding Hood zone"
+              ],
+              "erklaerung": "Like the porridge in the story: not too hot and not too cold."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Which moon of Jupiter has a smooth, crack-covered ice shell with probably a global ocean beneath it?",
+              "antwort": "Europa",
+              "falsch": [
+                "Io",
+                "Himalia",
+                "Amalthea"
+              ],
+              "erklaerung": "Oceans are also suspected beneath Ganymede and Callisto – but Europa's water probably sits directly on a rocky seafloor."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Which ESA probe set off for the icy moons of Jupiter in 2023?",
+              "antwort": "JUICE",
+              "falsch": [
+                "Europa Clipper",
+                "Juno",
+                "Galileo"
+              ],
+              "erklaerung": "The name stands for “JUpiter ICy moons Explorer”."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "On which moon of Saturn are there lakes of liquid methane and ethane?",
+              "antwort": "Titan",
+              "falsch": [
+                "Enceladus",
+                "Mimas",
+                "Rhea"
+              ]
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Which NASA landers carried out the first biological experiments on Mars in 1976?",
+              "antwort": "Viking 1 and 2",
+              "falsch": [
+                "Spirit and Opportunity",
+                "Mars 2 and 3",
+                "Mariner 6 and 7"
+              ],
+              "erklaerung": "The results were ambiguous and are still debated."
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Which Martian meteorite caused a stir in 1996 with supposed microfossils?",
+              "antwort": "ALH84001",
+              "falsch": [
+                "Murchison",
+                "Allende",
+                "NWA 7034"
+              ],
+              "erklaerung": "Most experts now consider the structures to be non-biological."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "In which former lake basin did the Perseverance rover land in 2021 to search for signs of life?",
+              "antwort": "Jezero Crater",
+              "falsch": [
+                "Gale Crater",
+                "Gusev Crater",
+                "Utopia Planitia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Hunting Exoplanets",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "First finds",
+                "text": "The first confirmed exoplanets were found by Aleksander Wolszczan and Dale Frail in 1992 – orbiting a pulsar, of all things. In 1995 Michel Mayor and Didier Queloz discovered 51 Pegasi b, the first planet around a Sun-like star, and received the 2019 Nobel Prize in Physics for it. It is one of the “hot Jupiters”: gas giants that orbit their star extremely closely."
+              },
+              {
+                "ueberschrift": "Detection methods",
+                "text": "The transit method measures tiny dips in brightness when a planet passes in front of its star; with it, NASA's Kepler space telescope found thousands of exoplanets from 2009 onwards. The radial velocity method detects planets because their star wobbles slightly back and forth in its spectrum."
+              },
+              {
+                "ueberschrift": "Exciting systems",
+                "text": "The TRAPPIST-1 system has seven roughly Earth-sized planets. Proxima Centauri b orbits the nearest star to the Sun within its habitable zone. One possible biosignature in a planet's atmosphere is oxygen and methane occurring together, since without constant resupply they would react with each other and disappear."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "What kind of object did the first confirmed exoplanets, discovered in 1992, orbit?",
+              "antwort": "a pulsar",
+              "falsch": [
+                "a white dwarf",
+                "a red giant",
+                "a brown dwarf"
+              ],
+              "erklaerung": "Found by Aleksander Wolszczan and Dale Frail."
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Which planet was the first exoplanet detected around a Sun-like star, in 1995?",
+              "antwort": "51 Pegasi b",
+              "falsch": [
+                "HD 209458 b",
+                "Kepler-22b",
+                "Gliese 581 c"
+              ],
+              "erklaerung": "Michel Mayor and Didier Queloz received the 2019 Nobel Prize for it."
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "What are gas giants that orbit their star extremely closely called?",
+              "antwort": "hot Jupiters",
+              "falsch": [
+                "super-Earths",
+                "mini-Neptunes",
+                "brown dwarfs"
+              ]
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Which method measures tiny dips in brightness when a planet passes in front of its star?",
+              "antwort": "the transit method",
+              "falsch": [
+                "the microlensing method",
+                "astrometry",
+                "direct imaging"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Which method detects planets by the slight back-and-forth wobble of their star in the spectrum?",
+              "antwort": "the radial velocity method",
+              "falsch": [
+                "the microlensing method",
+                "direct imaging",
+                "the parallax method"
+              ],
+              "erklaerung": "The planet pulls the star towards us and away from us in turn – the lines shift."
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Which NASA space telescope found thousands of exoplanets with the transit method from 2009 onwards?",
+              "antwort": "Kepler",
+              "falsch": [
+                "TESS",
+                "Spitzer",
+                "Hubble"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Which star system has seven roughly Earth-sized planets?",
+              "antwort": "TRAPPIST-1",
+              "falsch": [
+                "Kepler-90",
+                "Gliese 581",
+                "Tau Ceti"
+              ],
+              "erklaerung": "Several of them lie in the habitable zone of their cool dwarf star."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "What is the planet in the habitable zone of the nearest star to the Sun called?",
+              "antwort": "Proxima Centauri b",
+              "falsch": [
+                "Alpha Centauri Bb",
+                "Proxima Centauri c",
+                "Barnard's Star b"
+              ]
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Which combination of gases in a planet's atmosphere is considered a possible biosignature?",
+              "antwort": "oxygen and methane together",
+              "falsch": [
+                "nitrogen and argon together",
+                "hydrogen and helium together",
+                "carbon dioxide and water vapour together"
+              ],
+              "erklaerung": "They react with each other and would need constant resupply – by living things, for instance."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Is Anybody Out There?",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Estimates and puzzles",
+                "text": "In 1961 Frank Drake set out a formula to estimate the number of communicating civilisations in the Milky Way – the Drake equation. As early as 1950 Enrico Fermi is said to have asked over lunch: “Where is everybody?” The contradiction between the presumed abundance of alien civilisations and the absence of any trace of them is called the Fermi paradox. One possible explanation is the “Great Filter”: a nearly insurmountable hurdle somewhere on the path to technological civilisations."
+              },
+              {
+                "ueberschrift": "Listening and sending",
+                "text": "In 1960 Drake's Project Ozma was the first systematic search for alien radio signals. In 1977 the Big Ear radio telescope picked up a strong, puzzling signal that became famous as the Wow! signal. In 1974 a picture message was beamed from the Arecibo telescope towards the globular cluster M13: the Arecibo message."
+              },
+              {
+                "ueberschrift": "Tough life",
+                "text": "Extremophiles are organisms that thrive in extreme conditions such as great heat, cold or acidity. At black smokers, hot springs in the deep sea, whole communities live without sunlight – a model for possible life in the oceans of icy moons. In 2007 tardigrades even survived unprotected exposure to the vacuum of space."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Which formula estimates the number of communicating civilisations in the Milky Way?",
+              "antwort": "the Drake equation",
+              "falsch": [
+                "the Sagan equation",
+                "the Kardashev equation",
+                "the Hubble equation"
+              ],
+              "erklaerung": "Many of its factors are still completely unknown."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "What is the contradiction between the presumed abundance of alien civilisations and the absence of any trace of them called?",
+              "antwort": "the Fermi paradox",
+              "falsch": [
+                "the Olbers paradox",
+                "the twin paradox",
+                "the grandfather paradox"
+              ],
+              "erklaerung": "“Where is everybody?” Enrico Fermi is said to have asked over lunch in 1950."
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Which hypothesis explains the Fermi paradox with a nearly insurmountable hurdle on the path to technological civilisations?",
+              "antwort": "the Great Filter",
+              "falsch": [
+                "the zoo hypothesis",
+                "the dark forest hypothesis",
+                "the panspermia hypothesis"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "What was Frank Drake's first systematic search for alien radio signals, in 1960, called?",
+              "antwort": "Project Ozma",
+              "falsch": [
+                "Project Phoenix",
+                "Project Cyclops",
+                "Project Blue Book"
+              ],
+              "erklaerung": "Named after the princess from the Land of Oz."
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Which puzzling radio signal did the Big Ear telescope pick up in 1977?",
+              "antwort": "the Wow! signal",
+              "falsch": [
+                "the Lorimer signal",
+                "the BLC1 signal",
+                "the Eureka signal"
+              ],
+              "erklaerung": "The astronomer Jerry Ehman wrote “Wow!” in the margin of the printout."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Which radio message was sent towards the globular cluster M13 in 1974?",
+              "antwort": "the Arecibo message",
+              "falsch": [
+                "the Pioneer message",
+                "the Cosmic Call message",
+                "the Green Bank message"
+              ],
+              "erklaerung": "It will take more than 20,000 years to get there."
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "What are organisms that thrive in extreme conditions such as heat or acidity called?",
+              "antwort": "extremophiles",
+              "falsch": [
+                "mesophiles",
+                "heterotrophs",
+                "saprophytes"
+              ]
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "At which hot deep-sea springs do communities live entirely without sunlight?",
+              "antwort": "at black smokers",
+              "falsch": [
+                "at geysers",
+                "at coral reefs",
+                "at manganese nodules"
+              ],
+              "erklaerung": "Their energy comes from chemical compounds instead of light."
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "Which tiny animals survived unprotected exposure to the vacuum of space in 2007?",
+              "antwort": "tardigrades",
+              "falsch": [
+                "nematodes",
+                "water fleas",
+                "springtails"
+              ],
+              "erklaerung": "They dry out and enter a kind of suspended animation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
