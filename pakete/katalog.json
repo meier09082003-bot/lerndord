@@ -228,7 +228,12 @@
         "de": "UN, EU, NATO, WHO und andere Organisationen: Aufgaben, Mitglieder, Geschichte.",
         "en": "UN, EU, NATO, WHO and other organisations: tasks, members, history."
       },
-      "bald": true
+      "gebaeude": 10,
+      "karten": 263,
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "vokabeln",

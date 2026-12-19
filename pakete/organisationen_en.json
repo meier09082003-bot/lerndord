@@ -1,0 +1,4117 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Allianceton",
+    "fach": "International Organisations",
+    "kategorie": "sozial",
+    "beschreibung": "UN, EU, Council of Europe, NATO, economic and trade bodies, G7/G20, aid, environmental and human-rights organisations, sport and science.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Alliance",
+      "rolle": "Keeper of the flags",
+      "begruessung": "Welcome to Allianceton! Here everyone works together – as it should be.",
+      "sprueche": [
+        "Learning is easier together.",
+        "Every acronym has a story.",
+        "Unity makes us strong – and so does review."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "professorin",
+      "name": "Professor Penny Plenary",
+      "rolle": "International law scholar with speaking rights",
+      "begruessung": "Welcome to the General Assembly – every state gets one vote, and I get all the footnotes.",
+      "sprueche": [
+        "A veto takes a second; a consensus takes a decade.",
+        "Read the Charter first, then speak!",
+        "Peace isn’t a state of affairs – it’s a job."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "erfinderin",
+      "name": "Dr. Agnes Agency",
+      "rolle": "Head of the agency lab",
+      "begruessung": "Come in! In my lab we vaccinate, educate and investigate – almost like in Geneva.",
+      "sprueche": [
+        "Smallpox? Done and dusted since 1980!",
+        "No acronym, no UN agency.",
+        "Wash your hands first, then save the world."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "studentin",
+      "name": "Erasma Euro",
+      "rolle": "Student on a never-ending exchange",
+      "begruessung": "Hi! I’ve studied in five EU countries and never shown my passport at a border – thanks, Schengen!",
+      "sprueche": [
+        "United in diversity – and in the canteen.",
+        "My favourite date? 9 May!",
+        "Brussels, Strasbourg, Luxembourg – I commute along."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "oma",
+      "name": "Granny Hilda Helsinki",
+      "rolle": "Keeper of Convention and Final Act",
+      "begruessung": "Sit down, dear – let me tell you how we stand up for human rights in Strasbourg and Vienna.",
+      "sprueche": [
+        "The Council of Europe is not the European Council – remember that!",
+        "You’re never too old for human rights.",
+        "Consensus takes patience – and biscuits."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "handwerker",
+      "name": "Arthur Allied",
+      "rolle": "Alliance site foreman",
+      "begruessung": "Hi there! In here we bolt together what holds together – one for all, all for one.",
+      "sprueche": [
+        "An attack on one is an attack on all – including my workbench.",
+        "No consensus, no screw gets turned.",
+        "Built to last since 1949."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "barista",
+      "name": "Tara Tariff",
+      "rolle": "Barista at the World Market Café",
+      "begruessung": "Welcome to the World Market Café – every coffee here is served duty-free!",
+      "sprueche": [
+        "Most-favoured-nation treatment, café style: one customer gets a discount, everyone does.",
+        "My beans travel halfway round the world – without a single trade dispute.",
+        "Need a loan? No IMF conditions required for a cappuccino."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "studentin",
+      "name": "Sally Summit",
+      "rolle": "Politics student and summit reporter",
+      "begruessung": "Hi! I prepare every summit – today it’s yours.",
+      "sprueche": [
+        "Seven at the table, twenty in the hall – and I take notes on all of it.",
+        "A summit without a sherpa? Nobody reaches the top.",
+        "I’m better at group photos than any head of government."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "handwerker",
+      "name": "Harry Helpwell",
+      "rolle": "Volunteer helper with a toolbox",
+      "begruessung": "Hello! Wherever there’s trouble, I’m on my way – and here things even grow.",
+      "sprueche": [
+        "Helping isn’t a job, it’s an attitude.",
+        "My favourite tool? Two hands that get stuck in.",
+        "First aid first, coffee later."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "gaertnerin",
+      "name": "Paula Panda",
+      "rolle": "Gardener and environmental activist",
+      "begruessung": "Welcome to my greenhouse – trees and rights grow here side by side.",
+      "sprueche": [
+        "A candle in barbed wire shines brighter than any lamp.",
+        "I water my plants and my petitions every day.",
+        "Silence lets injustice spread like weeds."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "maskottchen",
+      "name": "Higgs the Cat",
+      "rolle": "Observatory cat with a thing for particles",
+      "begruessung": "Meow! I’m faster than any sprinter and more curious than any physicist.",
+      "sprueche": [
+        "Citius, altius, fortius – and above all: cosier.",
+        "I don’t chase mice, I chase particles.",
+        "My favourite spot? The telescope in Chile, of course."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "United Nations",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Why was the United Nations founded in 1945?",
+          "antwort": "To maintain world peace, foster cooperation between states and promote human rights."
+        },
+        {
+          "frage": "How does the UN differ from a world government?",
+          "antwort": "It has no sovereign power of its own – it can only enforce what its member states support."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Founding & Charter",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "From League to UN",
+                "text": "After the First World War the League of Nations was founded in 1920, based in Geneva. It failed to prevent the Second World War, partly because major powers such as the USA never joined. The name “United Nations” was coined by US President Franklin D. Roosevelt and first used officially in the “Declaration by United Nations” of 1 January 1942."
+              },
+              {
+                "ueberschrift": "San Francisco 1945",
+                "text": "The Charter of the United Nations was signed at the San Francisco Conference on 26 June 1945. It entered into force on 24 October 1945 – a date celebrated every year as United Nations Day. The UN had 51 founding members."
+              },
+              {
+                "ueberschrift": "Ban on force and self-defence",
+                "text": "At the heart of the Charter is the prohibition of force in Article 2(4): states must refrain from the threat or use of force in their relations. One exception is Article 51, the right of individual and collective self-defence against an armed attack. The other is a decision of the Security Council."
+              },
+              {
+                "ueberschrift": "New members",
+                "text": "West Germany and East Germany were admitted to the UN at the same time in 1973. Switzerland only joined in 2002 after a referendum, even though Geneva had long been a major UN location. South Sudan became the 193rd member in 2011; the UN has about 193 members (as of 2023)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Which organisation was the predecessor of the United Nations?",
+              "antwort": "The League of Nations",
+              "falsch": [
+                "The Holy Alliance",
+                "The Inter-Parliamentary Union",
+                "The Concert of Europe"
+              ],
+              "erklaerung": "It was founded in 1920 and based in Geneva."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Which US president coined the name “United Nations”?",
+              "antwort": "Franklin D. Roosevelt",
+              "falsch": [
+                "Harry S. Truman",
+                "Woodrow Wilson",
+                "Dwight D. Eisenhower"
+              ],
+              "erklaerung": "The name was first used officially on 1 January 1942."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "In which city was the UN Charter signed in 1945?",
+              "antwort": "San Francisco",
+              "falsch": [
+                "New York",
+                "Washington",
+                "Potsdam"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Which date is celebrated every year as United Nations Day?",
+              "antwort": "24 October",
+              "falsch": [
+                "26 June",
+                "10 December",
+                "8 May"
+              ],
+              "erklaerung": "On that day in 1945 the UN Charter entered into force."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "What does Article 2(4) of the UN Charter prohibit?",
+              "antwort": "The threat or use of force between states",
+              "falsch": [
+                "The torture of prisoners of war",
+                "The possession of nuclear weapons",
+                "The use of the death penalty"
+              ],
+              "erklaerung": "It is known as the prohibition of the use of force."
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Which right does Article 51 of the UN Charter guarantee?",
+              "antwort": "The right of self-defence against an armed attack",
+              "falsch": [
+                "The right to withdraw from the United Nations",
+                "The right to humanitarian intervention without a mandate",
+                "The right to impose sanctions without the Security Council"
+              ],
+              "erklaerung": "Collective self-defence together with allies is also allowed."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "When were the two German states admitted to the UN?",
+              "antwort": "In 1973, both at the same time",
+              "falsch": [
+                "In 1955, only West Germany",
+                "In 1949, both at the same time",
+                "In 1990, only after reunification"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Which country only joined the United Nations in 2002, after a referendum?",
+              "antwort": "Switzerland",
+              "falsch": [
+                "Austria",
+                "Liechtenstein",
+                "Norway"
+              ],
+              "erklaerung": "Yet Geneva had long been one of the most important UN locations."
+            },
+            {
+              "id": "g1r1k9",
+              "typ": "karteikarte",
+              "frage": "Which state was admitted to the UN as its 193rd member in 2011?",
+              "antwort": "South Sudan",
+              "falsch": [
+                "East Timor",
+                "Montenegro",
+                "Kosovo"
+              ],
+              "erklaerung": "It had become independent from Sudan shortly before."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "The Main Organs",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "General Assembly and Security Council",
+                "text": "In the General Assembly the rule is one state, one vote. Its resolutions are mostly recommendations. Only the Security Council can adopt decisions to maintain world peace, such as sanctions, that are binding on all members. It has 15 members: five permanent ones with a veto – the USA, Russia, China, the United Kingdom and France – and ten non-permanent ones elected for two years."
+              },
+              {
+                "ueberschrift": "Secretariat and Secretary-General",
+                "text": "The Secretariat, headed by the Secretary-General, works at the headquarters on the East River in New York; the land was bought with a donation from John D. Rockefeller Jr. The Secretary-General is usually appointed for five years. The Swede Dag Hammarskjöld died in office in a plane crash in Africa in 1961 and was awarded the Nobel Peace Prize posthumously."
+              },
+              {
+                "ueberschrift": "Court and Trusteeship Council",
+                "text": "The International Court of Justice in the Peace Palace in The Hague settles disputes between states; its 15 judges are elected for nine years. Further principal organs are the Economic and Social Council and the Trusteeship Council. The Trusteeship Council suspended its work in 1994 when Palau, the last trust territory, became independent."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Which five states are permanent members of the UN Security Council?",
+              "antwort": "USA, Russia, China, United Kingdom, France",
+              "falsch": [
+                "USA, Russia, China, United Kingdom, Germany",
+                "USA, Russia, China, Japan, France",
+                "USA, Russia, India, United Kingdom, France"
+              ],
+              "erklaerung": "Each of them can block decisions with its veto."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "For how long are the non-permanent members of the Security Council elected?",
+              "antwort": "For two years",
+              "falsch": [
+                "For one year",
+                "For four years",
+                "For five years"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Which UN organ can adopt decisions to maintain world peace that are binding on all members?",
+              "antwort": "The Security Council",
+              "falsch": [
+                "The General Assembly",
+                "The Economic and Social Council",
+                "The Secretariat"
+              ],
+              "erklaerung": "General Assembly resolutions, by contrast, are mostly recommendations."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Which voting principle applies in the General Assembly?",
+              "antwort": "One state, one vote",
+              "falsch": [
+                "Votes by population size",
+                "Votes by financial contribution",
+                "A veto for the great powers"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Where is the International Court of Justice based?",
+              "antwort": "In the Peace Palace in The Hague",
+              "falsch": [
+                "In the Palais des Nations in Geneva",
+                "In the Palace of Europe in Strasbourg",
+                "At UN Headquarters in New York"
+              ],
+              "erklaerung": "It only decides disputes between states, not cases against individuals."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "For how many years are the judges of the International Court of Justice elected?",
+              "antwort": "For nine years",
+              "falsch": [
+                "For six years",
+                "For twelve years",
+                "For life"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Which principal UN organ suspended its work in 1994 because its task was done?",
+              "antwort": "The Trusteeship Council",
+              "falsch": [
+                "The Economic and Social Council",
+                "The Commission on Human Rights",
+                "The Secretariat"
+              ],
+              "erklaerung": "In 1994 Palau, the last trust territory, became independent."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Whose donation paid for the land of the UN Headquarters in New York?",
+              "antwort": "John D. Rockefeller Jr.",
+              "falsch": [
+                "Andrew Carnegie",
+                "Henry Ford",
+                "J. P. Morgan"
+              ],
+              "erklaerung": "The headquarters stands in Manhattan on the bank of the East River."
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "Which UN Secretary-General died in a plane crash in 1961?",
+              "antwort": "Dag Hammarskjöld",
+              "falsch": [
+                "Trygve Lie",
+                "U Thant",
+                "Kurt Waldheim"
+              ],
+              "erklaerung": "He was awarded the Nobel Peace Prize posthumously."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Peace & Human Rights",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Blue Helmets and Nobel Prizes",
+                "text": "UN peacekeepers are called “Blue Helmets” after their light-blue helmets. The first armed peacekeeping force, UNEF, was set up in 1956 during the Suez Crisis; in 1988 the UN peacekeeping forces received the Nobel Peace Prize. In 2001 the prize went to the United Nations together with its Secretary-General Kofi Annan of Ghana."
+              },
+              {
+                "ueberschrift": "Universal Declaration of Human Rights",
+                "text": "On 10 December 1948 the General Assembly, meeting in Paris, adopted the Universal Declaration of Human Rights; 10 December is now Human Rights Day. The committee that drafted it was chaired by Eleanor Roosevelt, widow of President Franklin D. Roosevelt. As a resolution the Declaration is not legally binding, but many later treaties build on it."
+              },
+              {
+                "ueberschrift": "Goals and languages",
+                "text": "In 2015 the UN adopted the 2030 Agenda with 17 Sustainable Development Goals, the SDGs. They replaced the eight Millennium Development Goals (MDGs) of 2000. The UN has six official languages: Arabic, Chinese, English, French, Russian and Spanish."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "What are UN peacekeepers called after their headgear?",
+              "antwort": "Blue Helmets",
+              "falsch": [
+                "White Helmets",
+                "Green Helmets",
+                "Red Caps"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "During which crisis was the first armed UN peacekeeping force set up in 1956?",
+              "antwort": "The Suez Crisis",
+              "falsch": [
+                "The Korean War",
+                "The Cuban Missile Crisis",
+                "The Hungarian Uprising"
+              ],
+              "erklaerung": "The force was called UNEF and deployed in Egypt."
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "On what date did the General Assembly adopt the Universal Declaration of Human Rights?",
+              "antwort": "10 December 1948",
+              "falsch": [
+                "24 October 1945",
+                "26 June 1945",
+                "10 December 1950"
+              ],
+              "erklaerung": "That is why 10 December is Human Rights Day."
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Who chaired the committee that drafted the Universal Declaration of Human Rights?",
+              "antwort": "Eleanor Roosevelt",
+              "falsch": [
+                "Hannah Arendt",
+                "Golda Meir",
+                "Simone de Beauvoir"
+              ],
+              "erklaerung": "She was the widow of President Franklin D. Roosevelt."
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "What is the legal status of the Universal Declaration of Human Rights?",
+              "antwort": "A resolution that is not legally binding",
+              "falsch": [
+                "A binding international treaty",
+                "A judgment of the International Court of Justice",
+                "An amendment to the UN Charter"
+              ]
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "What are the 17 goals of the 2030 Agenda called for short?",
+              "antwort": "SDGs",
+              "falsch": [
+                "MDGs",
+                "NDCs",
+                "LDCs"
+              ],
+              "erklaerung": "In 2015 they replaced the Millennium Development Goals (MDGs)."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "What are the six official languages of the UN?",
+              "antwort": "Arabic, Chinese, English, French, Russian, Spanish",
+              "falsch": [
+                "German, Chinese, English, French, Russian, Spanish",
+                "Arabic, Hindi, English, French, Russian, Spanish",
+                "Arabic, Chinese, English, French, Russian, Portuguese"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Which Secretary-General shared the 2001 Nobel Peace Prize with the UN?",
+              "antwort": "Kofi Annan",
+              "falsch": [
+                "Boutros Boutros-Ghali",
+                "Javier Pérez de Cuéllar",
+                "Ban Ki-moon"
+              ],
+              "erklaerung": "The diplomat came from Ghana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "UN Agencies",
+      "haustyp": "labor",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "What is a UN specialised agency?",
+          "antwort": "An independent organisation with its own members and budget, linked to the UN by an agreement."
+        },
+        {
+          "frage": "How do UNICEF and UNHCR differ from specialised agencies such as the WHO?",
+          "antwort": "They are subsidiary bodies created by the General Assembly itself – not independent organisations with their own members."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Health & Food",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The WHO",
+                "text": "The World Health Organization (WHO) is based in Geneva. Its constitution entered into force on 7 April 1948, which is why 7 April is World Health Day. Its greatest success: after a worldwide vaccination campaign it declared smallpox eradicated in 1980."
+              },
+              {
+                "ueberschrift": "Emergencies and food standards",
+                "text": "Under the International Health Regulations the WHO can declare a “public health emergency of international concern” – as it did in January 2020 because of Covid-19. Together with the FAO, the WHO also publishes the Codex Alimentarius, a collection of international food standards."
+              },
+              {
+                "ueberschrift": "FAO and WFP",
+                "text": "The Food and Agriculture Organization (FAO) was founded on 16 October 1945; that date is now World Food Day. It is based in Rome. Rome is also home to the World Food Programme (WFP), which provides food aid in crises and received the Nobel Peace Prize in 2020."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Where is the World Health Organization (WHO) based?",
+              "antwort": "Geneva",
+              "falsch": [
+                "Vienna",
+                "New York",
+                "Paris"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Which date is World Health Day because the WHO constitution entered into force on it in 1948?",
+              "antwort": "7 April",
+              "falsch": [
+                "1 December",
+                "22 March",
+                "5 June"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Which disease did the WHO declare eradicated in 1980?",
+              "antwort": "Smallpox",
+              "falsch": [
+                "Polio",
+                "Measles",
+                "Malaria"
+              ],
+              "erklaerung": "It was the first human infectious disease ever to be eradicated."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "What did the WHO declare in January 2020 because of Covid-19?",
+              "antwort": "A public health emergency of international concern",
+              "falsch": [
+                "A global red-level epidemic alert",
+                "A worldwide health emergency under Chapter VII",
+                "A general international quarantine order"
+              ],
+              "erklaerung": "The legal basis is the International Health Regulations."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "In which city is the FAO based?",
+              "antwort": "Rome",
+              "falsch": [
+                "Nairobi",
+                "Paris",
+                "Bonn"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Which date is World Food Day – the day the FAO was founded?",
+              "antwort": "16 October",
+              "falsch": [
+                "24 October",
+                "1 May",
+                "20 November"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Which UN organisation received the 2020 Nobel Peace Prize for fighting hunger?",
+              "antwort": "The World Food Programme (WFP)",
+              "falsch": [
+                "The Food and Agriculture Organization (FAO)",
+                "The children’s fund UNICEF",
+                "The agricultural fund IFAD"
+              ],
+              "erklaerung": "Like the FAO, the WFP is based in Rome."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the joint FAO/WHO collection of international food standards called?",
+              "antwort": "Codex Alimentarius",
+              "falsch": [
+                "Cartagena Protocol",
+                "Agenda 21",
+                "Nagoya Protocol"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Education, Culture & Children",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "UNESCO",
+                "text": "UNESCO, based in Paris, is the UN specialised agency for education, science, culture and communication. With the World Heritage Convention of 1972 it created the famous World Heritage List. Its “Memory of the World” programme lists important documents, such as Beethoven’s original manuscript of the Ninth Symphony."
+              },
+              {
+                "ueberschrift": "World Heritage in Germany",
+                "text": "The first German site on the World Heritage List, in 1978, was Aachen Cathedral – the burial church of Charlemagne. The Dresden Elbe Valley lost its status again in 2009 because the Waldschlösschen Bridge was built right through the protected river landscape."
+              },
+              {
+                "ueberschrift": "UNICEF and children’s rights",
+                "text": "UNICEF is not a specialised agency but a fund set up by the General Assembly. It was founded in 1946 as the United Nations International Children’s Emergency Fund to help children in need after the Second World War. Its mission was later extended to children all over the world, but the acronym stayed. In 1989 the UN adopted the Convention on the Rights of the Child, which guarantees children rights of their own."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Where is UNESCO based?",
+              "antwort": "Paris",
+              "falsch": [
+                "Geneva",
+                "Vienna",
+                "Bonn"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Which fields is UNESCO responsible for?",
+              "antwort": "Education, science, culture and communication",
+              "falsch": [
+                "Health, food, agriculture and environment",
+                "Labour, welfare, trade unions and pensions",
+                "Trade, customs, patents and copyright"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Which 1972 agreement created the World Heritage List?",
+              "antwort": "The World Heritage Convention",
+              "falsch": [
+                "The Hague Convention",
+                "The Ramsar Convention",
+                "The CITES Convention"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Which building became the first German World Heritage Site in 1978?",
+              "antwort": "Aachen Cathedral",
+              "falsch": [
+                "Cologne Cathedral",
+                "Speyer Cathedral",
+                "Sanssouci Palace"
+              ],
+              "erklaerung": "Charlemagne is buried there."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Which German site lost its World Heritage status in 2009 because of a bridge?",
+              "antwort": "The Dresden Elbe Valley",
+              "falsch": [
+                "The Upper Middle Rhine Valley",
+                "The old town of Bamberg",
+                "Berlin’s Museum Island"
+              ],
+              "erklaerung": "The dispute was over the Waldschlösschen Bridge."
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Which UNESCO programme lists documents such as Beethoven’s manuscript of the Ninth Symphony?",
+              "antwort": "Memory of the World",
+              "falsch": [
+                "Intangible Cultural Heritage",
+                "World Heritage List",
+                "Man and the Biosphere"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "What did the acronym UNICEF originally stand for?",
+              "antwort": "United Nations International Children’s Emergency Fund",
+              "falsch": [
+                "United Nations International Children’s Education Fund",
+                "United Nations International Child Care Fund",
+                "United Nations International Children’s Equality Fund"
+              ],
+              "erklaerung": "The acronym stayed even after the name was shortened."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Whom was UNICEF meant to help when it was founded in 1946?",
+              "antwort": "Children in need after the Second World War",
+              "falsch": [
+                "Orphans of the Korean War",
+                "Children in Africa’s colonies",
+                "Child labourers in Asian factories"
+              ],
+              "erklaerung": "Its mission was later extended to children all over the world."
+            },
+            {
+              "id": "g2r2k9",
+              "typ": "karteikarte",
+              "frage": "Which 1989 UN treaty guarantees children rights of their own?",
+              "antwort": "The Convention on the Rights of the Child",
+              "falsch": [
+                "The Refugee Convention",
+                "The European Social Charter",
+                "The Universal Declaration of Human Rights"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Labour, Refugees & Tech",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The ILO",
+                "text": "The International Labour Organization (ILO) was founded as early as 1919 by the Treaty of Versailles and is based in Geneva. Its tripartite structure is special: governments, employers and workers decide together. It received the Nobel Peace Prize in 1969."
+              },
+              {
+                "ueberschrift": "UNHCR",
+                "text": "The refugee agency UNHCR, based in Geneva, is not a specialised agency either: the General Assembly created it in 1950 as one of its subsidiary organs. Its work rests on the 1951 Refugee Convention. At its core is the principle of non-refoulement: no one may be returned to a country where they face persecution. UNHCR received the Nobel Peace Prize in 1954 and 1981."
+              },
+              {
+                "ueberschrift": "Post, telecoms and aviation",
+                "text": "The oldest UN specialised agency is the International Telecommunication Union (ITU): it began in 1865 as the International Telegraph Union and is now based in Geneva. The Universal Postal Union (UPU), founded in 1874, is based in Bern. The International Civil Aviation Organization (ICAO) is based in Montreal."
+              },
+              {
+                "ueberschrift": "Nuclear energy",
+                "text": "The International Atomic Energy Agency (IAEA) in Vienna is formally not a specialised agency but a related organisation that reports to the General Assembly and the Security Council. It promotes the peaceful use of nuclear energy and checks that no material is diverted to nuclear weapons. It received the Nobel Peace Prize in 2005."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Which of today’s UN specialised agencies was founded in 1919 by the Treaty of Versailles?",
+              "antwort": "The International Labour Organization (ILO)",
+              "falsch": [
+                "The World Health Organization (WHO)",
+                "The World Meteorological Organization (WMO)",
+                "The International Maritime Organization (IMO)"
+              ]
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "What is special about the ILO’s structure?",
+              "antwort": "Governments, employers and workers decide together",
+              "falsch": [
+                "Only trade unions have a vote",
+                "Employers’ associations have a veto",
+                "The Director-General decides alone"
+              ],
+              "erklaerung": "This is called tripartism."
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Which 1951 agreement is the basis of UNHCR’s work?",
+              "antwort": "The Refugee Convention",
+              "falsch": [
+                "The Geneva Conventions of 1949",
+                "The Dublin Convention",
+                "The European Convention on Human Rights"
+              ],
+              "erklaerung": "The Geneva Conventions of 1949, by contrast, govern the law of war."
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the principle that no one may be returned to a country where they face persecution?",
+              "antwort": "Non-refoulement",
+              "falsch": [
+                "Subsidiarity",
+                "Country-of-origin principle",
+                "Territoriality"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Which UN body received the Nobel Peace Prize in 1954 and 1981?",
+              "antwort": "The refugee agency UNHCR",
+              "falsch": [
+                "The children’s fund UNICEF",
+                "The International Labour Organization",
+                "The International Atomic Energy Agency"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Which UN specialised agency is the oldest?",
+              "antwort": "The International Telecommunication Union (ITU)",
+              "falsch": [
+                "The Universal Postal Union (UPU)",
+                "The World Meteorological Organization (WMO)",
+                "The International Labour Organization (ILO)"
+              ],
+              "erklaerung": "It began in 1865 as the International Telegraph Union."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "In which city is the Universal Postal Union based?",
+              "antwort": "Bern",
+              "falsch": [
+                "Geneva",
+                "Paris",
+                "Brussels"
+              ]
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "In which city is the International Civil Aviation Organization (ICAO) based?",
+              "antwort": "Montreal",
+              "falsch": [
+                "Chicago",
+                "London",
+                "Frankfurt"
+              ]
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Which organisation in Vienna monitors the peaceful use of nuclear energy?",
+              "antwort": "The International Atomic Energy Agency (IAEA)",
+              "falsch": [
+                "The International Energy Agency (IEA)",
+                "The European Atomic Energy Community (Euratom)",
+                "The Organisation for the Prohibition of Chemical Weapons (OPCW)"
+              ],
+              "erklaerung": "It received the Nobel Peace Prize in 2005."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "European Union",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "What makes the EU different from an ordinary international organisation?",
+          "antwort": "Member states transfer sovereign powers to it; EU law often applies directly and takes precedence over national law."
+        },
+        {
+          "frage": "What idea stood at the beginning of European integration?",
+          "antwort": "Peace through close economic ties – above all between Germany and France."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "From Coal & Steel to the EU",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schuman Plan and Coal and Steel Community",
+                "text": "On 9 May 1950 French Foreign Minister Robert Schuman proposed pooling the coal and steel production of France and Germany; 9 May is now Europe Day. In 1951 six states founded the European Coal and Steel Community: West Germany, France, Italy, Belgium, the Netherlands and Luxembourg."
+              },
+              {
+                "ueberschrift": "Rome, Maastricht, Lisbon",
+                "text": "The Treaties of Rome of 1957 created the European Economic Community (EEC) and the European Atomic Energy Community (Euratom). The Maastricht Treaty, signed in 1992 and in force from 1993, founded the European Union. Since the Lisbon Treaty (in force since 2009), Article 50 of the Treaty on European Union governs a member state’s withdrawal."
+              },
+              {
+                "ueberschrift": "Enlargements and Brexit",
+                "text": "The United Kingdom, Ireland and Denmark joined in 1973, Austria, Finland and Sweden in 1995 – Norway rejected membership in a referendum. The big eastern enlargement followed in 2004, and Croatia joined in 2013. The United Kingdom was the first state to leave the EU, on 31 January 2020; since then the EU has had 27 member states (as of 2023). In 2012 the EU received the Nobel Peace Prize."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Which date is Europe Day, in memory of the Schuman Declaration?",
+              "antwort": "9 May",
+              "falsch": [
+                "25 March",
+                "1 November",
+                "3 October"
+              ],
+              "erklaerung": "Robert Schuman presented his plan on 9 May 1950."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "What was the first European Community, founded in 1951, called?",
+              "antwort": "European Coal and Steel Community",
+              "falsch": [
+                "European Economic Community",
+                "European Free Trade Association",
+                "Western European Union"
+              ],
+              "erklaerung": "In German it is often called the “Montanunion”."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Which six states founded the European Coal and Steel Community?",
+              "antwort": "Germany, France, Italy and the Benelux countries",
+              "falsch": [
+                "Germany, France, Britain and the Benelux countries",
+                "Germany, France, Spain and the Benelux countries",
+                "Germany, France, Italy and the Nordic countries"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Which communities were founded by the Treaties of Rome in 1957?",
+              "antwort": "EEC and Euratom",
+              "falsch": [
+                "ECSC and EEC",
+                "EFTA and Euratom",
+                "EEC and WEU"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Which treaty, signed in 1992, founded the European Union?",
+              "antwort": "The Maastricht Treaty",
+              "falsch": [
+                "The Lisbon Treaty",
+                "The Treaty of Nice",
+                "The Treaty of Amsterdam"
+              ],
+              "erklaerung": "It entered into force on 1 November 1993."
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Which states joined the EU in 1995?",
+              "antwort": "Austria, Finland and Sweden",
+              "falsch": [
+                "Austria, Norway and Sweden",
+                "Britain, Ireland and Denmark",
+                "Spain, Portugal and Greece"
+              ],
+              "erklaerung": "Norway had rejected membership in a referendum."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Which country joined the EU in 2013?",
+              "antwort": "Croatia",
+              "falsch": [
+                "Slovenia",
+                "Bulgaria",
+                "Serbia"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Which article of the Treaty on European Union governs a member state’s withdrawal?",
+              "antwort": "Article 50",
+              "falsch": [
+                "Article 5",
+                "Article 7",
+                "Article 42"
+              ],
+              "erklaerung": "The United Kingdom was the first to use it and left on 31 January 2020."
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Which award did the EU receive in 2012?",
+              "antwort": "The Nobel Peace Prize",
+              "falsch": [
+                "The Charlemagne Prize",
+                "The Sakharov Prize",
+                "The Peace Prize of the German Book Trade"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "The Institutions",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Parliament",
+                "text": "The European Parliament has been directly elected by citizens since 1979. Its regular plenary sessions are held in Strasbourg, while committees and additional sessions mostly meet in Brussels. Together with the Council of the EU it adopts laws and the budget."
+              },
+              {
+                "ueberschrift": "Commission and Councils",
+                "text": "The European Commission in Brussels has an almost exclusive right to propose laws and, as “guardian of the Treaties”, ensures that EU law is respected. Each member state provides one Commissioner; until 2004 the large states had two. The Council of the EU (Council of Ministers) brings together the relevant ministers of the member states. The European Council, by contrast, consists of the heads of state or government and sets the political direction."
+              },
+              {
+                "ueberschrift": "Voting and judging",
+                "text": "Many decisions in the Council of the EU are taken by qualified majority, the “double majority”: 55 % of member states representing at least 65 % of the EU population must agree. The Court of Justice of the European Union (CJEU) in Luxembourg makes sure EU law is interpreted the same way everywhere."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Since when has the European Parliament been directly elected?",
+              "antwort": "Since 1979",
+              "falsch": [
+                "Since 1957",
+                "Since 1969",
+                "Since 1992"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "In which city does the European Parliament hold its regular plenary sessions?",
+              "antwort": "Strasbourg",
+              "falsch": [
+                "Brussels",
+                "Luxembourg",
+                "The Hague"
+              ],
+              "erklaerung": "Committees and additional sessions mostly meet in Brussels."
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Which EU institution has an almost exclusive right to propose laws?",
+              "antwort": "The European Commission",
+              "falsch": [
+                "The European Parliament",
+                "The European Council",
+                "The Council of the EU"
+              ],
+              "erklaerung": "Because it ensures EU law is respected, it is also called the “guardian of the Treaties”."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Who sits in the Council of the European Union (Council of Ministers)?",
+              "antwort": "The relevant ministers of the member states",
+              "falsch": [
+                "The heads of state or government",
+                "The members of the Commission",
+                "The speakers of the national parliaments"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Who makes up the European Council?",
+              "antwort": "The heads of state or government of the member states",
+              "falsch": [
+                "The relevant ministers of the member states",
+                "The foreign ministers of the member states",
+                "The ambassadors of the member states"
+              ],
+              "erklaerung": "Its own president and the Commission president also take part."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "What does the “double majority” in the Council of the EU mean?",
+              "antwort": "55 % of states representing 65 % of the population",
+              "falsch": [
+                "65 % of states representing 55 % of the population",
+                "Two thirds of states and half of the population",
+                "A majority in both Council and Parliament"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Where is the Court of Justice of the European Union based?",
+              "antwort": "Luxembourg",
+              "falsch": [
+                "The Hague",
+                "Brussels",
+                "Frankfurt"
+              ],
+              "erklaerung": "Not to be confused with the European Court of Human Rights in Strasbourg."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "How many Commissioners does each member state provide?",
+              "antwort": "Each state provides one",
+              "falsch": [
+                "One to three, depending on population",
+                "Two for large states, one for small",
+                "One for every second state, in rotation"
+              ],
+              "erklaerung": "Until 2004 the large states still had two Commissioners."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Euro & Schengen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The euro",
+                "text": "The euro was introduced as book money in 1999; euro cash has been in circulation since 1 January 2002. The banknotes issued since 2002 show no real buildings: the front shows windows and gateways, the back fictional bridges in different architectural styles. Denmark has secured a permanent opt-out by treaty and does not have to adopt the euro."
+              },
+              {
+                "ueberschrift": "ECB and Maastricht criteria",
+                "text": "The European Central Bank (ECB) is based in Frankfurt am Main; its primary objective is price stability. Countries that want to adopt the euro must meet the Maastricht criteria: among other things, the annual budget deficit may be at most 3 % and total government debt at most 60 % of gross domestic product."
+              },
+              {
+                "ueberschrift": "Schengen and Erasmus",
+                "text": "The Schengen Agreement was signed in 1985 near the village of Schengen in Luxembourg. At its core it abolishes passport checks at internal borders. Ireland does not take part because it forms a common travel area with the United Kingdom, whereas non-EU states such as Switzerland and Norway are members. The Erasmus exchange programme has supported study abroad since 1987."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Since when have euro notes and coins been in circulation?",
+              "antwort": "Since 1 January 2002",
+              "falsch": [
+                "Since 1 January 1999",
+                "Since 1 January 1993",
+                "Since 1 January 2001"
+              ],
+              "erklaerung": "As book money it already existed from 1999."
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "What do the backs of the euro banknotes issued since 2002 show?",
+              "antwort": "Fictional bridges in different architectural styles",
+              "falsch": [
+                "Famous bridges from the member states",
+                "Portraits of Europe’s founding fathers",
+                "Landmarks of the capital cities"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Which EU country has secured a permanent opt-out from adopting the euro?",
+              "antwort": "Denmark",
+              "falsch": [
+                "Sweden",
+                "Poland",
+                "Czechia"
+              ],
+              "erklaerung": "Sweden has no such opt-out but has so far avoided adoption by staying out of the ERM II exchange-rate mechanism."
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "In which city is the European Central Bank based?",
+              "antwort": "Frankfurt am Main",
+              "falsch": [
+                "Brussels",
+                "Paris",
+                "Strasbourg"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "What is the primary objective of the European Central Bank?",
+              "antwort": "Price stability",
+              "falsch": [
+                "Full employment",
+                "A fixed exchange rate to the US dollar",
+                "Reducing government debt"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Under the Maastricht criteria, what is the maximum annual budget deficit?",
+              "antwort": "3 % of gross domestic product",
+              "falsch": [
+                "60 % of gross domestic product",
+                "1 % of gross domestic product",
+                "5 % of gross domestic product"
+              ],
+              "erklaerung": "The limit for total government debt is 60 %."
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "What does the Schengen Agreement essentially abolish?",
+              "antwort": "Passport checks at internal borders",
+              "falsch": [
+                "Customs duties between member states",
+                "Mobile phone roaming charges",
+                "National passports"
+              ],
+              "erklaerung": "It was signed in 1985 near the village of Schengen in Luxembourg."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Which EU country is not in the Schengen Area because it shares a common travel area with the UK?",
+              "antwort": "Ireland",
+              "falsch": [
+                "Malta",
+                "Denmark",
+                "Portugal"
+              ]
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "karteikarte",
+              "frage": "Which EU programme has supported study abroad since 1987?",
+              "antwort": "Erasmus",
+              "falsch": [
+                "Comenius",
+                "Leonardo",
+                "Horizon"
+              ],
+              "erklaerung": "It is named after the humanist Erasmus of Rotterdam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Council of Europe & OSCE",
+      "haustyp": "bibliothek",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "How does the Council of Europe differ from the European Council?",
+          "antwort": "The Council of Europe is a separate human-rights organisation in Strasbourg; the European Council is an EU body."
+        },
+        {
+          "frage": "What is the OSCE’s task?",
+          "antwort": "Security through cooperation – for example through conflict prevention, election observation and protecting minorities."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "The Council of Europe",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Founding and seat",
+                "text": "The Council of Europe was founded in 1949 by ten Western European states with the Treaty of London; its seat is Strasbourg. It is not an EU body but a separate organisation that safeguards human rights, democracy and the rule of law. Russia was expelled in 2022 after attacking Ukraine; since then the Council of Europe has had about 46 members (as of 2023)."
+              },
+              {
+                "ueberschrift": "Flag and anthem",
+                "text": "The Council of Europe introduced the blue flag with twelve golden stars in 1955; the European Community adopted it in the mid-1980s. The number twelve stands for perfection and unity, not for the number of members. In 1972 the Council of Europe chose Beethoven’s “Ode to Joy” from the Ninth Symphony as its anthem."
+              },
+              {
+                "ueberschrift": "Key conventions",
+                "text": "The Istanbul Convention of 2011 obliges its parties to combat violence against women and domestic violence. Through additional protocols to the European Convention on Human Rights, the member states have abolished the death penalty."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "In which city is the Council of Europe based?",
+              "antwort": "Strasbourg",
+              "falsch": [
+                "Brussels",
+                "Geneva",
+                "Luxembourg"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Which treaty founded the Council of Europe in 1949?",
+              "antwort": "The Treaty of London",
+              "falsch": [
+                "The Treaty of Paris",
+                "The Treaty of Brussels",
+                "The Treaty of The Hague"
+              ],
+              "erklaerung": "Its founders were ten Western European states."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Which organisation introduced the European flag with twelve stars in 1955?",
+              "antwort": "The Council of Europe",
+              "falsch": [
+                "The European Economic Community",
+                "The European Coal and Steel Community",
+                "The European Parliament"
+              ],
+              "erklaerung": "The European Community only adopted the flag in the mid-1980s."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "What does the number of stars on the European flag stand for?",
+              "antwort": "Perfection and unity",
+              "falsch": [
+                "The twelve founding states",
+                "The twelve EC states of 1986",
+                "The twelve months of the year"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Which melody is the European anthem?",
+              "antwort": "Beethoven’s “Ode to Joy”",
+              "falsch": [
+                "Haydn’s “Emperor’s Hymn”",
+                "Handel’s “Hallelujah”",
+                "Smetana’s “Vltava”"
+              ],
+              "erklaerung": "The Council of Europe chose it in 1972; the EU adopted it later."
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Which state was expelled from the Council of Europe in 2022?",
+              "antwort": "Russia",
+              "falsch": [
+                "Belarus",
+                "Turkey",
+                "Azerbaijan"
+              ],
+              "erklaerung": "Belarus was never a member of the Council of Europe."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Which 2011 Council of Europe convention combats violence against women?",
+              "antwort": "The Istanbul Convention",
+              "falsch": [
+                "The Lanzarote Convention",
+                "The Budapest Convention",
+                "The Oviedo Convention"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Which punishment have Council of Europe members abolished through protocols to the ECHR?",
+              "antwort": "The death penalty",
+              "falsch": [
+                "Life imprisonment",
+                "Preventive detention",
+                "Imprisonment for unpaid fines"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Court of Human Rights",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "ECHR and the Court",
+                "text": "The European Convention on Human Rights (ECHR) was signed in Rome in 1950 and entered into force in 1953. Compliance is monitored by the European Court of Human Rights in Strasbourg, a court of the Council of Europe. It is often confused with the Court of Justice of the EU (CJEU) in Luxembourg."
+              },
+              {
+                "ueberschrift": "Applications and judgments",
+                "text": "Anyone who claims a member state has violated their Convention rights can lodge an individual application – but only once domestic remedies have been exhausted. Judgments are binding on the states concerned; their execution is supervised by the Committee of Ministers of the Council of Europe. Each member state has one judge, elected for a single nine-year term."
+              },
+              {
+                "ueberschrift": "Cases against Germany",
+                "text": "In Von Hannover v. Germany (2004), brought by Princess Caroline of Monaco, the Court strengthened the right to respect for private life (Art. 8) of celebrities against the press. In Gäfgen v. Germany (2010) it found that threatening a suspect with torture during a police interrogation violated the prohibition of inhuman treatment (Art. 3). This prohibition is absolute, with no exceptions."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "When and where was the European Convention on Human Rights signed?",
+              "antwort": "In Rome in 1950",
+              "falsch": [
+                "In Paris in 1948",
+                "In Rome in 1957",
+                "In London in 1949"
+              ],
+              "erklaerung": "It entered into force in 1953."
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Which court is often confused with the European Court of Human Rights but belongs to the EU?",
+              "antwort": "The CJEU in Luxembourg",
+              "falsch": [
+                "The International Court of Justice in The Hague",
+                "The International Criminal Court in The Hague",
+                "The Federal Constitutional Court in Karlsruhe"
+              ],
+              "erklaerung": "The Court of Human Rights in Strasbourg, by contrast, belongs to the Council of Europe."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Who can lodge an individual application with the European Court of Human Rights?",
+              "antwort": "Anyone who claims a member state has violated their rights",
+              "falsch": [
+                "Anyone who claims a company has violated their rights",
+                "Anyone, but only with the consent of their own government",
+                "Anyone whose case a national court has referred to the Court"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "What must have happened before an application to the European Court of Human Rights?",
+              "antwort": "Domestic remedies must have been exhausted",
+              "falsch": [
+                "The applicant’s government must have agreed",
+                "The European Parliament must admit the case",
+                "The UN Human Rights Council must have examined the case"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Who supervises the execution of the Court’s judgments?",
+              "antwort": "The Committee of Ministers of the Council of Europe",
+              "falsch": [
+                "The European Commission",
+                "The Parliamentary Assembly of the Council of Europe",
+                "The UN Human Rights Council"
+              ],
+              "erklaerung": "The judgments are binding on the states concerned."
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "For what term are the judges of the European Court of Human Rights elected?",
+              "antwort": "A single term of nine years",
+              "falsch": [
+                "A single term of twelve years",
+                "For life",
+                "Four years, renewable"
+              ],
+              "erklaerung": "Each member state has one judge."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Which right did the Court strengthen in 2004 in Von Hannover v. Germany?",
+              "antwort": "The right to respect for private life",
+              "falsch": [
+                "The right to press freedom",
+                "The right to a fair trial",
+                "The right to property"
+              ],
+              "erklaerung": "The case concerned paparazzi photos of Princess Caroline’s everyday life."
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "According to the Court, what did the threat of torture in Gäfgen v. Germany (2010) violate?",
+              "antwort": "The prohibition of inhuman treatment",
+              "falsch": [
+                "The right to a fair trial",
+                "The right to liberty",
+                "The right to life"
+              ],
+              "erklaerung": "The prohibition in Article 3 is absolute, with no exceptions."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "The OSCE",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "From Helsinki to the OSCE",
+                "text": "In the middle of the Cold War, 35 states from East and West – including the USA, Canada, the Soviet Union and both German states – signed the Helsinki Final Act of the Conference on Security and Co-operation in Europe (CSCE) in 1975. Its topics were grouped into three “baskets”: security, economics and humanitarian issues. Dissidents in the Eastern Bloc, such as Charter 77, invoked the human rights it promised."
+              },
+              {
+                "ueberschrift": "Charter of Paris",
+                "text": "In November 1990 the Charter of Paris for a New Europe declared the division of Europe to be over. Since 1 January 1995 the CSCE has been called the Organization for Security and Co-operation in Europe (OSCE); the renaming was decided at the end of 1994."
+              },
+              {
+                "ueberschrift": "How it works",
+                "text": "The OSCE Secretariat is in Vienna. It has about 57 participating states (as of 2023) “from Vancouver to Vladivostok” – including the USA, Canada and the states of Central Asia. Decisions are taken by consensus of all participating states. Best known is the Office for Democratic Institutions and Human Rights (ODIHR) in Warsaw, which observes elections."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "What was the OSCE called until 1995?",
+              "antwort": "CSCE – Conference on Security and Co-operation in Europe",
+              "falsch": [
+                "WEU – Western European Union",
+                "Comecon – Council for Mutual Economic Assistance",
+                "EDC – European Defence Community"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Which document did 35 states from East and West sign in 1975?",
+              "antwort": "The Helsinki Final Act",
+              "falsch": [
+                "The Charter of Paris",
+                "The Basic Treaty",
+                "The Treaty of Moscow"
+              ],
+              "erklaerung": "They included the USA, Canada, the Soviet Union and both German states."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Into which three “baskets” was the Helsinki Final Act divided?",
+              "antwort": "Security, economics and humanitarian issues",
+              "falsch": [
+                "Borders, currency and transport",
+                "Defence, agriculture and energy",
+                "Military, religion and education"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Why was the Helsinki Final Act important for dissidents in the Eastern Bloc?",
+              "antwort": "They could invoke the human rights it promised",
+              "falsch": [
+                "It guaranteed them free emigration to the West",
+                "It abolished censorship in the Eastern Bloc",
+                "It required free elections in the Eastern Bloc"
+              ],
+              "erklaerung": "Czechoslovakia’s Charter 77, for example, invoked the Final Act."
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Which document declared the division of Europe over in 1990?",
+              "antwort": "The Charter of Paris",
+              "falsch": [
+                "The Élysée Treaty",
+                "The Maastricht Treaty",
+                "The Helsinki Final Act"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Where is the OSCE Secretariat based?",
+              "antwort": "Vienna",
+              "falsch": [
+                "Helsinki",
+                "Geneva",
+                "Warsaw"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "How does the OSCE take its decisions?",
+              "antwort": "By consensus of all participating states",
+              "falsch": [
+                "By a two-thirds majority",
+                "By a simple majority",
+                "With a veto for the great powers only"
+              ],
+              "erklaerung": "This effectively gives every participating state a veto."
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Which OSCE institution in Warsaw is best known for election observation?",
+              "antwort": "The Office for Democratic Institutions and Human Rights",
+              "falsch": [
+                "The High Commissioner on National Minorities",
+                "The Venice Commission",
+                "The EU Agency for Fundamental Rights"
+              ]
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "Which phrase describes the extent of the OSCE area?",
+              "antwort": "“From Vancouver to Vladivostok”",
+              "falsch": [
+                "“From the Atlantic to the Urals”",
+                "“From Lisbon to Vladivostok”",
+                "“From the North Cape to Sicily”"
+              ],
+              "erklaerung": "The OSCE also includes the USA, Canada and the states of Central Asia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "NATO & Security",
+      "haustyp": "werkstatt",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "What is NATO?",
+          "antwort": "A defensive alliance of North American and European states, founded in 1949."
+        },
+        {
+          "frage": "What does “collective defence” mean?",
+          "antwort": "The members stand by each other: an attack on one is considered an attack on all."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Founding & Article 5",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Founding in 1949",
+                "text": "The North Atlantic Treaty was signed in Washington on 4 April 1949 by twelve states, including the USA, Canada, the United Kingdom and France. The founders also included Iceland, which has no army of its own. NATO’s first Secretary General, Lord Ismay, reportedly said the alliance was meant “to keep the Russians out, the Americans in, and the Germans down” – although the quip is not documented in writing."
+              },
+              {
+                "ueberschrift": "Articles 4 and 5",
+                "text": "Under Article 4 any member can request consultations if it feels its security is threatened. Article 5 is the core of the alliance: an armed attack against one member is considered an attack against all. It was invoked for the first time after the terrorist attacks of 11 September 2001 – and up to 2023 that remained the only time."
+              },
+              {
+                "ueberschrift": "Headquarters and decisions",
+                "text": "NATO’s political headquarters is in Brussels. Until 1967 it was in Paris; it moved because France left the integrated military command in 1966 – while remaining a member of the alliance. France returned to the military command in 2009. The North Atlantic Council takes decisions by consensus of all members."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "In which city was the North Atlantic Treaty signed in 1949?",
+              "antwort": "Washington",
+              "falsch": [
+                "London",
+                "Paris",
+                "Ottawa"
+              ]
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Which founding member of NATO has no army of its own?",
+              "antwort": "Iceland",
+              "falsch": [
+                "Luxembourg",
+                "Norway",
+                "Denmark"
+              ],
+              "erklaerung": "Iceland contributes through its coast guard and its location in the North Atlantic."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "What did NATO’s first Secretary General, Lord Ismay, reportedly say the alliance was for?",
+              "antwort": "“To keep the Russians out, the Americans in, and the Germans down”",
+              "falsch": [
+                "“To keep the Russians out, the Americans in, and the British on top”",
+                "“To keep the Russians down, the Americans out, and the Germans in”",
+                "“To protect freedom, secure peace and promote trade”"
+              ],
+              "erklaerung": "He reportedly said so – the quip is not documented in writing."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "What is the core of Article 5 of the North Atlantic Treaty?",
+              "antwort": "An attack on one member is an attack on all",
+              "falsch": [
+                "Any member can request consultations",
+                "No member may possess nuclear weapons",
+                "Every member must have conscription"
+              ],
+              "erklaerung": "Each member decides for itself how to help – military assistance is not automatic."
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "What can a member request under Article 4 of the North Atlantic Treaty?",
+              "antwort": "Consultations if it feels its security is threatened",
+              "falsch": [
+                "Immediate military assistance from all members",
+                "The expulsion of another member",
+                "The stationing of nuclear weapons on its territory"
+              ]
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "After which event did NATO invoke Article 5 for the first time?",
+              "antwort": "After the terrorist attacks of 11 September 2001",
+              "falsch": [
+                "After Iraq’s invasion of Kuwait in 1990",
+                "After the start of the Kosovo War in 1999",
+                "After the annexation of Crimea in 2014"
+              ],
+              "erklaerung": "Up to 2023 it remained the only time Article 5 was invoked."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "In which city is NATO’s political headquarters?",
+              "antwort": "Brussels",
+              "falsch": [
+                "Paris",
+                "Luxembourg",
+                "The Hague"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Why did NATO move from Paris to Brussels in 1967?",
+              "antwort": "France had left the integrated military command",
+              "falsch": [
+                "France had left NATO altogether",
+                "Belgium had offered a larger site",
+                "The USA wanted a seat closer to Germany"
+              ],
+              "erklaerung": "France always remained a member of the alliance and rejoined the military command in 2009."
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "How does the North Atlantic Council take its decisions?",
+              "antwort": "By consensus of all members",
+              "falsch": [
+                "By a two-thirds majority",
+                "With votes weighted by troop numbers",
+                "By decision of the Secretary General"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Enlargement & Germany",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "First enlargements",
+                "text": "Greece and Turkey joined in 1952. West Germany became a member in 1955; a few days later the Soviet Union and its allies founded the Warsaw Pact. Spain joined in 1982, a few years after the end of Franco’s dictatorship. Portugal, by contrast, had been a founding member in 1949 under the Salazar dictatorship."
+              },
+              {
+                "ueberschrift": "After the Cold War",
+                "text": "In 1990 the Two Plus Four Treaty allowed united Germany to be a NATO member, but no foreign troops and no nuclear weapons may be stationed on the territory of the former GDR. In 1999 Poland, the Czech Republic and Hungary became the first former Warsaw Pact states to join. After Russia’s attack on Ukraine, Finland and Sweden gave up their non-alignment: Finland joined in 2023, Sweden in March 2024."
+              },
+              {
+                "ueberschrift": "The Bundeswehr on deployment",
+                "text": "In 1994 Germany’s Federal Constitutional Court ruled that armed deployments of the Bundeswehr abroad need the approval of the Bundestag – the Bundeswehr is a “parliamentary army”. In the Kosovo War of 1999 it took part in combat for the first time. In 2014, at the summit in Wales, NATO members agreed to move towards defence spending of 2 % of GDP within ten years."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Which two states became NATO’s first new members in 1952?",
+              "antwort": "Greece and Turkey",
+              "falsch": [
+                "Spain and Portugal",
+                "Austria and Switzerland",
+                "Sweden and Finland"
+              ]
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Which alliance did the Eastern Bloc found in 1955, shortly after West Germany joined NATO?",
+              "antwort": "The Warsaw Pact",
+              "falsch": [
+                "The Council for Mutual Economic Assistance",
+                "The Communist Information Bureau",
+                "The Baghdad Pact"
+              ],
+              "erklaerung": "It lasted until 1991."
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Which country joined NATO in 1982, a few years after the end of its dictatorship?",
+              "antwort": "Spain",
+              "falsch": [
+                "Portugal",
+                "Greece",
+                "Poland"
+              ],
+              "erklaerung": "Portugal, by contrast, was a founding member in 1949 – under the Salazar dictatorship."
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Which three states joined NATO in 1999 as the first former Warsaw Pact members?",
+              "antwort": "Poland, the Czech Republic and Hungary",
+              "falsch": [
+                "Poland, Slovakia and Hungary",
+                "Estonia, Latvia and Lithuania",
+                "Romania, Bulgaria and Hungary"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Under the Two Plus Four Treaty, what may not be stationed on the territory of the former GDR?",
+              "antwort": "Foreign troops and nuclear weapons",
+              "falsch": [
+                "Any units of the Bundeswehr",
+                "Tanks and combat aircraft of any kind",
+                "Military airfields and ports"
+              ],
+              "erklaerung": "At the same time the treaty allowed united Germany to be a NATO member."
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "What did Germany’s Federal Constitutional Court rule in 1994 on Bundeswehr missions abroad?",
+              "antwort": "Armed deployments need the approval of the Bundestag",
+              "falsch": [
+                "Missions abroad are forbidden in principle",
+                "The Federal President alone decides on missions",
+                "Only UN peacekeeping missions are allowed"
+              ],
+              "erklaerung": "That is why the Bundeswehr is called a “parliamentary army”."
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "In which war did the Bundeswehr take part in combat for the first time?",
+              "antwort": "The Kosovo War",
+              "falsch": [
+                "The Gulf War",
+                "The war in Afghanistan",
+                "The Iraq War"
+              ],
+              "erklaerung": "In 1999 German Tornado jets flew missions in NATO’s air campaign against Yugoslavia."
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Which country gave up its non-alignment after Russia’s attack on Ukraine and joined NATO in 2023?",
+              "antwort": "Finland",
+              "falsch": [
+                "Sweden",
+                "Austria",
+                "Ireland"
+              ],
+              "erklaerung": "Sweden followed in March 2024."
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "What spending target did NATO members agree at the 2014 summit in Wales?",
+              "antwort": "2 % of GDP on defence within ten years",
+              "falsch": [
+                "3 % of GDP on defence within ten years",
+                "1 % of GDP on defence within five years",
+                "1.5 % of GDP on defence immediately"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Strategy & Structures",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The command",
+                "text": "NATO’s military headquarters in Europe, SHAPE, is in Mons, Belgium. The Supreme Allied Commander Europe is traditionally a US general; the first, in 1951, was Dwight D. Eisenhower, later President of the United States."
+              },
+              {
+                "ueberschrift": "Détente and rearmament",
+                "text": "In 1967 the Harmel Report made “defence and détente” the two pillars of NATO policy; it is named after Belgian Foreign Minister Pierre Harmel. With the Double-Track Decision of 1979 NATO announced it would deploy new intermediate-range missiles in Europe if disarmament talks with the Soviet Union failed; hundreds of thousands protested against this in West Germany. The INF Treaty of 1987 finally eliminated all land-based intermediate-range missiles of the USA and the Soviet Union."
+              },
+              {
+                "ueberschrift": "After 1990",
+                "text": "In 1994 NATO launched the “Partnership for Peace” to cooperate with non-members, including former adversaries. In Afghanistan it led the ISAF force from 2003 to 2014; in Kosovo the NATO force KFOR has been deployed since 1999. The EU also has a mutual assistance clause: Article 42(7) of the Treaty on European Union, which France was the first country to invoke, after the Paris terrorist attacks of 2015."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Where is SHAPE, NATO’s military headquarters in Europe?",
+              "antwort": "In Mons (Belgium)",
+              "falsch": [
+                "In Ramstein (Germany)",
+                "In Norfolk (USA)",
+                "In Naples (Italy)"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Who became NATO’s first Supreme Allied Commander Europe in 1951?",
+              "antwort": "Dwight D. Eisenhower",
+              "falsch": [
+                "Douglas MacArthur",
+                "George C. Marshall",
+                "Bernard Montgomery"
+              ],
+              "erklaerung": "He later became President of the United States."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Which 1967 report made “defence and détente” the pillars of NATO policy?",
+              "antwort": "The Harmel Report",
+              "falsch": [
+                "The Brandt Report",
+                "The Marshall Plan",
+                "The Schuman Plan"
+              ],
+              "erklaerung": "It is named after Belgian Foreign Minister Pierre Harmel."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "What did NATO announce with its Double-Track Decision of 1979?",
+              "antwort": "New intermediate-range missiles if arms talks failed",
+              "falsch": [
+                "The withdrawal of all US nuclear weapons from Europe",
+                "The admission of Europe’s neutral states",
+                "The creation of a joint NATO army"
+              ],
+              "erklaerung": "Hundreds of thousands protested against it in West Germany."
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Which 1987 treaty eliminated all land-based intermediate-range missiles of the USA and the Soviet Union?",
+              "antwort": "The INF Treaty",
+              "falsch": [
+                "The Non-Proliferation Treaty",
+                "The START Treaty",
+                "The ABM Treaty"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Which NATO programme of 1994 serves cooperation with non-members?",
+              "antwort": "The Partnership for Peace",
+              "falsch": [
+                "The Eastern Partnership",
+                "The Stability Pact for South Eastern Europe",
+                "The Union for the Mediterranean"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Which security force did NATO lead in Afghanistan from 2003 to 2014?",
+              "antwort": "ISAF",
+              "falsch": [
+                "KFOR",
+                "SFOR",
+                "UNIFIL"
+              ],
+              "erklaerung": "KFOR, by contrast, is the NATO force in Kosovo."
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Which mutual assistance clause did France become the first country to invoke, after the 2015 Paris attacks?",
+              "antwort": "Article 42(7) of the Treaty on European Union",
+              "falsch": [
+                "Article 5 of the North Atlantic Treaty",
+                "Article 4 of the North Atlantic Treaty",
+                "Article 222 of the Treaty on the Functioning of the EU"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Economy & Trade",
+      "haustyp": "cafe",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Which organisation oversees the rules of world trade?",
+          "antwort": "The World Trade Organization (WTO) in Geneva."
+        },
+        {
+          "frage": "What do many school students know the OECD for?",
+          "antwort": "The PISA study."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "WTO & World Trade",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "From GATT to the WTO",
+                "text": "After the Second World War, the GATT (General Agreement on Tariffs and Trade) governed the gradual reduction of tariffs from 1948. In the Uruguay Round (1986–1994), which had been launched in Punta del Este, Uruguay, countries agreed to create a permanent organisation. The founding agreement was signed in Marrakesh in April 1994, and the World Trade Organization began work on 1 January 1995."
+              },
+              {
+                "ueberschrift": "Seat, members, decisions",
+                "text": "The WTO is based in Geneva. It had about 164 members (as of 2023); besides states, separate customs territories such as Hong Kong can join, and the EU itself is a member. Decisions are normally taken by consensus, meaning that no member present formally objects; the highest body is the Ministerial Conference, which meets at least every two years. China joined in 2001 after about 15 years of negotiations, Russia in 2012."
+              },
+              {
+                "ueberschrift": "Core principles",
+                "text": "Under the most-favoured-nation principle, a trade advantage that one member grants to another must be granted to all members. National treatment requires that imported goods, once they have crossed the border, are treated no worse than domestic ones."
+              },
+              {
+                "ueberschrift": "Dispute settlement and rounds",
+                "text": "Trade disputes are first decided by panels, whose reports can be challenged before the Appellate Body. In December 2019 this body lost its quorum because the USA blocked the appointment of new members to fill vacancies. The Doha Round, launched in 2001 mainly to help developing countries, was never concluded."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Which agreement was the forerunner of the WTO?",
+              "antwort": "The GATT",
+              "falsch": [
+                "EFTA",
+                "UNCTAD",
+                "NAFTA"
+              ],
+              "erklaerung": "GATT stands for General Agreement on Tariffs and Trade (1948)."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "On what date did the WTO begin its work?",
+              "antwort": "On 1 January 1995",
+              "falsch": [
+                "On 1 January 1948",
+                "On 1 January 1989",
+                "On 1 January 2001"
+              ]
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "In which city is the WTO based?",
+              "antwort": "Geneva",
+              "falsch": [
+                "Brussels",
+                "New York",
+                "Vienna"
+              ]
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "In which city was the WTO’s founding agreement signed in 1994?",
+              "antwort": "Marrakesh",
+              "falsch": [
+                "Doha",
+                "Punta del Este",
+                "Bretton Woods"
+              ],
+              "erklaerung": "The negotiating round before it had started in Punta del Este in 1986."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "What does the WTO’s most-favoured-nation principle say?",
+              "antwort": "A trade advantage for one member applies to all",
+              "falsch": [
+                "Imports may not cost more than domestic goods",
+                "The largest trading nation has the final say",
+                "All tariffs must fall every year"
+              ],
+              "erklaerung": "The related principle of national treatment concerns imported versus domestic goods."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "How does the WTO normally take its decisions?",
+              "antwort": "By consensus – no member objects",
+              "falsch": [
+                "By votes weighted by trade volume",
+                "By majority of a small executive board",
+                "With a veto for the five largest trading powers"
+              ]
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Which WTO body lost its quorum in December 2019?",
+              "antwort": "The Appellate Body",
+              "falsch": [
+                "The Ministerial Conference",
+                "The General Council",
+                "The WTO Secretariat"
+              ],
+              "erklaerung": "The USA had blocked the filling of vacancies; with fewer than three members it could no longer decide cases."
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Which large country joined the WTO in 2001 after about 15 years of negotiations?",
+              "antwort": "China",
+              "falsch": [
+                "Russia",
+                "India",
+                "Brazil"
+              ],
+              "erklaerung": "Russia only followed in 2012; India and Brazil were founding members."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "Which world trade round, launched in 2001, was never concluded?",
+              "antwort": "The Doha Round",
+              "falsch": [
+                "The Uruguay Round",
+                "The Kennedy Round",
+                "The Tokyo Round"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "IMF & World Bank",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Bretton Woods 1944",
+                "text": "In July 1944, delegates from 44 countries met at the resort of Bretton Woods in New Hampshire, USA. The British delegation was led by the economist John Maynard Keynes. The conference created the International Monetary Fund (IMF) and the World Bank; both are based in Washington, D.C. In the Bretton Woods system, currencies were pegged to the US dollar and the dollar to gold (35 dollars per troy ounce), until the USA suspended gold convertibility in 1971."
+              },
+              {
+                "ueberschrift": "The IMF",
+                "text": "The IMF monitors the international monetary system and lends to countries with balance-of-payments problems, usually with conditions attached. In 1969 it created Special Drawing Rights (SDRs), an artificial reserve currency whose value is now based on a basket of major currencies. A member’s voting power depends on its quota; the USA holds more than 15 per cent and can therefore block decisions that require an 85 per cent majority. Germany has been a member since 1952."
+              },
+              {
+                "ueberschrift": "The World Bank",
+                "text": "The core of the World Bank is the International Bank for Reconstruction and Development (IBRD); its first loan went to France in 1947 for reconstruction. In 1960 the International Development Association (IDA) was added, which gives the poorest countries very cheap loans and grants. Today the World Bank’s main goal is to reduce poverty."
+              },
+              {
+                "ueberschrift": "An unwritten rule",
+                "text": "By a tradition dating back to their founding, the IMF is headed by a European and the World Bank by an American. Emerging and developing countries have long criticised this arrangement."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "At which conference were the IMF and the World Bank agreed in 1944?",
+              "antwort": "The Bretton Woods Conference",
+              "falsch": [
+                "The Yalta Conference",
+                "The San Francisco Conference",
+                "The Potsdam Conference"
+              ],
+              "erklaerung": "Yalta, San Francisco and Potsdam only took place in 1945."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "In which city are the IMF and the World Bank based?",
+              "antwort": "Washington, D.C.",
+              "falsch": [
+                "New York",
+                "London",
+                "Paris"
+              ]
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Which economist led the British delegation at Bretton Woods?",
+              "antwort": "John Maynard Keynes",
+              "falsch": [
+                "Milton Friedman",
+                "Friedrich August von Hayek",
+                "Joseph Schumpeter"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "What was the US dollar pegged to in the Bretton Woods system?",
+              "antwort": "Gold, at 35 dollars per ounce",
+              "falsch": [
+                "Silver, at 1 dollar per ounce",
+                "The British pound, at a rate of 4 to 1",
+                "A basket of raw materials"
+              ],
+              "erklaerung": "In 1971 the USA suspended the conversion of dollars into gold."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "What is one of the IMF’s core tasks?",
+              "antwort": "Lending to countries with balance-of-payments problems",
+              "falsch": [
+                "Funding individual road and dam projects",
+                "Setting the key interest rates of all members",
+                "Issuing euro and dollar banknotes"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the name of the artificial currency the IMF created in 1969?",
+              "antwort": "Special Drawing Rights (SDRs)",
+              "falsch": [
+                "European Currency Unit (ECU)",
+                "Bancor",
+                "International gold dollar"
+              ],
+              "erklaerung": "The “bancor” was Keynes’s proposal, which was never adopted."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "What determines a country’s voting power in the IMF?",
+              "antwort": "Its quota (capital share)",
+              "falsch": [
+                "Its population",
+                "The principle of one country, one vote",
+                "Its land area"
+              ],
+              "erklaerung": "With over 15 per cent of the votes, the USA can block decisions needing 85 per cent."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "What tradition applies to the heads of the IMF and the World Bank?",
+              "antwort": "IMF head from Europe, World Bank head from the USA",
+              "falsch": [
+                "IMF head from the USA, World Bank head from Europe",
+                "Both posts rotate between all continents",
+                "Both heads come from the host country, the USA"
+              ]
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "karteikarte",
+              "frage": "Which country received the World Bank’s first loan in 1947?",
+              "antwort": "France",
+              "falsch": [
+                "Britain",
+                "Greece",
+                "Italy"
+              ],
+              "erklaerung": "The 250-million-dollar loan was for reconstruction."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "OECD & BIS",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "From the OEEC to the OECD",
+                "text": "In 1948 European countries founded the OEEC to distribute Marshall Plan aid. In 1961, with the USA and Canada joining, it became the Organisation for Economic Co-operation and Development (OECD), based in Paris. Colombia joined in 2020, and Costa Rica became the 38th member in 2021."
+              },
+              {
+                "ueberschrift": "Studies and standards",
+                "text": "The OECD is known for the PISA study, which since 2000 has usually compared the skills of 15-year-old students in reading, mathematics and science every three years. Its Development Assistance Committee (DAC) defines what counts as official development assistance (ODA). In 2021, under the umbrella of the OECD and the G20, more than 130 countries agreed on a global minimum tax of 15 per cent for large companies."
+              },
+              {
+                "ueberschrift": "The BIS in Basel",
+                "text": "The Bank for International Settlements (BIS) was founded in Basel in 1930 and is the oldest international financial institution. It was originally set up to handle German reparation payments under the Young Plan. Today it is known as the “central bank for central banks” and hosts the Basel Committee on Banking Supervision."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Which organisation did the OECD grow out of in 1961?",
+              "antwort": "The OEEC",
+              "falsch": [
+                "The European Coal and Steel Community",
+                "The League of Nations",
+                "EFTA"
+              ],
+              "erklaerung": "From 1948 the OEEC distributed Marshall Plan aid."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "In which city is the OECD based?",
+              "antwort": "Paris",
+              "falsch": [
+                "Brussels",
+                "Rome",
+                "Vienna"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Which international school assessment does the OECD run?",
+              "antwort": "The PISA study",
+              "falsch": [
+                "The PIRLS study",
+                "The TIMSS study",
+                "The Shell Youth Study"
+              ],
+              "erklaerung": "PIRLS and TIMSS are run by a different organisation, the IEA."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Who is tested in the PISA study?",
+              "antwort": "15-year-old students",
+              "falsch": [
+                "Children at the end of primary school",
+                "Students taking final school exams",
+                "Working adults"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "What did more than 130 countries agree on in 2021 under the OECD and G20 umbrella?",
+              "antwort": "A global minimum tax of 15% for large companies",
+              "falsch": [
+                "A worldwide financial transaction tax of 0.1%",
+                "A global carbon tax of 50 dollars per tonne",
+                "Abolishing all tariffs on digital goods"
+              ]
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Which OECD committee defines what counts as official development assistance?",
+              "antwort": "The Development Assistance Committee (DAC)",
+              "falsch": [
+                "The Paris Club",
+                "The Basel Committee",
+                "The Economic Policy Committee"
+              ],
+              "erklaerung": "The aid that counts is called ODA (official development assistance)."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Which country became the OECD’s 38th member in 2021?",
+              "antwort": "Costa Rica",
+              "falsch": [
+                "Brazil",
+                "Argentina",
+                "Peru"
+              ],
+              "erklaerung": "Colombia had joined a year earlier."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Which institution in Basel is known as the “central bank for central banks”?",
+              "antwort": "The Bank for International Settlements",
+              "falsch": [
+                "The European Investment Bank",
+                "The Swiss National Bank",
+                "The European Central Bank"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "What was the BIS originally founded for in 1930?",
+              "antwort": "To handle German reparation payments",
+              "falsch": [
+                "To finance the League of Nations",
+                "To rescue banks after the stock market crash",
+                "To introduce a European currency"
+              ],
+              "erklaerung": "It was based on the Young Plan of 1929/30."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "G7, G20 & BRICS",
+      "haustyp": "studiohaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Which countries make up the G7?",
+          "antwort": "Canada, France, Germany, Italy, Japan, the United Kingdom and the USA."
+        },
+        {
+          "frage": "What does the “G” in G7 and G20 stand for?",
+          "antwort": "“Group”."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "G7 & G8",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Fireside talks at Rambouillet",
+                "text": "After the 1973 oil crisis and the end of fixed exchange rates, French President Valéry Giscard d’Estaing and German Chancellor Helmut Schmidt invited leaders to an informal meeting. In November 1975 the leaders of France, West Germany, Italy, Japan, the UK and the USA met at the Château de Rambouillet near Paris. Canada joined in 1976, completing the G7. Since 1977 the European Community, today the EU, has also taken part, but it does not count as a member."
+              },
+              {
+                "ueberschrift": "From G8 back to G7",
+                "text": "In the 1990s Russia was gradually brought in, and from 1998 the group was called the G8. After Russia annexed Crimea, the other members suspended its participation in 2014, and since then the group has met as the G7 again."
+              },
+              {
+                "ueberschrift": "A loose structure",
+                "text": "The G7 has neither a founding treaty nor a secretariat; the presidency rotates among the members every year. The host country organises the summit and sets the priorities."
+              },
+              {
+                "ueberschrift": "Summits with a history",
+                "text": "Germany hosted summits in Cologne in 1999, in Heiligendamm in 2007 and at Schloss Elmau in Bavaria in both 2015 and 2022, among others. The 2001 G8 summit in Genoa was overshadowed by severe riots in which a protester was shot dead by a police officer."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Where was the first summit of what became the G7 held in 1975?",
+              "antwort": "At the Château de Rambouillet near Paris",
+              "falsch": [
+                "On the Petersberg near Bonn",
+                "At the White House in Washington",
+                "At the Palace of Versailles near Paris"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Which two politicians are seen as the initiators of the first world economic summit?",
+              "antwort": "Valéry Giscard d’Estaing and Helmut Schmidt",
+              "falsch": [
+                "Georges Pompidou and Willy Brandt",
+                "François Mitterrand and Helmut Kohl",
+                "Charles de Gaulle and Konrad Adenauer"
+              ],
+              "erklaerung": "Both had previously been their countries’ finance ministers."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Which country joined the group as its seventh member in 1976?",
+              "antwort": "Canada",
+              "falsch": [
+                "Australia",
+                "Spain",
+                "The Netherlands"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Who has attended the summits since 1977 without being counted as a member?",
+              "antwort": "The European Community, today the EU",
+              "falsch": [
+                "The United Nations",
+                "NATO",
+                "The World Bank"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Why did the G8 become the G7 again in 2014?",
+              "antwort": "Because Russia annexed Crimea",
+              "falsch": [
+                "Because of Italy’s debt crisis",
+                "Because of the Brexit referendum",
+                "Because Japan left the group"
+              ]
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Where in Bavaria did the G7 meet in both 2015 and 2022?",
+              "antwort": "At Schloss Elmau",
+              "falsch": [
+                "At Neuschwanstein Castle",
+                "In Heiligendamm",
+                "In Berchtesgaden"
+              ],
+              "erklaerung": "Heiligendamm on the Baltic coast hosted the G8 summit in 2007."
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "How is the G7 organised?",
+              "antwort": "Informally, without a secretariat, with a yearly rotating presidency",
+              "falsch": [
+                "With a permanent secretariat in Brussels",
+                "With a secretary-general elected for five years",
+                "With a founding treaty and headquarters in Paris"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Which summit in 2001 was overshadowed by severe riots with one death?",
+              "antwort": "The G8 summit in Genoa",
+              "falsch": [
+                "The G8 summit in Cologne",
+                "The G8 summit in Heiligendamm",
+                "The G8 summit in Gleneagles"
+              ],
+              "erklaerung": "A police officer shot dead a young protester there."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "The G20",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Born of a crisis",
+                "text": "After the Asian financial crisis of 1997/98, the finance ministers and central bank governors of major industrial and emerging economies founded the G20; their first meeting was held in Berlin in December 1999. During the global financial crisis, heads of state and government met for the first time in Washington in November 2008. In 2009 they declared the G20 the premier forum for their international economic cooperation."
+              },
+              {
+                "ueberschrift": "Members",
+                "text": "The G20 consists of 19 countries and the EU, including Indonesia as the only South-East Asian country, Saudi Arabia as the only Arab state and South Africa as the only African country. At the 2023 summit in New Delhi the African Union also became a permanent member."
+              },
+              {
+                "ueberschrift": "How it works",
+                "text": "The G20 has no permanent secretariat either. The previous, current and next presidencies work together as the “troika”. Summits are prepared by the leaders’ personal representatives, known as “sherpas” after the Himalayan mountain guides."
+              },
+              {
+                "ueberschrift": "G20 in Hamburg",
+                "text": "In 2017 Germany held the G20 presidency, and the summit took place in Hamburg in July. It was the first G20 summit in Germany and was accompanied by fierce protests and riots."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Which crisis prompted the founding of the G20 in 1999?",
+              "antwort": "The Asian financial crisis of 1997/98",
+              "falsch": [
+                "The oil crisis of 1973",
+                "The global financial crisis of 2008",
+                "The euro debt crisis of 2010"
+              ],
+              "erklaerung": "The global financial crisis only led to the leaders’ summits in 2008."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "In which city did the G20 finance ministers first meet in 1999?",
+              "antwort": "Berlin",
+              "falsch": [
+                "Washington",
+                "Toronto",
+                "Tokyo"
+              ]
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "What happened for the first time in the G20 in November 2008?",
+              "antwort": "Heads of state and government met",
+              "falsch": [
+                "Russia was excluded",
+                "It got a secretariat in Geneva",
+                "China joined the group"
+              ]
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Which organisation became a permanent member of the G20 in 2023?",
+              "antwort": "The African Union",
+              "falsch": [
+                "ASEAN",
+                "The Arab League",
+                "The Organization of American States"
+              ],
+              "erklaerung": "Its admission was agreed at the New Delhi summit."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "What are the personal representatives who prepare G7 and G20 summits called?",
+              "antwort": "Sherpas",
+              "falsch": [
+                "Attachés",
+                "Emissaries",
+                "Legates"
+              ],
+              "erklaerung": "Like Himalayan guides, they pave the way to the summit."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the trio of previous, current and next G20 presidencies called?",
+              "antwort": "The troika",
+              "falsch": [
+                "The triumvirate",
+                "The trilogue",
+                "The tandem"
+              ]
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "In which German city was the 2017 G20 summit held?",
+              "antwort": "Hamburg",
+              "falsch": [
+                "Munich",
+                "Cologne",
+                "Frankfurt am Main"
+              ],
+              "erklaerung": "It was the first G20 summit in Germany."
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Which South-East Asian country is a member of the G20?",
+              "antwort": "Indonesia",
+              "falsch": [
+                "Thailand",
+                "Vietnam",
+                "Malaysia"
+              ]
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Which Arab state is a member of the G20?",
+              "antwort": "Saudi Arabia",
+              "falsch": [
+                "The United Arab Emirates",
+                "Qatar",
+                "Egypt"
+              ],
+              "erklaerung": "It is the group’s only Arab member."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "BRICS & Other Groupings",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "An acronym becomes a group",
+                "text": "In 2001 the Goldman Sachs economist Jim O’Neill grouped Brazil, Russia, India and China together as emerging economies under the acronym “BRIC”. The idea turned into a political group: the first summit was held in Yekaterinburg, Russia, in 2009. South Africa was invited in 2010, and from 2011 the group was called BRICS."
+              },
+              {
+                "ueberschrift": "A bank of their own",
+                "text": "In 2014, at their summit in Fortaleza, Brazil, the BRICS countries agreed to set up the New Development Bank, based in Shanghai, and a joint currency reserve arrangement. The group has no secretariat; the chair rotates every year. At its 2023 summit in Johannesburg it decided to admit further countries."
+              },
+              {
+                "ueberschrift": "Groupings in Asia",
+                "text": "In 2001 China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan founded the Shanghai Cooperation Organisation (SCO). As early as 1967, Indonesia, Malaysia, the Philippines, Singapore and Thailand had founded the Association of Southeast Asian Nations (ASEAN) in Bangkok. Its secretariat is in Jakarta."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Who coined the acronym “BRIC” in 2001?",
+              "antwort": "Jim O’Neill of Goldman Sachs",
+              "falsch": [
+                "Joseph Stiglitz of the World Bank",
+                "Paul Krugman of Princeton University",
+                "Nouriel Roubini of New York University"
+              ]
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Which four countries originally formed the BRIC group?",
+              "antwort": "Brazil, Russia, India and China",
+              "falsch": [
+                "Brazil, Russia, Indonesia and China",
+                "Bolivia, Russia, Iran and China",
+                "Brazil, Romania, India and Chile"
+              ]
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Where was the first BRIC summit held in 2009?",
+              "antwort": "Yekaterinburg (Russia)",
+              "falsch": [
+                "Beijing (China)",
+                "Brasília (Brazil)",
+                "New Delhi (India)"
+              ]
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Which country turned BRIC into BRICS?",
+              "antwort": "South Africa",
+              "falsch": [
+                "Nigeria",
+                "Mexico",
+                "South Korea"
+              ],
+              "erklaerung": "South Africa was invited in 2010 and first attended a summit in 2011."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Which joint bank did the BRICS countries agree to set up in 2014?",
+              "antwort": "The New Development Bank",
+              "falsch": [
+                "The Asian Infrastructure Investment Bank",
+                "The African Development Bank",
+                "The Bank of the South"
+              ],
+              "erklaerung": "It was agreed at the summit in Fortaleza, Brazil."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "In which city is the New Development Bank based?",
+              "antwort": "Shanghai",
+              "falsch": [
+                "Moscow",
+                "Mumbai",
+                "São Paulo"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Which organisation did China, Russia and four Central Asian states found in 2001?",
+              "antwort": "The Shanghai Cooperation Organisation",
+              "falsch": [
+                "The Eurasian Economic Union",
+                "The Commonwealth of Independent States",
+                "The Collective Security Treaty Organization"
+              ]
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Which association of states was founded in Bangkok in 1967?",
+              "antwort": "ASEAN",
+              "falsch": [
+                "APEC",
+                "SAARC",
+                "Mercosur"
+              ],
+              "erklaerung": "ASEAN stands for Association of Southeast Asian Nations."
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "In which city is the ASEAN secretariat located?",
+              "antwort": "Jakarta",
+              "falsch": [
+                "Bangkok",
+                "Singapore",
+                "Manila"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Aid Organisations",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Who inspired the founding of the Red Cross?",
+          "antwort": "The Geneva businessman Henry Dunant."
+        },
+        {
+          "frage": "What distinguishes an aid organisation (NGO) from a government agency?",
+          "antwort": "It is independent of the state and is usually funded by donations."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Red Cross & Red Crescent",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Solferino",
+                "text": "In 1859 the Geneva businessman Henry Dunant witnessed the suffering of thousands of wounded soldiers after the Battle of Solferino in northern Italy. In his book “A Memory of Solferino” (1862) he called for volunteer relief societies and for legal protection of the wounded. Dunant was born on 8 May 1828; his birthday is now World Red Cross Day. In 1901 he received the first Nobel Peace Prize, shared with the Frenchman Frédéric Passy."
+              },
+              {
+                "ueberschrift": "Committee and convention",
+                "text": "In 1863 five citizens of Geneva founded what became the International Committee of the Red Cross (ICRC), which is still based in Geneva. As early as 1864 the first Geneva Convention protected wounded soldiers and medical personnel. The ICRC was awarded the Nobel Peace Prize in 1917, 1944 and 1963; up to 2023 no other organisation had won it three times."
+              },
+              {
+                "ueberschrift": "The protective emblems",
+                "text": "The red cross on a white background is the Swiss flag with its colours reversed. Since 1876, when the Ottoman Empire first adopted it, the Red Crescent has been used in many predominantly Muslim countries. In 2005 the Red Crystal was added as an emblem free of any religious or national meaning."
+              },
+              {
+                "ueberschrift": "Seven principles",
+                "text": "Since 1965 the Movement has followed seven fundamental principles: humanity, impartiality, neutrality, independence, voluntary service, unity and universality. Neutrality means not taking sides in hostilities; impartiality means helping solely according to need."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Which battle did Henry Dunant witness in 1859 before inspiring the Red Cross?",
+              "antwort": "The Battle of Solferino",
+              "falsch": [
+                "The Battle of Königgrätz",
+                "The Battle of Sedan",
+                "The Battle of Leipzig"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the title of Henry Dunant’s 1862 book?",
+              "antwort": "“A Memory of Solferino”",
+              "falsch": [
+                "“Lay Down Your Arms!”",
+                "“On War”",
+                "“War and Peace”"
+              ],
+              "erklaerung": "“Lay Down Your Arms!” was written by Bertha von Suttner in 1889."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "In which city is the International Committee of the Red Cross based?",
+              "antwort": "Geneva",
+              "falsch": [
+                "Bern",
+                "Zurich",
+                "Basel"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Which agreement first protected wounded soldiers and medics in 1864?",
+              "antwort": "The first Geneva Convention",
+              "falsch": [
+                "The Hague Regulations on land warfare",
+                "The Brussels Declaration",
+                "The Peace of Paris"
+              ],
+              "erklaerung": "The Hague Regulations only followed in 1899/1907."
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the Red Cross emblem derived from?",
+              "antwort": "The Swiss flag with its colours reversed",
+              "falsch": [
+                "The coat of arms of Geneva",
+                "The cross of the Order of St John",
+                "The flag of Denmark"
+              ]
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Which protective emblem was added to the cross and crescent in 2005?",
+              "antwort": "The Red Crystal",
+              "falsch": [
+                "The Red Lion and Sun",
+                "The Blue Shield",
+                "The White Dove"
+              ],
+              "erklaerung": "It deliberately has no religious or national meaning."
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Which organisation won the Nobel Peace Prize in 1917, 1944 and 1963?",
+              "antwort": "The International Committee of the Red Cross",
+              "falsch": [
+                "The UN Refugee Agency (UNHCR)",
+                "Doctors Without Borders",
+                "Amnesty International"
+              ],
+              "erklaerung": "Up to 2023 no other organisation had won it three times; the UNHCR won it twice (1954 and 1981)."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Why is 8 May World Red Cross Day?",
+              "antwort": "It is Henry Dunant’s birthday",
+              "falsch": [
+                "It is the day of the first Geneva Convention",
+                "It is the day the ICRC was founded",
+                "It is the day the war ended in 1945"
+              ],
+              "erklaerung": "That the war in Europe ended on 8 May 1945 is a coincidence."
+            },
+            {
+              "id": "g8r1k9",
+              "typ": "karteikarte",
+              "frage": "Which Red Cross principle forbids taking sides in hostilities?",
+              "antwort": "Neutrality",
+              "falsch": [
+                "Impartiality",
+                "Independence",
+                "Humanity"
+              ],
+              "erklaerung": "Impartiality, by contrast, means helping solely according to need."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Helpers Without Borders",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Doctors Without Borders",
+                "text": "The organisation (Médecins Sans Frontières, MSF) was founded in Paris in 1971 by French doctors and journalists. Many of them had seen in the Biafran War in Nigeria (1967–1970) how silence prolonged suffering; the founders included Bernard Kouchner, later French foreign minister. Unlike the ICRC, which is bound to confidentiality, MSF deliberately bears public witness to abuses. In 1999 it was awarded the Nobel Peace Prize."
+              },
+              {
+                "ueberschrift": "Oxfam and Save the Children",
+                "text": "Oxfam began in Oxford in 1942 as the Oxford Committee for Famine Relief, to help the starving in Axis-occupied Greece. Save the Children was founded in London in 1919 by the British campaigner Eglantyne Jebb, together with her sister Dorothy Buxton, to help children in starving post-war Europe. Jebb also drafted the Geneva Declaration of the Rights of the Child, adopted by the League of Nations in 1924."
+              },
+              {
+                "ueberschrift": "SOS Children’s Villages and CARE",
+                "text": "In 1949 Hermann Gmeiner founded the first SOS Children’s Village in Imst, Tyrol, where children without parental care grow up in family-like groups. CARE was founded in the USA in 1945. From 1946 it sent its famous CARE packages of food to post-war Europe, including Germany."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "In which city was Doctors Without Borders founded in 1971?",
+              "antwort": "Paris",
+              "falsch": [
+                "Geneva",
+                "Brussels",
+                "Lyon"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Which war shaped the founders of Doctors Without Borders?",
+              "antwort": "The Biafran War in Nigeria",
+              "falsch": [
+                "The Vietnam War",
+                "The Algerian War",
+                "The Six-Day War"
+              ]
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Which later French foreign minister was among the founders of Doctors Without Borders?",
+              "antwort": "Bernard Kouchner",
+              "falsch": [
+                "Laurent Fabius",
+                "Dominique de Villepin",
+                "Jean-Yves Le Drian"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Which principle deliberately sets Doctors Without Borders apart from the ICRC?",
+              "antwort": "Bearing public witness to abuses",
+              "falsch": [
+                "Strict silence about everything seen",
+                "Helping only with government consent",
+                "Treating soldiers only"
+              ],
+              "erklaerung": "The ICRC, by contrast, usually works confidentially to keep access to victims."
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Which award did Doctors Without Borders receive in 1999?",
+              "antwort": "The Nobel Peace Prize",
+              "falsch": [
+                "The Charlemagne Prize",
+                "The Sakharov Prize",
+                "The Right Livelihood Award"
+              ]
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Which famine led to the founding of Oxfam in 1942?",
+              "antwort": "The famine in occupied Greece",
+              "falsch": [
+                "The famine in Bengal",
+                "The famine in besieged Leningrad",
+                "The famine in Ireland"
+              ],
+              "erklaerung": "Oxfam stands for Oxford Committee for Famine Relief."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Who founded Save the Children in 1919?",
+              "antwort": "Eglantyne Jebb",
+              "falsch": [
+                "Florence Nightingale",
+                "Bertha von Suttner",
+                "Clara Barton"
+              ],
+              "erklaerung": "Jebb also drafted the first declaration of children’s rights (1924)."
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Where did Hermann Gmeiner found the first SOS Children’s Village in 1949?",
+              "antwort": "In Imst, Tyrol",
+              "falsch": [
+                "In Kufstein, Tyrol",
+                "In Salzburg",
+                "In Graz, Styria"
+              ]
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "In which country was CARE founded in 1945?",
+              "antwort": "The USA",
+              "falsch": [
+                "Britain",
+                "Canada",
+                "Switzerland"
+              ],
+              "erklaerung": "Its CARE packages of food became famous in post-war Germany."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Aid from Germany",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The THW",
+                "text": "Germany’s Federal Agency for Technical Relief (THW) was founded in 1950; it is a federal agency under the Federal Ministry of the Interior, based in Bonn. Almost all of its members – around 98 per cent, according to the THW – are volunteers. The THW helps with floods and disasters at home and is also sent on missions abroad."
+              },
+              {
+                "ueberschrift": "Church welfare",
+                "text": "The Catholic German Caritas Association was founded in Cologne in 1897 on the initiative of Lorenz Werthmann and is based in Freiburg im Breisgau; “caritas” is Latin for charity, or love of one’s neighbour. On the Protestant side, Diakonie goes back to the Inner Mission launched by Johann Hinrich Wichern in 1848; Wichern is also regarded as the inventor of the Advent wreath, which he hung up at the Rauhes Haus in Hamburg in 1839. The Protestant aid agency Bread for the World was founded in 1959, its Catholic counterpart Misereor in 1958."
+              },
+              {
+                "ueberschrift": "Hunger and water",
+                "text": "Welthungerhilfe (German Agro Action) was founded in 1962 at the suggestion of Federal President Heinrich Lübke. The German Life Saving Association (DLRG) was founded in 1913, after the pier at the Baltic resort of Binz on Rügen had collapsed the year before and many people had drowned."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "What is the legal status of Germany’s Federal Agency for Technical Relief (THW)?",
+              "antwort": "A federal agency",
+              "falsch": [
+                "A registered association",
+                "A private foundation",
+                "A branch of the armed forces"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Who makes up by far the largest part of the THW’s personnel?",
+              "antwort": "Volunteers",
+              "falsch": [
+                "Professional soldiers",
+                "Full-time federal civil servants",
+                "Paid professional firefighters"
+              ],
+              "erklaerung": "According to the THW, around 98 per cent of its members are volunteers."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Which federal ministry is the THW assigned to?",
+              "antwort": "The Federal Ministry of the Interior",
+              "falsch": [
+                "The Federal Ministry of Defence",
+                "The Federal Ministry of Health",
+                "The Federal Ministry for Development"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Where is the German Caritas Association based?",
+              "antwort": "Freiburg im Breisgau",
+              "falsch": [
+                "Mainz",
+                "Munich",
+                "Fulda"
+              ]
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "What does the Latin word “caritas” mean?",
+              "antwort": "Charity (love of one’s neighbour)",
+              "falsch": [
+                "Hope",
+                "Justice",
+                "Peace"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Which founder of the Protestant Inner Mission is also regarded as the inventor of the Advent wreath?",
+              "antwort": "Johann Hinrich Wichern",
+              "falsch": [
+                "Friedrich von Bodelschwingh",
+                "August Hermann Francke",
+                "Matthias Claudius"
+              ],
+              "erklaerung": "In 1839 he hung a wreath with candles at the Rauhes Haus, a home for poor children in Hamburg."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Which German Federal President initiated the founding of Welthungerhilfe in 1962?",
+              "antwort": "Heinrich Lübke",
+              "falsch": [
+                "Theodor Heuss",
+                "Gustav Heinemann",
+                "Walter Scheel"
+              ]
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Which disaster in 1912 led to the founding of the German Life Saving Association (DLRG)?",
+              "antwort": "The collapse of the pier at Binz",
+              "falsch": [
+                "The sinking of the Titanic",
+                "A storm flood in Hamburg",
+                "A ferry accident on Lake Constance"
+              ],
+              "erklaerung": "The DLRG was founded in 1913."
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "What is the name of the Protestant development aid agency founded in Germany in 1959?",
+              "antwort": "Bread for the World",
+              "falsch": [
+                "Misereor",
+                "Adveniat",
+                "Welthungerhilfe"
+              ],
+              "erklaerung": "Misereor and Adveniat are Catholic aid agencies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Environment & Human Rights",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Which animal is the WWF’s emblem?",
+          "antwort": "The giant panda."
+        },
+        {
+          "frage": "What does Amnesty International mainly campaign for?",
+          "antwort": "Human rights, especially for political prisoners."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Greenpeace & Co.",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "A boat against the bomb",
+                "text": "In 1971 activists set out from Vancouver, Canada, in an old fishing boat to protest against US nuclear tests on the island of Amchitka in Alaska. This gave rise to Greenpeace; the umbrella organisation Greenpeace International is based in Amsterdam. To stay independent, Greenpeace’s own rules say it accepts no money from governments, political parties or companies; it relies mainly on donations from individual supporters."
+              },
+              {
+                "ueberschrift": "Rainbow Warrior and Brent Spar",
+                "text": "In 1985 the French secret service sank the Greenpeace ship Rainbow Warrior in Auckland harbour, New Zealand; it was due to protest against French nuclear tests in the Pacific, and a photographer was killed. In 1995 the oil company Shell planned to sink the disused oil storage buoy Brent Spar in the North Atlantic. After an occupation by Greenpeace and consumer boycotts, Shell dropped the plan."
+              },
+              {
+                "ueberschrift": "Other groups",
+                "text": "After a dispute over methods, former Greenpeace activist Paul Watson founded the marine conservation group Sea Shepherd, which takes direct action against whalers. Friends of the Earth was founded in the USA in 1969; its German member is the BUND (Friends of the Earth Germany), founded in 1975."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "What were the founders of Greenpeace protesting against in 1971?",
+              "antwort": "US nuclear tests in Alaska",
+              "falsch": [
+                "Whaling in the North Pacific",
+                "An oil platform off Canada",
+                "Rainforest logging"
+              ],
+              "erklaerung": "Their target was the island of Amchitka in the Aleutians."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "From which city did the future Greenpeace founders set out in 1971?",
+              "antwort": "Vancouver, Canada",
+              "falsch": [
+                "San Francisco, USA",
+                "Amsterdam, Netherlands",
+                "Sydney, Australia"
+              ]
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Where is Greenpeace International based?",
+              "antwort": "Amsterdam",
+              "falsch": [
+                "Hamburg",
+                "London",
+                "Vancouver"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Which Greenpeace ship did the French secret service sink in 1985?",
+              "antwort": "The Rainbow Warrior",
+              "falsch": [
+                "The Arctic Sunrise",
+                "The Esperanza",
+                "The Beluga"
+              ],
+              "erklaerung": "It was in Auckland harbour, due to protest against French nuclear tests."
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "In which country was the Rainbow Warrior sunk in 1985?",
+              "antwort": "New Zealand",
+              "falsch": [
+                "France",
+                "Australia",
+                "French Polynesia"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "What did Shell want to do with the Brent Spar in 1995?",
+              "antwort": "Sink it in the North Atlantic",
+              "falsch": [
+                "Convert it into a hotel",
+                "Keep operating it in the Arctic",
+                "Sell it to Asia"
+              ],
+              "erklaerung": "After protests and boycotts, Shell dropped the plan."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Who does Greenpeace’s own policy rule out accepting money from?",
+              "antwort": "Governments, parties and companies",
+              "falsch": [
+                "Individual supporters",
+                "Private individuals abroad",
+                "Legacies and bequests"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Which marine conservation group did former Greenpeace activist Paul Watson found?",
+              "antwort": "Sea Shepherd",
+              "falsch": [
+                "Robin Wood",
+                "Friends of the Earth",
+                "Extinction Rebellion"
+              ]
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "Which German environmental group is the German member of Friends of the Earth?",
+              "antwort": "BUND",
+              "falsch": [
+                "NABU",
+                "WWF Germany",
+                "Deutsche Umwelthilfe"
+              ],
+              "erklaerung": "BUND stands for the Federation for Environment and Nature Conservation Germany."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "WWF & Conservation",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The panda organisation",
+                "text": "The WWF was founded in Switzerland in 1961; its international headquarters is in Gland on Lake Geneva. It was originally called the World Wildlife Fund and has been the World Wide Fund for Nature internationally since 1986 (the USA and Canada kept the old name). The panda logo was designed by co-founder Peter Scott, inspired by Chi Chi, a giant panda at London Zoo. In 2007 the WWF launched Earth Hour in Sydney, when lights are switched off for one hour around the world."
+              },
+              {
+                "ueberschrift": "Red List and bird protection",
+                "text": "The International Union for Conservation of Nature (IUCN), founded in 1948, publishes the Red List of Threatened Species. In Germany, Lina Hähnle founded the League for Bird Protection in Stuttgart in 1899, the forerunner of NABU. Since 1971 the association has chosen a “Bird of the Year” every year."
+              },
+              {
+                "ueberschrift": "Warnings and protests",
+                "text": "In 1972 the report “The Limits to Growth” to the Club of Rome warned of the depletion of natural resources. In August 2018 the schoolgirl Greta Thunberg began her school strike outside the Swedish parliament in Stockholm, which gave rise to the “Fridays for Future” movement."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "In which country is the WWF’s international headquarters?",
+              "antwort": "Switzerland",
+              "falsch": [
+                "Britain",
+                "The USA",
+                "The Netherlands"
+              ],
+              "erklaerung": "The headquarters is in Gland on Lake Geneva."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Which animal has featured in the WWF logo since 1961?",
+              "antwort": "A giant panda",
+              "falsch": [
+                "A polar bear",
+                "A tiger",
+                "A mountain gorilla"
+              ],
+              "erklaerung": "It was inspired by Chi Chi, a giant panda at London Zoo."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "What was the WWF’s name when it was founded in 1961?",
+              "antwort": "World Wildlife Fund",
+              "falsch": [
+                "World Wide Fund for Nature",
+                "World Wilderness Foundation",
+                "World Wildlife Federation"
+              ],
+              "erklaerung": "It has only been called the World Wide Fund for Nature since 1986."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Which worldwide campaign did the WWF launch in Sydney in 2007?",
+              "antwort": "Earth Hour",
+              "falsch": [
+                "Earth Day",
+                "World Cleanup Day",
+                "World Environment Day"
+              ],
+              "erklaerung": "Earth Day began in the USA in 1970, without the WWF."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Which organisation publishes the Red List of Threatened Species?",
+              "antwort": "The IUCN",
+              "falsch": [
+                "The WWF",
+                "The UN Environment Programme (UNEP)",
+                "Greenpeace"
+              ]
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Who founded the League for Bird Protection, the forerunner of NABU, in Stuttgart in 1899?",
+              "antwort": "Lina Hähnle",
+              "falsch": [
+                "Bernhard Grzimek",
+                "Heinz Sielmann",
+                "Hermann Löns"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Which annual vote has NABU organised since 1971?",
+              "antwort": "The “Bird of the Year”",
+              "falsch": [
+                "The “Tree of the Year”",
+                "The “Flower of the Year”",
+                "The “Non-Word of the Year”"
+              ],
+              "erklaerung": "The tree and flower of the year are chosen by other organisations."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Which report to the Club of Rome was published in 1972?",
+              "antwort": "“The Limits to Growth”",
+              "falsch": [
+                "“Silent Spring”",
+                "“Our Common Future”",
+                "“An Inconvenient Truth”"
+              ],
+              "erklaerung": "Rachel Carson’s “Silent Spring” had already appeared in 1962."
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Where did Greta Thunberg begin her school strike in August 2018?",
+              "antwort": "Outside the Swedish parliament in Stockholm",
+              "falsch": [
+                "Outside UN headquarters in New York",
+                "Outside the European Parliament in Brussels",
+                "Outside Gothenburg city hall"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Amnesty & Human Rights",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Amnesty International",
+                "text": "In 1961 the British lawyer Peter Benenson published the newspaper article “The Forgotten Prisoners” and went on to found Amnesty International, based in London. Amnesty campaigns above all for prisoners of conscience – people imprisoned solely for their beliefs or origin who have neither used nor advocated violence. Its symbol is a candle wrapped in barbed wire. In 1977 Amnesty was awarded the Nobel Peace Prize."
+              },
+              {
+                "ueberschrift": "Human Rights Watch",
+                "text": "Human Rights Watch began in 1978 as “Helsinki Watch”, to monitor whether Eastern Bloc states were keeping the human rights commitments of the 1975 Helsinki Final Act. The organisation has had its current name since 1988; it is based in New York."
+              },
+              {
+                "ueberschrift": "Press and corruption",
+                "text": "Reporters Without Borders was founded in France in 1985, is based in Paris and publishes the World Press Freedom Index every year. Transparency International was founded in Berlin in 1993 by former World Bank manager Peter Eigen. Its annual Corruption Perceptions Index rates how corrupt a country’s public sector is perceived to be."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Who founded Amnesty International in 1961?",
+              "antwort": "The British lawyer Peter Benenson",
+              "falsch": [
+                "The French jurist René Cassin",
+                "The British philosopher Bertrand Russell",
+                "The Indian lawyer Mahatma Gandhi"
+              ]
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "What symbol does Amnesty International use?",
+              "antwort": "A candle wrapped in barbed wire",
+              "falsch": [
+                "A white dove with an olive branch",
+                "A broken chain",
+                "A raised fist"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "What does Amnesty call people imprisoned solely for their beliefs?",
+              "antwort": "Prisoners of conscience",
+              "falsch": [
+                "Prisoners of war",
+                "Protective custody detainees",
+                "Stateless detainees"
+              ],
+              "erklaerung": "They are people who have neither used nor advocated violence."
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Which human rights organisation won the Nobel Peace Prize in 1977?",
+              "antwort": "Amnesty International",
+              "falsch": [
+                "Human Rights Watch",
+                "Reporters Without Borders",
+                "Transparency International"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Under what name was Human Rights Watch founded in 1978?",
+              "antwort": "Helsinki Watch",
+              "falsch": [
+                "Charter 77",
+                "Freedom House",
+                "Moscow Watch"
+              ],
+              "erklaerung": "It was to monitor whether the Eastern Bloc kept its human rights commitments."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "In which city is Human Rights Watch based?",
+              "antwort": "New York",
+              "falsch": [
+                "London",
+                "Geneva",
+                "Washington"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Which organisation publishes the World Press Freedom Index every year?",
+              "antwort": "Reporters Without Borders",
+              "falsch": [
+                "Amnesty International",
+                "Human Rights Watch",
+                "Transparency International"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "In which city was Transparency International founded in 1993?",
+              "antwort": "Berlin",
+              "falsch": [
+                "Brussels",
+                "Washington",
+                "Vienna"
+              ],
+              "erklaerung": "Its founder was former World Bank manager Peter Eigen."
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "What does Transparency International’s annual index measure?",
+              "antwort": "Perceived corruption in the public sector",
+              "falsch": [
+                "Press freedom in a country",
+                "The number of political prisoners",
+                "Compliance with environmental standards"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Sport & Science",
+      "haustyp": "observatorium",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Which organisation awards the Olympic Games?",
+          "antwort": "The International Olympic Committee (IOC)."
+        },
+        {
+          "frage": "What is CERN near Geneva famous for?",
+          "antwort": "Particle physics – and as the birthplace of the World Wide Web."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "IOC & the Olympics",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Founded at the Sorbonne",
+                "text": "On the initiative of the French educator Pierre de Coubertin, the International Olympic Committee (IOC) was founded at the Sorbonne in Paris on 23 June 1894. The first modern Olympic Games were held in Athens in 1896. The IOC has been based in Lausanne since 1915."
+              },
+              {
+                "ueberschrift": "Rings and motto",
+                "text": "The five rings, designed by Coubertin in 1913, stand for the five continents; according to Coubertin, their colours plus the white background included the colours of every national flag of the time. In 2021 the IOC added “communiter” (together) to the motto “Citius, altius, fortius” (faster, higher, stronger)."
+              },
+              {
+                "ueberschrift": "Who is in the IOC?",
+                "text": "IOC members are not sent by governments but elected by the IOC itself (co-optation). They represent the IOC in their countries, not their countries in the IOC."
+              },
+              {
+                "ueberschrift": "Doping, law, Paralympics",
+                "text": "The World Anti-Doping Agency (WADA) was founded in 1999 and has been based in Montreal since 2002. As the highest arbitration court for sport, the Court of Arbitration for Sport (CAS) in Lausanne, founded in 1984, rules on sports disputes. The International Paralympic Committee (IPC) is based in Bonn."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Where was the IOC founded in 1894?",
+              "antwort": "At the Sorbonne in Paris",
+              "falsch": [
+                "In the stadium at Olympia",
+                "At the Crystal Palace in London",
+                "At Lausanne city hall"
+              ]
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "On whose initiative was the IOC founded?",
+              "antwort": "Pierre de Coubertin",
+              "falsch": [
+                "Avery Brundage",
+                "Juan Antonio Samaranch",
+                "Carl Diem"
+              ],
+              "erklaerung": "Brundage and Samaranch were later IOC presidents."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "In which city has the IOC been based since 1915?",
+              "antwort": "Lausanne",
+              "falsch": [
+                "Geneva",
+                "Athens",
+                "Zurich"
+              ]
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "What do the five Olympic rings stand for?",
+              "antwort": "The five continents",
+              "falsch": [
+                "The first five host cities",
+                "Five Olympic core values",
+                "The five founding nations"
+              ],
+              "erklaerung": "Together with the white background, the ring colours were meant to cover the colours of every national flag of the time."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "How are new IOC members chosen?",
+              "antwort": "The IOC elects them itself",
+              "falsch": [
+                "Governments send them",
+                "The Olympic host countries appoint them",
+                "The UN General Assembly appoints them"
+              ],
+              "erklaerung": "This procedure is called co-optation."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Which word did the IOC add to the Olympic motto in 2021?",
+              "antwort": "“communiter” (together)",
+              "falsch": [
+                "“pacifice” (peacefully)",
+                "“honeste” (honestly)",
+                "“semper” (always)"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Where is the World Anti-Doping Agency (WADA) based?",
+              "antwort": "Montreal",
+              "falsch": [
+                "Lausanne",
+                "Cologne",
+                "Geneva"
+              ],
+              "erklaerung": "Founded in Lausanne in 1999, it moved to Canada in 2002."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the name of the highest arbitration court for sport, in Lausanne?",
+              "antwort": "Court of Arbitration for Sport (CAS)",
+              "falsch": [
+                "International Court of Justice (ICJ)",
+                "European Court of Justice (ECJ)",
+                "FIFA Appeal Committee"
+              ]
+            },
+            {
+              "id": "g10r1k9",
+              "typ": "karteikarte",
+              "frage": "In which German city is the International Paralympic Committee based?",
+              "antwort": "Bonn",
+              "falsch": [
+                "Düsseldorf",
+                "Berlin",
+                "Munich"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "FIFA, UEFA & Co.",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "FIFA",
+                "text": "FIFA was founded in Paris on 21 May 1904 by associations from seven European countries: France, Belgium, Denmark, the Netherlands, Spain, Sweden and Switzerland. England, the home of modern football, only joined in 1905. FIFA has been based in Zurich since 1932. It had about 210 member associations (as of 2023) – more than the UN has member states – because parts of countries and territories such as Scotland or the Faroe Islands have their own associations."
+              },
+              {
+                "ueberschrift": "Rules and Europe",
+                "text": "The Laws of the Game are set by the International Football Association Board (IFAB): FIFA has four votes and the four British associations one each; changes need six of the eight votes. UEFA was founded in Basel in 1954 and is based in Nyon on Lake Geneva. The first European Championship, held in France in 1960, was won by the Soviet Union."
+              },
+              {
+                "ueberschrift": "Other federations",
+                "text": "The world athletics federation, called World Athletics since 2019, was founded in Stockholm in 1912 and is based in Monaco. The German Football Association (DFB) was founded in Leipzig in 1900; it is based in Frankfurt am Main."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "In which city was FIFA founded in 1904?",
+              "antwort": "Paris",
+              "falsch": [
+                "London",
+                "Zurich",
+                "Brussels"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Which country, despite being the home of modern football, was missing among FIFA’s founders in 1904?",
+              "antwort": "England",
+              "falsch": [
+                "France",
+                "Denmark",
+                "Switzerland"
+              ],
+              "erklaerung": "England only joined in 1905."
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "In which city has FIFA been based since 1932?",
+              "antwort": "Zurich",
+              "falsch": [
+                "Geneva",
+                "Lausanne",
+                "Bern"
+              ]
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Where is UEFA based?",
+              "antwort": "Nyon on Lake Geneva",
+              "falsch": [
+                "Basel on the Rhine",
+                "Zurich on the Limmat",
+                "Lucerne on Lake Lucerne"
+              ],
+              "erklaerung": "UEFA was founded in Basel in 1954."
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Which body sets the Laws of the Game in football?",
+              "antwort": "The International Football Association Board (IFAB)",
+              "falsch": [
+                "The FIFA Congress",
+                "The UEFA Executive Committee",
+                "The FIFA Referees Committee"
+              ],
+              "erklaerung": "FIFA has four votes there, the four British associations one each."
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Who won the first European Football Championship in 1960?",
+              "antwort": "The Soviet Union",
+              "falsch": [
+                "Yugoslavia",
+                "Spain",
+                "France"
+              ],
+              "erklaerung": "It beat Yugoslavia in the final in Paris."
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Why does FIFA have more member associations than the UN has member states?",
+              "antwort": "Parts of countries and territories like Scotland are members too",
+              "falsch": [
+                "Each state may register two associations",
+                "Big clubs are members in their own right",
+                "Women’s and men’s associations count separately"
+              ]
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Where is World Athletics, the world athletics federation, based?",
+              "antwort": "Monaco",
+              "falsch": [
+                "Stockholm",
+                "London",
+                "Lausanne"
+              ],
+              "erklaerung": "It was founded in Stockholm in 1912."
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "In which city was the German Football Association (DFB) founded in 1900?",
+              "antwort": "Leipzig",
+              "falsch": [
+                "Frankfurt am Main",
+                "Berlin",
+                "Karlsruhe"
+              ],
+              "erklaerung": "Today the DFB is based in Frankfurt am Main."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Research & Space",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "CERN",
+                "text": "The European Organization for Nuclear Research, CERN, was founded in 1954 and lies near Geneva, right on the French-Swiss border. In 1989 the British scientist Tim Berners-Lee proposed the World Wide Web there as a way of sharing research data. In the Large Hadron Collider (LHC), a ring tunnel about 27 kilometres long, the Higgs boson was detected in 2012."
+              },
+              {
+                "ueberschrift": "ESA and ESO",
+                "text": "The European Space Agency (ESA) was founded in 1975 and has its headquarters in Paris; it controls its satellites from the ESOC operations centre in Darmstadt. Ariane rockets are launched from the spaceport at Kourou in French Guiana. The European Southern Observatory (ESO) is based in Garching near Munich and operates its large telescopes in Chile, for example in the Atacama Desert."
+              },
+              {
+                "ueberschrift": "The IAEA",
+                "text": "The International Atomic Energy Agency (IAEA) goes back to the “Atoms for Peace” speech that US President Dwight D. Eisenhower gave to the UN General Assembly in 1953. It was founded in 1957 and is based in Vienna. Through inspections known as safeguards, its inspectors verify that nuclear material is not diverted to weapons; for this work it was awarded the Nobel Peace Prize in 2005."
+              },
+              {
+                "ueberschrift": "Nuclear safety",
+                "text": "Since 1990 the IAEA and the OECD Nuclear Energy Agency have rated the severity of nuclear events on the International Nuclear and Radiological Event Scale (INES), which runs from 0 to 7. The Chernobyl (1986) and Fukushima (2011) disasters were rated at the highest level, 7."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "On which border does CERN lie?",
+              "antwort": "The French-Swiss border near Geneva",
+              "falsch": [
+                "The German-French border near Strasbourg",
+                "The German-Swiss border near Basel",
+                "The Italian-Swiss border near Lugano"
+              ]
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "What did Tim Berners-Lee propose at CERN in 1989?",
+              "antwort": "The World Wide Web",
+              "falsch": [
+                "E-mail",
+                "The TCP/IP internet protocol",
+                "The first search engine"
+              ],
+              "erklaerung": "The internet already existed; the web made it usable for everyone."
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Which particle was detected at the Large Hadron Collider in 2012?",
+              "antwort": "The Higgs boson",
+              "falsch": [
+                "The top quark",
+                "The W boson",
+                "The neutrino"
+              ],
+              "erklaerung": "Peter Higgs and François Englert received the 2013 Nobel Prize in Physics for it."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "In which city is ESA’s ESOC satellite operations centre located?",
+              "antwort": "Darmstadt",
+              "falsch": [
+                "Cologne",
+                "Toulouse",
+                "Noordwijk"
+              ]
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Where is the spaceport from which Ariane rockets are launched?",
+              "antwort": "Kourou in French Guiana",
+              "falsch": [
+                "Baikonur in Kazakhstan",
+                "Andøya in Norway",
+                "Cape Canaveral in Florida"
+              ],
+              "erklaerung": "Being close to the equator saves fuel at launch."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "In which country does the European Southern Observatory (ESO) operate its large telescopes?",
+              "antwort": "Chile",
+              "falsch": [
+                "Spain",
+                "South Africa",
+                "Namibia"
+              ],
+              "erklaerung": "The dry Atacama Desert offers particularly clear nights."
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Which scale have the IAEA and the OECD used since 1990 to rate the severity of nuclear events?",
+              "antwort": "The INES scale",
+              "falsch": [
+                "The Torino scale",
+                "The Richter scale",
+                "The DEFCON scale"
+              ],
+              "erklaerung": "Chernobyl and Fukushima were rated at the highest level, 7."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Which 1953 speech does the IAEA go back to?",
+              "antwort": "Eisenhower’s “Atoms for Peace” speech",
+              "falsch": [
+                "Churchill’s “Iron Curtain” speech",
+                "Kennedy’s “Ich bin ein Berliner” speech",
+                "Truman’s Truman Doctrine speech"
+              ]
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "What are the IAEA’s checks called that verify no nuclear material is diverted to weapons?",
+              "antwort": "Safeguards",
+              "falsch": [
+                "Stress tests",
+                "Radiation protection audits",
+                "Disaster drills"
+              ],
+              "erklaerung": "The IAEA was awarded the 2005 Nobel Peace Prize for this work."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4117 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Bündnisburg",
+    "fach": "Internationale Organisationen",
+    "kategorie": "sozial",
+    "beschreibung": "UN, EU, Europarat, NATO, Wirtschafts- und Handelsorganisationen, G7/G20, Hilfs-, Umwelt- und Menschenrechtsorganisationen, Sport und Wissenschaft.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Bündnis",
+      "rolle": "Hüter der Flaggen",
+      "begruessung": "Willkommen in Bündnisburg! Hier arbeiten alle zusammen – wie es sich gehört.",
+      "sprueche": [
+        "Gemeinsam lernt es sich leichter.",
+        "Jede Abkürzung hat eine Geschichte.",
+        "Einigkeit macht stark – Wiederholung auch."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "professorin",
+      "name": "Prof. Petra Plenum",
+      "rolle": "Völkerrechtlerin mit Rederecht",
+      "begruessung": "Willkommen in der Generalversammlung – hier hat jeder Staat eine Stimme, und ich habe die meisten Fußnoten.",
+      "sprueche": [
+        "Ein Veto ist schnell gesagt – ein Konsens dauert länger.",
+        "Erst die Charta lesen, dann reden!",
+        "Frieden ist kein Zustand, sondern eine Daueraufgabe."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "erfinderin",
+      "name": "Dr. Sonja Sonderbar",
+      "rolle": "Laborleiterin der Sonderorganisationen",
+      "begruessung": "Hereinspaziert! In meinem Labor wird geimpft, gefördert und geforscht – fast wie in Genf.",
+      "sprueche": [
+        "Pocken? Erledigt seit 1980!",
+        "Ohne Abkürzung keine UN-Organisation.",
+        "Erst Hände waschen, dann die Welt retten."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "studentin",
+      "name": "Erasma Euro",
+      "rolle": "Studentin im Dauer-Austausch",
+      "begruessung": "Hallo! Ich habe in fünf EU-Ländern studiert und nie an der Grenze meinen Pass gezeigt – danke, Schengen!",
+      "sprueche": [
+        "In Vielfalt geeint – in der Mensa auch.",
+        "Mein Lieblingsdatum? Der 9. Mai!",
+        "Brüssel, Straßburg, Luxemburg – ich pendle mit."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "oma",
+      "name": "Oma Hilde Helsinki",
+      "rolle": "Hüterin von Konvention und Schlussakte",
+      "begruessung": "Setz dich, Kindchen – ich erzähle dir, wie man in Straßburg und Wien für Menschenrechte streitet.",
+      "sprueche": [
+        "Europarat ist nicht Europäischer Rat – merk dir das!",
+        "Für Menschenrechte ist man nie zu alt.",
+        "Konsens braucht Geduld – und Kekse."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "handwerker",
+      "name": "Artur Artikelfünf",
+      "rolle": "Bauleiter des Bündnisses",
+      "begruessung": "Moin! Hier wird zusammengeschraubt, was zusammenhält – einer für alle, alle für einen.",
+      "sprueche": [
+        "Ein Angriff auf einen ist ein Angriff auf alle – auch auf meine Werkbank.",
+        "Ohne Konsens dreht sich hier keine Schraube.",
+        "Stabil gebaut seit 1949."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "barista",
+      "name": "Bettina Bilanz",
+      "rolle": "Barista im Café Weltmarkt",
+      "begruessung": "Willkommen im Café Weltmarkt – hier wird jeder Kaffee zollfrei serviert!",
+      "sprueche": [
+        "Meistbegünstigung im Café: Wer einem Gast Rabatt gibt, muss ihn allen geben.",
+        "Meine Bohnen reisen um die halbe Welt – ganz ohne Handelsstreit.",
+        "Kredit gefällig? Für einen Cappuccino brauchst du keine IWF-Auflagen."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "studentin",
+      "name": "Sophie Sherpa",
+      "rolle": "Politikstudentin und Gipfel-Reporterin",
+      "begruessung": "Hallo! Ich bereite jedes Gipfeltreffen vor – heute ist deins dran.",
+      "sprueche": [
+        "Sieben am Tisch, zwanzig im Saal – und ich schreibe alles mit.",
+        "Ein Gipfel ohne Sherpa? Da kommt niemand oben an.",
+        "Gruppenfotos kann ich besser als jeder Regierungschef."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "handwerker",
+      "name": "Hannes Helfer",
+      "rolle": "Ehrenamtlicher Helfer mit Werkzeugkiste",
+      "begruessung": "Moin! Wo’s brennt, bin ich zur Stelle – und hier wächst sogar was.",
+      "sprueche": [
+        "Helfen ist kein Beruf, sondern eine Haltung.",
+        "Mein Lieblingswerkzeug? Zwei Hände, die anpacken.",
+        "Erste Hilfe zuerst, Kaffee danach."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "gaertnerin",
+      "name": "Paula Panda",
+      "rolle": "Gärtnerin und Umweltaktivistin",
+      "begruessung": "Willkommen in meinem Gewächshaus – hier wachsen Bäume und Rechte gleichermaßen.",
+      "sprueche": [
+        "Eine Kerze im Stacheldraht ist heller als jede Lampe.",
+        "Ich gieße meine Pflanzen und meine Petitionen täglich.",
+        "Wer schweigt, lässt Unrecht wuchern wie Unkraut."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "maskottchen",
+      "name": "Kater Higgs",
+      "rolle": "Observatoriumskater mit Hang zu Teilchen",
+      "begruessung": "Miau! Ich bin schneller als jeder Läufer und neugieriger als jeder Physiker.",
+      "sprueche": [
+        "Citius, altius, fortius – und vor allem: gemütlicher.",
+        "Ich jage keine Mäuse, ich jage Teilchen.",
+        "Mein Schlafplatz? Natürlich am Teleskop in Chile."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Vereinte Nationen",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Wozu wurden die Vereinten Nationen 1945 gegründet?",
+          "antwort": "Um den Weltfrieden zu sichern, die Zusammenarbeit der Staaten zu fördern und die Menschenrechte zu stärken."
+        },
+        {
+          "frage": "Worin unterscheidet sich die UN von einer Weltregierung?",
+          "antwort": "Sie hat keine eigene Staatsgewalt – sie kann nur durchsetzen, was ihre Mitgliedstaaten mittragen."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Gründung & Charta",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vom Völkerbund zur UN",
+                "text": "Nach dem Ersten Weltkrieg entstand 1920 der Völkerbund mit Sitz in Genf. Er konnte den Zweiten Weltkrieg nicht verhindern, auch weil wichtige Mächte wie die USA ihm nie beitraten. Den Namen „Vereinte Nationen“ prägte US-Präsident Franklin D. Roosevelt; offiziell verwendet wurde er erstmals in der „Erklärung der Vereinten Nationen“ vom 1. Januar 1942."
+              },
+              {
+                "ueberschrift": "San Francisco 1945",
+                "text": "Auf der Konferenz von San Francisco wurde am 26. Juni 1945 die Charta der Vereinten Nationen unterzeichnet. Sie trat am 24. Oktober 1945 in Kraft – dieser Tag wird jedes Jahr als Tag der Vereinten Nationen begangen. Die UN hatte 51 Gründungsmitglieder."
+              },
+              {
+                "ueberschrift": "Gewaltverbot und Selbstverteidigung",
+                "text": "Kern der Charta ist das Gewaltverbot in Artikel 2 Absatz 4: Staaten dürfen in ihren Beziehungen weder Gewalt androhen noch anwenden. Eine Ausnahme ist Artikel 51, das Recht auf individuelle und kollektive Selbstverteidigung gegen einen bewaffneten Angriff. Die andere ist ein Beschluss des Sicherheitsrats."
+              },
+              {
+                "ueberschrift": "Neue Mitglieder",
+                "text": "Die Bundesrepublik Deutschland und die DDR wurden 1973 gleichzeitig in die UN aufgenommen. Die Schweiz trat erst 2002 nach einer Volksabstimmung bei, obwohl Genf längst ein wichtiger UN-Standort war. Der Südsudan wurde 2011 als 193. Mitglied aufgenommen; die UN hat etwa 193 Mitglieder (Stand 2023)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche Organisation war der Vorgänger der Vereinten Nationen?",
+              "antwort": "Der Völkerbund",
+              "falsch": [
+                "Die Heilige Allianz",
+                "Die Interparlamentarische Union",
+                "Das Europäische Konzert"
+              ],
+              "erklaerung": "Er wurde 1920 gegründet und hatte seinen Sitz in Genf."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher US-Präsident prägte den Namen „Vereinte Nationen“?",
+              "antwort": "Franklin D. Roosevelt",
+              "falsch": [
+                "Harry S. Truman",
+                "Woodrow Wilson",
+                "Dwight D. Eisenhower"
+              ],
+              "erklaerung": "Offiziell verwendet wurde der Name erstmals am 1. Januar 1942."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt wurde die UN-Charta 1945 unterzeichnet?",
+              "antwort": "San Francisco",
+              "falsch": [
+                "New York",
+                "Washington",
+                "Potsdam"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Tag wird jedes Jahr als Tag der Vereinten Nationen begangen?",
+              "antwort": "Der 24. Oktober",
+              "falsch": [
+                "Der 26. Juni",
+                "Der 10. Dezember",
+                "Der 8. Mai"
+              ],
+              "erklaerung": "An diesem Tag trat 1945 die UN-Charta in Kraft."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Was verbietet Artikel 2 Absatz 4 der UN-Charta?",
+              "antwort": "Die Androhung oder Anwendung von Gewalt zwischen Staaten",
+              "falsch": [
+                "Die Folter von Gefangenen im Krieg",
+                "Den Besitz und Bau von Atomwaffen",
+                "Die Vollstreckung der Todesstrafe"
+              ],
+              "erklaerung": "Man spricht vom zwischenstaatlichen Gewaltverbot."
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches Recht garantiert Artikel 51 der UN-Charta?",
+              "antwort": "Das Recht auf Selbstverteidigung gegen einen bewaffneten Angriff",
+              "falsch": [
+                "Das Recht auf Austritt aus den Vereinten Nationen",
+                "Das Recht auf humanitäre Intervention ohne Mandat",
+                "Das Recht auf Sanktionen ohne Beschluss des Sicherheitsrats"
+              ],
+              "erklaerung": "Auch kollektive Selbstverteidigung gemeinsam mit Verbündeten ist erlaubt."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Wann wurden die beiden deutschen Staaten in die UN aufgenommen?",
+              "antwort": "1973, beide gleichzeitig",
+              "falsch": [
+                "1955, nur die Bundesrepublik",
+                "1949, beide gleichzeitig",
+                "1990, erst nach der Einheit"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches Land trat den Vereinten Nationen erst 2002 nach einer Volksabstimmung bei?",
+              "antwort": "Die Schweiz",
+              "falsch": [
+                "Österreich",
+                "Liechtenstein",
+                "Norwegen"
+              ],
+              "erklaerung": "Dabei war Genf schon lange einer der wichtigsten UN-Standorte."
+            },
+            {
+              "id": "g1r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Staat wurde 2011 als 193. Mitglied in die UN aufgenommen?",
+              "antwort": "Der Südsudan",
+              "falsch": [
+                "Osttimor",
+                "Montenegro",
+                "Kosovo"
+              ],
+              "erklaerung": "Er war kurz zuvor vom Sudan unabhängig geworden."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Die Hauptorgane",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Generalversammlung und Sicherheitsrat",
+                "text": "In der Generalversammlung gilt: ein Staat, eine Stimme. Ihre Resolutionen sind meist nur Empfehlungen. Beschlüsse zur Wahrung des Weltfriedens, etwa Sanktionen, die alle Mitglieder binden, kann nur der Sicherheitsrat fassen. Er hat 15 Mitglieder: fünf ständige mit Vetorecht – die USA, Russland, China, Großbritannien und Frankreich – und zehn nichtständige, die für zwei Jahre gewählt werden."
+              },
+              {
+                "ueberschrift": "Sekretariat und Generalsekretär",
+                "text": "Das Sekretariat mit dem Generalsekretär an der Spitze arbeitet im Hauptquartier am East River in New York; das Grundstück wurde mit einer Spende von John D. Rockefeller Jr. gekauft. Der Generalsekretär wird in der Regel für fünf Jahre ernannt. Der Schwede Dag Hammarskjöld kam 1961 während seiner Amtszeit bei einem Flugzeugabsturz in Afrika ums Leben und erhielt postum den Friedensnobelpreis."
+              },
+              {
+                "ueberschrift": "Gericht und Treuhandrat",
+                "text": "Der Internationale Gerichtshof im Friedenspalast in Den Haag entscheidet Streitigkeiten zwischen Staaten; seine 15 Richter werden für neun Jahre gewählt. Weitere Hauptorgane sind der Wirtschafts- und Sozialrat und der Treuhandrat. Der Treuhandrat stellte 1994 seine Arbeit ein, weil mit Palau das letzte Treuhandgebiet unabhängig geworden war."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche fünf Staaten sind ständige Mitglieder des UN-Sicherheitsrats?",
+              "antwort": "USA, Russland, China, Großbritannien, Frankreich",
+              "falsch": [
+                "USA, Russland, China, Großbritannien, Deutschland",
+                "USA, Russland, China, Japan, Frankreich",
+                "USA, Russland, Indien, Großbritannien, Frankreich"
+              ],
+              "erklaerung": "Jeder von ihnen kann Beschlüsse mit seinem Veto verhindern."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Für wie lange werden die nichtständigen Mitglieder des Sicherheitsrats gewählt?",
+              "antwort": "Für zwei Jahre",
+              "falsch": [
+                "Für ein Jahr",
+                "Für vier Jahre",
+                "Für fünf Jahre"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches UN-Organ kann zur Wahrung des Weltfriedens Beschlüsse fassen, die alle Mitglieder binden?",
+              "antwort": "Der Sicherheitsrat",
+              "falsch": [
+                "Die Generalversammlung",
+                "Der Wirtschafts- und Sozialrat",
+                "Das Sekretariat"
+              ],
+              "erklaerung": "Resolutionen der Generalversammlung sind dagegen meist nur Empfehlungen."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Nach welchem Grundsatz wird in der Generalversammlung abgestimmt?",
+              "antwort": "Ein Staat, eine Stimme",
+              "falsch": [
+                "Stimmen nach Bevölkerungszahl",
+                "Stimmen nach Beitragshöhe",
+                "Vetorecht für die Großmächte"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Wo hat der Internationale Gerichtshof seinen Sitz?",
+              "antwort": "Im Friedenspalast in Den Haag",
+              "falsch": [
+                "Im Völkerbundpalast in Genf",
+                "Im Europapalast in Straßburg",
+                "Im UN-Hauptquartier in New York"
+              ],
+              "erklaerung": "Er entscheidet nur Streitigkeiten zwischen Staaten, nicht über Einzelpersonen."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Für wie viele Jahre werden die Richter des Internationalen Gerichtshofs gewählt?",
+              "antwort": "Für neun Jahre",
+              "falsch": [
+                "Für sechs Jahre",
+                "Für zwölf Jahre",
+                "Auf Lebenszeit"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Hauptorgan der UN stellte 1994 seine Arbeit ein, weil seine Aufgabe erfüllt war?",
+              "antwort": "Der Treuhandrat",
+              "falsch": [
+                "Der Wirtschafts- und Sozialrat",
+                "Die Menschenrechtskommission",
+                "Das Sekretariat"
+              ],
+              "erklaerung": "Mit Palau wurde 1994 das letzte Treuhandgebiet unabhängig."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Wessen Spende ermöglichte den Kauf des Grundstücks für das UN-Hauptquartier in New York?",
+              "antwort": "John D. Rockefeller Jr.",
+              "falsch": [
+                "Andrew Carnegie",
+                "Henry Ford",
+                "J. P. Morgan"
+              ],
+              "erklaerung": "Das Hauptquartier steht in Manhattan am Ufer des East River."
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "Welcher UN-Generalsekretär kam 1961 bei einem Flugzeugabsturz ums Leben?",
+              "antwort": "Dag Hammarskjöld",
+              "falsch": [
+                "Trygve Lie",
+                "U Thant",
+                "Kurt Waldheim"
+              ],
+              "erklaerung": "Er erhielt postum den Friedensnobelpreis."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Frieden & Menschenrechte",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Blauhelme und Nobelpreise",
+                "text": "UN-Friedenstruppen heißen wegen ihrer hellblauen Helme „Blauhelme“. Die erste bewaffnete Friedenstruppe, UNEF, wurde 1956 während der Suezkrise aufgestellt; 1988 erhielten die UN-Friedenstruppen den Friedensnobelpreis. 2001 ging der Preis an die Vereinten Nationen gemeinsam mit ihrem Generalsekretär Kofi Annan aus Ghana."
+              },
+              {
+                "ueberschrift": "Allgemeine Erklärung der Menschenrechte",
+                "text": "Am 10. Dezember 1948 verabschiedete die Generalversammlung in Paris die Allgemeine Erklärung der Menschenrechte; der 10. Dezember ist heute Tag der Menschenrechte. Den Ausschuss, der sie ausarbeitete, leitete Eleanor Roosevelt, die Witwe von Präsident Franklin D. Roosevelt. Als Resolution ist die Erklärung rechtlich nicht bindend, doch viele spätere Verträge bauen auf ihr auf."
+              },
+              {
+                "ueberschrift": "Ziele und Sprachen",
+                "text": "2015 beschloss die UN die Agenda 2030 mit 17 Zielen für nachhaltige Entwicklung, den SDGs (Sustainable Development Goals). Sie lösten die acht Millenniums-Entwicklungsziele (MDGs) aus dem Jahr 2000 ab. Die UN hat sechs Amtssprachen: Arabisch, Chinesisch, Englisch, Französisch, Russisch und Spanisch."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie werden UN-Friedenstruppen wegen ihrer Kopfbedeckung genannt?",
+              "antwort": "Blauhelme",
+              "falsch": [
+                "Weißhelme",
+                "Grünhelme",
+                "Rotkappen"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Während welcher Krise wurde 1956 die erste bewaffnete UN-Friedenstruppe aufgestellt?",
+              "antwort": "Während der Suezkrise",
+              "falsch": [
+                "Während des Koreakriegs",
+                "Während der Kubakrise",
+                "Während des Ungarnaufstands"
+              ],
+              "erklaerung": "Die Truppe hieß UNEF und wurde in Ägypten eingesetzt."
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "An welchem Tag verabschiedete die Generalversammlung die Allgemeine Erklärung der Menschenrechte?",
+              "antwort": "Am 10. Dezember 1948",
+              "falsch": [
+                "Am 24. Oktober 1945",
+                "Am 26. Juni 1945",
+                "Am 10. Dezember 1950"
+              ],
+              "erklaerung": "Der 10. Dezember ist deshalb der Tag der Menschenrechte."
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Wer leitete den Ausschuss, der die Allgemeine Erklärung der Menschenrechte ausarbeitete?",
+              "antwort": "Eleanor Roosevelt",
+              "falsch": [
+                "Hannah Arendt",
+                "Golda Meir",
+                "Simone de Beauvoir"
+              ],
+              "erklaerung": "Sie war die Witwe von Präsident Franklin D. Roosevelt."
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Welchen rechtlichen Status hat die Allgemeine Erklärung der Menschenrechte?",
+              "antwort": "Eine rechtlich nicht bindende Resolution",
+              "falsch": [
+                "Ein bindender völkerrechtlicher Vertrag",
+                "Ein Urteil des Internationalen Gerichtshofs",
+                "Ein Zusatzartikel zur UN-Charta"
+              ]
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die 17 Ziele der Agenda 2030 abgekürzt?",
+              "antwort": "SDGs",
+              "falsch": [
+                "MDGs",
+                "NDCs",
+                "LDCs"
+              ],
+              "erklaerung": "Sie lösten 2015 die Millenniums-Entwicklungsziele (MDGs) ab."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche sechs Amtssprachen hat die UN?",
+              "antwort": "Arabisch, Chinesisch, Englisch, Französisch, Russisch, Spanisch",
+              "falsch": [
+                "Deutsch, Chinesisch, Englisch, Französisch, Russisch, Spanisch",
+                "Arabisch, Hindi, Englisch, Französisch, Russisch, Spanisch",
+                "Arabisch, Chinesisch, Englisch, Französisch, Russisch, Portugiesisch"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Generalsekretär erhielt 2001 gemeinsam mit der UN den Friedensnobelpreis?",
+              "antwort": "Kofi Annan",
+              "falsch": [
+                "Boutros Boutros-Ghali",
+                "Javier Pérez de Cuéllar",
+                "Ban Ki-moon"
+              ],
+              "erklaerung": "Der Diplomat stammte aus Ghana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "UN-Organisationen",
+      "haustyp": "labor",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist eine UN-Sonderorganisation?",
+          "antwort": "Eine eigenständige Organisation mit eigenen Mitgliedern und eigenem Budget, die per Abkommen mit der UN verbunden ist."
+        },
+        {
+          "frage": "Worin unterscheiden sich UNICEF und UNHCR von Sonderorganisationen wie der WHO?",
+          "antwort": "Sie sind Nebenorgane, die die Generalversammlung selbst geschaffen hat – keine eigenständigen Organisationen mit eigenen Mitgliedern."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Gesundheit & Ernährung",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die WHO",
+                "text": "Die Weltgesundheitsorganisation (WHO) hat ihren Sitz in Genf. Ihre Verfassung trat am 7. April 1948 in Kraft, deshalb ist der 7. April Weltgesundheitstag. Ihr größter Erfolg: Nach einer weltweiten Impfkampagne erklärte sie 1980 die Pocken für ausgerottet."
+              },
+              {
+                "ueberschrift": "Notlagen und Lebensmittel",
+                "text": "Nach den Internationalen Gesundheitsvorschriften kann die WHO eine „gesundheitliche Notlage von internationaler Tragweite“ ausrufen – so geschah es im Januar 2020 wegen Covid-19. Gemeinsam mit der FAO gibt die WHO außerdem den Codex Alimentarius heraus, eine Sammlung internationaler Lebensmittelstandards."
+              },
+              {
+                "ueberschrift": "FAO und WFP",
+                "text": "Die Ernährungs- und Landwirtschaftsorganisation (FAO) wurde am 16. Oktober 1945 gegründet; der Tag ist heute Welternährungstag. Ihr Sitz ist Rom. Ebenfalls in Rom sitzt das Welternährungsprogramm (WFP), das in Krisen Nahrungsmittelhilfe leistet und 2020 den Friedensnobelpreis erhielt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Wo hat die Weltgesundheitsorganisation (WHO) ihren Sitz?",
+              "antwort": "Genf",
+              "falsch": [
+                "Wien",
+                "New York",
+                "Paris"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Tag ist Weltgesundheitstag, weil 1948 an ihm die WHO-Verfassung in Kraft trat?",
+              "antwort": "Der 7. April",
+              "falsch": [
+                "Der 1. Dezember",
+                "Der 22. März",
+                "Der 5. Juni"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche Krankheit erklärte die WHO 1980 für ausgerottet?",
+              "antwort": "Die Pocken",
+              "falsch": [
+                "Die Kinderlähmung",
+                "Die Masern",
+                "Die Malaria"
+              ],
+              "erklaerung": "Sie war die erste Infektionskrankheit des Menschen, die ausgerottet wurde."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Was rief die WHO im Januar 2020 wegen Covid-19 aus?",
+              "antwort": "Eine gesundheitliche Notlage von internationaler Tragweite",
+              "falsch": [
+                "Einen globalen Seuchenalarm der Stufe Rot",
+                "Einen weltweiten Gesundheitsnotstand nach Kapitel VII",
+                "Eine allgemeine internationale Quarantänepflicht"
+              ],
+              "erklaerung": "Grundlage dafür sind die Internationalen Gesundheitsvorschriften."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat die FAO ihren Sitz?",
+              "antwort": "Rom",
+              "falsch": [
+                "Nairobi",
+                "Paris",
+                "Bonn"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Tag ist Welternährungstag – der Gründungstag der FAO?",
+              "antwort": "Der 16. Oktober",
+              "falsch": [
+                "Der 24. Oktober",
+                "Der 1. Mai",
+                "Der 20. November"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche UN-Organisation erhielt 2020 den Friedensnobelpreis für ihren Kampf gegen den Hunger?",
+              "antwort": "Das Welternährungsprogramm (WFP)",
+              "falsch": [
+                "Die Ernährungs- und Landwirtschaftsorganisation (FAO)",
+                "Das Kinderhilfswerk UNICEF",
+                "Der Agrarentwicklungsfonds IFAD"
+              ],
+              "erklaerung": "Das WFP sitzt wie die FAO in Rom."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die gemeinsame Sammlung internationaler Lebensmittelstandards von FAO und WHO?",
+              "antwort": "Codex Alimentarius",
+              "falsch": [
+                "Cartagena-Protokoll",
+                "Agenda 21",
+                "Nagoya-Protokoll"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Bildung, Kultur & Kinder",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die UNESCO",
+                "text": "Die UNESCO mit Sitz in Paris ist die UN-Sonderorganisation für Bildung, Wissenschaft, Kultur und Kommunikation. Mit der Welterbekonvention von 1972 schuf sie die berühmte Welterbeliste. Im Programm „Weltdokumentenerbe“ (Memory of the World) verzeichnet sie bedeutende Dokumente, etwa Beethovens Originalhandschrift der 9. Sinfonie."
+              },
+              {
+                "ueberschrift": "Welterbe in Deutschland",
+                "text": "Als erste deutsche Stätte kam 1978 der Aachener Dom auf die Welterbeliste – die Grabkirche Karls des Großen. Das Dresdner Elbtal verlor seinen Titel 2009 wieder, weil mitten in der geschützten Flusslandschaft die Waldschlößchenbrücke gebaut wurde."
+              },
+              {
+                "ueberschrift": "UNICEF und Kinderrechte",
+                "text": "UNICEF ist keine Sonderorganisation, sondern ein Hilfswerk der Generalversammlung. Es wurde 1946 als Internationaler Kinder-Nothilfefonds der Vereinten Nationen gegründet, um notleidenden Kindern nach dem Zweiten Weltkrieg zu helfen. Später wurde der Auftrag auf Kinder in aller Welt ausgeweitet; die Abkürzung blieb. 1989 verabschiedete die UN die Kinderrechtskonvention, die Kindern eigene Rechte garantiert."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Wo hat die UNESCO ihren Sitz?",
+              "antwort": "Paris",
+              "falsch": [
+                "Genf",
+                "Wien",
+                "Bonn"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Für welche Bereiche ist die UNESCO zuständig?",
+              "antwort": "Bildung, Wissenschaft, Kultur und Kommunikation",
+              "falsch": [
+                "Gesundheit, Ernährung, Landwirtschaft und Umwelt",
+                "Arbeit, Soziales, Gewerkschaften und Renten",
+                "Handel, Zölle, Patente und Urheberrecht"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Übereinkommen von 1972 begründete die Welterbeliste?",
+              "antwort": "Die Welterbekonvention",
+              "falsch": [
+                "Die Haager Konvention",
+                "Die Ramsar-Konvention",
+                "Das Washingtoner Artenschutzübereinkommen"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Welches Bauwerk wurde 1978 als erste deutsche Stätte Welterbe?",
+              "antwort": "Der Aachener Dom",
+              "falsch": [
+                "Der Kölner Dom",
+                "Der Speyerer Dom",
+                "Schloss Sanssouci"
+              ],
+              "erklaerung": "In ihm liegt Karl der Große begraben."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche deutsche Stätte verlor 2009 ihren Welterbetitel wegen eines Brückenbaus?",
+              "antwort": "Das Dresdner Elbtal",
+              "falsch": [
+                "Das Obere Mittelrheintal",
+                "Die Altstadt von Bamberg",
+                "Die Museumsinsel Berlin"
+              ],
+              "erklaerung": "Streitpunkt war die Waldschlößchenbrücke."
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches UNESCO-Programm verzeichnet Dokumente wie Beethovens Handschrift der 9. Sinfonie?",
+              "antwort": "Weltdokumentenerbe (Memory of the World)",
+              "falsch": [
+                "Immaterielles Kulturerbe",
+                "Welterbeliste",
+                "Der Mensch und die Biosphäre"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Wofür stand die Abkürzung UNICEF ursprünglich?",
+              "antwort": "Internationaler Kinder-Nothilfefonds der UN",
+              "falsch": [
+                "Internationaler Kinderbildungsfonds der UN",
+                "Internationaler Kinderbetreuungsfonds der UN",
+                "Internationaler Kinder-Gleichstellungsfonds der UN"
+              ],
+              "erklaerung": "Die Abkürzung blieb, obwohl der Name später verkürzt wurde."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Wem sollte UNICEF bei seiner Gründung 1946 helfen?",
+              "antwort": "Notleidenden Kindern nach dem Zweiten Weltkrieg",
+              "falsch": [
+                "Waisenkindern aus dem Koreakrieg",
+                "Kindern in den Kolonien Afrikas",
+                "Kinderarbeitern in den Fabriken Asiens"
+              ],
+              "erklaerung": "Später wurde der Auftrag auf Kinder in aller Welt ausgeweitet."
+            },
+            {
+              "id": "g2r2k9",
+              "typ": "karteikarte",
+              "frage": "Welches UN-Abkommen von 1989 garantiert Kindern eigene Rechte?",
+              "antwort": "Die UN-Kinderrechtskonvention",
+              "falsch": [
+                "Die Genfer Flüchtlingskonvention",
+                "Die Europäische Sozialcharta",
+                "Die Allgemeine Erklärung der Menschenrechte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Arbeit, Flucht & Technik",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die ILO",
+                "text": "Die Internationale Arbeitsorganisation (ILO) wurde schon 1919 mit dem Versailler Vertrag gegründet und sitzt in Genf. Besonders ist ihre dreigliedrige Struktur: Regierungen, Arbeitgeber und Arbeitnehmer entscheiden gemeinsam. 1969 erhielt sie den Friedensnobelpreis."
+              },
+              {
+                "ueberschrift": "Das UNHCR",
+                "text": "Das Flüchtlingshilfswerk UNHCR mit Sitz in Genf ist ebenfalls keine Sonderorganisation: Die Generalversammlung schuf es 1950 als ihr Nebenorgan. Grundlage seiner Arbeit ist die Genfer Flüchtlingskonvention von 1951. Ihr Kern ist das Non-Refoulement-Prinzip: Niemand darf in ein Land zurückgewiesen werden, in dem ihm Verfolgung droht. Das UNHCR erhielt 1954 und 1981 den Friedensnobelpreis."
+              },
+              {
+                "ueberschrift": "Post, Funk und Flugverkehr",
+                "text": "Die älteste UN-Sonderorganisation ist die Internationale Fernmeldeunion (ITU): Sie entstand 1865 als Internationaler Telegrafenverein und sitzt heute in Genf. Der Weltpostverein (UPU) von 1874 hat seinen Sitz in Bern. Die Internationale Zivilluftfahrtorganisation (ICAO) sitzt in Montreal."
+              },
+              {
+                "ueberschrift": "Atomenergie",
+                "text": "Die Internationale Atomenergie-Organisation (IAEO) in Wien ist formal keine Sonderorganisation, sondern eine mit der UN verbundene Organisation, die der Generalversammlung und dem Sicherheitsrat berichtet. Sie fördert die friedliche Nutzung der Kernenergie und kontrolliert, dass kein Material für Atomwaffen abgezweigt wird. 2005 erhielt sie den Friedensnobelpreis."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Welche heutige UN-Sonderorganisation wurde 1919 mit dem Versailler Vertrag gegründet?",
+              "antwort": "Die Internationale Arbeitsorganisation (ILO)",
+              "falsch": [
+                "Die Weltgesundheitsorganisation (WHO)",
+                "Die Weltorganisation für Meteorologie (WMO)",
+                "Die Internationale Seeschifffahrts-Organisation (IMO)"
+              ]
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Was ist das Besondere an der Struktur der ILO?",
+              "antwort": "Regierungen, Arbeitgeber und Arbeitnehmer entscheiden gemeinsam",
+              "falsch": [
+                "Nur Gewerkschaften haben ein Stimmrecht",
+                "Arbeitgeberverbände haben ein Vetorecht",
+                "Der Generaldirektor entscheidet allein"
+              ],
+              "erklaerung": "Man nennt das Dreigliedrigkeit."
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Abkommen von 1951 ist die Grundlage für die Arbeit des UNHCR?",
+              "antwort": "Die Genfer Flüchtlingskonvention",
+              "falsch": [
+                "Die Genfer Konventionen von 1949",
+                "Das Dubliner Übereinkommen",
+                "Die Europäische Menschenrechtskonvention"
+              ],
+              "erklaerung": "Die Genfer Konventionen von 1949 regeln dagegen das Völkerrecht im Krieg."
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Grundsatz, dass niemand in ein Land zurückgewiesen werden darf, in dem ihm Verfolgung droht?",
+              "antwort": "Non-Refoulement-Prinzip",
+              "falsch": [
+                "Subsidiaritätsprinzip",
+                "Herkunftslandprinzip",
+                "Territorialitätsprinzip"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Welche UN-Einrichtung erhielt 1954 und 1981 den Friedensnobelpreis?",
+              "antwort": "Das Flüchtlingshilfswerk UNHCR",
+              "falsch": [
+                "Das Kinderhilfswerk UNICEF",
+                "Die Internationale Arbeitsorganisation",
+                "Die Internationale Atomenergie-Organisation"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche UN-Sonderorganisation ist die älteste?",
+              "antwort": "Die Internationale Fernmeldeunion (ITU)",
+              "falsch": [
+                "Der Weltpostverein (UPU)",
+                "Die Weltorganisation für Meteorologie (WMO)",
+                "Die Internationale Arbeitsorganisation (ILO)"
+              ],
+              "erklaerung": "Sie entstand 1865 als Internationaler Telegrafenverein."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat der Weltpostverein seinen Sitz?",
+              "antwort": "Bern",
+              "falsch": [
+                "Genf",
+                "Paris",
+                "Brüssel"
+              ]
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat die Internationale Zivilluftfahrtorganisation (ICAO) ihren Sitz?",
+              "antwort": "Montreal",
+              "falsch": [
+                "Chicago",
+                "London",
+                "Frankfurt am Main"
+              ]
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Welche Organisation in Wien überwacht die friedliche Nutzung der Kernenergie?",
+              "antwort": "Die Internationale Atomenergie-Organisation (IAEO)",
+              "falsch": [
+                "Die Internationale Energieagentur (IEA)",
+                "Die Europäische Atomgemeinschaft (Euratom)",
+                "Die Organisation für das Verbot chemischer Waffen (OVCW)"
+              ],
+              "erklaerung": "Sie erhielt 2005 den Friedensnobelpreis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Europäische Union",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Was unterscheidet die EU von einer gewöhnlichen internationalen Organisation?",
+          "antwort": "Die Mitgliedstaaten übertragen ihr Hoheitsrechte; EU-Recht gilt oft unmittelbar und hat Vorrang vor nationalem Recht."
+        },
+        {
+          "frage": "Welche Idee stand am Anfang der europäischen Einigung?",
+          "antwort": "Frieden durch enge wirtschaftliche Verflechtung – vor allem zwischen Deutschland und Frankreich."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Von der Montanunion zur EU",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schuman-Plan und Montanunion",
+                "text": "Am 9. Mai 1950 schlug der französische Außenminister Robert Schuman vor, die Kohle- und Stahlproduktion Frankreichs und Deutschlands gemeinsam zu verwalten; der 9. Mai ist heute Europatag. 1951 gründeten sechs Staaten die Europäische Gemeinschaft für Kohle und Stahl, die „Montanunion“: die Bundesrepublik Deutschland, Frankreich, Italien, Belgien, die Niederlande und Luxemburg."
+              },
+              {
+                "ueberschrift": "Rom, Maastricht, Lissabon",
+                "text": "Mit den Römischen Verträgen von 1957 entstanden die Europäische Wirtschaftsgemeinschaft (EWG) und die Europäische Atomgemeinschaft (Euratom). Der 1992 unterzeichnete Vertrag von Maastricht gründete die Europäische Union; er trat 1993 in Kraft. Seit dem Vertrag von Lissabon (in Kraft seit 2009) regelt Artikel 50 des EU-Vertrags den Austritt eines Mitgliedstaats."
+              },
+              {
+                "ueberschrift": "Erweiterungen und Brexit",
+                "text": "1973 kamen Großbritannien, Irland und Dänemark hinzu, 1995 Österreich, Finnland und Schweden – Norwegen lehnte den Beitritt per Volksabstimmung ab. 2004 folgte die große Osterweiterung, 2013 trat Kroatien bei. Großbritannien verließ die EU als erster Staat am 31. Januar 2020; seither hat die EU 27 Mitgliedstaaten (Stand 2023). 2012 erhielt die EU den Friedensnobelpreis."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Tag ist Europatag – in Erinnerung an die Schuman-Erklärung?",
+              "antwort": "Der 9. Mai",
+              "falsch": [
+                "Der 25. März",
+                "Der 1. November",
+                "Der 3. Oktober"
+              ],
+              "erklaerung": "Robert Schuman stellte seinen Plan am 9. Mai 1950 vor."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die 1951 gegründete erste europäische Gemeinschaft?",
+              "antwort": "Europäische Gemeinschaft für Kohle und Stahl",
+              "falsch": [
+                "Europäische Wirtschaftsgemeinschaft",
+                "Europäische Freihandelsassoziation",
+                "Westeuropäische Union"
+              ],
+              "erklaerung": "Sie wird auch „Montanunion“ genannt."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche sechs Staaten gründeten die Montanunion?",
+              "antwort": "Deutschland, Frankreich, Italien und die Benelux-Staaten",
+              "falsch": [
+                "Deutschland, Frankreich, Großbritannien und die Benelux-Staaten",
+                "Deutschland, Frankreich, Spanien und die Benelux-Staaten",
+                "Deutschland, Frankreich, Italien und die nordischen Staaten"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Gemeinschaften wurden 1957 mit den Römischen Verträgen gegründet?",
+              "antwort": "EWG und Euratom",
+              "falsch": [
+                "EGKS und EWG",
+                "EFTA und Euratom",
+                "EWG und WEU"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Welcher 1992 unterzeichnete Vertrag gründete die Europäische Union?",
+              "antwort": "Der Vertrag von Maastricht",
+              "falsch": [
+                "Der Vertrag von Lissabon",
+                "Der Vertrag von Nizza",
+                "Der Vertrag von Amsterdam"
+              ],
+              "erklaerung": "In Kraft trat er am 1. November 1993."
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche Staaten traten der EU 1995 bei?",
+              "antwort": "Österreich, Finnland und Schweden",
+              "falsch": [
+                "Österreich, Norwegen und Schweden",
+                "Großbritannien, Irland und Dänemark",
+                "Spanien, Portugal und Griechenland"
+              ],
+              "erklaerung": "Norwegen hatte den Beitritt in einer Volksabstimmung abgelehnt."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Land trat 2013 der EU bei?",
+              "antwort": "Kroatien",
+              "falsch": [
+                "Slowenien",
+                "Bulgarien",
+                "Serbien"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Artikel des EU-Vertrags regelt den Austritt eines Mitgliedstaats?",
+              "antwort": "Artikel 50",
+              "falsch": [
+                "Artikel 5",
+                "Artikel 7",
+                "Artikel 42"
+              ],
+              "erklaerung": "Großbritannien nutzte ihn als erster Staat und trat am 31. Januar 2020 aus."
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Welche Auszeichnung erhielt die EU im Jahr 2012?",
+              "antwort": "Den Friedensnobelpreis",
+              "falsch": [
+                "Den Karlspreis",
+                "Den Sacharow-Preis",
+                "Den Friedenspreis des Deutschen Buchhandels"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Die Institutionen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Parlament",
+                "text": "Das Europäische Parlament wird seit 1979 direkt von den Bürgerinnen und Bürgern gewählt. Seine regulären Plenartagungen finden in Straßburg statt, Ausschüsse und zusätzliche Sitzungen meist in Brüssel. Gemeinsam mit dem Rat der EU beschließt es Gesetze und den Haushalt."
+              },
+              {
+                "ueberschrift": "Kommission und Räte",
+                "text": "Die Europäische Kommission in Brüssel hat fast allein das Recht, Gesetze vorzuschlagen, und wacht als „Hüterin der Verträge“ über die Einhaltung des EU-Rechts. Jeder Mitgliedstaat stellt ein Kommissionsmitglied; bis 2004 stellten die großen Staaten zwei. Im Rat der EU (Ministerrat) sitzen die Fachminister der Mitgliedstaaten. Der Europäische Rat dagegen besteht aus den Staats- und Regierungschefs und gibt die politische Richtung vor."
+              },
+              {
+                "ueberschrift": "Abstimmen und Recht sprechen",
+                "text": "Viele Beschlüsse im Rat der EU fallen mit qualifizierter Mehrheit, der „doppelten Mehrheit“: Zustimmen müssen 55 % der Mitgliedstaaten, die mindestens 65 % der EU-Bevölkerung vertreten. Der Gerichtshof der Europäischen Union (EuGH) in Luxemburg sorgt dafür, dass EU-Recht überall gleich ausgelegt wird."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Seit wann wird das Europäische Parlament direkt gewählt?",
+              "antwort": "Seit 1979",
+              "falsch": [
+                "Seit 1957",
+                "Seit 1969",
+                "Seit 1992"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt finden die regulären Plenartagungen des Europäischen Parlaments statt?",
+              "antwort": "Straßburg",
+              "falsch": [
+                "Brüssel",
+                "Luxemburg",
+                "Den Haag"
+              ],
+              "erklaerung": "Ausschüsse und zusätzliche Sitzungen finden meist in Brüssel statt."
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Welche EU-Institution hat fast allein das Recht, Gesetze vorzuschlagen?",
+              "antwort": "Die Europäische Kommission",
+              "falsch": [
+                "Das Europäische Parlament",
+                "Der Europäische Rat",
+                "Der Rat der EU"
+              ],
+              "erklaerung": "Weil sie über die Einhaltung des EU-Rechts wacht, heißt sie auch „Hüterin der Verträge“."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Wer sitzt im Rat der Europäischen Union (Ministerrat)?",
+              "antwort": "Die Fachminister der Mitgliedstaaten",
+              "falsch": [
+                "Die Staats- und Regierungschefs",
+                "Die Kommissionsmitglieder",
+                "Die Präsidenten der nationalen Parlamente"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer bildet den Europäischen Rat?",
+              "antwort": "Die Staats- und Regierungschefs der Mitgliedstaaten",
+              "falsch": [
+                "Die Fachminister der Mitgliedstaaten",
+                "Die Außenminister der Mitgliedstaaten",
+                "Die Botschafter der Mitgliedstaaten"
+              ],
+              "erklaerung": "Hinzu kommen die Präsidenten des Europäischen Rats und der Kommission."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die „doppelte Mehrheit“ im Rat der EU?",
+              "antwort": "55 % der Staaten, die 65 % der Bevölkerung vertreten",
+              "falsch": [
+                "65 % der Staaten, die 55 % der Bevölkerung vertreten",
+                "Zwei Drittel der Staaten und die Hälfte der Bevölkerung",
+                "Je eine Mehrheit im Rat und im Parlament"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Wo hat der Gerichtshof der Europäischen Union seinen Sitz?",
+              "antwort": "Luxemburg",
+              "falsch": [
+                "Den Haag",
+                "Brüssel",
+                "Frankfurt am Main"
+              ],
+              "erklaerung": "Nicht zu verwechseln mit dem Europäischen Gerichtshof für Menschenrechte in Straßburg."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie viele Kommissionsmitglieder stellt jeder Mitgliedstaat?",
+              "antwort": "Jeder Staat stellt eines",
+              "falsch": [
+                "Je nach Bevölkerung eines bis drei",
+                "Große Staaten zwei, kleine eines",
+                "Abwechselnd jeder zweite Staat eines"
+              ],
+              "erklaerung": "Bis 2004 stellten die großen Staaten noch zwei Kommissare."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Euro & Schengen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Euro",
+                "text": "Der Euro wurde 1999 als Buchgeld eingeführt; als Bargeld ist er seit dem 1. Januar 2002 im Umlauf. Die seit 2002 ausgegebenen Banknoten zeigen keine echten Bauwerke: Auf der Vorderseite sind Fenster und Tore, auf der Rückseite fiktive Brücken verschiedener Baustile abgebildet. Dänemark hat sich vertraglich eine dauerhafte Ausnahme gesichert und muss den Euro nicht einführen."
+              },
+              {
+                "ueberschrift": "EZB und Maastricht-Kriterien",
+                "text": "Die Europäische Zentralbank (EZB) sitzt in Frankfurt am Main; ihr vorrangiges Ziel ist die Preisstabilität. Wer den Euro einführen will, muss die Maastricht-Kriterien erfüllen: Unter anderem darf die jährliche Neuverschuldung höchstens 3 % und der gesamte Schuldenstand höchstens 60 % des Bruttoinlandsprodukts betragen."
+              },
+              {
+                "ueberschrift": "Schengen und Erasmus",
+                "text": "Das Schengener Abkommen wurde 1985 bei dem Ort Schengen in Luxemburg unterzeichnet. Im Kern schafft es die Personenkontrollen an den Binnengrenzen ab. Irland macht nicht mit, weil es mit Großbritannien eine gemeinsame Reisezone bildet; Nicht-EU-Staaten wie die Schweiz und Norwegen gehören dagegen dazu. Das Austauschprogramm Erasmus fördert seit 1987 Auslandsstudien."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Seit wann ist der Euro als Bargeld im Umlauf?",
+              "antwort": "Seit dem 1. Januar 2002",
+              "falsch": [
+                "Seit dem 1. Januar 1999",
+                "Seit dem 1. Januar 1993",
+                "Seit dem 1. Januar 2001"
+              ],
+              "erklaerung": "Als Buchgeld gab es ihn schon ab 1999."
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Was zeigen die Rückseiten der seit 2002 ausgegebenen Euro-Banknoten?",
+              "antwort": "Fiktive Brücken verschiedener Baustile",
+              "falsch": [
+                "Berühmte Brücken aus den Mitgliedstaaten",
+                "Porträts der Gründerväter Europas",
+                "Wahrzeichen der Hauptstädte"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches EU-Land hat sich eine dauerhafte Ausnahme von der Euro-Einführung gesichert?",
+              "antwort": "Dänemark",
+              "falsch": [
+                "Schweden",
+                "Polen",
+                "Tschechien"
+              ],
+              "erklaerung": "Schweden hat keine solche Ausnahme, hat die Einführung aber bisher vermieden, indem es dem Wechselkursmechanismus WKM II fernblieb."
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat die Europäische Zentralbank ihren Sitz?",
+              "antwort": "Frankfurt am Main",
+              "falsch": [
+                "Brüssel",
+                "Paris",
+                "Straßburg"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Welches vorrangige Ziel hat die Europäische Zentralbank?",
+              "antwort": "Die Preisstabilität",
+              "falsch": [
+                "Die Vollbeschäftigung",
+                "Ein fester Wechselkurs zum US-Dollar",
+                "Der Abbau der Staatsschulden"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie hoch darf laut Maastricht-Kriterien die jährliche Neuverschuldung höchstens sein?",
+              "antwort": "3 % des Bruttoinlandsprodukts",
+              "falsch": [
+                "60 % des Bruttoinlandsprodukts",
+                "1 % des Bruttoinlandsprodukts",
+                "5 % des Bruttoinlandsprodukts"
+              ],
+              "erklaerung": "Für den gesamten Schuldenstand gilt die Grenze von 60 %."
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Was schafft das Schengener Abkommen im Kern ab?",
+              "antwort": "Die Personenkontrollen an den Binnengrenzen",
+              "falsch": [
+                "Die Zölle zwischen den Mitgliedstaaten",
+                "Die Roaminggebühren im Mobilfunk",
+                "Die nationalen Reisepässe"
+              ],
+              "erklaerung": "Unterzeichnet wurde es 1985 bei dem Ort Schengen in Luxemburg."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches EU-Land gehört nicht zum Schengen-Raum, weil es mit Großbritannien eine gemeinsame Reisezone bildet?",
+              "antwort": "Irland",
+              "falsch": [
+                "Malta",
+                "Dänemark",
+                "Portugal"
+              ]
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "karteikarte",
+              "frage": "Welches EU-Programm fördert seit 1987 Auslandsstudien?",
+              "antwort": "Erasmus",
+              "falsch": [
+                "Comenius",
+                "Leonardo",
+                "Horizont"
+              ],
+              "erklaerung": "Benannt ist es nach dem Humanisten Erasmus von Rotterdam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Europarat & OSZE",
+      "haustyp": "bibliothek",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Wodurch unterscheidet sich der Europarat vom Europäischen Rat?",
+          "antwort": "Der Europarat ist eine eigenständige Organisation für Menschenrechte in Straßburg; der Europäische Rat ist ein Organ der EU."
+        },
+        {
+          "frage": "Was ist die Aufgabe der OSZE?",
+          "antwort": "Sicherheit durch Zusammenarbeit – etwa durch Konfliktverhütung, Wahlbeobachtung und Schutz von Minderheiten."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Der Europarat",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gründung und Sitz",
+                "text": "Der Europarat wurde 1949 mit dem Londoner Vertrag von zehn westeuropäischen Staaten gegründet; sein Sitz ist Straßburg. Er ist keine Einrichtung der EU, sondern eine eigene Organisation, die über Menschenrechte, Demokratie und Rechtsstaatlichkeit wacht. Russland wurde 2022 nach dem Angriff auf die Ukraine ausgeschlossen; seither hat der Europarat etwa 46 Mitglieder (Stand 2023)."
+              },
+              {
+                "ueberschrift": "Flagge und Hymne",
+                "text": "Die blaue Flagge mit zwölf goldenen Sternen führte der Europarat 1955 ein; Mitte der 1980er-Jahre übernahm sie auch die Europäische Gemeinschaft. Die Zahl Zwölf steht für Vollkommenheit und Einheit, nicht für die Zahl der Mitglieder. Als Hymne wählte der Europarat 1972 Beethovens „Ode an die Freude“ aus der 9. Sinfonie."
+              },
+              {
+                "ueberschrift": "Wichtige Abkommen",
+                "text": "Die Istanbul-Konvention von 2011 verpflichtet die Vertragsstaaten, Gewalt gegen Frauen und häusliche Gewalt zu bekämpfen. Mit Zusatzprotokollen zur Europäischen Menschenrechtskonvention haben die Mitgliedstaaten die Todesstrafe abgeschafft."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat der Europarat seinen Sitz?",
+              "antwort": "Straßburg",
+              "falsch": [
+                "Brüssel",
+                "Genf",
+                "Luxemburg"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Vertrag wurde der Europarat 1949 gegründet?",
+              "antwort": "Mit dem Londoner Vertrag",
+              "falsch": [
+                "Mit dem Pariser Vertrag",
+                "Mit dem Brüsseler Vertrag",
+                "Mit dem Haager Vertrag"
+              ],
+              "erklaerung": "Gründer waren zehn westeuropäische Staaten."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche Organisation führte 1955 die Europaflagge mit den zwölf Sternen ein?",
+              "antwort": "Der Europarat",
+              "falsch": [
+                "Die Europäische Wirtschaftsgemeinschaft",
+                "Die Montanunion",
+                "Das Europäische Parlament"
+              ],
+              "erklaerung": "Die Europäische Gemeinschaft übernahm die Flagge erst Mitte der 1980er-Jahre."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Wofür steht die Zahl der Sterne auf der Europaflagge?",
+              "antwort": "Für Vollkommenheit und Einheit",
+              "falsch": [
+                "Für die zwölf Gründungsstaaten",
+                "Für die zwölf EG-Staaten von 1986",
+                "Für die zwölf Monate des Jahres"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche Melodie ist die Europahymne?",
+              "antwort": "Beethovens „Ode an die Freude“",
+              "falsch": [
+                "Haydns „Kaiserhymne“",
+                "Händels „Halleluja“",
+                "Smetanas „Moldau“"
+              ],
+              "erklaerung": "Der Europarat wählte sie 1972; die EU übernahm sie später."
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Staat wurde 2022 aus dem Europarat ausgeschlossen?",
+              "antwort": "Russland",
+              "falsch": [
+                "Belarus",
+                "Türkei",
+                "Aserbaidschan"
+              ],
+              "erklaerung": "Belarus war nie Mitglied des Europarats."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Übereinkommen des Europarats von 2011 bekämpft Gewalt gegen Frauen?",
+              "antwort": "Die Istanbul-Konvention",
+              "falsch": [
+                "Die Lanzarote-Konvention",
+                "Die Budapest-Konvention",
+                "Die Oviedo-Konvention"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Strafe haben die Mitgliedstaaten des Europarats durch Zusatzprotokolle zur EMRK abgeschafft?",
+              "antwort": "Die Todesstrafe",
+              "falsch": [
+                "Die lebenslange Freiheitsstrafe",
+                "Die Sicherungsverwahrung",
+                "Die Ersatzfreiheitsstrafe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Menschenrechtsgerichtshof",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "EMRK und EGMR",
+                "text": "Die Europäische Menschenrechtskonvention (EMRK) wurde 1950 in Rom unterzeichnet und trat 1953 in Kraft. Über ihre Einhaltung wacht der Europäische Gerichtshof für Menschenrechte (EGMR) in Straßburg, ein Gericht des Europarats. Er wird oft mit dem Gerichtshof der EU (EuGH) in Luxemburg verwechselt."
+              },
+              {
+                "ueberschrift": "Beschwerde und Urteil",
+                "text": "Jede Person, die sich von einem Mitgliedstaat in ihren Konventionsrechten verletzt sieht, kann Individualbeschwerde einlegen – aber erst, wenn der innerstaatliche Rechtsweg ausgeschöpft ist. Die Urteile sind für die verurteilten Staaten verbindlich; ihre Umsetzung überwacht das Ministerkomitee des Europarats. Jeder Mitgliedstaat stellt einen Richter, gewählt für eine einmalige Amtszeit von neun Jahren."
+              },
+              {
+                "ueberschrift": "Fälle gegen Deutschland",
+                "text": "Im Fall Caroline von Hannover gegen Deutschland stärkte der EGMR 2004 das Recht auf Achtung des Privatlebens (Art. 8) Prominenter gegenüber der Presse. Im Fall Gäfgen gegen Deutschland stellte er 2010 fest, dass die Androhung von Folter bei einer Polizeivernehmung gegen das Verbot unmenschlicher Behandlung (Art. 3) verstieß. Dieses Verbot gilt absolut, also ohne jede Ausnahme."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Wann und wo wurde die Europäische Menschenrechtskonvention unterzeichnet?",
+              "antwort": "1950 in Rom",
+              "falsch": [
+                "1948 in Paris",
+                "1957 in Rom",
+                "1949 in London"
+              ],
+              "erklaerung": "In Kraft trat sie 1953."
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Gericht wird oft mit dem EGMR verwechselt, gehört aber zur EU?",
+              "antwort": "Der EuGH in Luxemburg",
+              "falsch": [
+                "Der Internationale Gerichtshof in Den Haag",
+                "Der Internationale Strafgerichtshof in Den Haag",
+                "Das Bundesverfassungsgericht in Karlsruhe"
+              ],
+              "erklaerung": "Der EGMR in Straßburg ist dagegen ein Gericht des Europarats."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Wer kann beim EGMR eine Individualbeschwerde einlegen?",
+              "antwort": "Jede Person, die sich von einem Mitgliedstaat in ihren Rechten verletzt sieht",
+              "falsch": [
+                "Jede Person, die sich von einem Unternehmen in ihren Rechten verletzt sieht",
+                "Jede Person, aber nur mit Zustimmung ihrer eigenen Regierung",
+                "Jede Person, deren Fall ein nationales Gericht dem EGMR vorgelegt hat"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Was muss vor einer Beschwerde beim EGMR geschehen sein?",
+              "antwort": "Der innerstaatliche Rechtsweg muss ausgeschöpft sein",
+              "falsch": [
+                "Die eigene Regierung muss zugestimmt haben",
+                "Das Europäische Parlament muss die Klage zulassen",
+                "Der UN-Menschenrechtsrat muss den Fall geprüft haben"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer überwacht die Umsetzung der Urteile des EGMR?",
+              "antwort": "Das Ministerkomitee des Europarats",
+              "falsch": [
+                "Die Europäische Kommission",
+                "Die Parlamentarische Versammlung des Europarats",
+                "Der UN-Menschenrechtsrat"
+              ],
+              "erklaerung": "Die Urteile sind für die verurteilten Staaten verbindlich."
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Für welche Amtszeit werden die Richterinnen und Richter am EGMR gewählt?",
+              "antwort": "Einmalig für neun Jahre",
+              "falsch": [
+                "Einmalig für zwölf Jahre",
+                "Auf Lebenszeit",
+                "Für vier Jahre mit Wiederwahl"
+              ],
+              "erklaerung": "Jeder Mitgliedstaat stellt einen Richter."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Recht stärkte der EGMR 2004 im Fall Caroline von Hannover gegen Deutschland?",
+              "antwort": "Das Recht auf Achtung des Privatlebens",
+              "falsch": [
+                "Das Recht auf Pressefreiheit",
+                "Das Recht auf ein faires Verfahren",
+                "Das Recht auf Eigentum"
+              ],
+              "erklaerung": "Es ging um Paparazzi-Fotos aus dem Alltag der Prinzessin."
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Wogegen verstieß laut EGMR die Folterandrohung im Fall Gäfgen gegen Deutschland (2010)?",
+              "antwort": "Gegen das Verbot unmenschlicher Behandlung",
+              "falsch": [
+                "Gegen das Recht auf ein faires Verfahren",
+                "Gegen das Recht auf Freiheit",
+                "Gegen das Recht auf Leben"
+              ],
+              "erklaerung": "Das Verbot in Artikel 3 gilt absolut, also ohne jede Ausnahme."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Die OSZE",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Von Helsinki zur OSZE",
+                "text": "Mitten im Kalten Krieg unterzeichneten 35 Staaten aus Ost und West – darunter die USA, Kanada, die Sowjetunion und beide deutschen Staaten – 1975 die Schlussakte von Helsinki der Konferenz über Sicherheit und Zusammenarbeit in Europa (KSZE). Ihre Themen waren in drei „Körbe“ gegliedert: Sicherheit, Wirtschaft und humanitäre Fragen. Bürgerrechtler im Ostblock, etwa die Charta 77, beriefen sich auf die darin zugesagten Menschenrechte."
+              },
+              {
+                "ueberschrift": "Charta von Paris",
+                "text": "Die Charta von Paris für ein neues Europa erklärte im November 1990 die Spaltung Europas für beendet. Seit dem 1. Januar 1995 heißt die KSZE Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE); beschlossen wurde die Umbenennung Ende 1994."
+              },
+              {
+                "ueberschrift": "Arbeitsweise",
+                "text": "Das Sekretariat der OSZE sitzt in Wien. Sie umfasst etwa 57 Teilnehmerstaaten (Stand 2023) „von Vancouver bis Wladiwostok“ – auch die USA, Kanada und die Staaten Zentralasiens. Entscheidungen fallen im Konsens aller Teilnehmerstaaten. Bekannt ist vor allem das Büro für demokratische Institutionen und Menschenrechte (BDIMR) in Warschau, das Wahlen beobachtet."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die OSZE bis 1995?",
+              "antwort": "KSZE – Konferenz über Sicherheit und Zusammenarbeit in Europa",
+              "falsch": [
+                "WEU – Westeuropäische Union",
+                "RGW – Rat für gegenseitige Wirtschaftshilfe",
+                "EVG – Europäische Verteidigungsgemeinschaft"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Dokument unterzeichneten 1975 35 Staaten aus Ost und West?",
+              "antwort": "Die Schlussakte von Helsinki",
+              "falsch": [
+                "Die Charta von Paris",
+                "Den Grundlagenvertrag",
+                "Den Moskauer Vertrag"
+              ],
+              "erklaerung": "Darunter waren die USA, Kanada, die Sowjetunion und beide deutschen Staaten."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "In welche drei „Körbe“ war die Schlussakte von Helsinki gegliedert?",
+              "antwort": "Sicherheit, Wirtschaft und humanitäre Fragen",
+              "falsch": [
+                "Grenzen, Währung und Verkehr",
+                "Verteidigung, Landwirtschaft und Energie",
+                "Militär, Religion und Bildung"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Warum war die Schlussakte von Helsinki für Bürgerrechtler im Ostblock wichtig?",
+              "antwort": "Sie konnten sich auf die zugesagten Menschenrechte berufen",
+              "falsch": [
+                "Sie garantierte ihnen die freie Ausreise in den Westen",
+                "Sie schaffte die Zensur im Ostblock ab",
+                "Sie schrieb freie Wahlen im Ostblock vor"
+              ],
+              "erklaerung": "So berief sich etwa die tschechoslowakische Charta 77 auf die Schlussakte."
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Welches Dokument erklärte 1990 die Spaltung Europas für beendet?",
+              "antwort": "Die Charta von Paris",
+              "falsch": [
+                "Der Élysée-Vertrag",
+                "Der Vertrag von Maastricht",
+                "Die Schlussakte von Helsinki"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Wo hat das Sekretariat der OSZE seinen Sitz?",
+              "antwort": "Wien",
+              "falsch": [
+                "Helsinki",
+                "Genf",
+                "Warschau"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie trifft die OSZE ihre Entscheidungen?",
+              "antwort": "Im Konsens aller Teilnehmerstaaten",
+              "falsch": [
+                "Mit Zweidrittelmehrheit",
+                "Mit einfacher Mehrheit",
+                "Mit Vetorecht nur für Großmächte"
+              ],
+              "erklaerung": "So hat jeder Teilnehmerstaat faktisch ein Vetorecht."
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche OSZE-Einrichtung in Warschau ist vor allem für Wahlbeobachtung bekannt?",
+              "antwort": "Das Büro für demokratische Institutionen und Menschenrechte",
+              "falsch": [
+                "Der Hohe Kommissar für nationale Minderheiten",
+                "Die Venedig-Kommission",
+                "Die Agentur der EU für Grundrechte"
+              ]
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Formel beschreibt man die Ausdehnung des OSZE-Raums?",
+              "antwort": "„Von Vancouver bis Wladiwostok“",
+              "falsch": [
+                "„Vom Atlantik bis zum Ural“",
+                "„Von Lissabon bis Wladiwostok“",
+                "„Vom Nordkap bis nach Sizilien“"
+              ],
+              "erklaerung": "Zur OSZE gehören auch die USA, Kanada und die Staaten Zentralasiens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "NATO & Sicherheit",
+      "haustyp": "werkstatt",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist die NATO?",
+          "antwort": "Ein 1949 gegründetes Verteidigungsbündnis von Staaten in Nordamerika und Europa."
+        },
+        {
+          "frage": "Was bedeutet „kollektive Verteidigung“?",
+          "antwort": "Die Mitglieder stehen einander bei: Ein Angriff auf eines gilt als Angriff auf alle."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Gründung & Bündnisfall",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gründung 1949",
+                "text": "Der Nordatlantikvertrag wurde am 4. April 1949 in Washington von zwölf Staaten unterzeichnet, darunter die USA, Kanada, Großbritannien und Frankreich. Zu den Gründern gehört auch Island, das keine eigene Armee hat. Der erste Generalsekretär Lord Ismay soll gesagt haben, die NATO solle „die Russen draußen, die Amerikaner drinnen und die Deutschen unten halten“ – schriftlich belegt ist der Satz allerdings nicht."
+              },
+              {
+                "ueberschrift": "Artikel 4 und 5",
+                "text": "Nach Artikel 4 kann jedes Mitglied Beratungen verlangen, wenn es seine Sicherheit bedroht sieht. Artikel 5 ist der Kern des Bündnisses: Ein bewaffneter Angriff auf ein Mitglied gilt als Angriff auf alle. Ausgerufen wurde dieser Bündnisfall zum ersten Mal nach den Terroranschlägen vom 11. September 2001 – bis 2023 blieb es der einzige Fall."
+              },
+              {
+                "ueberschrift": "Sitz und Entscheidungen",
+                "text": "Das politische Hauptquartier der NATO liegt in Brüssel. Bis 1967 saß sie in Paris; sie zog um, weil Frankreich 1966 die integrierte Militärstruktur verließ – Mitglied des Bündnisses blieb es. 2009 kehrte Frankreich in die Militärstruktur zurück. Der Nordatlantikrat entscheidet im Konsens aller Mitglieder."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt wurde der Nordatlantikvertrag 1949 unterzeichnet?",
+              "antwort": "Washington",
+              "falsch": [
+                "London",
+                "Paris",
+                "Ottawa"
+              ]
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Gründungsmitglied der NATO hat keine eigene Armee?",
+              "antwort": "Island",
+              "falsch": [
+                "Luxemburg",
+                "Norwegen",
+                "Dänemark"
+              ],
+              "erklaerung": "Island trägt etwa mit seiner Küstenwache und seiner Lage im Nordatlantik zum Bündnis bei."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Satz soll der erste NATO-Generalsekretär Lord Ismay den Zweck des Bündnisses beschrieben haben?",
+              "antwort": "„Die Russen draußen, die Amerikaner drinnen und die Deutschen unten halten“",
+              "falsch": [
+                "„Die Russen draußen, die Amerikaner drinnen und die Briten oben halten“",
+                "„Die Russen unten, die Amerikaner draußen und die Deutschen drinnen halten“",
+                "„Die Freiheit schützen, den Frieden sichern und den Handel fördern“"
+              ],
+              "erklaerung": "Angeblich sagte er das so – schriftlich belegt ist der Satz nicht."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Was besagt Artikel 5 des NATO-Vertrags im Kern?",
+              "antwort": "Ein Angriff auf ein Mitglied gilt als Angriff auf alle",
+              "falsch": [
+                "Jedes Mitglied kann Beratungen verlangen",
+                "Kein Mitglied darf Atomwaffen besitzen",
+                "Jedes Mitglied muss eine Wehrpflicht haben"
+              ],
+              "erklaerung": "Wie jedes Mitglied hilft, entscheidet es selbst – militärischer Beistand ist nicht automatisch."
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Was kann ein Mitglied nach Artikel 4 des NATO-Vertrags verlangen?",
+              "antwort": "Beratungen, wenn es seine Sicherheit bedroht sieht",
+              "falsch": [
+                "Sofortigen militärischen Beistand aller Mitglieder",
+                "Den Ausschluss eines anderen Mitglieds",
+                "Die Stationierung von Atomwaffen auf seinem Gebiet"
+              ]
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Nach welchem Ereignis rief die NATO zum ersten Mal den Bündnisfall aus?",
+              "antwort": "Nach den Terroranschlägen vom 11. September 2001",
+              "falsch": [
+                "Nach dem Einmarsch des Irak in Kuwait 1990",
+                "Nach dem Beginn des Kosovokriegs 1999",
+                "Nach der Annexion der Krim 2014"
+              ],
+              "erklaerung": "Bis 2023 blieb es der einzige Bündnisfall."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt liegt das politische Hauptquartier der NATO?",
+              "antwort": "Brüssel",
+              "falsch": [
+                "Paris",
+                "Luxemburg",
+                "Den Haag"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Warum zog die NATO 1967 von Paris nach Brüssel?",
+              "antwort": "Frankreich hatte die integrierte Militärstruktur verlassen",
+              "falsch": [
+                "Frankreich war aus der NATO ausgetreten",
+                "Belgien hatte ein größeres Gelände angeboten",
+                "Die USA wollten einen Sitz näher an Deutschland"
+              ],
+              "erklaerung": "Mitglied des Bündnisses blieb Frankreich immer; 2009 kehrte es auch in die Militärstruktur zurück."
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie trifft der Nordatlantikrat seine Entscheidungen?",
+              "antwort": "Im Konsens aller Mitglieder",
+              "falsch": [
+                "Mit Zweidrittelmehrheit",
+                "Mit Stimmgewicht nach Truppenstärke",
+                "Durch Entscheidung des Generalsekretärs"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Erweiterung & Deutschland",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Erste Erweiterungen",
+                "text": "1952 traten Griechenland und die Türkei bei. 1955 wurde die Bundesrepublik Deutschland Mitglied; wenige Tage später gründeten die Sowjetunion und ihre Verbündeten den Warschauer Pakt. 1982 trat Spanien bei, einige Jahre nach dem Ende der Franco-Diktatur. Portugal dagegen war schon 1949 unter der Salazar-Diktatur Gründungsmitglied."
+              },
+              {
+                "ueberschrift": "Nach dem Kalten Krieg",
+                "text": "Der Zwei-plus-Vier-Vertrag erlaubte 1990 dem vereinten Deutschland die NATO-Mitgliedschaft; auf dem Gebiet der früheren DDR dürfen aber keine ausländischen Truppen und keine Atomwaffen stationiert werden. 1999 traten mit Polen, Tschechien und Ungarn die ersten früheren Warschauer-Pakt-Staaten bei. Nach Russlands Angriff auf die Ukraine gaben Finnland und Schweden ihre Bündnisfreiheit auf: Finnland trat 2023 bei, Schweden im März 2024."
+              },
+              {
+                "ueberschrift": "Die Bundeswehr im Einsatz",
+                "text": "1994 entschied das Bundesverfassungsgericht, dass bewaffnete Auslandseinsätze der Bundeswehr die Zustimmung des Bundestags brauchen – die Bundeswehr gilt als „Parlamentsarmee“. Im Kosovokrieg 1999 beteiligte sie sich erstmals an Kampfhandlungen. 2014 vereinbarten die NATO-Staaten auf dem Gipfel in Wales, sich binnen zehn Jahren auf Verteidigungsausgaben von 2 % des BIP zuzubewegen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche zwei Staaten traten 1952 als erste neue Mitglieder der NATO bei?",
+              "antwort": "Griechenland und die Türkei",
+              "falsch": [
+                "Spanien und Portugal",
+                "Österreich und die Schweiz",
+                "Schweden und Finnland"
+              ]
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Bündnis gründete der Ostblock 1955 kurz nach dem NATO-Beitritt der Bundesrepublik?",
+              "antwort": "Den Warschauer Pakt",
+              "falsch": [
+                "Den Rat für gegenseitige Wirtschaftshilfe",
+                "Das Kommunistische Informationsbüro",
+                "Den Bagdad-Pakt"
+              ],
+              "erklaerung": "Er bestand bis 1991."
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Land trat 1982 der NATO bei, einige Jahre nach dem Ende seiner Diktatur?",
+              "antwort": "Spanien",
+              "falsch": [
+                "Portugal",
+                "Griechenland",
+                "Polen"
+              ],
+              "erklaerung": "Portugal war dagegen schon 1949 Gründungsmitglied – unter der Salazar-Diktatur."
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche drei Staaten traten 1999 als erste frühere Warschauer-Pakt-Mitglieder der NATO bei?",
+              "antwort": "Polen, Tschechien und Ungarn",
+              "falsch": [
+                "Polen, die Slowakei und Ungarn",
+                "Estland, Lettland und Litauen",
+                "Rumänien, Bulgarien und Ungarn"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Was darf laut Zwei-plus-Vier-Vertrag auf dem Gebiet der früheren DDR nicht stationiert werden?",
+              "antwort": "Ausländische Truppen und Atomwaffen",
+              "falsch": [
+                "Jegliche Einheiten der Bundeswehr",
+                "Panzer und Kampfflugzeuge aller Art",
+                "Militärische Flughäfen und Häfen"
+              ],
+              "erklaerung": "Zugleich erlaubte der Vertrag dem vereinten Deutschland die NATO-Mitgliedschaft."
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Was entschied das Bundesverfassungsgericht 1994 zu Auslandseinsätzen der Bundeswehr?",
+              "antwort": "Bewaffnete Einsätze brauchen die Zustimmung des Bundestags",
+              "falsch": [
+                "Auslandseinsätze sind grundsätzlich verboten",
+                "Über Einsätze entscheidet allein der Bundespräsident",
+                "Erlaubt sind nur Blauhelmeinsätze der UN"
+              ],
+              "erklaerung": "Deshalb gilt die Bundeswehr als „Parlamentsarmee“."
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "In welchem Krieg beteiligte sich die Bundeswehr erstmals an Kampfhandlungen?",
+              "antwort": "Im Kosovokrieg",
+              "falsch": [
+                "Im Golfkrieg",
+                "Im Afghanistankrieg",
+                "Im Irakkrieg"
+              ],
+              "erklaerung": "1999 flogen deutsche Tornados im Rahmen der NATO-Luftangriffe auf Jugoslawien."
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Welches Land gab nach Russlands Angriff auf die Ukraine seine Bündnisfreiheit auf und trat 2023 der NATO bei?",
+              "antwort": "Finnland",
+              "falsch": [
+                "Schweden",
+                "Österreich",
+                "Irland"
+              ],
+              "erklaerung": "Schweden folgte im März 2024."
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "Welches Ausgabenziel vereinbarten die NATO-Staaten 2014 auf dem Gipfel in Wales?",
+              "antwort": "Binnen zehn Jahren 2 % des BIP für Verteidigung",
+              "falsch": [
+                "Binnen zehn Jahren 3 % des BIP für Verteidigung",
+                "Binnen fünf Jahren 1 % des BIP für Verteidigung",
+                "Sofort 1,5 % des BIP für Verteidigung"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Strategie & Strukturen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Kommando",
+                "text": "Das militärische Hauptquartier der NATO in Europa, SHAPE, liegt in Mons in Belgien. Oberbefehlshaber in Europa ist traditionell ein US-General; der erste war 1951 Dwight D. Eisenhower, der spätere Präsident der USA."
+              },
+              {
+                "ueberschrift": "Entspannung und Nachrüstung",
+                "text": "Der Harmel-Bericht machte 1967 „Verteidigung und Entspannung“ zu den zwei Säulen der NATO-Politik; benannt ist er nach dem belgischen Außenminister Pierre Harmel. Mit dem Doppelbeschluss von 1979 kündigte die NATO an, neue Mittelstreckenraketen in Europa zu stationieren, falls Abrüstungsverhandlungen mit der Sowjetunion scheitern; in der Bundesrepublik protestierten Hunderttausende dagegen. Der INF-Vertrag von 1987 beseitigte schließlich alle landgestützten Mittelstreckenraketen der USA und der Sowjetunion."
+              },
+              {
+                "ueberschrift": "Nach 1990",
+                "text": "1994 startete die NATO die „Partnerschaft für den Frieden“ zur Zusammenarbeit mit Nichtmitgliedern, auch mit früheren Gegnern. In Afghanistan führte sie von 2003 bis 2014 die Schutztruppe ISAF; im Kosovo steht seit 1999 die NATO-Truppe KFOR. Auch die EU hat eine Beistandsklausel: Artikel 42 Absatz 7 des EU-Vertrags, den Frankreich 2015 nach den Pariser Terroranschlägen als erstes Land anrief."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Wo befindet sich SHAPE, das militärische Hauptquartier der NATO in Europa?",
+              "antwort": "In Mons (Belgien)",
+              "falsch": [
+                "In Ramstein (Deutschland)",
+                "In Norfolk (USA)",
+                "In Neapel (Italien)"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Wer war 1951 der erste Oberbefehlshaber der NATO in Europa?",
+              "antwort": "Dwight D. Eisenhower",
+              "falsch": [
+                "Douglas MacArthur",
+                "George C. Marshall",
+                "Bernard Montgomery"
+              ],
+              "erklaerung": "Später wurde er Präsident der USA."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Bericht machte 1967 „Verteidigung und Entspannung“ zu den Säulen der NATO-Politik?",
+              "antwort": "Der Harmel-Bericht",
+              "falsch": [
+                "Der Brandt-Bericht",
+                "Der Marshallplan",
+                "Der Schuman-Plan"
+              ],
+              "erklaerung": "Benannt ist er nach dem belgischen Außenminister Pierre Harmel."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Was kündigte die NATO mit dem Doppelbeschluss von 1979 an?",
+              "antwort": "Neue Mittelstreckenraketen, falls Abrüstungsgespräche scheitern",
+              "falsch": [
+                "Den Abzug aller US-Atomwaffen aus Europa",
+                "Die Aufnahme der neutralen Staaten Europas",
+                "Die Gründung einer gemeinsamen NATO-Armee"
+              ],
+              "erklaerung": "In der Bundesrepublik protestierten Hunderttausende dagegen."
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Vertrag von 1987 beseitigte alle landgestützten Mittelstreckenraketen der USA und der Sowjetunion?",
+              "antwort": "Der INF-Vertrag",
+              "falsch": [
+                "Der Atomwaffensperrvertrag",
+                "Der START-Vertrag",
+                "Der ABM-Vertrag"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Welches NATO-Programm von 1994 dient der Zusammenarbeit mit Nichtmitgliedern?",
+              "antwort": "Die Partnerschaft für den Frieden",
+              "falsch": [
+                "Die Östliche Partnerschaft",
+                "Der Stabilitätspakt für Südosteuropa",
+                "Die Union für den Mittelmeerraum"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche Schutztruppe führte die NATO von 2003 bis 2014 in Afghanistan?",
+              "antwort": "ISAF",
+              "falsch": [
+                "KFOR",
+                "SFOR",
+                "UNIFIL"
+              ],
+              "erklaerung": "KFOR ist dagegen die NATO-Truppe im Kosovo."
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Beistandsklausel rief Frankreich 2015 nach den Pariser Terroranschlägen als erstes Land an?",
+              "antwort": "Artikel 42 Absatz 7 des EU-Vertrags",
+              "falsch": [
+                "Artikel 5 des NATO-Vertrags",
+                "Artikel 4 des NATO-Vertrags",
+                "Artikel 222 des AEU-Vertrags"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Wirtschaft & Handel",
+      "haustyp": "cafe",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Welche Organisation wacht über die Regeln des Welthandels?",
+          "antwort": "Die Welthandelsorganisation WTO in Genf."
+        },
+        {
+          "frage": "Wofür kennen viele Schülerinnen und Schüler die OECD?",
+          "antwort": "Für die PISA-Studie."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "WTO & Welthandel",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vom GATT zur WTO",
+                "text": "Nach dem Zweiten Weltkrieg regelte ab 1948 das GATT, das Allgemeine Zoll- und Handelsabkommen, den schrittweisen Abbau von Zöllen. In der Uruguay-Runde (1986–1994), die im uruguayischen Punta del Este begonnen hatte, beschlossen die Staaten eine feste Organisation. Das Gründungsabkommen wurde im April 1994 in Marrakesch unterzeichnet; am 1. Januar 1995 nahm die Welthandelsorganisation WTO ihre Arbeit auf."
+              },
+              {
+                "ueberschrift": "Sitz, Mitglieder, Entscheidungen",
+                "text": "Die WTO hat ihren Sitz in Genf. Sie hatte etwa 164 Mitglieder (Stand 2023); neben Staaten können auch eigenständige Zollgebiete wie Hongkong Mitglied sein, und auch die EU ist selbst Mitglied. Entscheidungen fallen in der Regel im Konsens, also wenn kein anwesendes Mitglied förmlich widerspricht; oberstes Organ ist die Ministerkonferenz, die mindestens alle zwei Jahre tagt. China trat 2001 nach rund 15 Jahren Verhandlungen bei, Russland 2012."
+              },
+              {
+                "ueberschrift": "Grundprinzipien",
+                "text": "Nach dem Meistbegünstigungsprinzip muss ein Handelsvorteil, den ein Mitglied einem anderen gewährt, allen Mitgliedern gewährt werden. Die Inländerbehandlung verlangt, dass eingeführte Waren nach dem Grenzübertritt nicht schlechter behandelt werden als heimische."
+              },
+              {
+                "ueberschrift": "Streitschlichtung und Runden",
+                "text": "Handelsstreitigkeiten entscheiden zunächst Panels; gegen deren Berichte kann man beim Berufungsgremium (Appellate Body) vorgehen. Im Dezember 2019 verlor dieses Gremium seine Beschlussfähigkeit, weil die USA die Neubesetzung frei gewordener Mitgliedsposten blockierten. Die 2001 gestartete Doha-Runde sollte vor allem Entwicklungsländern helfen, wurde aber nie abgeschlossen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Welches Abkommen war der Vorläufer der WTO?",
+              "antwort": "Das GATT",
+              "falsch": [
+                "Die EFTA",
+                "Die UNCTAD",
+                "Das NAFTA"
+              ],
+              "erklaerung": "GATT steht für „Allgemeines Zoll- und Handelsabkommen“ (1948)."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "An welchem Tag nahm die WTO ihre Arbeit auf?",
+              "antwort": "Am 1. Januar 1995",
+              "falsch": [
+                "Am 1. Januar 1948",
+                "Am 1. Januar 1989",
+                "Am 1. Januar 2001"
+              ]
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat die WTO ihren Sitz?",
+              "antwort": "In Genf",
+              "falsch": [
+                "In Brüssel",
+                "In New York",
+                "In Wien"
+              ]
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt wurde 1994 das Gründungsabkommen der WTO unterzeichnet?",
+              "antwort": "In Marrakesch",
+              "falsch": [
+                "In Doha",
+                "In Punta del Este",
+                "In Bretton Woods"
+              ],
+              "erklaerung": "Die Verhandlungsrunde davor hatte 1986 in Punta del Este begonnen."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Was besagt das Meistbegünstigungsprinzip der WTO?",
+              "antwort": "Ein Handelsvorteil für ein Mitglied gilt für alle",
+              "falsch": [
+                "Importwaren dürfen nicht teurer sein als heimische",
+                "Das größte Handelsland hat das letzte Wort",
+                "Alle Zölle müssen jährlich sinken"
+              ],
+              "erklaerung": "Das ähnliche Prinzip der Inländerbehandlung betrifft importierte gegenüber heimischen Waren."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie trifft die WTO ihre Entscheidungen in der Regel?",
+              "antwort": "Im Konsens – kein Mitglied widerspricht",
+              "falsch": [
+                "Mit Stimmen gewichtet nach Handelsvolumen",
+                "Mit Mehrheit eines kleinen Exekutivrats",
+                "Mit Vetorecht der fünf größten Handelsmächte"
+              ]
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches WTO-Gremium verlor im Dezember 2019 seine Beschlussfähigkeit?",
+              "antwort": "Das Berufungsgremium (Appellate Body)",
+              "falsch": [
+                "Die Ministerkonferenz",
+                "Der Allgemeine Rat",
+                "Das WTO-Sekretariat"
+              ],
+              "erklaerung": "Die USA hatten die Neubesetzung frei gewordener Posten blockiert; ohne mindestens drei Mitglieder konnte es nicht mehr entscheiden."
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches große Land trat der WTO 2001 nach rund 15 Jahren Verhandlungen bei?",
+              "antwort": "China",
+              "falsch": [
+                "Russland",
+                "Indien",
+                "Brasilien"
+              ],
+              "erklaerung": "Russland folgte erst 2012; Indien und Brasilien waren Gründungsmitglieder."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "Welche 2001 gestartete Welthandelsrunde wurde nie abgeschlossen?",
+              "antwort": "Die Doha-Runde",
+              "falsch": [
+                "Die Uruguay-Runde",
+                "Die Kennedy-Runde",
+                "Die Tokio-Runde"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "IWF & Weltbank",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Bretton Woods 1944",
+                "text": "Im Juli 1944 trafen sich Vertreter von 44 Staaten im Kurort Bretton Woods in New Hampshire (USA). Die britische Delegation führte der Ökonom John Maynard Keynes an. Beschlossen wurden der Internationale Währungsfonds (IWF) und die Weltbank; beide haben ihren Sitz in Washington, D.C. Im Bretton-Woods-System waren die Währungen fest an den US-Dollar gebunden und dieser an Gold (35 Dollar je Feinunze), bis die USA 1971 die Goldeinlösung aussetzten."
+              },
+              {
+                "ueberschrift": "Der IWF",
+                "text": "Der IWF überwacht das internationale Währungssystem und gibt Ländern mit Zahlungsbilanzproblemen Kredite, meist verbunden mit Auflagen. 1969 schuf er die Sonderziehungsrechte (SZR), eine Kunstwährung, deren Wert heute auf einem Korb wichtiger Währungen beruht. Das Stimmgewicht eines Mitglieds richtet sich nach seiner Kapitalquote; die USA haben mehr als 15 Prozent und damit eine Sperrminorität bei Entscheidungen, die 85 Prozent erfordern. Deutschland ist seit 1952 Mitglied."
+              },
+              {
+                "ueberschrift": "Die Weltbank",
+                "text": "Kern der Weltbank ist die Internationale Bank für Wiederaufbau und Entwicklung (IBRD); ihren ersten Kredit erhielt 1947 Frankreich für den Wiederaufbau. 1960 kam die Internationale Entwicklungsorganisation (IDA) hinzu, die den ärmsten Ländern besonders günstige Kredite und Zuschüsse gibt. Heute ist das Hauptziel der Weltbank die Bekämpfung der Armut."
+              },
+              {
+                "ueberschrift": "Eine ungeschriebene Regel",
+                "text": "Nach einer Tradition seit der Gründung steht an der Spitze des IWF eine Person aus Europa, an der Spitze der Weltbank eine Person aus den USA. Schwellen- und Entwicklungsländer kritisieren diese Absprache seit Langem."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Auf welcher Konferenz wurden 1944 IWF und Weltbank beschlossen?",
+              "antwort": "Auf der Konferenz von Bretton Woods",
+              "falsch": [
+                "Auf der Konferenz von Jalta",
+                "Auf der Konferenz von San Francisco",
+                "Auf der Konferenz von Potsdam"
+              ],
+              "erklaerung": "Jalta, San Francisco und Potsdam fanden erst 1945 statt."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt haben IWF und Weltbank ihren Sitz?",
+              "antwort": "In Washington, D.C.",
+              "falsch": [
+                "In New York",
+                "In London",
+                "In Paris"
+              ]
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Ökonom führte in Bretton Woods die britische Delegation an?",
+              "antwort": "John Maynard Keynes",
+              "falsch": [
+                "Milton Friedman",
+                "Friedrich August von Hayek",
+                "Joseph Schumpeter"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Woran war der US-Dollar im Bretton-Woods-System gebunden?",
+              "antwort": "An Gold, zu 35 Dollar je Feinunze",
+              "falsch": [
+                "An Silber, zu 1 Dollar je Unze",
+                "An das britische Pfund, im Verhältnis 4:1",
+                "An einen Korb aus Rohstoffen"
+              ],
+              "erklaerung": "1971 setzten die USA die Einlösung von Dollar in Gold aus."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Was ist eine Kernaufgabe des IWF?",
+              "antwort": "Kredite an Länder mit Zahlungsbilanzproblemen",
+              "falsch": [
+                "Kredite für einzelne Straßen- und Staudammprojekte",
+                "Festlegung der Leitzinsen aller Mitglieder",
+                "Ausgabe von Euro- und Dollarbanknoten"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die 1969 geschaffene Kunstwährung des IWF?",
+              "antwort": "Sonderziehungsrechte (SZR)",
+              "falsch": [
+                "Europäische Währungseinheit (ECU)",
+                "Bancor",
+                "Internationaler Golddollar"
+              ],
+              "erklaerung": "Der „Bancor“ war Keynes’ Vorschlag, der nie umgesetzt wurde."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Wonach richtet sich das Stimmgewicht eines Landes im IWF?",
+              "antwort": "Nach seiner Kapitalquote",
+              "falsch": [
+                "Nach seiner Einwohnerzahl",
+                "Nach dem Grundsatz „ein Land, eine Stimme“",
+                "Nach seiner Staatsfläche"
+              ],
+              "erklaerung": "Mit über 15 Prozent der Stimmen können die USA 85-Prozent-Entscheidungen blockieren."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Tradition gilt für die Spitzen von IWF und Weltbank?",
+              "antwort": "IWF-Chef aus Europa, Weltbank-Chef aus den USA",
+              "falsch": [
+                "IWF-Chef aus den USA, Weltbank-Chef aus Europa",
+                "Beide Ämter wechseln zwischen allen Kontinenten",
+                "Beide Chefs stammen aus dem Gastland USA"
+              ]
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "karteikarte",
+              "frage": "Welches Land erhielt 1947 den ersten Kredit der Weltbank?",
+              "antwort": "Frankreich",
+              "falsch": [
+                "Großbritannien",
+                "Griechenland",
+                "Italien"
+              ],
+              "erklaerung": "Der Kredit über 250 Millionen Dollar diente dem Wiederaufbau."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "OECD & BIZ",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Von der OEEC zur OECD",
+                "text": "1948 gründeten europäische Staaten die OEEC, um die Hilfe des Marshallplans zu verteilen. 1961 wurde daraus unter Beteiligung der USA und Kanadas die Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) mit Sitz in Paris. 2020 trat Kolumbien bei, 2021 kam Costa Rica als 38. Mitglied hinzu."
+              },
+              {
+                "ueberschrift": "Studien und Standards",
+                "text": "Bekannt ist die OECD für die PISA-Studie, die seit 2000 in der Regel alle drei Jahre die Kompetenzen 15-jähriger Schülerinnen und Schüler in Lesen, Mathematik und Naturwissenschaften vergleicht. Ihr Entwicklungsausschuss (DAC) legt fest, was als öffentliche Entwicklungshilfe (ODA) zählt. 2021 einigten sich unter dem Dach von OECD und G20 über 130 Staaten auf eine globale Mindeststeuer von 15 Prozent für große Konzerne."
+              },
+              {
+                "ueberschrift": "Die BIZ in Basel",
+                "text": "Die Bank für Internationalen Zahlungsausgleich (BIZ) wurde 1930 in Basel gegründet und ist die älteste internationale Finanzorganisation. Ursprünglich sollte sie die deutschen Reparationszahlungen nach dem Young-Plan abwickeln. Heute gilt sie als „Bank der Zentralbanken“; bei ihr ist auch der Basler Ausschuss für Bankenaufsicht angesiedelt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Organisation ging 1961 die OECD hervor?",
+              "antwort": "Aus der OEEC",
+              "falsch": [
+                "Aus der Montanunion",
+                "Aus dem Völkerbund",
+                "Aus der EFTA"
+              ],
+              "erklaerung": "Die OEEC verteilte ab 1948 die Hilfe des Marshallplans."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat die OECD ihren Sitz?",
+              "antwort": "In Paris",
+              "falsch": [
+                "In Brüssel",
+                "In Rom",
+                "In Wien"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Welche internationale Schulleistungsstudie führt die OECD durch?",
+              "antwort": "Die PISA-Studie",
+              "falsch": [
+                "Die IGLU-Studie",
+                "Die TIMSS-Studie",
+                "Die Shell-Jugendstudie"
+              ],
+              "erklaerung": "IGLU und TIMSS stammen von einer anderen Organisation, der IEA."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Wer wird bei der PISA-Studie getestet?",
+              "antwort": "15-jährige Schülerinnen und Schüler",
+              "falsch": [
+                "Kinder am Ende der Grundschule",
+                "Abiturientinnen und Abiturienten",
+                "Erwachsene im Berufsleben"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Worauf einigten sich 2021 über 130 Staaten unter dem Dach von OECD und G20?",
+              "antwort": "Eine globale Mindeststeuer von 15 % für Großkonzerne",
+              "falsch": [
+                "Eine weltweite Finanztransaktionssteuer von 0,1 %",
+                "Eine globale CO₂-Steuer von 50 Dollar je Tonne",
+                "Die Abschaffung aller Zölle auf Digitalgüter"
+              ]
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Welcher OECD-Ausschuss legt fest, was als öffentliche Entwicklungshilfe zählt?",
+              "antwort": "Der Entwicklungsausschuss (DAC)",
+              "falsch": [
+                "Der Pariser Club",
+                "Der Basler Ausschuss",
+                "Der Wirtschaftspolitische Ausschuss"
+              ],
+              "erklaerung": "Die zählbare Hilfe heißt ODA (Official Development Assistance)."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Land wurde 2021 das 38. Mitglied der OECD?",
+              "antwort": "Costa Rica",
+              "falsch": [
+                "Brasilien",
+                "Argentinien",
+                "Peru"
+              ],
+              "erklaerung": "Ein Jahr zuvor war Kolumbien beigetreten."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Institution in Basel gilt als „Bank der Zentralbanken“?",
+              "antwort": "Die Bank für Internationalen Zahlungsausgleich",
+              "falsch": [
+                "Die Europäische Investitionsbank",
+                "Die Schweizerische Nationalbank",
+                "Die Europäische Zentralbank"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "Wozu wurde die BIZ 1930 ursprünglich gegründet?",
+              "antwort": "Zur Abwicklung der deutschen Reparationen",
+              "falsch": [
+                "Zur Finanzierung des Völkerbunds",
+                "Zur Rettung der Banken nach dem Börsenkrach",
+                "Zur Einführung einer europäischen Währung"
+              ],
+              "erklaerung": "Grundlage war der Young-Plan von 1929/30."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "G7, G20 & BRICS",
+      "haustyp": "studiohaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Welche Länder bilden die G7?",
+          "antwort": "Deutschland, Frankreich, Italien, Japan, Kanada, das Vereinigte Königreich und die USA."
+        },
+        {
+          "frage": "Wofür steht das „G“ in G7 und G20?",
+          "antwort": "Für „Gruppe“ (englisch: group)."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "G7 & G8",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Kamingespräch in Rambouillet",
+                "text": "Nach der Ölkrise von 1973 und dem Ende fester Wechselkurse luden Frankreichs Präsident Valéry Giscard d’Estaing und Bundeskanzler Helmut Schmidt zu einem informellen Treffen ein. Im November 1975 kamen auf Schloss Rambouillet bei Paris die Regierungschefs Frankreichs, der Bundesrepublik, Italiens, Japans, Großbritanniens und der USA zusammen. 1976 kam Kanada hinzu – die G7 war komplett. Seit 1977 nimmt auch die Europäische Gemeinschaft, heute die EU, teil, zählt aber nicht als Mitglied."
+              },
+              {
+                "ueberschrift": "Von der G8 zurück zur G7",
+                "text": "In den 1990er-Jahren wurde Russland schrittweise einbezogen; ab 1998 sprach man von der G8. Nach der Annexion der Krim setzten die übrigen Mitglieder 2014 Russlands Teilnahme aus; seitdem tagt wieder die G7."
+              },
+              {
+                "ueberschrift": "Lockere Struktur",
+                "text": "Die G7 hat weder Gründungsvertrag noch Sekretariat; der Vorsitz wechselt jedes Jahr zwischen den Mitgliedern. Das Gastgeberland organisiert den Gipfel und setzt die Schwerpunkte."
+              },
+              {
+                "ueberschrift": "Gipfel mit Geschichte",
+                "text": "Deutschland war unter anderem 1999 in Köln, 2007 in Heiligendamm sowie 2015 und 2022 auf Schloss Elmau in Bayern Gastgeber. Der G8-Gipfel 2001 in Genua wurde von schweren Krawallen überschattet, bei denen ein Demonstrant von einem Polizisten erschossen wurde."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Wo fand 1975 der erste Gipfel der späteren G7 statt?",
+              "antwort": "Auf Schloss Rambouillet bei Paris",
+              "falsch": [
+                "Auf dem Petersberg bei Bonn",
+                "Im Weißen Haus in Washington",
+                "Auf Schloss Versailles bei Paris"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche zwei Politiker gelten als Initiatoren des ersten Weltwirtschaftsgipfels?",
+              "antwort": "Valéry Giscard d’Estaing und Helmut Schmidt",
+              "falsch": [
+                "Georges Pompidou und Willy Brandt",
+                "François Mitterrand und Helmut Kohl",
+                "Charles de Gaulle und Konrad Adenauer"
+              ],
+              "erklaerung": "Beide waren zuvor Finanzminister ihrer Länder gewesen."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Welches Land kam 1976 als siebtes Mitglied zur Gruppe hinzu?",
+              "antwort": "Kanada",
+              "falsch": [
+                "Australien",
+                "Spanien",
+                "Die Niederlande"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Wer nimmt seit 1977 an den Gipfeln teil, ohne als Mitglied gezählt zu werden?",
+              "antwort": "Die Europäische Gemeinschaft, heute EU",
+              "falsch": [
+                "Die Vereinten Nationen",
+                "Die NATO",
+                "Die Weltbank"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Warum wurde aus der G8 im Jahr 2014 wieder die G7?",
+              "antwort": "Wegen Russlands Annexion der Krim",
+              "falsch": [
+                "Wegen Italiens Schuldenkrise",
+                "Wegen des Brexit-Referendums",
+                "Wegen Japans Austritt aus der Gruppe"
+              ]
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "An welchem Ort in Bayern tagte die G7 sowohl 2015 als auch 2022?",
+              "antwort": "Auf Schloss Elmau",
+              "falsch": [
+                "Auf Schloss Neuschwanstein",
+                "In Heiligendamm",
+                "In Berchtesgaden"
+              ],
+              "erklaerung": "Heiligendamm an der Ostsee war 2007 Gastgeber des G8-Gipfels."
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie ist die G7 organisiert?",
+              "antwort": "Informell, ohne Sekretariat, mit jährlich wechselndem Vorsitz",
+              "falsch": [
+                "Mit ständigem Sekretariat in Brüssel",
+                "Mit einem für fünf Jahre gewählten Generalsekretär",
+                "Mit Gründungsvertrag und Sitz in Paris"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Gipfel wurde 2001 von schweren Krawallen mit einem Toten überschattet?",
+              "antwort": "Der G8-Gipfel in Genua",
+              "falsch": [
+                "Der G8-Gipfel in Köln",
+                "Der G8-Gipfel in Heiligendamm",
+                "Der G8-Gipfel in Gleneagles"
+              ],
+              "erklaerung": "Ein Polizist erschoss dort einen jungen Demonstranten."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Die G20",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Geburt aus der Krise",
+                "text": "Nach der Asienkrise von 1997/98 gründeten die Finanzminister und Notenbankchefs wichtiger Industrie- und Schwellenländer die G20; ihr erstes Treffen fand im Dezember 1999 in Berlin statt. In der Weltfinanzkrise trafen sich im November 2008 in Washington erstmals die Staats- und Regierungschefs. 2009 erklärten sie die G20 zum wichtigsten Forum ihrer internationalen wirtschaftlichen Zusammenarbeit."
+              },
+              {
+                "ueberschrift": "Mitglieder",
+                "text": "Der G20 gehören 19 Staaten und die EU an, darunter Indonesien als einziges Land Südostasiens, Saudi-Arabien als einziger arabischer Staat und Südafrika als einziges afrikanisches Land. Beim Gipfel 2023 in Neu-Delhi wurde zusätzlich die Afrikanische Union ständiges Mitglied."
+              },
+              {
+                "ueberschrift": "Arbeitsweise",
+                "text": "Auch die G20 hat kein festes Sekretariat. Der vorherige, der aktuelle und der kommende Vorsitz arbeiten als „Troika“ zusammen. Vorbereitet werden die Gipfel von persönlichen Beauftragten der Regierungschefs, den „Sherpas“ – benannt nach den Bergführern im Himalaya."
+              },
+              {
+                "ueberschrift": "G20 in Hamburg",
+                "text": "2017 hatte Deutschland den G20-Vorsitz; der Gipfel fand im Juli in Hamburg statt. Es war der erste G20-Gipfel in Deutschland, begleitet von heftigen Protesten und Krawallen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Krise gab 1999 den Anstoß zur Gründung der G20?",
+              "antwort": "Die Asienkrise von 1997/98",
+              "falsch": [
+                "Die Ölkrise von 1973",
+                "Die Weltfinanzkrise von 2008",
+                "Die Euro-Schuldenkrise von 2010"
+              ],
+              "erklaerung": "Die Weltfinanzkrise führte erst 2008 zu den Gipfeln der Staats- und Regierungschefs."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt trafen sich die G20-Finanzminister 1999 zum ersten Mal?",
+              "antwort": "In Berlin",
+              "falsch": [
+                "In Washington",
+                "In Toronto",
+                "In Tokio"
+              ]
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Was geschah bei der G20 im November 2008 zum ersten Mal?",
+              "antwort": "Die Staats- und Regierungschefs trafen sich",
+              "falsch": [
+                "Russland wurde ausgeschlossen",
+                "Sie erhielt ein Sekretariat in Genf",
+                "China trat der Gruppe bei"
+              ]
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Organisation wurde 2023 ständiges Mitglied der G20?",
+              "antwort": "Die Afrikanische Union",
+              "falsch": [
+                "Die ASEAN",
+                "Die Arabische Liga",
+                "Die Organisation Amerikanischer Staaten"
+              ],
+              "erklaerung": "Die Aufnahme wurde beim Gipfel in Neu-Delhi beschlossen."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die persönlichen Beauftragten, die G7- und G20-Gipfel vorbereiten?",
+              "antwort": "Sherpas",
+              "falsch": [
+                "Attachés",
+                "Emissäre",
+                "Legaten"
+              ],
+              "erklaerung": "Wie Bergführer im Himalaya ebnen sie den Weg zum Gipfel."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Dreiergespann aus vorherigem, aktuellem und nächstem G20-Vorsitz?",
+              "antwort": "Troika",
+              "falsch": [
+                "Triumvirat",
+                "Trilog",
+                "Tandem"
+              ]
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "In welcher deutschen Stadt fand 2017 der G20-Gipfel statt?",
+              "antwort": "In Hamburg",
+              "falsch": [
+                "In München",
+                "In Köln",
+                "In Frankfurt am Main"
+              ],
+              "erklaerung": "Es war der erste G20-Gipfel in Deutschland."
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Welches Land Südostasiens ist Mitglied der G20?",
+              "antwort": "Indonesien",
+              "falsch": [
+                "Thailand",
+                "Vietnam",
+                "Malaysia"
+              ]
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Welcher arabische Staat gehört zu den Mitgliedern der G20?",
+              "antwort": "Saudi-Arabien",
+              "falsch": [
+                "Die Vereinigten Arabischen Emirate",
+                "Katar",
+                "Ägypten"
+              ],
+              "erklaerung": "Er ist das einzige arabische Mitglied der Gruppe."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "BRICS & weitere Bündnisse",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ein Kürzel wird zur Gruppe",
+                "text": "2001 fasste der Goldman-Sachs-Ökonom Jim O’Neill Brasilien, Russland, Indien und China als aufstrebende Volkswirtschaften unter dem Kürzel „BRIC“ zusammen. Aus der Idee wurde eine politische Gruppe: Der erste Gipfel fand 2009 im russischen Jekaterinburg statt. 2010 wurde Südafrika eingeladen, ab 2011 hieß die Gruppe BRICS."
+              },
+              {
+                "ueberschrift": "Eine eigene Bank",
+                "text": "2014 beschlossen die BRICS-Staaten beim Gipfel im brasilianischen Fortaleza die Neue Entwicklungsbank mit Sitz in Shanghai sowie einen gemeinsamen Währungsreservefonds. Die Gruppe hat kein Sekretariat; der Vorsitz wechselt jährlich. 2023 beschloss sie beim Gipfel in Johannesburg, weitere Länder aufzunehmen."
+              },
+              {
+                "ueberschrift": "Bündnisse in Asien",
+                "text": "2001 gründeten China, Russland, Kasachstan, Kirgistan, Tadschikistan und Usbekistan die Shanghaier Organisation für Zusammenarbeit (SOZ). Schon 1967 hatten Indonesien, Malaysia, die Philippinen, Singapur und Thailand in Bangkok den Verband Südostasiatischer Nationen (ASEAN) gegründet. Dessen Sekretariat sitzt in Jakarta."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer prägte 2001 das Kürzel „BRIC“?",
+              "antwort": "Jim O’Neill von Goldman Sachs",
+              "falsch": [
+                "Joseph Stiglitz von der Weltbank",
+                "Paul Krugman von der Princeton University",
+                "Nouriel Roubini von der New York University"
+              ]
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche vier Länder bildeten ursprünglich die BRIC-Gruppe?",
+              "antwort": "Brasilien, Russland, Indien und China",
+              "falsch": [
+                "Brasilien, Russland, Indonesien und China",
+                "Bolivien, Russland, Iran und China",
+                "Brasilien, Rumänien, Indien und Chile"
+              ]
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Wo fand 2009 der erste BRIC-Gipfel statt?",
+              "antwort": "In Jekaterinburg (Russland)",
+              "falsch": [
+                "In Peking (China)",
+                "In Brasília (Brasilien)",
+                "In Neu-Delhi (Indien)"
+              ]
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Durch welches Land wurde aus BRIC die Gruppe BRICS?",
+              "antwort": "Südafrika",
+              "falsch": [
+                "Nigeria",
+                "Mexiko",
+                "Südkorea"
+              ],
+              "erklaerung": "Südafrika wurde 2010 eingeladen und nahm 2011 erstmals am Gipfel teil."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Welche gemeinsame Bank beschlossen die BRICS-Staaten 2014?",
+              "antwort": "Die Neue Entwicklungsbank",
+              "falsch": [
+                "Die Asiatische Infrastruktur-Investmentbank",
+                "Die Afrikanische Entwicklungsbank",
+                "Die Bank des Südens"
+              ],
+              "erklaerung": "Beschlossen wurde sie beim Gipfel im brasilianischen Fortaleza."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat die Neue Entwicklungsbank ihren Sitz?",
+              "antwort": "In Shanghai",
+              "falsch": [
+                "In Moskau",
+                "In Mumbai",
+                "In São Paulo"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche Organisation gründeten China, Russland und vier zentralasiatische Staaten 2001?",
+              "antwort": "Die Shanghaier Organisation für Zusammenarbeit",
+              "falsch": [
+                "Die Eurasische Wirtschaftsunion",
+                "Die Gemeinschaft Unabhängiger Staaten",
+                "Die Organisation des Vertrags über kollektive Sicherheit"
+              ]
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Staatenverband wurde 1967 in Bangkok gegründet?",
+              "antwort": "Die ASEAN",
+              "falsch": [
+                "Die APEC",
+                "Die SAARC",
+                "Der Mercosur"
+              ],
+              "erklaerung": "ASEAN steht für Verband Südostasiatischer Nationen."
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt sitzt das Sekretariat der ASEAN?",
+              "antwort": "In Jakarta",
+              "falsch": [
+                "In Bangkok",
+                "In Singapur",
+                "In Manila"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Hilfsorganisationen",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Wer gab den Anstoß zur Gründung des Roten Kreuzes?",
+          "antwort": "Der Genfer Geschäftsmann Henry Dunant."
+        },
+        {
+          "frage": "Was unterscheidet eine Hilfsorganisation (NGO) von einer staatlichen Behörde?",
+          "antwort": "Sie ist unabhängig vom Staat und finanziert sich meist über Spenden."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Rotes Kreuz & Halbmond",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Solferino",
+                "text": "1859 erlebte der Genfer Geschäftsmann Henry Dunant das Leid Tausender Verwundeter nach der Schlacht von Solferino in Norditalien. In seinem Buch „Eine Erinnerung an Solferino“ (1862) forderte er freiwillige Hilfsgesellschaften und einen völkerrechtlichen Schutz der Verwundeten. Dunant wurde am 8. Mai 1828 geboren; sein Geburtstag ist heute Weltrotkreuztag. 1901 erhielt er gemeinsam mit dem Franzosen Frédéric Passy den ersten Friedensnobelpreis."
+              },
+              {
+                "ueberschrift": "Komitee und Konvention",
+                "text": "1863 gründeten fünf Genfer Bürger das spätere Internationale Komitee vom Roten Kreuz (IKRK), das bis heute seinen Sitz in Genf hat. Schon 1864 schützte die erste Genfer Konvention verwundete Soldaten und das Sanitätspersonal. Das IKRK erhielt 1917, 1944 und 1963 den Friedensnobelpreis; bis 2023 hatte keine andere Organisation ihn dreimal bekommen."
+              },
+              {
+                "ueberschrift": "Die Schutzzeichen",
+                "text": "Das rote Kreuz auf weißem Grund ist die Schweizer Flagge mit umgekehrten Farben. Seit 1876, als das Osmanische Reich ihn erstmals einführte, wird in vielen islamisch geprägten Ländern der Rote Halbmond verwendet. 2005 kam als Zeichen ohne religiöse oder nationale Deutung der Rote Kristall hinzu."
+              },
+              {
+                "ueberschrift": "Sieben Grundsätze",
+                "text": "Seit 1965 gelten für die Bewegung sieben Grundsätze: Menschlichkeit, Unparteilichkeit, Neutralität, Unabhängigkeit, Freiwilligkeit, Einheit und Universalität. Neutralität heißt, in Feindseligkeiten nicht Partei zu ergreifen; Unparteilichkeit heißt, allein nach dem Maß der Not zu helfen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche Schlacht erlebte Henry Dunant 1859, bevor er das Rote Kreuz anregte?",
+              "antwort": "Die Schlacht von Solferino",
+              "falsch": [
+                "Die Schlacht von Königgrätz",
+                "Die Schlacht von Sedan",
+                "Die Völkerschlacht bei Leipzig"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Henry Dunants Buch von 1862?",
+              "antwort": "„Eine Erinnerung an Solferino“",
+              "falsch": [
+                "„Die Waffen nieder!“",
+                "„Vom Kriege“",
+                "„Krieg und Frieden“"
+              ],
+              "erklaerung": "„Die Waffen nieder!“ schrieb Bertha von Suttner 1889."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat das Internationale Komitee vom Roten Kreuz seinen Sitz?",
+              "antwort": "In Genf",
+              "falsch": [
+                "In Bern",
+                "In Zürich",
+                "In Basel"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Welches Abkommen schützte 1864 erstmals verwundete Soldaten und Sanitäter?",
+              "antwort": "Die erste Genfer Konvention",
+              "falsch": [
+                "Die Haager Landkriegsordnung",
+                "Die Brüsseler Deklaration",
+                "Der Pariser Frieden"
+              ],
+              "erklaerung": "Die Haager Landkriegsordnung folgte erst 1899/1907."
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Woraus leitet sich das Rotkreuz-Zeichen ab?",
+              "antwort": "Aus der Schweizer Flagge mit umgekehrten Farben",
+              "falsch": [
+                "Aus dem Wappen der Stadt Genf",
+                "Aus dem Kreuz des Johanniterordens",
+                "Aus der Flagge Dänemarks"
+              ]
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches Schutzzeichen kam 2005 zu Kreuz und Halbmond hinzu?",
+              "antwort": "Der Rote Kristall",
+              "falsch": [
+                "Der Rote Löwe mit Sonne",
+                "Der Blaue Schild",
+                "Die Weiße Taube"
+              ],
+              "erklaerung": "Er hat bewusst keine religiöse oder nationale Bedeutung."
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Organisation erhielt 1917, 1944 und 1963 den Friedensnobelpreis?",
+              "antwort": "Das Internationale Komitee vom Roten Kreuz",
+              "falsch": [
+                "Das UN-Flüchtlingshilfswerk UNHCR",
+                "Ärzte ohne Grenzen",
+                "Amnesty International"
+              ],
+              "erklaerung": "Bis 2023 hatte keine andere Organisation ihn dreimal erhalten; das UNHCR zweimal (1954 und 1981)."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Warum ist der 8. Mai der Weltrotkreuztag?",
+              "antwort": "Es ist Henry Dunants Geburtstag",
+              "falsch": [
+                "Es ist der Tag der ersten Genfer Konvention",
+                "Es ist der Gründungstag des IKRK",
+                "Es ist der Tag des Kriegsendes 1945"
+              ],
+              "erklaerung": "Dass am 8. Mai 1945 der Krieg in Europa endete, ist nur Zufall."
+            },
+            {
+              "id": "g8r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Rotkreuz-Grundsatz verbietet, in Feindseligkeiten Partei zu ergreifen?",
+              "antwort": "Neutralität",
+              "falsch": [
+                "Unparteilichkeit",
+                "Unabhängigkeit",
+                "Menschlichkeit"
+              ],
+              "erklaerung": "Unparteilichkeit bedeutet dagegen, nur nach dem Maß der Not zu helfen."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Helfer ohne Grenzen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ärzte ohne Grenzen",
+                "text": "Die Organisation wurde 1971 in Paris von französischen Ärzten und Journalisten gegründet. Viele von ihnen hatten im Biafra-Krieg in Nigeria (1967–1970) erlebt, wie Schweigen das Leid verlängerte; zu den Gründern zählte der spätere französische Außenminister Bernard Kouchner. Anders als das zur Vertraulichkeit verpflichtete IKRK legt Ärzte ohne Grenzen bewusst öffentlich Zeugnis von Missständen ab. 1999 erhielt die Organisation den Friedensnobelpreis."
+              },
+              {
+                "ueberschrift": "Oxfam und Save the Children",
+                "text": "Oxfam entstand 1942 in Oxford als „Oxford Committee for Famine Relief“, um den Hungernden im von den Achsenmächten besetzten Griechenland zu helfen. Save the Children gründete 1919 in London die Britin Eglantyne Jebb gemeinsam mit ihrer Schwester Dorothy Buxton, um Kindern im hungernden Nachkriegseuropa zu helfen. Jebb entwarf auch die Genfer Erklärung der Rechte des Kindes, die der Völkerbund 1924 annahm."
+              },
+              {
+                "ueberschrift": "SOS-Kinderdorf und CARE",
+                "text": "1949 gründete Hermann Gmeiner in Imst in Tirol das erste SOS-Kinderdorf, in dem Kinder ohne elterliche Fürsorge in familienähnlichen Gruppen aufwachsen. CARE wurde 1945 in den USA gegründet. Ab 1946 verschickte die Organisation die berühmten CARE-Pakete mit Lebensmitteln in das Nachkriegseuropa, auch nach Deutschland."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt wurde Ärzte ohne Grenzen 1971 gegründet?",
+              "antwort": "In Paris",
+              "falsch": [
+                "In Genf",
+                "In Brüssel",
+                "In Lyon"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Krieg prägte die Gründer von Ärzte ohne Grenzen?",
+              "antwort": "Der Biafra-Krieg in Nigeria",
+              "falsch": [
+                "Der Vietnamkrieg",
+                "Der Algerienkrieg",
+                "Der Sechstagekrieg"
+              ]
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher spätere französische Außenminister gehörte zu den Gründern von Ärzte ohne Grenzen?",
+              "antwort": "Bernard Kouchner",
+              "falsch": [
+                "Laurent Fabius",
+                "Dominique de Villepin",
+                "Jean-Yves Le Drian"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Welches Prinzip unterscheidet Ärzte ohne Grenzen bewusst vom IKRK?",
+              "antwort": "Öffentlich Zeugnis von Missständen ablegen",
+              "falsch": [
+                "Strikte Verschwiegenheit über alles Gesehene",
+                "Hilfe nur mit Zustimmung der Regierungen",
+                "Ausschließlich Soldaten behandeln"
+              ],
+              "erklaerung": "Das IKRK arbeitet dagegen meist vertraulich, um Zugang zu Opfern zu behalten."
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Auszeichnung erhielt Ärzte ohne Grenzen 1999?",
+              "antwort": "Den Friedensnobelpreis",
+              "falsch": [
+                "Den Karlspreis",
+                "Den Sacharow-Preis",
+                "Den Alternativen Nobelpreis"
+              ]
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Hungersnot war 1942 der Anlass zur Gründung von Oxfam?",
+              "antwort": "Die Hungersnot im besetzten Griechenland",
+              "falsch": [
+                "Die Hungersnot in Bengalen",
+                "Die Hungersnot im belagerten Leningrad",
+                "Die Hungersnot in Irland"
+              ],
+              "erklaerung": "Oxfam steht für „Oxford Committee for Famine Relief“."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Wer gründete 1919 die Organisation Save the Children?",
+              "antwort": "Eglantyne Jebb",
+              "falsch": [
+                "Florence Nightingale",
+                "Bertha von Suttner",
+                "Clara Barton"
+              ],
+              "erklaerung": "Jebb entwarf auch die erste Erklärung der Kinderrechte (1924)."
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Wo gründete Hermann Gmeiner 1949 das erste SOS-Kinderdorf?",
+              "antwort": "In Imst in Tirol",
+              "falsch": [
+                "In Kufstein in Tirol",
+                "In Salzburg",
+                "In Graz in der Steiermark"
+              ]
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "In welchem Land wurde die Organisation CARE 1945 gegründet?",
+              "antwort": "In den USA",
+              "falsch": [
+                "In Großbritannien",
+                "In Kanada",
+                "In der Schweiz"
+              ],
+              "erklaerung": "Ihre CARE-Pakete mit Lebensmitteln wurden im Nachkriegsdeutschland berühmt."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Hilfe aus Deutschland",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das THW",
+                "text": "Das Technische Hilfswerk (THW) wurde 1950 gegründet und ist eine Bundesanstalt im Geschäftsbereich des Bundesinnenministeriums mit Sitz in Bonn. Fast alle seine Angehörigen – nach Angaben des THW rund 98 Prozent – sind ehrenamtliche Helferinnen und Helfer. Das THW hilft bei Hochwasser und Unglücken im Inland und wird auch zu Einsätzen ins Ausland geschickt."
+              },
+              {
+                "ueberschrift": "Kirchliche Wohlfahrt",
+                "text": "Der katholische Deutsche Caritasverband wurde 1897 auf Initiative von Lorenz Werthmann in Köln gegründet und hat seinen Sitz in Freiburg im Breisgau; „caritas“ ist lateinisch für Nächstenliebe. Auf evangelischer Seite geht die Diakonie auf die Innere Mission zurück, die Johann Hinrich Wichern 1848 anstieß; Wichern gilt auch als Erfinder des Adventskranzes, den er 1839 im Hamburger Rauhen Haus aufhängte. Das evangelische Hilfswerk Brot für die Welt entstand 1959, sein katholisches Gegenstück Misereor 1958."
+              },
+              {
+                "ueberschrift": "Hunger und Wasser",
+                "text": "Die Deutsche Welthungerhilfe wurde 1962 auf Anregung von Bundespräsident Heinrich Lübke gegründet. Die Deutsche Lebens-Rettungs-Gesellschaft (DLRG) entstand 1913, nachdem im Jahr zuvor die Seebrücke im Ostseebad Binz auf Rügen eingestürzt war und viele Menschen ertrunken waren."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Welche Rechtsform hat das Technische Hilfswerk (THW)?",
+              "antwort": "Eine Bundesanstalt",
+              "falsch": [
+                "Ein eingetragener Verein",
+                "Eine private Stiftung",
+                "Eine Truppengattung der Bundeswehr"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Wer stellt den allergrößten Teil der Einsatzkräfte im THW?",
+              "antwort": "Ehrenamtliche Helferinnen und Helfer",
+              "falsch": [
+                "Berufssoldaten der Bundeswehr",
+                "Hauptamtliche Bundesbeamte",
+                "Angestellte Berufsfeuerwehrleute"
+              ],
+              "erklaerung": "Nach Angaben des THW sind rund 98 Prozent seiner Angehörigen ehrenamtlich tätig."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Welchem Bundesministerium ist das THW zugeordnet?",
+              "antwort": "Dem Bundesinnenministerium",
+              "falsch": [
+                "Dem Bundesverteidigungsministerium",
+                "Dem Bundesgesundheitsministerium",
+                "Dem Bundesentwicklungsministerium"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Wo hat der Deutsche Caritasverband seinen Sitz?",
+              "antwort": "In Freiburg im Breisgau",
+              "falsch": [
+                "In Mainz",
+                "In München",
+                "In Fulda"
+              ]
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das lateinische Wort „caritas“?",
+              "antwort": "Nächstenliebe",
+              "falsch": [
+                "Hoffnung",
+                "Gerechtigkeit",
+                "Frieden"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Begründer der evangelischen Inneren Mission gilt auch als Erfinder des Adventskranzes?",
+              "antwort": "Johann Hinrich Wichern",
+              "falsch": [
+                "Friedrich von Bodelschwingh",
+                "August Hermann Francke",
+                "Matthias Claudius"
+              ],
+              "erklaerung": "Er hängte 1839 im Hamburger Rauhen Haus, einem Heim für arme Kinder, einen Kranz mit Kerzen auf."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Bundespräsident regte 1962 die Gründung der Welthungerhilfe an?",
+              "antwort": "Heinrich Lübke",
+              "falsch": [
+                "Theodor Heuss",
+                "Gustav Heinemann",
+                "Walter Scheel"
+              ]
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Unglück von 1912 führte zur Gründung der DLRG?",
+              "antwort": "Der Einsturz der Seebrücke in Binz",
+              "falsch": [
+                "Der Untergang der Titanic",
+                "Eine Sturmflut in Hamburg",
+                "Ein Fährunglück auf dem Bodensee"
+              ],
+              "erklaerung": "Die Deutsche Lebens-Rettungs-Gesellschaft wurde 1913 gegründet."
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das 1959 gegründete evangelische Hilfswerk für Entwicklungszusammenarbeit?",
+              "antwort": "Brot für die Welt",
+              "falsch": [
+                "Misereor",
+                "Adveniat",
+                "Welthungerhilfe"
+              ],
+              "erklaerung": "Misereor und Adveniat sind katholische Hilfswerke."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Umwelt & Menschenrechte",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Welches Tier ist das Wappentier des WWF?",
+          "antwort": "Der Große Panda."
+        },
+        {
+          "frage": "Wofür setzt sich Amnesty International vor allem ein?",
+          "antwort": "Für Menschenrechte, besonders für politische Gefangene."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Greenpeace & Co.",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ein Boot gegen die Bombe",
+                "text": "1971 fuhren Aktivisten von Vancouver in Kanada mit einem alten Fischkutter los, um gegen US-Atomtests auf der Insel Amchitka in Alaska zu protestieren. Daraus entstand Greenpeace; die Dachorganisation Greenpeace International hat ihren Sitz in Amsterdam. Um unabhängig zu bleiben, nimmt Greenpeace nach eigenen Grundsätzen kein Geld von Regierungen, Parteien oder Unternehmen an, sondern lebt vor allem von Spenden privater Unterstützer."
+              },
+              {
+                "ueberschrift": "Rainbow Warrior und Brent Spar",
+                "text": "1985 versenkte der französische Geheimdienst das Greenpeace-Schiff Rainbow Warrior im Hafen von Auckland in Neuseeland; es sollte gegen französische Atomtests im Pazifik protestieren, ein Fotograf kam ums Leben. 1995 wollte der Ölkonzern Shell den ausgedienten schwimmenden Öllagertank Brent Spar im Nordatlantik versenken. Nach einer Besetzung durch Greenpeace und Boykotten gab Shell den Plan auf."
+              },
+              {
+                "ueberschrift": "Weitere Gruppen",
+                "text": "Der frühere Greenpeace-Aktivist Paul Watson gründete nach einem Streit über die Methoden die Meeresschutzorganisation Sea Shepherd, die mit direkten Aktionen gegen Walfänger vorgeht. Friends of the Earth wurde 1969 in den USA gegründet; ihr deutsches Mitglied ist der 1975 gegründete Bund für Umwelt und Naturschutz Deutschland (BUND)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Wogegen protestierten die Gründer von Greenpeace 1971?",
+              "antwort": "Gegen US-Atomtests in Alaska",
+              "falsch": [
+                "Gegen den Walfang im Nordpazifik",
+                "Gegen eine Ölplattform vor Kanada",
+                "Gegen die Abholzung von Regenwald"
+              ],
+              "erklaerung": "Ziel war die Insel Amchitka in den Aleuten."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Von welcher Stadt brachen die späteren Greenpeace-Gründer 1971 auf?",
+              "antwort": "Von Vancouver in Kanada",
+              "falsch": [
+                "Von San Francisco in den USA",
+                "Von Amsterdam in den Niederlanden",
+                "Von Sydney in Australien"
+              ]
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Wo hat Greenpeace International seinen Sitz?",
+              "antwort": "In Amsterdam",
+              "falsch": [
+                "In Hamburg",
+                "In London",
+                "In Vancouver"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Welches Greenpeace-Schiff versenkte der französische Geheimdienst 1985?",
+              "antwort": "Die Rainbow Warrior",
+              "falsch": [
+                "Die Arctic Sunrise",
+                "Die Esperanza",
+                "Die Beluga"
+              ],
+              "erklaerung": "Es lag im Hafen von Auckland und sollte gegen französische Atomtests protestieren."
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "In welchem Land wurde die Rainbow Warrior 1985 versenkt?",
+              "antwort": "In Neuseeland",
+              "falsch": [
+                "In Frankreich",
+                "In Australien",
+                "In Französisch-Polynesien"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Was wollte Shell 1995 mit der Brent Spar tun?",
+              "antwort": "Sie im Nordatlantik versenken",
+              "falsch": [
+                "Sie zu einem Hotel umbauen",
+                "Sie in der Arktis weiterbetreiben",
+                "Sie nach Asien verkaufen"
+              ],
+              "erklaerung": "Nach Protesten und Boykotten gab Shell den Plan auf."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Von wem nimmt Greenpeace nach eigenen Grundsätzen kein Geld an?",
+              "antwort": "Von Regierungen, Parteien und Unternehmen",
+              "falsch": [
+                "Von privaten Fördermitgliedern",
+                "Von Privatpersonen aus dem Ausland",
+                "Von Erbschaften und Nachlässen"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Meeresschutzorganisation gründete der frühere Greenpeace-Aktivist Paul Watson?",
+              "antwort": "Sea Shepherd",
+              "falsch": [
+                "Robin Wood",
+                "Friends of the Earth",
+                "Extinction Rebellion"
+              ]
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher deutsche Umweltverband ist Mitglied von Friends of the Earth?",
+              "antwort": "Der BUND",
+              "falsch": [
+                "Der NABU",
+                "Der WWF Deutschland",
+                "Die Deutsche Umwelthilfe"
+              ],
+              "erklaerung": "BUND steht für Bund für Umwelt und Naturschutz Deutschland."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "WWF & Naturschutz",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Panda-Verband",
+                "text": "Der WWF wurde 1961 in der Schweiz gegründet; sein internationaler Sitz ist in Gland am Genfersee. Ursprünglich hieß er World Wildlife Fund, seit 1986 international World Wide Fund for Nature (in den USA und Kanada blieb der alte Name). Das Panda-Logo entwarf Mitgründer Peter Scott nach dem Vorbild der Pandabärin Chi Chi im Londoner Zoo. 2007 startete der WWF in Sydney die Earth Hour, bei der weltweit für eine Stunde das Licht ausgeht."
+              },
+              {
+                "ueberschrift": "Rote Liste und Vogelschutz",
+                "text": "Die Weltnaturschutzunion IUCN, gegründet 1948, veröffentlicht die Rote Liste gefährdeter Arten. In Deutschland gründete Lina Hähnle 1899 in Stuttgart den Bund für Vogelschutz, aus dem der NABU hervorging. Seit 1971 kürt der Verband jedes Jahr den „Vogel des Jahres“."
+              },
+              {
+                "ueberschrift": "Warnungen und Proteste",
+                "text": "1972 erschien der Bericht „Die Grenzen des Wachstums“ an den Club of Rome, der vor der Erschöpfung natürlicher Ressourcen warnte. Im August 2018 begann die Schülerin Greta Thunberg ihren Schulstreik vor dem schwedischen Reichstag in Stockholm; daraus entstand die Bewegung „Fridays for Future“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "In welchem Land hat der WWF seinen internationalen Sitz?",
+              "antwort": "In der Schweiz",
+              "falsch": [
+                "In Großbritannien",
+                "In den USA",
+                "In den Niederlanden"
+              ],
+              "erklaerung": "Die Zentrale liegt in Gland am Genfersee."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Tier ziert seit 1961 das Logo des WWF?",
+              "antwort": "Ein Großer Panda",
+              "falsch": [
+                "Ein Eisbär",
+                "Ein Tiger",
+                "Ein Berggorilla"
+              ],
+              "erklaerung": "Vorbild war die Pandabärin Chi Chi im Londoner Zoo."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie lautete der Name des WWF bei der Gründung 1961?",
+              "antwort": "World Wildlife Fund",
+              "falsch": [
+                "World Wide Fund for Nature",
+                "World Wilderness Foundation",
+                "World Wildlife Federation"
+              ],
+              "erklaerung": "„World Wide Fund for Nature“ heißt er erst seit 1986."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche weltweite Aktion startete der WWF 2007 in Sydney?",
+              "antwort": "Die Earth Hour",
+              "falsch": [
+                "Den Earth Day",
+                "Den World Cleanup Day",
+                "Den Weltumwelttag"
+              ],
+              "erklaerung": "Der Earth Day entstand schon 1970 in den USA, ohne den WWF."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Organisation veröffentlicht die Rote Liste gefährdeter Arten?",
+              "antwort": "Die Weltnaturschutzunion IUCN",
+              "falsch": [
+                "Der WWF",
+                "Das UN-Umweltprogramm UNEP",
+                "Greenpeace"
+              ]
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Wer gründete 1899 in Stuttgart den Bund für Vogelschutz, den Vorläufer des NABU?",
+              "antwort": "Lina Hähnle",
+              "falsch": [
+                "Bernhard Grzimek",
+                "Heinz Sielmann",
+                "Hermann Löns"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche jährliche Wahl veranstaltet der NABU seit 1971?",
+              "antwort": "Den „Vogel des Jahres“",
+              "falsch": [
+                "Den „Baum des Jahres“",
+                "Die „Blume des Jahres“",
+                "Das „Unwort des Jahres“"
+              ],
+              "erklaerung": "Baum und Blume des Jahres werden von anderen Organisationen gekürt."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Bericht an den Club of Rome erschien 1972?",
+              "antwort": "„Die Grenzen des Wachstums“",
+              "falsch": [
+                "„Der stumme Frühling“",
+                "„Unsere gemeinsame Zukunft“",
+                "„Eine unbequeme Wahrheit“"
+              ],
+              "erklaerung": "„Der stumme Frühling“ von Rachel Carson erschien schon 1962."
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Wo begann Greta Thunberg im August 2018 ihren Schulstreik?",
+              "antwort": "Vor dem schwedischen Reichstag in Stockholm",
+              "falsch": [
+                "Vor dem UN-Hauptquartier in New York",
+                "Vor dem Europaparlament in Brüssel",
+                "Vor dem Rathaus von Göteborg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Amnesty & Menschenrechte",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Amnesty International",
+                "text": "1961 veröffentlichte der britische Anwalt Peter Benenson den Zeitungsartikel „The Forgotten Prisoners“ und gründete daraufhin Amnesty International mit Sitz in London. Amnesty setzt sich besonders für gewaltlose politische Gefangene ein – Menschen, die allein wegen ihrer Überzeugung oder Herkunft inhaftiert sind und Gewalt weder angewendet noch befürwortet haben. Symbol ist eine von Stacheldraht umschlungene Kerze. 1977 erhielt Amnesty den Friedensnobelpreis."
+              },
+              {
+                "ueberschrift": "Human Rights Watch",
+                "text": "Human Rights Watch entstand 1978 als „Helsinki Watch“, um zu überwachen, ob die Staaten des Ostblocks die Menschenrechtszusagen der KSZE-Schlussakte von Helsinki (1975) einhielten. Seit 1988 trägt die Organisation ihren heutigen Namen; ihr Sitz ist New York."
+              },
+              {
+                "ueberschrift": "Presse und Korruption",
+                "text": "Reporter ohne Grenzen wurde 1985 in Frankreich gegründet, hat seinen Sitz in Paris und veröffentlicht jährlich die Rangliste der Pressefreiheit. Transparency International gründete der frühere Weltbank-Manager Peter Eigen 1993 in Berlin. Ihr jährlicher Korruptionswahrnehmungsindex bewertet, wie korrupt der öffentliche Sektor eines Landes wahrgenommen wird."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer gründete 1961 Amnesty International?",
+              "antwort": "Der britische Anwalt Peter Benenson",
+              "falsch": [
+                "Der französische Jurist René Cassin",
+                "Der britische Philosoph Bertrand Russell",
+                "Der indische Anwalt Mahatma Gandhi"
+              ]
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Symbol verwendet Amnesty International?",
+              "antwort": "Eine von Stacheldraht umschlungene Kerze",
+              "falsch": [
+                "Eine weiße Taube mit Ölzweig",
+                "Eine zerbrochene Kette",
+                "Eine erhobene Faust"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie nennt Amnesty Menschen, die allein wegen ihrer Überzeugung inhaftiert sind?",
+              "antwort": "Gewaltlose politische Gefangene",
+              "falsch": [
+                "Kriegsgefangene",
+                "Schutzhäftlinge",
+                "Staatenlose Häftlinge"
+              ],
+              "erklaerung": "Gemeint sind Menschen, die Gewalt weder angewendet noch befürwortet haben (englisch „prisoners of conscience“)."
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Menschenrechtsorganisation erhielt 1977 den Friedensnobelpreis?",
+              "antwort": "Amnesty International",
+              "falsch": [
+                "Human Rights Watch",
+                "Reporter ohne Grenzen",
+                "Transparency International"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Unter welchem Namen wurde Human Rights Watch 1978 gegründet?",
+              "antwort": "Helsinki Watch",
+              "falsch": [
+                "Charta 77",
+                "Freedom House",
+                "Moscow Watch"
+              ],
+              "erklaerung": "Sie sollte überwachen, ob der Ostblock seine Menschenrechtszusagen einhielt."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat Human Rights Watch seinen Sitz?",
+              "antwort": "In New York",
+              "falsch": [
+                "In London",
+                "In Genf",
+                "In Washington"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche Organisation veröffentlicht jährlich die Rangliste der Pressefreiheit?",
+              "antwort": "Reporter ohne Grenzen",
+              "falsch": [
+                "Amnesty International",
+                "Human Rights Watch",
+                "Transparency International"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt wurde Transparency International 1993 gegründet?",
+              "antwort": "In Berlin",
+              "falsch": [
+                "In Brüssel",
+                "In Washington",
+                "In Wien"
+              ],
+              "erklaerung": "Gründer war der frühere Weltbank-Manager Peter Eigen."
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "Was misst der jährliche Index von Transparency International?",
+              "antwort": "Die wahrgenommene Korruption im öffentlichen Sektor",
+              "falsch": [
+                "Die Pressefreiheit in einem Land",
+                "Die Zahl politischer Gefangener",
+                "Die Einhaltung von Umweltstandards"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Sport & Wissenschaft",
+      "haustyp": "observatorium",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Welche Organisation vergibt die Olympischen Spiele?",
+          "antwort": "Das Internationale Olympische Komitee (IOC)."
+        },
+        {
+          "frage": "Wofür ist das CERN bei Genf berühmt?",
+          "antwort": "Für Teilchenphysik – und als Geburtsort des World Wide Web."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "IOC & Olympia",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gründung an der Sorbonne",
+                "text": "Auf Initiative des französischen Pädagogen Pierre de Coubertin wurde am 23. Juni 1894 an der Sorbonne in Paris das Internationale Olympische Komitee (IOC) gegründet. Die ersten Olympischen Spiele der Neuzeit fanden 1896 in Athen statt. Seit 1915 hat das IOC seinen Sitz in Lausanne."
+              },
+              {
+                "ueberschrift": "Ringe und Motto",
+                "text": "Die fünf Ringe, 1913 von Coubertin entworfen, stehen für die fünf Kontinente; zusammen mit dem weißen Grund enthielten ihre Farben nach Coubertins Idee die Farben aller damaligen Nationalflaggen. Das Motto „Citius, altius, fortius“ (schneller, höher, stärker) ergänzte das IOC 2021 um „communiter“ (gemeinsam)."
+              },
+              {
+                "ueberschrift": "Wer ist im IOC?",
+                "text": "IOC-Mitglieder werden nicht von Staaten entsandt, sondern vom IOC selbst gewählt (Kooptation). Sie vertreten das IOC in ihren Ländern, nicht ihre Länder im IOC."
+              },
+              {
+                "ueberschrift": "Doping, Recht, Paralympics",
+                "text": "Die Welt-Anti-Doping-Agentur WADA wurde 1999 gegründet und hat ihren Sitz seit 2002 in Montreal. Als oberstes Schiedsgericht des Sports entscheidet der 1984 gegründete Internationale Sportgerichtshof (CAS) in Lausanne über sportrechtliche Streitfälle. Das Internationale Paralympische Komitee (IPC) hat seinen Sitz in Bonn."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Wo wurde das IOC 1894 gegründet?",
+              "antwort": "An der Sorbonne in Paris",
+              "falsch": [
+                "Im Stadion von Olympia",
+                "Im Crystal Palace in London",
+                "Im Rathaus von Lausanne"
+              ]
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Auf wessen Initiative wurde das IOC gegründet?",
+              "antwort": "Pierre de Coubertin",
+              "falsch": [
+                "Avery Brundage",
+                "Juan Antonio Samaranch",
+                "Carl Diem"
+              ],
+              "erklaerung": "Brundage und Samaranch waren spätere IOC-Präsidenten."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat das IOC seit 1915 seinen Sitz?",
+              "antwort": "In Lausanne",
+              "falsch": [
+                "In Genf",
+                "In Athen",
+                "In Zürich"
+              ]
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Wofür stehen die fünf olympischen Ringe?",
+              "antwort": "Für die fünf Kontinente",
+              "falsch": [
+                "Für die fünf ersten Austragungsorte",
+                "Für fünf olympische Grundwerte",
+                "Für die fünf Gründungsnationen"
+              ],
+              "erklaerung": "Zusammen mit dem weißen Grund sollten die Ringfarben die Farben aller damaligen Nationalflaggen abdecken."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie werden neue IOC-Mitglieder bestimmt?",
+              "antwort": "Das IOC wählt sie selbst",
+              "falsch": [
+                "Die Regierungen entsenden sie",
+                "Die Olympia-Gastgeberländer ernennen sie",
+                "Die UN-Generalversammlung ernennt sie"
+              ],
+              "erklaerung": "Dieses Verfahren heißt Kooptation."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Um welches Wort ergänzte das IOC 2021 das olympische Motto?",
+              "antwort": "„communiter“ (gemeinsam)",
+              "falsch": [
+                "„pacifice“ (friedlich)",
+                "„honeste“ (ehrlich)",
+                "„semper“ (immer)"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Wo hat die Welt-Anti-Doping-Agentur WADA ihren Sitz?",
+              "antwort": "In Montreal",
+              "falsch": [
+                "In Lausanne",
+                "In Köln",
+                "In Genf"
+              ],
+              "erklaerung": "Gegründet 1999 in Lausanne, zog sie 2002 nach Kanada."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das oberste Schiedsgericht des Sports in Lausanne?",
+              "antwort": "Internationaler Sportgerichtshof (CAS)",
+              "falsch": [
+                "Internationaler Gerichtshof (IGH)",
+                "Europäischer Gerichtshof (EuGH)",
+                "FIFA-Berufungskommission"
+              ]
+            },
+            {
+              "id": "g10r1k9",
+              "typ": "karteikarte",
+              "frage": "In welcher deutschen Stadt hat das Internationale Paralympische Komitee seinen Sitz?",
+              "antwort": "In Bonn",
+              "falsch": [
+                "In Düsseldorf",
+                "In Berlin",
+                "In München"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "FIFA, UEFA & Co.",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die FIFA",
+                "text": "Die FIFA wurde am 21. Mai 1904 in Paris von Verbänden aus sieben europäischen Ländern gegründet: Frankreich, Belgien, Dänemark, den Niederlanden, Spanien, Schweden und der Schweiz. England, das Mutterland des modernen Fußballs, trat erst 1905 bei. Seit 1932 sitzt die FIFA in Zürich. Sie hatte etwa 210 Mitgliedsverbände (Stand 2023) und damit mehr Mitglieder als die Vereinten Nationen, weil auch Landesteile und Gebiete wie Schottland oder die Färöer eigene Verbände haben."
+              },
+              {
+                "ueberschrift": "Regeln und Europa",
+                "text": "Die Fußballregeln legt das International Football Association Board (IFAB) fest: Die FIFA hat dort vier Stimmen, die vier britischen Verbände je eine; Änderungen brauchen sechs von acht Stimmen. Die UEFA wurde 1954 in Basel gegründet und hat ihren Sitz in Nyon am Genfersee. Die erste Europameisterschaft gewann 1960 in Frankreich die Sowjetunion."
+              },
+              {
+                "ueberschrift": "Weitere Verbände",
+                "text": "Der Leichtathletik-Weltverband, seit 2019 World Athletics genannt, wurde 1912 in Stockholm gegründet und hat seinen Sitz in Monaco. Der Deutsche Fußball-Bund (DFB) wurde 1900 in Leipzig gegründet; sein Sitz ist Frankfurt am Main."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt wurde die FIFA 1904 gegründet?",
+              "antwort": "In Paris",
+              "falsch": [
+                "In London",
+                "In Zürich",
+                "In Brüssel"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Land fehlte 1904 unter den Gründern der FIFA, obwohl dort der moderne Fußball entstand?",
+              "antwort": "England",
+              "falsch": [
+                "Frankreich",
+                "Dänemark",
+                "Die Schweiz"
+              ],
+              "erklaerung": "England trat erst 1905 bei."
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat die FIFA seit 1932 ihren Sitz?",
+              "antwort": "In Zürich",
+              "falsch": [
+                "In Genf",
+                "In Lausanne",
+                "In Bern"
+              ]
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Wo hat die UEFA ihren Sitz?",
+              "antwort": "In Nyon am Genfersee",
+              "falsch": [
+                "In Basel am Rhein",
+                "In Zürich an der Limmat",
+                "In Luzern am Vierwaldstättersee"
+              ],
+              "erklaerung": "Gegründet wurde die UEFA 1954 in Basel."
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Welches Gremium legt die Fußballregeln fest?",
+              "antwort": "Das International Football Association Board (IFAB)",
+              "falsch": [
+                "Der FIFA-Kongress",
+                "Das UEFA-Exekutivkomitee",
+                "Die Schiedsrichterkommission der FIFA"
+              ],
+              "erklaerung": "Die FIFA hat dort vier Stimmen, die vier britischen Verbände je eine."
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Wer gewann 1960 die erste Fußball-Europameisterschaft?",
+              "antwort": "Die Sowjetunion",
+              "falsch": [
+                "Jugoslawien",
+                "Spanien",
+                "Frankreich"
+              ],
+              "erklaerung": "Im Finale in Paris besiegte sie Jugoslawien."
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Warum zählt die FIFA mehr Mitglieder als die Vereinten Nationen?",
+              "antwort": "Auch Landesteile und Gebiete wie Schottland sind Mitglied",
+              "falsch": [
+                "Jeder Staat darf zwei Verbände anmelden",
+                "Auch große Vereine sind eigene Mitglieder",
+                "Frauen- und Männerverbände zählen getrennt"
+              ]
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Wo hat der Leichtathletik-Weltverband World Athletics seinen Sitz?",
+              "antwort": "In Monaco",
+              "falsch": [
+                "In Stockholm",
+                "In London",
+                "In Lausanne"
+              ],
+              "erklaerung": "Gegründet wurde er 1912 in Stockholm."
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt wurde 1900 der Deutsche Fußball-Bund gegründet?",
+              "antwort": "In Leipzig",
+              "falsch": [
+                "In Frankfurt am Main",
+                "In Berlin",
+                "In Karlsruhe"
+              ],
+              "erklaerung": "Heute hat der DFB seinen Sitz in Frankfurt am Main."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Forschung & Raumfahrt",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "CERN",
+                "text": "Das Europäische Kernforschungszentrum CERN wurde 1954 gegründet und liegt bei Genf direkt an der französisch-schweizerischen Grenze. 1989 schlug der Brite Tim Berners-Lee dort das World Wide Web vor, um Forschungsdaten auszutauschen. Im Teilchenbeschleuniger LHC, einem rund 27 Kilometer langen Ringtunnel, wurde 2012 das Higgs-Boson nachgewiesen."
+              },
+              {
+                "ueberschrift": "ESA und ESO",
+                "text": "Die Europäische Weltraumorganisation ESA wurde 1975 gegründet und hat ihren Hauptsitz in Paris; ihre Satelliten steuert sie vom Kontrollzentrum ESOC in Darmstadt aus. Ariane-Raketen starten vom Weltraumbahnhof Kourou in Französisch-Guayana. Die Europäische Südsternwarte ESO hat ihren Sitz in Garching bei München und betreibt ihre großen Teleskope in Chile, etwa in der Atacama-Wüste."
+              },
+              {
+                "ueberschrift": "Die IAEO",
+                "text": "Die Internationale Atomenergie-Organisation (IAEO, englisch IAEA) geht auf die Rede „Atoms for Peace“ zurück, die US-Präsident Dwight D. Eisenhower 1953 vor der UN-Vollversammlung hielt. Sie wurde 1957 gegründet und hat ihren Sitz in Wien. Mit Kontrollen, den sogenannten Sicherungsmaßnahmen (Safeguards), prüfen ihre Inspektoren, dass Kernmaterial nicht für Waffen abgezweigt wird; dafür erhielt sie 2005 den Friedensnobelpreis."
+              },
+              {
+                "ueberschrift": "Nukleare Sicherheit",
+                "text": "Seit 1990 bewerten IAEO und die Kernenergie-Agentur der OECD die Schwere nuklearer Ereignisse mit der Internationalen Bewertungsskala INES, die von 0 bis 7 reicht. Die Katastrophen von Tschernobyl (1986) und Fukushima (2011) erhielten die Höchststufe 7."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "An welcher Grenze liegt das CERN?",
+              "antwort": "An der französisch-schweizerischen Grenze bei Genf",
+              "falsch": [
+                "An der deutsch-französischen Grenze bei Straßburg",
+                "An der deutsch-schweizerischen Grenze bei Basel",
+                "An der italienisch-schweizerischen Grenze bei Lugano"
+              ]
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Was schlug Tim Berners-Lee 1989 am CERN vor?",
+              "antwort": "Das World Wide Web",
+              "falsch": [
+                "Die E-Mail",
+                "Das Internetprotokoll TCP/IP",
+                "Die erste Suchmaschine"
+              ],
+              "erklaerung": "Das Internet selbst gab es da schon; das Web machte es für alle nutzbar."
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Teilchen wurde 2012 am Teilchenbeschleuniger LHC nachgewiesen?",
+              "antwort": "Das Higgs-Boson",
+              "falsch": [
+                "Das Top-Quark",
+                "Das W-Boson",
+                "Das Neutrino"
+              ],
+              "erklaerung": "Peter Higgs und François Englert erhielten dafür 2013 den Physik-Nobelpreis."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt steht das Satelliten-Kontrollzentrum ESOC der ESA?",
+              "antwort": "In Darmstadt",
+              "falsch": [
+                "In Köln",
+                "In Toulouse",
+                "In Noordwijk"
+              ]
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Wo liegt der Weltraumbahnhof, von dem die Ariane-Raketen starten?",
+              "antwort": "In Kourou in Französisch-Guayana",
+              "falsch": [
+                "In Baikonur in Kasachstan",
+                "In Andøya in Norwegen",
+                "In Cape Canaveral in Florida"
+              ],
+              "erklaerung": "Die Nähe zum Äquator spart Treibstoff beim Start."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "In welchem Land betreibt die Europäische Südsternwarte ESO ihre großen Teleskope?",
+              "antwort": "In Chile",
+              "falsch": [
+                "In Spanien",
+                "In Südafrika",
+                "In Namibia"
+              ],
+              "erklaerung": "Die trockene Atacama-Wüste bietet besonders klare Nächte."
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Skala bewerten IAEO und OECD seit 1990 die Schwere nuklearer Ereignisse?",
+              "antwort": "Mit der INES-Skala",
+              "falsch": [
+                "Mit der Torino-Skala",
+                "Mit der Richter-Skala",
+                "Mit der DEFCON-Skala"
+              ],
+              "erklaerung": "Tschernobyl und Fukushima erhielten die Höchststufe 7."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Auf welche Rede von 1953 geht die IAEO zurück?",
+              "antwort": "Auf Eisenhowers Rede „Atoms for Peace“",
+              "falsch": [
+                "Auf Churchills Rede vom „Eisernen Vorhang“",
+                "Auf Kennedys Rede „Ich bin ein Berliner“",
+                "Auf Trumans Rede zur Truman-Doktrin"
+              ]
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die Kontrollen, mit denen die IAEO prüft, dass kein Kernmaterial für Waffen abgezweigt wird?",
+              "antwort": "Sicherungsmaßnahmen (Safeguards)",
+              "falsch": [
+                "Stresstests",
+                "Strahlenschutzaudits",
+                "Katastrophenschutzübungen"
+              ],
+              "erklaerung": "Für diese Arbeit erhielt die IAEO 2005 den Friedensnobelpreis."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
