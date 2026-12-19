@@ -1,0 +1,3895 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Wordington",
+    "fach": "Englische Vokabeln",
+    "kategorie": "sprachen",
+    "beschreibung": "Nützliche englische Wörter und Redewendungen für Alltag, Arbeit, Studium, Reisen, Medien, Wirtschaft und Politik – plus Idioms und falsche Freunde.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Wortschatz",
+      "rolle": "Hüter des Wörterbuchs",
+      "begruessung": "Welcome – willkommen in Wordington! Hier spricht jedes Haus ein bisschen Englisch.",
+      "sprueche": [
+        "Practice makes perfect!",
+        "Jeden Tag ein paar Wörter – so wächst dein Wortschatz.",
+        "Better late than never."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "barista",
+      "name": "Frieda Feelgood",
+      "rolle": "Barista & Stimmungsdolmetscherin",
+      "begruessung": "Hallo! Bei mir gibt’s Cappuccino – und zu jeder Laune das passende englische Wort.",
+      "sprueche": [
+        "Heute schon ‚thrilled‘ gewesen? Der Milchschaum hilft.",
+        "Ein Flat White gegen jedes ‚overwhelmed‘.",
+        "Erst Koffein, dann Vokabeln – in dieser Reihenfolge."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "fahrradkurier",
+      "name": "Konrad Karriere",
+      "rolle": "Kurier mit Karriereplan",
+      "begruessung": "Tag! Ich liefere Bewerbungen, Protokolle und Kündigungen aus – natürlich alles auf Englisch.",
+      "sprueche": [
+        "Mein Arbeitspensum? Auf Englisch klingt ‚workload‘ gleich doppelt so schwer.",
+        "Überstunden auf dem Rad? Ich nenne das Training.",
+        "Nächster Halt: die ‚promotion‘!"
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "professorin",
+      "name": "Prof. Dr. Thea Thesis",
+      "rolle": "Dozentin für Uni-Englisch",
+      "begruessung": "Willkommen in der Bibliothek! Hier lernen wir Wissenschaftsenglisch – ganz ohne Pauken. Na ja, fast.",
+      "sprueche": [
+        "Aufschieben gilt nicht – auch wenn es auf Englisch so schön klingt.",
+        "Erst die Stichprobe, dann das Urteil.",
+        "Psst – hier verdunstet gerade jemandes Motivation."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "gaertnerin",
+      "name": "Wanda Wanderlust",
+      "rolle": "Gärtnerin und Weltenbummlerin",
+      "begruessung": "Hallo! Zwischen meinen Tomaten wachsen Reisewörter aus aller Welt.",
+      "sprueche": [
+        "Bei Nieselregen gieße ich nie – das erledigt der ‚drizzle‘.",
+        "Mein liebstes Reiseziel? Das Gewächshaus nebenan.",
+        "Wiese, Bach und Klippe – auf Englisch klingt alles nach Abenteuer."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "erfinderin",
+      "name": "Ada Update",
+      "rolle": "Erfinderin mit Dauer-WLAN",
+      "begruessung": "Hi! Mein Labor ist voller Geräte – und jedes hat einen englischen Namen.",
+      "sprueche": [
+        "Kein Empfang? Perfekt zum Vokabellernen.",
+        "Mein Lieblingsbefehl: ‚to unplug‘.",
+        "Ein Bug ist nur ein Feature, das noch keiner verstanden hat."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "barista",
+      "name": "Bettina Bilanz",
+      "rolle": "Barista mit Börsenwissen",
+      "begruessung": "Willkommen! Hier gibt’s Cappuccino und Cashflow – beides frisch gebrüht.",
+      "sprueche": [
+        "Ein „receipt“ ist kein Rezept – merk dir das, bevor du bestellst.",
+        "Zinsen? Bei mir gibt’s nur Zimt.",
+        "Mein Trinkgeldglas heißt „tip jar“. Gern geschehen."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "bibliothekarin",
+      "name": "Dora Debatte",
+      "rolle": "Bibliothekarin des Parlamentsarchivs",
+      "begruessung": "Psst! Hier wird nur flüsternd debattiert – aber gern auf Englisch.",
+      "sprueche": [
+        "„Bill“ ist bei mir kein Name, sondern ein Gesetzentwurf.",
+        "Wahlbeteiligung bei meinen Lesungen? Hundert Prozent.",
+        "Gewaltenteilung heißt „separation of powers“ – ganz ohne Gewalt."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "maskottchen",
+      "name": "Mieze Metapher",
+      "rolle": "Studiokatze und Sammlerin englischer Redewendungen",
+      "begruessung": "Miau! Bei mir regnet es „cats and dogs“ – aber nur Redewendungen.",
+      "sprueche": [
+        "Wer hat die Katze aus dem Sack gelassen? Ich war’s nicht.",
+        "Neun Leben reichen gerade so für alle Idioms.",
+        "Kalte Füße? Komm, setz dich auf mein Kissen."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "handwerker",
+      "name": "Fred Fettnapf",
+      "rolle": "Handwerker, der verwechselte Wörter repariert",
+      "begruessung": "Moin! Hier schrauben wir Wörter auseinander, die nur so tun, als wären sie Freunde.",
+      "sprueche": [
+        "Ein „chef“ kocht – mein Chef heißt „boss“.",
+        "„Gift“? Bei mir gibt’s nur Geschenke.",
+        "Ich werde nie „bekommen“ mit „become“ verwechseln. Nie!"
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "professorin",
+      "name": "Professorin Ella Eloquenz",
+      "rolle": "Sprachforscherin mit Fernrohr für seltene Wörter",
+      "begruessung": "Willkommen in meiner Sternwarte! Hier beobachten wir Wörter, die im Essay besonders hell leuchten.",
+      "sprueche": [
+        "„Nevertheless“ – ein Wort, und dein Argument hat Rückgrat.",
+        "Gehobene Wörter sind wie Sterne: Man braucht nicht alle, aber die richtigen.",
+        "Wer präzise schreibt, muss nicht laut werden."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Alltag & Gefühle",
+      "haustyp": "cafe",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Warum sagt man ‚I’m thrilled‘ statt nur ‚I’m happy‘?",
+          "antwort": "‚Thrilled‘ ist viel stärker: begeistert, ganz aus dem Häuschen."
+        },
+        {
+          "frage": "Was sagt man in den USA statt ‚to queue‘?",
+          "antwort": "‚To stand in line‘ – in der Schlange stehen."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Gefühle & Stimmungen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Starke Gefühle",
+                "text": "‚overwhelmed‘ heißt überwältigt oder überfordert: „I felt overwhelmed by all the emails.“ ‚devastated‘ bedeutet am Boden zerstört: „She was devastated when her dog died.“ ‚thrilled‘ heißt begeistert, überglücklich: „We’re thrilled with our new flat.“"
+              },
+              {
+                "ueberschrift": "Groll und Ratlosigkeit",
+                "text": "‚resentful‘ bedeutet verbittert oder nachtragend – man ärgert sich lange über eine Ungerechtigkeit: „He felt resentful about being ignored.“ ‚puzzled‘ heißt verwirrt oder ratlos: „She looked puzzled by the question.“"
+              },
+              {
+                "ueberschrift": "Dankbar, erleichtert, verlegen",
+                "text": "Dankbar heißt ‚grateful‘ – Vorsicht, ‚graceful‘ bedeutet anmutig: „I’m grateful for your help.“ Erleichtert ist man ‚relieved‘: „We were relieved to hear the news.“ Verlegen oder peinlich berührt heißt ‚embarrassed‘: „I was embarrassed when I forgot his name.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚overwhelmed‘?",
+              "antwort": "überwältigt, überfordert",
+              "falsch": [
+                "übermütig, ausgelassen",
+                "übergangen, ignoriert",
+                "überheblich, arrogant"
+              ],
+              "erklaerung": "„I felt overwhelmed by all the emails.“ – Die vielen E-Mails haben mich überfordert."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚resentful‘?",
+              "antwort": "verbittert, nachtragend",
+              "falsch": [
+                "reumütig, bußfertig",
+                "zurückhaltend, scheu",
+                "erholt, ausgeruht"
+              ]
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚devastated‘ bei Gefühlen?",
+              "antwort": "am Boden zerstört",
+              "falsch": [
+                "hellauf begeistert",
+                "zutiefst gelangweilt",
+                "leicht gereizt"
+              ],
+              "erklaerung": "„She was devastated when her dog died.“"
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚thrilled‘?",
+              "antwort": "begeistert, überglücklich",
+              "falsch": [
+                "verängstigt, schockiert",
+                "gelangweilt, lustlos",
+                "gereizt, genervt"
+              ],
+              "erklaerung": "Nicht an ‚Thriller‘ denken: „I’m thrilled to see you!“ ist pure Freude."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚puzzled‘?",
+              "antwort": "verwirrt, ratlos",
+              "falsch": [
+                "verärgert, wütend",
+                "gelassen, ruhig",
+                "begierig, gespannt"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚dankbar‘ auf Englisch?",
+              "antwort": "grateful",
+              "falsch": [
+                "graceful",
+                "gracious",
+                "greedy"
+              ],
+              "erklaerung": "Achtung: ‚graceful‘ heißt anmutig, nicht dankbar."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚erleichtert‘ auf Englisch?",
+              "antwort": "relieved",
+              "falsch": [
+                "released",
+                "reliant",
+                "revived"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚verlegen, peinlich berührt‘ auf Englisch?",
+              "antwort": "embarrassed",
+              "falsch": [
+                "embraced",
+                "exhausted",
+                "enraged"
+              ],
+              "erklaerung": "Merkhilfe: doppeltes r und doppeltes s – schon die Schreibweise ist peinlich."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Charakter & Wesen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schwierige Typen",
+                "text": "‚stubborn‘ heißt stur oder dickköpfig: „She’s too stubborn to admit she’s wrong.“ ‚nosy‘ (von ‚nose‘) beschreibt jemanden, der aufdringlich neugierig ist und die Nase in fremde Dinge steckt: „Our nosy neighbour reads our post.“"
+              },
+              {
+                "ueberschrift": "Angenehme Menschen",
+                "text": "‚considerate‘ heißt rücksichtsvoll – nicht verwechseln mit ‚considerable‘ (beträchtlich): „It was considerate of you to call.“ ‚outgoing‘ bedeutet kontaktfreudig, gesellig: „He’s very outgoing and loves parties.“ ‚straightforward‘ heißt unkompliziert oder geradlinig: „She’s a straightforward person – no games.“"
+              },
+              {
+                "ueberschrift": "Gute Eigenschaften auf Englisch",
+                "text": "Zuverlässig heißt ‚reliable‘: „He’s the most reliable colleague I know.“ Großzügig heißt ‚generous‘: „Thank you for your generous gift.“ Gewissenhaft heißt ‚conscientious‘ – darin steckt ‚conscience‘ (Gewissen): „She’s a conscientious student.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚stubborn‘?",
+              "antwort": "stur, dickköpfig",
+              "falsch": [
+                "schüchtern, gehemmt",
+                "gesprächig, redselig",
+                "sparsam, geizig"
+              ],
+              "erklaerung": "„She’s too stubborn to admit she’s wrong.“"
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚considerate‘?",
+              "antwort": "rücksichtsvoll",
+              "falsch": [
+                "beträchtlich",
+                "ehrgeizig",
+                "wankelmütig"
+              ],
+              "erklaerung": "Nicht verwechseln: ‚considerable‘ heißt beträchtlich."
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚outgoing‘ als Charaktereigenschaft?",
+              "antwort": "kontaktfreudig, gesellig",
+              "falsch": [
+                "verschlossen, wortkarg",
+                "ausgelaugt, erschöpft",
+                "launisch, unberechenbar"
+              ]
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚nosy‘?",
+              "antwort": "aufdringlich neugierig",
+              "falsch": [
+                "laut und lärmend",
+                "leicht verschnupft",
+                "hochnäsig, eingebildet"
+              ],
+              "erklaerung": "‚Nosy‘ kommt von ‚nose‘ – jemand steckt seine Nase in fremde Angelegenheiten."
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚straightforward‘ bei einem Menschen?",
+              "antwort": "unkompliziert, geradlinig",
+              "falsch": [
+                "vorlaut, frech",
+                "rückständig, altmodisch",
+                "hinterlistig, verschlagen"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚zuverlässig‘ auf Englisch?",
+              "antwort": "reliable",
+              "falsch": [
+                "relatable",
+                "liable",
+                "relevant"
+              ],
+              "erklaerung": "Achtung: ‚liable‘ heißt haftbar."
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚großzügig‘ auf Englisch?",
+              "antwort": "generous",
+              "falsch": [
+                "genuine",
+                "gorgeous",
+                "generic"
+              ]
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚gewissenhaft‘ auf Englisch?",
+              "antwort": "conscientious",
+              "falsch": [
+                "conscious",
+                "contentious",
+                "conspicuous"
+              ],
+              "erklaerung": "Darin steckt ‚conscience‘ (Gewissen) – nicht ‚conscious‘ (bewusst)."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Haushalt & Erledigungen",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Zu Hause",
+                "text": "‚chores‘ sind Hausarbeiten oder lästige Pflichten: „I do the chores on Saturdays.“ ‚leftovers‘ sind Essensreste: „We had the leftovers for lunch.“ Aufräumen heißt ‚to tidy up‘: „Please tidy up your room.“"
+              },
+              {
+                "ueberschrift": "Unterwegs im Alltag",
+                "text": "‚to run errands‘ heißt Besorgungen erledigen – Post, Apotheke, Reinigung: „I have to run some errands in town.“ ‚commute‘ ist der tägliche Arbeitsweg: „My commute takes 40 minutes by train.“ ‚groceries‘ sind Lebensmittel bzw. Lebensmitteleinkäufe: „Can you help me carry the groceries?“"
+              },
+              {
+                "ueberschrift": "Morgens und in der Schlange",
+                "text": "Verschlafen heißt ‚to oversleep‘ – ‚to sleep over‘ bedeutet dagegen bei jemandem übernachten: „I overslept and missed the bus.“ Schlange stehen heißt im britischen Englisch ‚to queue‘, im amerikanischen ‚to stand in line‘: „We queued for an hour.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚chores‘?",
+              "antwort": "Hausarbeiten",
+              "falsch": [
+                "Chorproben",
+                "Ausreden",
+                "Gartenmöbel"
+              ],
+              "erklaerung": "„I do the chores on Saturdays.“"
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚leftovers‘?",
+              "antwort": "Essensreste",
+              "falsch": [
+                "Linkshänder",
+                "Vorspeisen",
+                "Wechselgeld"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to run errands‘?",
+              "antwort": "Besorgungen erledigen",
+              "falsch": [
+                "Fehler machen",
+                "joggen gehen",
+                "Ausreden erfinden"
+              ],
+              "erklaerung": "Klingt nach Laufen, meint aber Erledigungen wie Post, Apotheke oder Reinigung."
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚commute‘ als Nomen?",
+              "antwort": "der tägliche Arbeitsweg",
+              "falsch": [
+                "die Gemeinde",
+                "die Kündigung",
+                "der Mitbewohner"
+              ],
+              "erklaerung": "„My commute takes 40 minutes by train.“"
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚groceries‘?",
+              "antwort": "Lebensmittel",
+              "falsch": [
+                "Gartengeräte",
+                "Grußkarten",
+                "Eisenwaren"
+              ],
+              "erklaerung": "Der ‚grocer‘ ist der Lebensmittelhändler."
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚verschlafen‘ (zu lange schlafen) auf Englisch?",
+              "antwort": "to oversleep",
+              "falsch": [
+                "to sleep over",
+                "to overlook",
+                "to overdo"
+              ],
+              "erklaerung": "‚To sleep over‘ heißt dagegen: bei jemandem übernachten."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚aufräumen‘ auf Englisch?",
+              "antwort": "to tidy up",
+              "falsch": [
+                "to tie up",
+                "to make up",
+                "to tear up"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Schlange stehen‘ im britischen Englisch?",
+              "antwort": "to queue",
+              "falsch": [
+                "to cue",
+                "to snake",
+                "to row"
+              ],
+              "erklaerung": "Im amerikanischen Englisch sagt man ‚to stand in line‘."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Arbeit & Beruf",
+      "haustyp": "studiohaus",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist der Unterschied zwischen ‚to resign‘ und ‚to be made redundant‘?",
+          "antwort": "Wer ‚resigns‘, kündigt selbst; wer ‚made redundant‘ wird, verliert die Stelle, weil sie wegfällt."
+        },
+        {
+          "frage": "Wie heißt der Lebenslauf im amerikanischen Englisch?",
+          "antwort": "‚Résumé‘ – in Großbritannien sagt man ‚CV‘."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Bewerbung & Jobsuche",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Stellensuche",
+                "text": "Eine ‚vacancy‘ ist eine offene Stelle – im Hotel heißt ‚No vacancies‘ „Keine Zimmer frei“: „There’s a vacancy in our sales team.“ Ein ‚applicant‘ ist ein Bewerber oder eine Bewerberin: „We had 50 applicants for the job.“ Der Lebenslauf heißt im britischen Englisch ‚CV‘ (curriculum vitae), im amerikanischen meist ‚résumé‘: „Please send your CV.“"
+              },
+              {
+                "ueberschrift": "Der Auswahlprozess",
+                "text": "‚to be shortlisted‘ heißt in die engere Auswahl kommen: „She was shortlisted for the job.“ Das Vorstellungsgespräch ist das ‚job interview‘: „My job interview is on Monday.“ ‚to hire‘ bedeutet einstellen (in Großbritannien auch mieten): „The company hired ten new staff.“"
+              },
+              {
+                "ueberschrift": "Der Einstieg",
+                "text": "Ein Praktikum heißt ‚internship‘, der Praktikant ‚intern‘: „I did an internship in London.“ ‚probation period‘ (auch ‚probationary period‘) ist die Probezeit im Job – im Strafrecht heißt ‚probation‘ dagegen Bewährung: „The probation period is six months.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚vacancy‘ auf dem Arbeitsmarkt?",
+              "antwort": "offene Stelle",
+              "falsch": [
+                "Urlaubsanspruch",
+                "Gehaltserhöhung",
+                "Betriebsferien"
+              ],
+              "erklaerung": "Im Hotel heißt ‚No vacancies‘: Keine Zimmer frei."
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚applicant‘?",
+              "antwort": "Bewerber(in)",
+              "falsch": [
+                "Anwender(in)",
+                "Auszubildende(r)",
+                "Personalchef(in)"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to hire‘ in Bezug auf Personal?",
+              "antwort": "einstellen",
+              "falsch": [
+                "entlassen",
+                "befördern",
+                "versetzen"
+              ],
+              "erklaerung": "In Großbritannien heißt ‚to hire a car‘ auch: ein Auto mieten."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to be shortlisted‘?",
+              "antwort": "in die engere Auswahl kommen",
+              "falsch": [
+                "auf die Warteliste kommen",
+                "kurzfristig absagen",
+                "kurz eingearbeitet werden"
+              ]
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚probation period‘ im Job?",
+              "antwort": "Probezeit",
+              "falsch": [
+                "Kündigungsfrist",
+                "Gleitzeit",
+                "Bewerbungsfrist"
+              ],
+              "erklaerung": "Im Strafrecht heißt ‚probation‘ dagegen Bewährung."
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Lebenslauf‘ im britischen Englisch?",
+              "antwort": "CV",
+              "falsch": [
+                "cover letter",
+                "HR",
+                "reference"
+              ],
+              "erklaerung": "‚CV‘ steht für ‚curriculum vitae‘; in den USA sagt man meist ‚résumé‘."
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Vorstellungsgespräch‘ auf Englisch?",
+              "antwort": "job interview",
+              "falsch": [
+                "job introduction",
+                "job presentation",
+                "job hearing"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Praktikum‘ auf Englisch?",
+              "antwort": "internship",
+              "falsch": [
+                "practice",
+                "apprenticeship",
+                "internment"
+              ],
+              "erklaerung": "Wer ein Praktikum macht, ist ‚an intern‘; ‚apprenticeship‘ ist eine Lehre."
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Arbeitsalltag im Büro",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Pensum und Zuständigkeit",
+                "text": "‚workload‘ ist das Arbeitspensum: „My workload has doubled this year.“ ‚to be in charge of‘ heißt zuständig sein für: „Who is in charge of the project?“ Der oder die ‚supervisor‘ ist der oder die Vorgesetzte: „Ask your supervisor for permission.“"
+              },
+              {
+                "ueberschrift": "Meetings",
+                "text": "Die Tagesordnung einer Sitzung heißt ‚agenda‘: „What’s on the agenda today?“ ‚minutes‘ ist das Sitzungsprotokoll: „Could you take the minutes?“ ‚to postpone‘ heißt verschieben oder vertagen: „The meeting was postponed until Friday.“"
+              },
+              {
+                "ueberschrift": "Wenn es zu viel wird",
+                "text": "Überstunden heißen ‚overtime‘ – nicht ‚extra time‘, das ist die Verlängerung im Sport: „I worked ten hours overtime last week.“ Sich krankmelden heißt ‚to call in sick‘: „She called in sick this morning.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚workload‘?",
+              "antwort": "Arbeitspensum",
+              "falsch": [
+                "Arbeitsvertrag",
+                "Arbeitszeugnis",
+                "Arbeitsweg"
+              ],
+              "erklaerung": "„My workload has doubled this year.“"
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚minutes‘ im Zusammenhang mit einer Sitzung?",
+              "antwort": "Sitzungsprotokoll",
+              "falsch": [
+                "Redezeit",
+                "Kaffeepause",
+                "Tagesordnung"
+              ],
+              "erklaerung": "„Could you take the minutes today?“ – Kannst du heute Protokoll führen?"
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚supervisor‘ am Arbeitsplatz?",
+              "antwort": "Vorgesetzte(r)",
+              "falsch": [
+                "Berater(in)",
+                "Praktikant(in)",
+                "Mitarbeiter(in)"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to be in charge of‘?",
+              "antwort": "zuständig sein für",
+              "falsch": [
+                "angeklagt sein wegen",
+                "belastet sein mit",
+                "bezahlen müssen für"
+              ],
+              "erklaerung": "„Who is in charge of the project?“"
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to postpone‘?",
+              "antwort": "verschieben, vertagen",
+              "falsch": [
+                "absagen, streichen",
+                "vorziehen, beschleunigen",
+                "nachsenden, weiterleiten"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Überstunden‘ auf Englisch?",
+              "antwort": "overtime",
+              "falsch": [
+                "overhours",
+                "overwork",
+                "extra time"
+              ],
+              "erklaerung": "‚Extra time‘ ist die Verlängerung im Sport."
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚sich krankmelden‘ auf Englisch?",
+              "antwort": "to call in sick",
+              "falsch": [
+                "to call it a day",
+                "to call the shots",
+                "to call off"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Tagesordnung‘ (einer Sitzung) auf Englisch?",
+              "antwort": "agenda",
+              "falsch": [
+                "diary",
+                "minutes",
+                "record"
+              ],
+              "erklaerung": "„What’s on the agenda today?“"
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Karriere & Wechsel",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gehen oder gehen müssen",
+                "text": "‚to resign‘ heißt (selbst) kündigen: „She resigned after ten years.“ ‚to be made redundant‘ (britisch) heißt betriebsbedingt entlassen werden – die Stelle fällt weg: „200 workers were made redundant.“ ‚to be headhunted‘ heißt abgeworben werden: „He was headhunted by a rival firm.“"
+              },
+              {
+                "ueberschrift": "Andere Wege",
+                "text": "Ein ‚freelancer‘ ist ein Freiberufler oder eine Freiberuflerin: „As a freelancer, I choose my clients.“ Selbstständig (beruflich) heißt ‚self-employed‘: „My father has been self-employed for years.“ ‚parental leave‘ ist die Elternzeit: „She’s on parental leave until May.“"
+              },
+              {
+                "ueberschrift": "Aufstieg und Abschied",
+                "text": "Eine Beförderung im Beruf heißt ‚promotion‘ – nicht ‚transport‘: „She got a promotion to head of marketing.“ Der Ruhestand heißt ‚retirement‘: „He’s looking forward to his retirement.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to resign‘ im Job?",
+              "antwort": "selbst kündigen",
+              "falsch": [
+                "erneut unterschreiben",
+                "entlassen werden",
+                "sich neu bewerben"
+              ],
+              "erklaerung": "„She resigned after ten years.“"
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to be made redundant‘ (britisch)?",
+              "antwort": "betriebsbedingt entlassen werden",
+              "falsch": [
+                "überflüssige Arbeit machen müssen",
+                "zur Wiederholung verpflichtet werden",
+                "befristet eingestellt werden"
+              ],
+              "erklaerung": "Die Stelle selbst fällt weg – anders als bei ‚to be fired‘, wo jemand persönlich entlassen wird, etwa wegen Fehlverhaltens."
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to be headhunted‘?",
+              "antwort": "abgeworben werden",
+              "falsch": [
+                "gemobbt werden",
+                "überwacht werden",
+                "versetzt werden"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚freelancer‘?",
+              "antwort": "Freiberufler(in)",
+              "falsch": [
+                "Ehrenamtliche(r)",
+                "Freigänger(in)",
+                "Teilzeitkraft"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚parental leave‘?",
+              "antwort": "Elternzeit",
+              "falsch": [
+                "Elternabend",
+                "Elternbeirat",
+                "Erziehungsberatung"
+              ],
+              "erklaerung": "„She’s on parental leave until May.“"
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Beförderung‘ (im Beruf) auf Englisch?",
+              "antwort": "promotion",
+              "falsch": [
+                "transport",
+                "transfer",
+                "raise"
+              ],
+              "erklaerung": "‚Transport‘ wäre die Beförderung von Waren; ‚transfer‘ ist eine Versetzung."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Ruhestand‘ auf Englisch?",
+              "antwort": "retirement",
+              "falsch": [
+                "retreat",
+                "retention",
+                "rest period"
+              ]
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚selbstständig‘ (beruflich) auf Englisch?",
+              "antwort": "self-employed",
+              "falsch": [
+                "self-made",
+                "unemployed",
+                "self-centred"
+              ],
+              "erklaerung": "„My father has been self-employed for years.“"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Studium & Wissenschaft",
+      "haustyp": "bibliothek",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Was macht jemand, der vor einer Prüfung ‚crams‘?",
+          "antwort": "Er oder sie paukt in letzter Minute möglichst viel Stoff."
+        },
+        {
+          "frage": "Warum passt ‚gravity‘ so gut zur Schwerkraft?",
+          "antwort": "Es stammt vom lateinischen ‚gravis‘ – schwer."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Rund ums Studium",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vom Einschreiben zum Abschluss",
+                "text": "‚to enrol‘ (amerikanisch ‚to enroll‘) heißt sich einschreiben: „I enrolled at Leeds University.“ ‚to graduate‘ bedeutet einen Studienabschluss machen: „She graduated in law last year.“ Die Abschlussarbeit heißt ‚thesis‘ (oft auch ‚dissertation‘): „He’s writing his thesis on bees.“"
+              },
+              {
+                "ueberschrift": "Lernen – oder auch nicht",
+                "text": "‚to cram‘ heißt pauken oder büffeln: „We crammed all night for the exam.“ ‚to procrastinate‘ heißt Aufgaben aufschieben: „Stop procrastinating and start your essay!“ Die Note heißt im britischen Englisch ‚mark‘, im amerikanischen ‚grade‘: „I got a good mark in maths.“"
+              },
+              {
+                "ueberschrift": "Wohnen und Finanzieren",
+                "text": "‚halls of residence‘ (britisch) ist das Studentenwohnheim, in den USA ‚dorm‘: „First-year students live in halls of residence.“ Ein Stipendium, etwa für gute Leistungen, heißt ‚scholarship‘: „She won a scholarship to Oxford.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to enrol‘ (amerikanisch: ‚to enroll‘) an einer Uni?",
+              "antwort": "sich einschreiben",
+              "falsch": [
+                "sich exmatrikulieren",
+                "sich beurlauben lassen",
+                "das Fach wechseln"
+              ]
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to graduate‘?",
+              "antwort": "einen Abschluss machen",
+              "falsch": [
+                "eine Klasse wiederholen",
+                "einen Kurs belegen",
+                "ein Studium abbrechen"
+              ],
+              "erklaerung": "„She graduated in law last year.“"
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to cram‘ vor einer Prüfung?",
+              "antwort": "pauken, büffeln",
+              "falsch": [
+                "schummeln, abschreiben",
+                "durchfallen, versagen",
+                "schwänzen, blaumachen"
+              ],
+              "erklaerung": "‚Cram‘ heißt auch hineinstopfen – man stopft den Stoff in den Kopf."
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to procrastinate‘?",
+              "antwort": "Aufgaben aufschieben",
+              "falsch": [
+                "Aufgaben vorziehen",
+                "Aufgaben verteilen",
+                "Aufgaben verweigern"
+              ],
+              "erklaerung": "„Stop procrastinating and start your essay!“"
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚halls of residence‘ (britisch)?",
+              "antwort": "Studentenwohnheim",
+              "falsch": [
+                "Hörsaalgebäude",
+                "Mensa",
+                "Gästehaus"
+              ],
+              "erklaerung": "In den USA sagt man ‚dorm‘ (von ‚dormitory‘)."
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Abschlussarbeit‘ (z. B. Bachelorarbeit) auf Englisch?",
+              "antwort": "thesis",
+              "falsch": [
+                "thesaurus",
+                "final exam",
+                "transcript"
+              ],
+              "erklaerung": "Auch ‚dissertation‘ ist üblich, vor allem in Großbritannien."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Stipendium‘ (z. B. für gute Leistungen) auf Englisch?",
+              "antwort": "scholarship",
+              "falsch": [
+                "sponsorship",
+                "tuition",
+                "allowance"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Note‘ (Bewertung einer Arbeit) im britischen Englisch?",
+              "antwort": "mark",
+              "falsch": [
+                "note",
+                "rank",
+                "sign"
+              ],
+              "erklaerung": "Im amerikanischen Englisch sagt man ‚grade‘."
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Forschung & Methoden",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Eine Studie planen",
+                "text": "Ein Ansatz oder eine Herangehensweise heißt ‚approach‘: „We need a new approach.“ ‚to conduct a study‘ heißt eine Studie durchführen: „The team conducted a study on sleep.“ Ein ‚survey‘ ist eine Umfrage oder Erhebung: „A survey of 1,000 people was carried out.“"
+              },
+              {
+                "ueberschrift": "Daten und Ergebnisse",
+                "text": "Ein ‚sample‘ ist in der Statistik eine Stichprobe (im Alltag auch eine Warenprobe): „The sample was too small.“ Genau im Sinne von zutreffend und fehlerfrei heißt ‚accurate‘: „The measurements were very accurate.“ ‚findings‘ sind Ergebnisse oder Erkenntnisse einer Forschung: „The findings were published in May.“"
+              },
+              {
+                "ueberschrift": "Prüfen und Begutachten",
+                "text": "Untersuchen oder erforschen heißt ‚to investigate‘: „Scientists are investigating the cause.“ ‚peer review‘ ist die Begutachtung durch Fachkollegen, bevor eine Studie erscheint: „The paper passed peer review.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to conduct a study‘?",
+              "antwort": "eine Studie durchführen",
+              "falsch": [
+                "eine Studie widerlegen",
+                "eine Studie veröffentlichen",
+                "eine Studie finanzieren"
+              ],
+              "erklaerung": "„The team conducted a study on sleep.“"
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚findings‘ in der Forschung?",
+              "antwort": "Ergebnisse, Erkenntnisse",
+              "falsch": [
+                "Fundsachen, Fundstücke",
+                "Fördermittel, Zuschüsse",
+                "Fachbegriffe, Termini"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚survey‘ in der Forschung?",
+              "antwort": "Umfrage, Erhebung",
+              "falsch": [
+                "Überleben, Fortbestand",
+                "Überwachung, Bespitzelung",
+                "Nachtrag, Ergänzung"
+              ]
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚sample‘ in der Statistik?",
+              "antwort": "Stichprobe",
+              "falsch": [
+                "Mittelwert",
+                "Fehlerquote",
+                "Grundgesamtheit"
+              ],
+              "erklaerung": "Im Alltag ist ein ‚sample‘ auch eine Warenprobe."
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚peer review‘?",
+              "antwort": "Begutachtung durch Fachkollegen",
+              "falsch": [
+                "Prüfung durch die Ethikkommission",
+                "Bewertung durch Studierende",
+                "Rückblick auf frühere Studien"
+              ],
+              "erklaerung": "‚Peers‘ sind Gleichrangige – hier Fachleute desselben Gebiets."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚genau‘ im Sinne von ‚zutreffend, fehlerfrei‘ auf Englisch?",
+              "antwort": "accurate",
+              "falsch": [
+                "accustomed",
+                "adequate",
+                "acute"
+              ],
+              "erklaerung": "„The measurements were very accurate.“ – ‚precise‘ heißt dagegen eher präzise, also fein und exakt."
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Ansatz‘ (Herangehensweise) auf Englisch?",
+              "antwort": "approach",
+              "falsch": [
+                "attempt",
+                "appendix",
+                "setting"
+              ],
+              "erklaerung": "„We need a new approach.“"
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚untersuchen‘ (z. B. eine Ursache, einen Fall) auf Englisch?",
+              "antwort": "to investigate",
+              "falsch": [
+                "to invest",
+                "to instigate",
+                "to invigorate"
+              ],
+              "erklaerung": "‚To instigate‘ heißt anstiften, ‚to invest‘ investieren."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Naturwissenschaft",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Stoffe verändern sich",
+                "text": "‚to dissolve‘ heißt sich auflösen: „Sugar dissolves in water.“ ‚to evaporate‘ bedeutet verdunsten: „The puddles evaporated in the sun.“ Der Siedepunkt heißt ‚boiling point‘: „Water’s boiling point is 100 °C at sea level.“"
+              },
+              {
+                "ueberschrift": "Kräfte und Strom",
+                "text": "Die Schwerkraft heißt ‚gravity‘ (von lateinisch ‚gravis‘, schwer): „Gravity keeps the Moon in orbit.“ Sich ausdehnen heißt ‚to expand‘ – nicht ‚to expend‘ (aufwenden): „Metals expand when heated.“ Ein ‚conductor‘ ist in der Physik ein elektrischer Leiter, in der Musik ein Dirigent: „Copper is a good conductor.“"
+              },
+              {
+                "ueberschrift": "Zerfall und genaues Hinsehen",
+                "text": "‚to decay‘ heißt zerfallen oder verrotten: „The leaves decay over the winter.“ Ein ‚magnifying glass‘ ist eine Lupe: „She examined the insect with a magnifying glass.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to dissolve‘ in der Chemie?",
+              "antwort": "sich auflösen",
+              "falsch": [
+                "schmelzen",
+                "gefrieren",
+                "sich absetzen"
+              ],
+              "erklaerung": "„Sugar dissolves in water.“"
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to evaporate‘?",
+              "antwort": "verdunsten",
+              "falsch": [
+                "kondensieren",
+                "versickern",
+                "gerinnen"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚conductor‘ in der Physik?",
+              "antwort": "elektrischer Leiter",
+              "falsch": [
+                "elektrischer Isolator",
+                "elektrischer Widerstand",
+                "elektrischer Schalter"
+              ],
+              "erklaerung": "In der Musik ist der ‚conductor‘ der Dirigent."
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to decay‘?",
+              "antwort": "zerfallen, verrotten",
+              "falsch": [
+                "gedeihen, wachsen",
+                "verzögern, aufhalten",
+                "entschlüsseln, dekodieren"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚magnifying glass‘?",
+              "antwort": "Lupe",
+              "falsch": [
+                "Reagenzglas",
+                "Prisma",
+                "Fernrohr"
+              ],
+              "erklaerung": "‚To magnify‘ heißt vergrößern."
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Schwerkraft‘ auf Englisch?",
+              "antwort": "gravity",
+              "falsch": [
+                "friction",
+                "pressure",
+                "gravel"
+              ],
+              "erklaerung": "Von lateinisch ‚gravis‘ – schwer."
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚sich ausdehnen‘ auf Englisch?",
+              "antwort": "to expand",
+              "falsch": [
+                "to expend",
+                "to explode",
+                "to expose"
+              ],
+              "erklaerung": "Nicht verwechseln: ‚to expend‘ heißt aufwenden."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Siedepunkt‘ auf Englisch?",
+              "antwort": "boiling point",
+              "falsch": [
+                "melting point",
+                "freezing point",
+                "dew point"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Reisen & Natur",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Woher kommt das Wort ‚customs‘ für den Zoll?",
+          "antwort": "Von ‚custom‘ (Brauch): Gemeint waren die üblichen, gewohnheitsmäßig erhobenen Abgaben."
+        },
+        {
+          "frage": "Was sagt man in den USA statt ‚return ticket‘?",
+          "antwort": "‚Round-trip ticket‘ – eine Hin- und Rückfahrkarte."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Unterwegs",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Reise planen",
+                "text": "Ein ‚itinerary‘ ist eine Reiseroute oder ein Reiseplan: „Our itinerary includes Rome and Florence.“ Die ‚destination‘ ist das Reiseziel: „Lisbon is a popular destination.“ Die Unterkunft heißt ‚accommodation‘ – mit doppeltem c und doppeltem m: „We booked accommodation near the beach.“"
+              },
+              {
+                "ueberschrift": "Am Flughafen",
+                "text": "Die Bordkarte heißt ‚boarding pass‘: „Please show your boarding pass.“ ‚customs‘ ist der Zoll (im Alltag auch Bräuche): „We went through customs quickly.“ Ein ‚layover‘ (vor allem amerikanisch, britisch oft ‚stopover‘) ist ein Zwischenstopp beim Umsteigen; eine Verspätung heißt ‚delay‘: „After a long layover in Dubai, we faced another delay.“"
+              },
+              {
+                "ueberschrift": "Mit der Bahn",
+                "text": "Ein ‚return ticket‘ ist im britischen Englisch eine Hin- und Rückfahrkarte, eine einfache Fahrt heißt ‚single‘: „A return ticket to York, please.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚itinerary‘?",
+              "antwort": "Reiseroute, Reiseplan",
+              "falsch": [
+                "Reisekasse, Reisebudget",
+                "Reisebüro, Reiseagentur",
+                "Reisebericht, Reisetagebuch"
+              ],
+              "erklaerung": "„Our itinerary includes Rome and Florence.“"
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚layover‘ bei einer Flugreise?",
+              "antwort": "Zwischenstopp",
+              "falsch": [
+                "Überbuchung",
+                "Rückflug",
+                "Gepäckablage"
+              ],
+              "erklaerung": "‚Layover‘ ist vor allem amerikanisch; im britischen Englisch sagt man oft ‚stopover‘."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚customs‘ am Flughafen?",
+              "antwort": "der Zoll",
+              "falsch": [
+                "die Passkontrolle",
+                "die Gepäckausgabe",
+                "das Fundbüro"
+              ],
+              "erklaerung": "Im Alltag heißen ‚customs‘ auch Bräuche oder Sitten."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚destination‘?",
+              "antwort": "Reiseziel",
+              "falsch": [
+                "Ausgangspunkt",
+                "Reiseanlass",
+                "Rastplatz"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚return ticket‘ im britischen Englisch?",
+              "antwort": "Hin- und Rückfahrkarte",
+              "falsch": [
+                "einfache Fahrkarte",
+                "Rückerstattung des Fahrpreises",
+                "Umtauschbeleg"
+              ],
+              "erklaerung": "Eine einfache Fahrt heißt ‚a single (ticket)‘."
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Unterkunft‘ auf Englisch?",
+              "antwort": "accommodation",
+              "falsch": [
+                "accomplishment",
+                "acquaintance",
+                "admission"
+              ],
+              "erklaerung": "Merkhilfe: doppeltes c, doppeltes m – das Wort bietet Platz für viele Buchstaben. Im amerikanischen Englisch oft im Plural: ‚accommodations‘."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Verspätung‘ auf Englisch?",
+              "antwort": "delay",
+              "falsch": [
+                "detour",
+                "relay",
+                "lapse"
+              ],
+              "erklaerung": "‚Detour‘ ist eine Umleitung."
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Bordkarte‘ auf Englisch?",
+              "antwort": "boarding pass",
+              "falsch": [
+                "board card",
+                "flight card",
+                "on-board pass"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Landschaften",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "An der Küste",
+                "text": "Eine ‚cliff‘ ist eine Klippe oder Felswand: „The cliffs of Dover are white.“ Das gängige Wort für eine Bucht ist ‚bay‘: „We swam in a quiet bay.“ Ebbe und Flut, die Gezeiten, heißen ‚the tides‘ – nicht ‚tidings‘ (Nachrichten): „Check the tides before you walk on the beach.“"
+              },
+              {
+                "ueberschrift": "Im Binnenland",
+                "text": "Ein ‚stream‘ ist ein Bach: „A small stream runs through the village.“ Ein ‚swamp‘ ist ein Sumpf: „Alligators live in the swamp.“ Eine ‚meadow‘ ist eine Wiese: „Cows were grazing in the meadow.“"
+              },
+              {
+                "ueberschrift": "Im Gebirge",
+                "text": "Ein ‚slope‘ ist ein Hang oder Abhang: „We skied down the slope.“ Eine Höhle heißt ‚cave‘ – nicht ‚cove‘, das ist eine kleine Bucht: „Bats sleep in the cave.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚cliff‘?",
+              "antwort": "Klippe, Felswand",
+              "falsch": [
+                "Brandung, Gischt",
+                "Geröll, Schutt",
+                "Sandbank, Untiefe"
+              ],
+              "erklaerung": "„The cliffs of Dover are white.“"
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚stream‘ in der Natur?",
+              "antwort": "Bach",
+              "falsch": [
+                "Teich",
+                "Wasserfall",
+                "Quelle"
+              ],
+              "erklaerung": "Im Internet heißt ‚to stream‘ dagegen übertragen."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚slope‘ in der Landschaft?",
+              "antwort": "Hang, Abhang",
+              "falsch": [
+                "Senke, Mulde",
+                "Schlucht, Klamm",
+                "Ebene, Flachland"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚swamp‘?",
+              "antwort": "Sumpf",
+              "falsch": [
+                "Schwamm",
+                "Steppe",
+                "Düne"
+              ],
+              "erklaerung": "„Alligators live in the swamp.“"
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚meadow‘?",
+              "antwort": "Wiese",
+              "falsch": [
+                "Acker",
+                "Heide",
+                "Moor"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Höhle‘ auf Englisch?",
+              "antwort": "cave",
+              "falsch": [
+                "cove",
+                "cage",
+                "cellar"
+              ],
+              "erklaerung": "Vorsicht: ‚cove‘ ist eine kleine Bucht."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie lautet das gängige englische Wort für ‚Bucht‘?",
+              "antwort": "bay",
+              "falsch": [
+                "bank",
+                "beach",
+                "basin"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Gezeiten, Ebbe und Flut‘ auf Englisch?",
+              "antwort": "the tides",
+              "falsch": [
+                "the waves",
+                "the currents",
+                "the tidings"
+              ],
+              "erklaerung": "‚Tidings‘ ist ein altes Wort für Nachrichten."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Wetter & Umwelt",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vom Niesel bis zur Dürre",
+                "text": "‚drizzle‘ ist Nieselregen: „It’s only drizzle – you won’t need an umbrella.“ Hagel heißt ‚hail‘, ein Gewitter ‚thunderstorm‘: „The thunderstorm brought heavy hail.“ ‚drought‘ (gesprochen wie ‚draut‘) ist eine Dürre: „The drought destroyed the harvest.“"
+              },
+              {
+                "ueberschrift": "Tiere schützen",
+                "text": "‚wildlife‘ ist die Tierwelt, also wildlebende Tiere: „The park is rich in wildlife.“ ‚endangered‘ heißt vom Aussterben bedroht: „Many sea turtles are endangered.“"
+              },
+              {
+                "ueberschrift": "Die Umwelt sauber halten",
+                "text": "Verschmutzen heißt ‚to pollute‘ – nicht ‚to pollinate‘ (bestäuben): „Factories polluted the river.“ ‚litter‘ ist achtlos weggeworfener Müll: „Please don’t drop litter.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚drought‘?",
+              "antwort": "Dürre",
+              "falsch": [
+                "Durchzug",
+                "Überschwemmung",
+                "Kälteeinbruch"
+              ],
+              "erklaerung": "Aussprache: ‚draut‘ – reimt sich auf ‚out‘."
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚drizzle‘?",
+              "antwort": "Nieselregen",
+              "falsch": [
+                "Schneeregen",
+                "Platzregen",
+                "Raureif"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚wildlife‘?",
+              "antwort": "Tierwelt",
+              "falsch": [
+                "Nachtleben",
+                "Wildnis",
+                "Jagdrevier"
+              ],
+              "erklaerung": "„The park is rich in wildlife.“"
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚endangered‘ bei Tierarten?",
+              "antwort": "vom Aussterben bedroht",
+              "falsch": [
+                "bereits ausgestorben",
+                "gefährlich für Menschen",
+                "neu entdeckt"
+              ]
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚litter‘ auf der Straße?",
+              "antwort": "achtlos weggeworfener Müll",
+              "falsch": [
+                "Kompost aus Gartenabfällen",
+                "Abwasser aus Haushalten",
+                "Abgase aus Autos"
+              ],
+              "erklaerung": "Bei Tieren heißt ‚a litter‘ auch ein Wurf Junge."
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Gewitter‘ auf Englisch?",
+              "antwort": "thunderstorm",
+              "falsch": [
+                "blizzard",
+                "whirlwind",
+                "heatwave"
+              ],
+              "erklaerung": "‚Blizzard‘ ist ein Schneesturm."
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚(die Umwelt) verschmutzen‘ auf Englisch?",
+              "antwort": "to pollute",
+              "falsch": [
+                "to pollinate",
+                "to polish",
+                "to dilute"
+              ],
+              "erklaerung": "‚To pollinate‘ heißt bestäuben – das machen Bienen."
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Hagel‘ auf Englisch?",
+              "antwort": "hail",
+              "falsch": [
+                "sleet",
+                "gale",
+                "haze"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Medien & Technik",
+      "haustyp": "labor",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist ein ‚bug‘ in der Software – und woher kommt der Begriff?",
+          "antwort": "Ein Programmfehler; der Begriff ist älter, berühmt ist aber die Anekdote von 1947, als in einem Rechner eine echte Motte gefunden wurde."
+        },
+        {
+          "frage": "Warum heißt die Schlagzeile ‚headline‘?",
+          "antwort": "Weil sie ganz oben steht – am ‚Kopf‘ eines Artikels."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Computer & Internet",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Geräte und Speicher",
+                "text": "Ein ‚device‘ ist ein Gerät – nicht ‚to devise‘ (ausdenken): „Turn off all electronic devices.“ ‚storage‘ ist der Speicherplatz: „My phone is running out of storage.“ ‚to unplug‘ heißt den Stecker ziehen, übertragen auch abschalten: „Unplug the computer before you open it.“"
+              },
+              {
+                "ueberschrift": "Wenn es hakt",
+                "text": "Ein ‚bug‘ ist ein Programmfehler: „The update fixed several bugs.“ Abstürzen heißt ‚to crash‘: „My laptop crashed during the presentation.“ Die Einstellungen eines Programms heißen ‚settings‘ – nicht ‚attitudes‘ (Haltungen): „Change the language in the settings.“"
+              },
+              {
+                "ueberschrift": "Dateien verwalten",
+                "text": "Ein ‚attachment‘ ist ein Dateianhang: „I’ve sent the file as an attachment.“ Löschen heißt ‚to delete‘ – ein Feuer löscht man dagegen mit ‚to extinguish‘: „Don’t delete that folder!“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚device‘?",
+              "antwort": "Gerät",
+              "falsch": [
+                "Ratschlag",
+                "Schaltplan",
+                "Steckdose"
+              ],
+              "erklaerung": "Nicht mit ‚to devise‘ (ausdenken) verwechseln."
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚attachment‘ bei einer E-Mail?",
+              "antwort": "Dateianhang",
+              "falsch": [
+                "Betreffzeile",
+                "Signatur",
+                "Weiterleitung"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚storage‘ bei Computern?",
+              "antwort": "Speicherplatz",
+              "falsch": [
+                "Rechenleistung",
+                "Bildschirmauflösung",
+                "Akkulaufzeit"
+              ],
+              "erklaerung": "„My phone is running out of storage.“"
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚bug‘ in der Software?",
+              "antwort": "Programmfehler",
+              "falsch": [
+                "Programmupdate",
+                "Programmabsturz",
+                "Programmoberfläche"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to unplug‘?",
+              "antwort": "den Stecker ziehen",
+              "falsch": [
+                "etwas einstecken",
+                "neu starten",
+                "entsperren"
+              ],
+              "erklaerung": "Übertragen auch abschalten: „I need to unplug this weekend.“"
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚abstürzen‘ (Computer) auf Englisch?",
+              "antwort": "to crash",
+              "falsch": [
+                "to crush",
+                "to clash",
+                "to crack"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Einstellungen‘ (in einem Programm) auf Englisch?",
+              "antwort": "settings",
+              "falsch": [
+                "attitudes",
+                "sittings",
+                "statements"
+              ],
+              "erklaerung": "‚Attitudes‘ sind Einstellungen im Sinne von Haltungen."
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚(eine Datei) löschen‘ auf Englisch?",
+              "antwort": "to delete",
+              "falsch": [
+                "to extinguish",
+                "to deplete",
+                "to defeat"
+              ],
+              "erklaerung": "Ein Feuer löscht man dagegen: ‚to extinguish a fire‘."
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Smartphone & Social Media",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ständig erreichbar",
+                "text": "Eine ‚notification‘ ist eine Benachrichtigung: „Turn off notifications at night.“ ‚reception‘ ist beim Handy der Empfang: „I’ve got no reception in the basement.“ Das Ladegerät heißt ‚charger‘: „Can I borrow your charger?“"
+              },
+              {
+                "ueberschrift": "Bedienen",
+                "text": "‚to swipe‘ heißt mit dem Finger wischen: „Swipe left to delete.“ Stummschalten heißt ‚to mute‘: „Please mute your microphone.“ Das Hintergrundbild heißt ‚wallpaper‘ – wie die Tapete: „I changed my wallpaper to a photo of my cat.“"
+              },
+              {
+                "ueberschrift": "Im Netz",
+                "text": "‚to go viral‘ heißt sich rasend schnell verbreiten – wie ein Virus: „The video went viral overnight.“ ‚privacy‘ ist die Privatsphäre: „Check your privacy settings.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚notification‘ auf dem Handy?",
+              "antwort": "Benachrichtigung",
+              "falsch": [
+                "Notizzettel",
+                "Notruf",
+                "Notausgang"
+              ]
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to go viral‘?",
+              "antwort": "sich rasend schnell verbreiten",
+              "falsch": [
+                "sich einen Virus einfangen",
+                "plötzlich offline gehen",
+                "dauerhaft gelöscht werden"
+              ],
+              "erklaerung": "„The video went viral overnight.“"
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚reception‘ beim Handy?",
+              "antwort": "Empfang",
+              "falsch": [
+                "Rezept",
+                "Rückruf",
+                "Akkustand"
+              ],
+              "erklaerung": "„I’ve got no reception in the basement.“"
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚privacy‘?",
+              "antwort": "Privatsphäre",
+              "falsch": [
+                "Privatbesitz",
+                "Vorrang",
+                "Privileg"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to swipe‘ auf dem Touchscreen?",
+              "antwort": "wischen",
+              "falsch": [
+                "antippen",
+                "gedrückt halten",
+                "schütteln"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Ladegerät‘ auf Englisch?",
+              "antwort": "charger",
+              "falsch": [
+                "loader",
+                "charter",
+                "changer"
+              ],
+              "erklaerung": "„Can I borrow your charger?“"
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚stummschalten‘ auf Englisch?",
+              "antwort": "to mute",
+              "falsch": [
+                "to mutate",
+                "to mumble",
+                "to moot"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Hintergrundbild‘ (auf dem Handy) auf Englisch?",
+              "antwort": "wallpaper",
+              "falsch": [
+                "screensaver",
+                "wall post",
+                "wall chart"
+              ],
+              "erklaerung": "Wie die Tapete an der Wand – auch die heißt ‚wallpaper‘."
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Nachrichten & Presse",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wer berichtet für wen?",
+                "text": "‚coverage‘ ist die Berichterstattung: „The storm got wide coverage.“ Ein ‚broadcast‘ ist eine Sendung oder Übertragung: „The live broadcast starts at eight.“ Das Publikum, die Zuschauer oder Zuhörer heißen ‚audience‘: „The show has a huge audience.“"
+              },
+              {
+                "ueberschrift": "Was in der Zeitung steht",
+                "text": "Die Schlagzeile heißt ‚headline‘: „The story made headlines worldwide.“ Ein ‚scoop‘ ist eine Exklusivmeldung, ein Knüller (im Alltag auch eine Kugel Eis): „The paper got the scoop.“ Ein Abonnement heißt ‚subscription‘: „I cancelled my subscription.“"
+              },
+              {
+                "ueberschrift": "Kritischer Blick",
+                "text": "‚bias‘ ist Voreingenommenheit: „The report showed a clear bias.“ ‚to leak‘ heißt Informationen durchsickern lassen, wörtlich lecken: „Someone leaked the documents to the press.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚coverage‘ in den Medien?",
+              "antwort": "Berichterstattung",
+              "falsch": [
+                "Titelseite",
+                "Vertuschung",
+                "Zensur"
+              ],
+              "erklaerung": "Nicht ‚cover‘ (Titelseite) und nicht ‚cover-up‘ (Vertuschung)."
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚broadcast‘?",
+              "antwort": "Sendung, Übertragung",
+              "falsch": [
+                "Breitband, Datenleitung",
+                "Wiederholung, Rückblick",
+                "Vorschau, Ankündigung"
+              ]
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚scoop‘ im Journalismus?",
+              "antwort": "Exklusivmeldung",
+              "falsch": [
+                "Falschmeldung",
+                "Leserbrief",
+                "Gegendarstellung"
+              ],
+              "erklaerung": "Im Alltag ist ‚a scoop‘ auch eine Kugel Eis."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚bias‘?",
+              "antwort": "Voreingenommenheit",
+              "falsch": [
+                "Unparteilichkeit",
+                "Bestechlichkeit",
+                "Zweisprachigkeit"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to leak‘ bei Informationen?",
+              "antwort": "durchsickern lassen",
+              "falsch": [
+                "unterschlagen",
+                "richtigstellen",
+                "überprüfen"
+              ],
+              "erklaerung": "Wörtlich: lecken, tropfen – wie ein undichter Wasserhahn."
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Schlagzeile‘ auf Englisch?",
+              "antwort": "headline",
+              "falsch": [
+                "punchline",
+                "deadline",
+                "byline"
+              ],
+              "erklaerung": "‚Punchline‘ ist die Pointe eines Witzes."
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Abonnement‘ (z. B. einer Zeitung) auf Englisch?",
+              "antwort": "subscription",
+              "falsch": [
+                "prescription",
+                "inscription",
+                "conscription"
+              ]
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Publikum‘ (Zuschauer oder Zuhörer) auf Englisch?",
+              "antwort": "audience",
+              "falsch": [
+                "audition",
+                "audit",
+                "audacity"
+              ],
+              "erklaerung": "‚Audition‘ ist ein Vorsprechen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Wirtschaft & Geld",
+      "haustyp": "cafe",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Was bedeutet ‚bargain‘?",
+          "antwort": "Schnäppchen, günstiges Angebot"
+        },
+        {
+          "frage": "Wie sagt man ‚Rabatt‘ auf Englisch?",
+          "antwort": "discount"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Bank & Privatfinanzen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Kredite & Hypotheken",
+                "text": "‚mortgage‘ – Hypothek, Immobilienkredit. Beispiel: „They took out a mortgage to buy their flat.“ ‚loan‘ – Kredit, Darlehen. Beispiel: „She needed a loan to open her café.“"
+              },
+              {
+                "ueberschrift": "Rund ums Konto",
+                "text": "‚overdraft‘ – Kontoüberziehung, Dispokredit. Beispiel: „The bank charges high interest on an overdraft.“ ‚bank statement‘ – Kontoauszug. Beispiel: „Check your bank statement for unknown payments.“"
+              },
+              {
+                "ueberschrift": "Abheben & leisten",
+                "text": "‚to withdraw money‘ – Geld abheben. Beispiel: „I withdrew 50 euros from the cash machine.“ ‚to afford‘ – sich leisten (können). Beispiel: „We can’t afford a new car this year.“"
+              },
+              {
+                "ueberschrift": "Zinsen & Belege",
+                "text": "‚interest rate‘ – Zinssatz. Beispiel: „The central bank raised the interest rate.“ ‚receipt‘ – Quittung, Kassenbon. Beispiel: „Keep the receipt in case you want to return it.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚mortgage‘?",
+              "antwort": "Hypothek, Immobilienkredit",
+              "falsch": [
+                "Mietvertrag, Pachtvertrag",
+                "Bausparvertrag, Sparplan",
+                "Maklerprovision, Vermittlungsgebühr"
+              ],
+              "erklaerung": "Von altfranzösisch „mort gage“ – wörtlich „totes Pfand“."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Kredit, Darlehen‘ auf Englisch?",
+              "antwort": "loan",
+              "falsch": [
+                "deposit",
+                "refund",
+                "grant"
+              ],
+              "erklaerung": "Dazu passen „to lend“ (verleihen) und „to borrow“ (sich leihen)."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚overdraft‘?",
+              "antwort": "Kontoüberziehung, Dispokredit",
+              "falsch": [
+                "Kontoauszug, Umsatzübersicht",
+                "Überweisung, Dauerauftrag",
+                "Lastschrift, Einzugsermächtigung"
+              ]
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Kontoauszug‘ auf Englisch?",
+              "antwort": "bank statement",
+              "falsch": [
+                "bank transfer",
+                "bank note",
+                "bank holiday"
+              ],
+              "erklaerung": "Ein „bank holiday“ ist in Großbritannien ein gesetzlicher Feiertag."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to withdraw money‘?",
+              "antwort": "Geld abheben",
+              "falsch": [
+                "Geld einzahlen",
+                "Geld überweisen",
+                "Geld umtauschen"
+              ]
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to afford‘?",
+              "antwort": "sich leisten (können)",
+              "falsch": [
+                "sich ausleihen",
+                "sich lohnen",
+                "sich beschweren"
+              ],
+              "erklaerung": "Meist mit „can“: „I can’t afford it.“"
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Zinssatz‘ auf Englisch?",
+              "antwort": "interest rate",
+              "falsch": [
+                "exchange rate",
+                "tax rate",
+                "birth rate"
+              ]
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚receipt‘?",
+              "antwort": "Quittung, Kassenbon",
+              "falsch": [
+                "Rezept, Kochanleitung",
+                "Mahnung, Zahlungserinnerung",
+                "Gutschein, Geschenkkarte"
+              ],
+              "erklaerung": "Vorsicht: Ein Kochrezept heißt „recipe“. Das p in „receipt“ ist stumm."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Unternehmen & Handel",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Umsatz & Rechnungen",
+                "text": "‚revenue‘ – Umsatz, Einnahmen. Beispiel: „The company’s revenue rose by ten per cent.“ ‚invoice‘ – Rechnung (für Waren oder Leistungen). Beispiel: „Please pay the invoice within 30 days.“"
+              },
+              {
+                "ueberschrift": "Markt & Konkurrenz",
+                "text": "‚supply and demand‘ – Angebot und Nachfrage. Beispiel: „Prices are set by supply and demand.“ ‚competitor‘ – Konkurrent, Wettbewerber. Beispiel: „Our main competitor has cut its prices.“"
+              },
+              {
+                "ueberschrift": "Aktionäre & Fusionen",
+                "text": "‚shareholder‘ – Aktionär, Anteilseigner. Beispiel: „The shareholders will vote on the new board.“ ‚merger‘ – Fusion, Zusammenschluss. Beispiel: „The merger of the two banks created a giant.“"
+              },
+              {
+                "ueberschrift": "Großhandel & Pleite",
+                "text": "‚wholesale‘ – Großhandel. Beispiel: „We buy our coffee wholesale.“ ‚to go bankrupt‘ – pleitegehen. Beispiel: „Many small shops went bankrupt during the crisis.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚revenue‘?",
+              "antwort": "Umsatz, Einnahmen",
+              "falsch": [
+                "Verlust, Fehlbetrag",
+                "Rücklage, Reserve",
+                "Preisnachlass, Rabatt"
+              ]
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚invoice‘?",
+              "antwort": "Rechnung",
+              "falsch": [
+                "Quittung",
+                "Lieferschein",
+                "Mahnung"
+              ],
+              "erklaerung": "Im Restaurant sagt man eher „bill“ (britisch) oder „check“ (amerikanisch)."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Angebot und Nachfrage‘ auf Englisch?",
+              "antwort": "supply and demand",
+              "falsch": [
+                "offer and request",
+                "input and output",
+                "stock and claim"
+              ],
+              "erklaerung": "Ein einzelnes Angebot ist ein „offer“ – das Angebot am Markt heißt „supply“."
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Konkurrent, Wettbewerber‘ auf Englisch?",
+              "antwort": "competitor",
+              "falsch": [
+                "supplier",
+                "customer",
+                "contractor"
+              ]
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚shareholder‘?",
+              "antwort": "Aktionär, Anteilseigner",
+              "falsch": [
+                "Geschäftsführer, Vorstand",
+                "Gläubiger, Kreditgeber",
+                "Wirtschaftsprüfer, Revisor"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚merger‘?",
+              "antwort": "Fusion, Zusammenschluss",
+              "falsch": [
+                "Abspaltung, Ausgliederung",
+                "Börsengang, Neuemission",
+                "Insolvenz, Firmenpleite"
+              ],
+              "erklaerung": "Von „to merge“ – verschmelzen."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Großhandel‘ auf Englisch?",
+              "antwort": "wholesale",
+              "falsch": [
+                "retail",
+                "outlet",
+                "warehouse"
+              ],
+              "erklaerung": "Das Gegenstück ist „retail“ – der Einzelhandel."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to go bankrupt‘?",
+              "antwort": "pleitegehen",
+              "falsch": [
+                "an die Börse gehen",
+                "Gewinn machen",
+                "expandieren"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Börse & Konjunktur",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "An der Börse",
+                "text": "‚stock exchange‘ – Börse. Beispiel: „The company is listed on the stock exchange.“ ‚share‘ – Aktie. Beispiel: „She bought shares in a car maker.“"
+              },
+              {
+                "ueberschrift": "Auf und ab",
+                "text": "‚downturn‘ – Abschwung. Beispiel: „The economic downturn hit exporters hard.“ ‚to boost‘ – ankurbeln, steigern. Beispiel: „Lower taxes could boost the economy.“"
+              },
+              {
+                "ueberschrift": "Sparen & Vermögen",
+                "text": "‚austerity‘ – Sparpolitik, strikte Sparmaßnahmen. Beispiel: „Years of austerity led to protests.“ ‚assets‘ – Vermögenswerte. Beispiel: „The firm’s assets include two factories.“"
+              },
+              {
+                "ueberschrift": "Währung & Steuern",
+                "text": "‚currency‘ – Währung. Beispiel: „The euro is the currency of many EU countries.“ ‚tax evasion‘ – Steuerhinterziehung. Beispiel: „He was sent to prison for tax evasion.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Börse‘ auf Englisch?",
+              "antwort": "stock exchange",
+              "falsch": [
+                "trade fair",
+                "exchange office",
+                "stock room"
+              ],
+              "erklaerung": "Ein „trade fair“ ist eine Messe, ein „exchange office“ eine Wechselstube."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚share‘ an der Börse?",
+              "antwort": "Aktie",
+              "falsch": [
+                "Anleihe",
+                "Dividende",
+                "Bilanz"
+              ],
+              "erklaerung": "Im amerikanischen Englisch sagt man oft „stock“."
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚downturn‘?",
+              "antwort": "Abschwung",
+              "falsch": [
+                "Aufschwung",
+                "Stillstand",
+                "Umbruch"
+              ]
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to boost‘?",
+              "antwort": "ankurbeln, steigern",
+              "falsch": [
+                "bremsen, drosseln",
+                "besteuern, belasten",
+                "verschieben, vertagen"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚austerity‘?",
+              "antwort": "Sparpolitik, strikte Sparmaßnahmen",
+              "falsch": [
+                "Zollpolitik, Handelsschranken",
+                "Konjunkturprogramm, höhere Staatsausgaben",
+                "Wohlstand, üppiger Lebensstil"
+              ]
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚assets‘?",
+              "antwort": "Vermögenswerte",
+              "falsch": [
+                "Verbindlichkeiten",
+                "Ausgaben",
+                "Rückstellungen"
+              ],
+              "erklaerung": "Das Gegenstück in der Bilanz sind die „liabilities“ (Verbindlichkeiten)."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Währung‘ auf Englisch?",
+              "antwort": "currency",
+              "falsch": [
+                "current",
+                "change",
+                "cash"
+              ],
+              "erklaerung": "„current“ heißt Strömung oder aktuell, „change“ Wechselgeld."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Steuerhinterziehung‘ auf Englisch?",
+              "antwort": "tax evasion",
+              "falsch": [
+                "tax avoidance",
+                "tax return",
+                "tax relief"
+              ],
+              "erklaerung": "„tax avoidance“ ist legale Steuervermeidung – „evasion“ ist strafbar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Politik & Gesellschaft",
+      "haustyp": "bibliothek",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Was bedeutet ‚to vote‘?",
+          "antwort": "wählen, abstimmen"
+        },
+        {
+          "frage": "Wie sagt man ‚Gesetz‘ auf Englisch?",
+          "antwort": "law"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Wahlen & Parlament",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wahlkampf & Umfragen",
+                "text": "‚election campaign‘ – Wahlkampf. Beispiel: „The election campaign lasted six weeks.“ ‚opinion poll‘ – Meinungsumfrage. Beispiel: „The latest opinion poll shows a close race.“"
+              },
+              {
+                "ueberschrift": "Kandidaten & Amtsinhaber",
+                "text": "‚to run for office‘ – für ein Amt kandidieren. Beispiel: „She plans to run for office next year.“ ‚incumbent‘ – Amtsinhaber(in). Beispiel: „The incumbent was easily re-elected.“"
+              },
+              {
+                "ueberschrift": "Wahlkreis & Beteiligung",
+                "text": "‚constituency‘ – Wahlkreis. Beispiel: „He represents a rural constituency.“ ‚turnout‘ – Wahlbeteiligung. Beispiel: „Turnout was higher than at the last election.“"
+              },
+              {
+                "ueberschrift": "Siege & Gesetzentwürfe",
+                "text": "‚landslide victory‘ – Erdrutschsieg. Beispiel: „The party won a landslide victory.“ ‚bill‘ – Gesetzentwurf. Beispiel: „The bill was passed by a large majority.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Wahlkampf‘ auf Englisch?",
+              "antwort": "election campaign",
+              "falsch": [
+                "polling station",
+                "voting booth",
+                "election result"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Meinungsumfrage‘ auf Englisch?",
+              "antwort": "opinion poll",
+              "falsch": [
+                "opinion piece",
+                "public hearing",
+                "referendum"
+              ],
+              "erklaerung": "„The polls“ kann auch die Wahl selbst meinen: „to go to the polls“ – wählen gehen."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to run for office‘?",
+              "antwort": "für ein Amt kandidieren",
+              "falsch": [
+                "ein Amt niederlegen",
+                "ins Büro eilen",
+                "ein Amt antreten"
+              ],
+              "erklaerung": "Im britischen Englisch sagt man auch „to stand for office“."
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚incumbent‘?",
+              "antwort": "Amtsinhaber(in)",
+              "falsch": [
+                "Herausforderer(in)",
+                "Nachfolger(in)",
+                "Wahlhelfer(in)"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚constituency‘?",
+              "antwort": "Wahlkreis",
+              "falsch": [
+                "Verfassung",
+                "Wählerverzeichnis",
+                "Fraktion"
+              ],
+              "erklaerung": "Nicht verwechseln mit „constitution“ – der Verfassung."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Wahlbeteiligung‘ auf Englisch?",
+              "antwort": "turnout",
+              "falsch": [
+                "outcome",
+                "turnover",
+                "headcount"
+              ],
+              "erklaerung": "„turnover“ ist der Umsatz oder die Personalfluktuation."
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚landslide victory‘?",
+              "antwort": "Erdrutschsieg",
+              "falsch": [
+                "knapper Sieg",
+                "Stichwahl",
+                "Niederlage"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚bill‘ im Parlament?",
+              "antwort": "Gesetzentwurf",
+              "falsch": [
+                "Gesetzbuch",
+                "Gerichtsurteil",
+                "Verordnung"
+              ],
+              "erklaerung": "Wird ein „bill“ verabschiedet, wird daraus ein „act“ – ein Gesetz."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Staat & Recht",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gewalten im Staat",
+                "text": "‚separation of powers‘ – Gewaltenteilung. Beispiel: „The separation of powers protects against tyranny.“ ‚judiciary‘ – Justiz, rechtsprechende Gewalt. Beispiel: „The judiciary must be independent of the government.“"
+              },
+              {
+                "ueberschrift": "Gesetze machen und aufheben",
+                "text": "‚legislation‘ – Gesetzgebung, Gesetze. Beispiel: „Parliament passed new legislation on data protection.“ ‚to repeal‘ – (ein Gesetz) aufheben. Beispiel: „The law was repealed after ten years.“"
+              },
+              {
+                "ueberschrift": "Durchsetzen & umgehen",
+                "text": "‚to enforce‘ – durchsetzen. Beispiel: „The police enforce the speed limit.“ ‚loophole‘ – Gesetzeslücke, Schlupfloch. Beispiel: „Some companies use a loophole to avoid tax.“"
+              },
+              {
+                "ueberschrift": "Verträge & Beamte",
+                "text": "‚treaty‘ – Vertrag zwischen Staaten (völkerrechtlicher Vertrag). Beispiel: „The two countries signed a peace treaty.“ ‚civil servant‘ – Beamter, Beamtin. Beispiel: „As a civil servant, he works for a ministry.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Gewaltenteilung‘ auf Englisch?",
+              "antwort": "separation of powers",
+              "falsch": [
+                "division of violence",
+                "balance of power",
+                "split of forces"
+              ],
+              "erklaerung": "Staatsgewalt heißt „power“ – „violence“ ist körperliche Gewalt."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚judiciary‘?",
+              "antwort": "Justiz, rechtsprechende Gewalt",
+              "falsch": [
+                "Regierung, ausführende Gewalt",
+                "Parlament, gesetzgebende Gewalt",
+                "Polizei, Sicherheitsbehörden"
+              ]
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚legislation‘?",
+              "antwort": "Gesetzgebung, Gesetze",
+              "falsch": [
+                "Rechtsprechung, Urteile",
+                "Verwaltung, Behörden",
+                "Wahlrecht, Wahlen"
+              ]
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to repeal‘?",
+              "antwort": "(ein Gesetz) aufheben",
+              "falsch": [
+                "(ein Gesetz) verabschieden",
+                "(ein Gesetz) verschärfen",
+                "(ein Gesetz) anfechten"
+              ]
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to enforce‘?",
+              "antwort": "durchsetzen",
+              "falsch": [
+                "umgehen",
+                "abschaffen",
+                "verkünden"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Gesetzeslücke, Schlupfloch‘ auf Englisch?",
+              "antwort": "loophole",
+              "falsch": [
+                "keyhole",
+                "pitfall",
+                "bottleneck"
+              ],
+              "erklaerung": "Ursprünglich ein schmaler Schlitz in einer Burgmauer."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚treaty‘?",
+              "antwort": "Vertrag zwischen Staaten",
+              "falsch": [
+                "Verhandlung zwischen Staaten",
+                "Grenze zwischen Staaten",
+                "Gipfeltreffen zwischen Staaten"
+              ],
+              "erklaerung": "Die EU-Verträge heißen „treaties“, z. B. „Treaty of Lisbon“."
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Beamter, Beamtin‘ auf Englisch?",
+              "antwort": "civil servant",
+              "falsch": [
+                "civil engineer",
+                "civilian",
+                "service provider"
+              ],
+              "erklaerung": "Ein „civil engineer“ ist ein Bauingenieur, ein „civilian“ ein Zivilist."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Gesellschaft & Teilhabe",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gleichheit & Sozialstaat",
+                "text": "‚inequality‘ – Ungleichheit. Beispiel: „Income inequality has grown in many countries.“ ‚welfare state‘ – Sozialstaat. Beispiel: „The welfare state supports people who lose their jobs.“"
+              },
+              {
+                "ueberschrift": "Vorurteile & Benachteiligung",
+                "text": "‚prejudice‘ – Vorurteil. Beispiel: „We must fight prejudice against minorities.“ ‚to discriminate against‘ – benachteiligen. Beispiel: „Landlords must not discriminate against tenants.“"
+              },
+              {
+                "ueberschrift": "Engagement von unten",
+                "text": "‚grassroots movement‘ – Basisbewegung, also eine Bewegung „von unten“. Beispiel: „It began as a small grassroots movement.“ ‚volunteer‘ – Ehrenamtliche(r), Freiwillige(r). Beispiel: „Volunteers run the local food bank.“"
+              },
+              {
+                "ueberschrift": "Zugehörigkeit & Flucht",
+                "text": "‚citizenship‘ – Staatsbürgerschaft. Beispiel: „She applied for German citizenship.“ ‚refugee‘ – Flüchtling. Beispiel: „The refugees found shelter in a camp.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚inequality‘?",
+              "antwort": "Ungleichheit",
+              "falsch": [
+                "Gleichgültigkeit",
+                "Unabhängigkeit",
+                "Unvereinbarkeit"
+              ]
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚welfare state‘?",
+              "antwort": "Sozialstaat",
+              "falsch": [
+                "Rechtsstaat",
+                "Bundesstaat",
+                "Wohlstandsgesellschaft"
+              ],
+              "erklaerung": "„welfare“ heißt Wohlergehen bzw. Sozialhilfe – Wohlstand ist „prosperity“."
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚prejudice‘?",
+              "antwort": "Vorurteil",
+              "falsch": [
+                "Vorsatz",
+                "Vorladung",
+                "Vorwand"
+              ],
+              "erklaerung": "Lateinisch „praeiudicium“ – ein Urteil vorab, genau wie „Vor-urteil“."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to discriminate against‘?",
+              "antwort": "benachteiligen",
+              "falsch": [
+                "bevorzugen",
+                "beschuldigen",
+                "ausweisen"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚grassroots movement‘?",
+              "antwort": "Basisbewegung",
+              "falsch": [
+                "Umweltbewegung",
+                "Untergrundbewegung",
+                "Jugendbewegung"
+              ]
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Ehrenamtliche(r), Freiwillige(r)‘ auf Englisch?",
+              "antwort": "volunteer",
+              "falsch": [
+                "trainee",
+                "mercenary",
+                "pensioner"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Staatsbürgerschaft‘ auf Englisch?",
+              "antwort": "citizenship",
+              "falsch": [
+                "membership",
+                "residency",
+                "censorship"
+              ]
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Flüchtling‘ auf Englisch?",
+              "antwort": "refugee",
+              "falsch": [
+                "refuge",
+                "fugitive",
+                "expatriate"
+              ],
+              "erklaerung": "„refuge“ ist die Zuflucht, ein „fugitive“ ein flüchtiger Täter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Redewendungen & Idioms",
+      "haustyp": "studiohaus",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist ein ‚idiom‘?",
+          "antwort": "Eine feste Redewendung, deren Sinn sich nicht aus den Einzelwörtern ergibt"
+        },
+        {
+          "frage": "Was bedeutet ‚It’s raining cats and dogs‘?",
+          "antwort": "Es regnet in Strömen."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Idioms mit Körperteilen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Scherz & Einigkeit",
+                "text": "‚to pull someone’s leg‘ – jemanden auf den Arm nehmen. Beispiel: „Don’t worry, I’m only pulling your leg!“ ‚to see eye to eye‘ – einer Meinung sein. Beispiel: „My brother and I rarely see eye to eye on politics.“"
+              },
+              {
+                "ueberschrift": "Teuer & auswendig",
+                "text": "‚to cost an arm and a leg‘ – ein Vermögen kosten. Beispiel: „That watch must have cost an arm and a leg.“ ‚by heart‘ – auswendig (lernen, können). Beispiel: „She learnt the whole poem by heart.“"
+              },
+              {
+                "ueberschrift": "Wegsehen & Fettnäpfchen",
+                "text": "‚to turn a blind eye‘ – ein Auge zudrücken. Beispiel: „The teacher turned a blind eye to the late homework.“ ‚to put one’s foot in it‘ – ins Fettnäpfchen treten. Beispiel: „I really put my foot in it when I mentioned his ex.“"
+              },
+              {
+                "ueberschrift": "Liebe & Rückzieher",
+                "text": "‚to be head over heels in love‘ – bis über beide Ohren verliebt sein. Beispiel: „They fell head over heels in love.“ ‚to get cold feet‘ – einen Rückzieher machen. Beispiel: „He got cold feet the day before the wedding.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to pull someone’s leg‘?",
+              "antwort": "jemanden auf den Arm nehmen",
+              "falsch": [
+                "jemandem ein Bein stellen",
+                "jemanden im Stich lassen",
+                "jemandem unter die Arme greifen"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to see eye to eye‘?",
+              "antwort": "einer Meinung sein",
+              "falsch": [
+                "sich lange anstarren",
+                "sich aus den Augen verlieren",
+                "sich nicht ausstehen können"
+              ]
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to cost an arm and a leg‘?",
+              "antwort": "ein Vermögen kosten",
+              "falsch": [
+                "sehr gefährlich sein",
+                "viel Kraft kosten",
+                "sich nicht lohnen"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚auswendig (lernen, können)‘ auf Englisch?",
+              "antwort": "by heart",
+              "falsch": [
+                "by mind",
+                "at heart",
+                "by hand"
+              ],
+              "erklaerung": "„at heart“ heißt „im Grunde“, „by hand“ „von Hand“."
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to turn a blind eye‘?",
+              "antwort": "ein Auge zudrücken",
+              "falsch": [
+                "blind vertrauen",
+                "genau hinsehen",
+                "die Augen verdrehen"
+              ],
+              "erklaerung": "Der Legende nach hielt Admiral Nelson das Fernrohr an sein blindes Auge, um ein Signal zu „übersehen“."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚ins Fettnäpfchen treten‘ auf Englisch?",
+              "antwort": "to put one’s foot in it",
+              "falsch": [
+                "to put one’s foot down",
+                "to get off on the wrong foot",
+                "to have two left feet"
+              ],
+              "erklaerung": "„to put one’s foot down“ heißt dagegen „ein Machtwort sprechen“."
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚bis über beide Ohren verliebt sein‘ auf Englisch?",
+              "antwort": "to be head over heels in love",
+              "falsch": [
+                "to be over the moon",
+                "to be up to the ears in love",
+                "to wear one’s heart on one’s sleeve"
+              ]
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to get cold feet‘?",
+              "antwort": "einen Rückzieher machen",
+              "falsch": [
+                "krank werden",
+                "ungeduldig werden",
+                "sich verlaufen"
+              ],
+              "erklaerung": "Im Deutschen genauso: kalte Füße bekommen."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Tierische Idioms",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Geheimnisse & Verdacht",
+                "text": "‚to let the cat out of the bag‘ – ein Geheimnis ausplaudern. Beispiel: „Who let the cat out of the bag about the party?“ ‚to smell a rat‘ – Verdacht schöpfen. Beispiel: „When the price was so low, I smelt a rat.“"
+              },
+              {
+                "ueberschrift": "Ablenkung & Tabus",
+                "text": "‚a red herring‘ – eine falsche Fährte. Beispiel: „The clue about the gardener was a red herring.“ ‚the elephant in the room‘ – ein Problem, das alle totschweigen. Beispiel: „Nobody mentioned the elephant in the room: the budget.“"
+              },
+              {
+                "ueberschrift": "Effizienz & Mut",
+                "text": "‚to kill two birds with one stone‘ – zwei Fliegen mit einer Klappe schlagen. Beispiel: „Cycling to work kills two birds with one stone.“ ‚to take the bull by the horns‘ – den Stier bei den Hörnern packen. Beispiel: „It’s time to take the bull by the horns and talk to her.“"
+              },
+              {
+                "ueberschrift": "Nie & Katze im Sack",
+                "text": "‚when pigs fly‘ – am Sankt-Nimmerleinstag (also nie). Beispiel: „He’ll pay you back when pigs fly.“ ‚to buy a pig in a poke‘ – die Katze im Sack kaufen. Beispiel: „Buying a car you haven’t seen is buying a pig in a poke.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to let the cat out of the bag‘?",
+              "antwort": "ein Geheimnis ausplaudern",
+              "falsch": [
+                "schlafende Hunde wecken",
+                "sich aus dem Staub machen",
+                "jemanden reinlegen"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to smell a rat‘?",
+              "antwort": "Verdacht schöpfen",
+              "falsch": [
+                "Angst bekommen",
+                "sich ekeln",
+                "die Nase rümpfen"
+              ],
+              "erklaerung": "Ähnlich im Deutschen: Lunte riechen."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚a red herring‘?",
+              "antwort": "eine falsche Fährte",
+              "falsch": [
+                "ein seltener Glücksfall",
+                "ein gefährlicher Gegner",
+                "ein peinlicher Fehler"
+              ],
+              "erklaerung": "Krimiautoren legen gern „red herrings“, um Leser in die Irre zu führen."
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚the elephant in the room‘?",
+              "antwort": "ein Problem, das alle totschweigen",
+              "falsch": [
+                "ein Gegner, den alle fürchten",
+                "eine Anschaffung, die keiner braucht",
+                "ein Mensch, der überall aneckt"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚zwei Fliegen mit einer Klappe schlagen‘ auf Englisch?",
+              "antwort": "to kill two birds with one stone",
+              "falsch": [
+                "to kill two flies with one swat",
+                "to put all one’s eggs in one basket",
+                "to have bigger fish to fry"
+              ]
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to take the bull by the horns‘?",
+              "antwort": "den Stier bei den Hörnern packen",
+              "falsch": [
+                "einen Streit vom Zaun brechen",
+                "jemanden provozieren",
+                "sich übernehmen"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚when pigs fly‘?",
+              "antwort": "am Sankt-Nimmerleinstag",
+              "falsch": [
+                "bei Vollmond",
+                "in letzter Sekunde",
+                "wenn alle schlafen"
+              ],
+              "erklaerung": "Gemeint ist: nie. Im britischen Englisch auch: „Pigs might fly!“"
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚die Katze im Sack kaufen‘ auf Englisch?",
+              "antwort": "to buy a pig in a poke",
+              "falsch": [
+                "to buy a cat in a sack",
+                "to look a gift horse in the mouth",
+                "to let sleeping dogs lie"
+              ],
+              "erklaerung": "„poke“ ist ein altes Wort für Sack."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Idioms für knifflige Lagen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Kinderspiel & letzter Tropfen",
+                "text": "‚a piece of cake‘ – ein Kinderspiel. Beispiel: „The exam was a piece of cake.“ ‚the last straw‘ – der Tropfen, der das Fass zum Überlaufen bringt. Beispiel: „His rude email was the last straw.“"
+              },
+              {
+                "ueberschrift": "Herumreden & Zaudern",
+                "text": "‚to beat about the bush‘ – um den heißen Brei herumreden. Beispiel: „Stop beating about the bush and tell me!“ ‚to sit on the fence‘ – sich nicht festlegen. Beispiel: „You can’t sit on the fence for ever – choose!“"
+              },
+              {
+                "ueberschrift": "Augen zu & Feierabend",
+                "text": "‚to bite the bullet‘ – in den sauren Apfel beißen. Beispiel: „I hate the dentist, but I’ll have to bite the bullet.“ ‚to call it a day‘ – für heute Schluss machen. Beispiel: „We’ve done enough – let’s call it a day.“"
+              },
+              {
+                "ueberschrift": "Angeschlagen & Glück im Unglück",
+                "text": "‚to feel under the weather‘ – sich angeschlagen fühlen. Beispiel: „I’m feeling a bit under the weather today.“ ‚a blessing in disguise‘ – Glück im Unglück. Beispiel: „Missing the train was a blessing in disguise.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚a piece of cake‘?",
+              "antwort": "ein Kinderspiel",
+              "falsch": [
+                "ein fauler Kompromiss",
+                "ein glücklicher Zufall",
+                "eine kleine Belohnung"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚the last straw‘?",
+              "antwort": "der Tropfen, der das Fass zum Überlaufen bringt",
+              "falsch": [
+                "der Strohhalm, an den man sich klammert",
+                "der letzte Ausweg",
+                "das letzte Wort"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚um den heißen Brei herumreden‘ auf Englisch?",
+              "antwort": "to beat about the bush",
+              "falsch": [
+                "to talk around the hot porridge",
+                "to go out on a limb",
+                "to cut corners"
+              ],
+              "erklaerung": "Im amerikanischen Englisch: „to beat around the bush“."
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to sit on the fence‘?",
+              "antwort": "sich nicht festlegen",
+              "falsch": [
+                "Partei ergreifen",
+                "Wache halten",
+                "eine Grenze überschreiten"
+              ]
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚in den sauren Apfel beißen‘ auf Englisch?",
+              "antwort": "to bite the bullet",
+              "falsch": [
+                "to bite the dust",
+                "to eat humble pie",
+                "to bite off more than one can chew"
+              ],
+              "erklaerung": "„to bite the dust“ heißt „ins Gras beißen“."
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to call it a day‘?",
+              "antwort": "für heute Schluss machen",
+              "falsch": [
+                "einen Tag freinehmen",
+                "jemanden anrufen",
+                "den Tag genießen"
+              ]
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Redewendung ‚to feel under the weather‘?",
+              "antwort": "sich angeschlagen fühlen",
+              "falsch": [
+                "pitschnass sein",
+                "sich im Freien aufhalten",
+                "wetterfühlig sein"
+              ]
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Glück im Unglück‘ auf Englisch?",
+              "antwort": "a blessing in disguise",
+              "falsch": [
+                "a mixed blessing",
+                "luck in misfortune",
+                "a stroke of genius"
+              ],
+              "erklaerung": "„a mixed blessing“ ist dagegen eine Sache mit Vor- und Nachteilen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Falsche Freunde",
+      "haustyp": "werkstatt",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Was sind „falsche Freunde“ beim Sprachenlernen?",
+          "antwort": "Wörter, die ähnlich aussehen, aber etwas anderes bedeuten"
+        },
+        {
+          "frage": "Was bedeutet das englische Adjektiv ‚handy‘?",
+          "antwort": "praktisch, nützlich"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Falsche Freunde: Verben",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Werden & ausgeben",
+                "text": "‚to become‘ – werden. Beispiel: „She wants to become a doctor.“ ‚to spend‘ – ausgeben, verbringen. Beispiel: „We spent the weekend in Hamburg.“"
+              },
+              {
+                "ueberschrift": "Mithören & sich unterziehen",
+                "text": "‚to overhear‘ – zufällig mithören. Beispiel: „I overheard them talking about me.“ ‚to undergo‘ – sich unterziehen, durchmachen. Beispiel: „He had to undergo an operation.“"
+              },
+              {
+                "ueberschrift": "Ärgern & lossprechen",
+                "text": "‚to irritate‘ – ärgern, reizen. Beispiel: „His constant whistling irritates me.“ ‚to absolve‘ – lossprechen, freisprechen. Beispiel: „The court absolved him of all blame.“"
+              },
+              {
+                "ueberschrift": "Winken & sich blamieren",
+                "text": "‚to wave‘ – winken. Beispiel: „The children waved goodbye from the train.“ ‚to embarrass oneself‘ – sich blamieren. Beispiel: „I embarrassed myself by forgetting her name.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚to become‘?",
+              "antwort": "werden",
+              "falsch": [
+                "bekommen",
+                "beginnen",
+                "bewältigen"
+              ],
+              "erklaerung": "„bekommen“ heißt „to get“ oder „to receive“."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚to spend‘?",
+              "antwort": "ausgeben, verbringen",
+              "falsch": [
+                "spenden, stiften",
+                "sparen, zurücklegen",
+                "verleihen, ausleihen"
+              ],
+              "erklaerung": "„spenden“ heißt „to donate“."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚to overhear‘?",
+              "antwort": "zufällig mithören",
+              "falsch": [
+                "absichtlich überhören",
+                "laut nachsprechen",
+                "falsch verstehen"
+              ],
+              "erklaerung": "„überhören“ heißt „to fail to hear“ oder „to ignore“."
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚to undergo‘?",
+              "antwort": "sich unterziehen, durchmachen",
+              "falsch": [
+                "untergehen, versinken",
+                "unterbrechen, stören",
+                "unterschätzen, verkennen"
+              ],
+              "erklaerung": "„untergehen“ heißt „to sink“, bei der Sonne „to set“."
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚to irritate‘?",
+              "antwort": "ärgern, reizen",
+              "falsch": [
+                "verwirren, durcheinanderbringen",
+                "beruhigen, besänftigen",
+                "ablenken, zerstreuen"
+              ],
+              "erklaerung": "„irritieren“ im Sinne von verwirren heißt „to confuse“."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚to absolve‘?",
+              "antwort": "lossprechen, freisprechen",
+              "falsch": [
+                "absolvieren, abschließen",
+                "auflösen, zersetzen",
+                "anklagen, beschuldigen"
+              ],
+              "erklaerung": "Eine Ausbildung „absolvieren“ heißt „to complete“."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚winken‘ auf Englisch?",
+              "antwort": "to wave",
+              "falsch": [
+                "to wink",
+                "to nod",
+                "to whistle"
+              ],
+              "erklaerung": "„to wink“ heißt „zwinkern“."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚sich blamieren‘ auf Englisch?",
+              "antwort": "to embarrass oneself",
+              "falsch": [
+                "to blame oneself",
+                "to excuse oneself",
+                "to flatter oneself"
+              ],
+              "erklaerung": "„to blame“ heißt „die Schuld geben“."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Falsche Freunde: Nomen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Geschenk & Koch",
+                "text": "‚gift‘ – Geschenk. Beispiel: „Thank you for the lovely gift!“ ‚chef‘ – Koch, Köchin. Beispiel: „The chef recommended the fish.“"
+              },
+              {
+                "ueberschrift": "Nebel & Miete",
+                "text": "‚mist‘ – leichter Nebel, Dunst. Beispiel: „A thin mist hung over the lake.“ ‚rent‘ – Miete. Beispiel: „The rent is due on the first of the month.“"
+              },
+              {
+                "ueberschrift": "Stoff & Mappe",
+                "text": "‚fabric‘ – Stoff, Gewebe. Beispiel: „This dress is made of a light fabric.“ ‚folder‘ – Mappe, Ordner. Beispiel: „Put the documents in the blue folder.“"
+              },
+              {
+                "ueberschrift": "Milliarde & Smoking",
+                "text": "‚billion‘ – Milliarde. Beispiel: „The project cost over a billion euros.“ ‚dinner jacket‘ – Smoking (Anzug). Beispiel: „Guests must wear a dinner jacket.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚gift‘?",
+              "antwort": "Geschenk",
+              "falsch": [
+                "Gift (Giftstoff)",
+                "Gutschein",
+                "Gewinn"
+              ],
+              "erklaerung": "Das deutsche „Gift“ heißt „poison“."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚chef‘?",
+              "antwort": "Koch, Köchin",
+              "falsch": [
+                "Chef, Vorgesetzter",
+                "Kellner, Kellnerin",
+                "Wirt, Wirtin"
+              ],
+              "erklaerung": "Der Vorgesetzte heißt „boss“."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚mist‘?",
+              "antwort": "leichter Nebel, Dunst",
+              "falsch": [
+                "Mist, Dung",
+                "Moos, Flechte",
+                "Schlamm, Matsch"
+              ]
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚rent‘?",
+              "antwort": "Miete",
+              "falsch": [
+                "Rente",
+                "Rendite",
+                "Kaution"
+              ],
+              "erklaerung": "Die Rente heißt „pension“."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚fabric‘?",
+              "antwort": "Stoff, Gewebe",
+              "falsch": [
+                "Fabrik, Werk",
+                "Muster, Vorlage",
+                "Werkzeug, Gerät"
+              ],
+              "erklaerung": "Eine Fabrik ist eine „factory“."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Mappe, Ordner‘ auf Englisch?",
+              "antwort": "folder",
+              "falsch": [
+                "map",
+                "mop",
+                "envelope"
+              ],
+              "erklaerung": "„map“ heißt Landkarte oder Stadtplan."
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Milliarde‘ auf Englisch?",
+              "antwort": "billion",
+              "falsch": [
+                "billiard",
+                "million",
+                "trillion"
+              ],
+              "erklaerung": "Die deutsche Billion heißt auf Englisch „trillion“."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Smoking (Anzug)‘ auf Englisch?",
+              "antwort": "dinner jacket",
+              "falsch": [
+                "smoking",
+                "tailcoat",
+                "blazer"
+              ],
+              "erklaerung": "Amerikanisch: „tuxedo“. „smoking“ heißt nur „Rauchen“."
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Adjektive & Adverbien",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schließlich & eigentlich",
+                "text": "‚eventually‘ – schließlich, irgendwann. Beispiel: „Eventually, we found the hotel.“ ‚actually‘ – eigentlich, tatsächlich. Beispiel: „Actually, I prefer tea.“"
+              },
+              {
+                "ueberschrift": "Vernünftig & sympathisch",
+                "text": "‚sensible‘ – vernünftig. Beispiel: „It’s sensible to save some money.“ ‚likeable‘ – sympathisch. Beispiel: „He’s a very likeable man.“"
+              },
+              {
+                "ueberschrift": "Konsequent & mutig",
+                "text": "‚consistent‘ – konsequent, beständig. Beispiel: „You need to be consistent with children.“ ‚brave‘ – mutig, tapfer. Beispiel: „It was brave of her to speak up.“"
+              },
+              {
+                "ueberschrift": "Herzlich & kahl",
+                "text": "‚genial‘ – freundlich, herzlich. Beispiel: „Our host was a genial old man.“ ‚bald‘ – kahl, glatzköpfig. Beispiel: „My uncle went bald in his thirties.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚eventually‘?",
+              "antwort": "schließlich, irgendwann",
+              "falsch": [
+                "eventuell, möglicherweise",
+                "gelegentlich, ab und zu",
+                "sofort, umgehend"
+              ],
+              "erklaerung": "„eventuell“ heißt „possibly“ oder „perhaps“."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚actually‘?",
+              "antwort": "eigentlich, tatsächlich",
+              "falsch": [
+                "aktuell, gegenwärtig",
+                "neulich, kürzlich",
+                "angeblich, vermeintlich"
+              ],
+              "erklaerung": "„aktuell“ heißt „current“ oder „up to date“."
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚sensible‘?",
+              "antwort": "vernünftig",
+              "falsch": [
+                "sensibel",
+                "gefühlvoll",
+                "geschmackvoll"
+              ],
+              "erklaerung": "„sensibel“ heißt „sensitive“."
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚sympathisch‘ auf Englisch?",
+              "antwort": "likeable",
+              "falsch": [
+                "sympathetic",
+                "synthetic",
+                "symmetrical"
+              ],
+              "erklaerung": "„sympathetic“ heißt „mitfühlend, verständnisvoll“. US-Schreibung: „likable“."
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚konsequent, beständig‘ auf Englisch?",
+              "antwort": "consistent",
+              "falsch": [
+                "consequent",
+                "conscious",
+                "conscientious"
+              ],
+              "erklaerung": "„consequent“ heißt „daraus folgend“."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚brave‘?",
+              "antwort": "mutig, tapfer",
+              "falsch": [
+                "brav, artig",
+                "ehrlich, aufrichtig",
+                "bescheiden, zurückhaltend"
+              ],
+              "erklaerung": "„brav“ heißt „well-behaved“ oder „good“."
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚genial‘?",
+              "antwort": "freundlich, herzlich",
+              "falsch": [
+                "genial, brillant",
+                "großzügig, freigebig",
+                "genau, sorgfältig"
+              ],
+              "erklaerung": "Das deutsche „genial“ heißt „brilliant“."
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das englische ‚bald‘?",
+              "antwort": "kahl, glatzköpfig",
+              "falsch": [
+                "bald, demnächst",
+                "blass, bleich",
+                "mager, dürr"
+              ],
+              "erklaerung": "Das deutsche „bald“ heißt „soon“."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Gehobene Wörter",
+      "haustyp": "observatorium",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Warum lohnen sich gehobene Wörter im Essay?",
+          "antwort": "Sie machen Aussagen präziser und den Stil sachlicher."
+        },
+        {
+          "frage": "Was bedeutet ‚to illustrate‘?",
+          "antwort": "veranschaulichen"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Starke Verben fürs Essay",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Untergraben & fördern",
+                "text": "‚to undermine‘ – untergraben, schwächen. Beispiel: „Fake news can undermine trust in democracy.“ ‚to foster‘ – fördern, pflegen. Beispiel: „Schools should foster critical thinking.“"
+              },
+              {
+                "ueberschrift": "Betonen & einräumen",
+                "text": "‚to emphasise‘ – betonen, hervorheben. Beispiel: „The report emphasises the need for reform.“ ‚to acknowledge‘ – einräumen, anerkennen. Beispiel: „Critics acknowledge that the plan has some merits.“"
+              },
+              {
+                "ueberschrift": "Prüfen & befürworten",
+                "text": "‚to scrutinise‘ – genau prüfen. Beispiel: „Journalists scrutinised every figure in the budget.“ ‚to advocate‘ – befürworten, sich einsetzen für. Beispiel: „Many doctors advocate a tax on sugar.“"
+              },
+              {
+                "ueberschrift": "Verschlechtern & widerlegen",
+                "text": "‚to deteriorate‘ – sich verschlechtern. Beispiel: „Relations between the two countries deteriorated.“ ‚to refute‘ – widerlegen. Beispiel: „She refuted every argument of her opponent.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to undermine‘?",
+              "antwort": "untergraben, schwächen",
+              "falsch": [
+                "unterstützen, stärken",
+                "unterschätzen, verkennen",
+                "unterbinden, verhindern"
+              ]
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to foster‘?",
+              "antwort": "fördern, pflegen",
+              "falsch": [
+                "fordern, verlangen",
+                "verhindern, unterdrücken",
+                "verbergen, verstecken"
+              ],
+              "erklaerung": "Dazu: „foster parents“ – Pflegeeltern."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚betonen, hervorheben‘ auf Englisch?",
+              "antwort": "to emphasise",
+              "falsch": [
+                "to empathise",
+                "to hypothesise",
+                "to minimise"
+              ],
+              "erklaerung": "US-Schreibung: „emphasize“; „to empathise“ heißt „sich einfühlen“."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚einräumen, anerkennen‘ auf Englisch?",
+              "antwort": "to acknowledge",
+              "falsch": [
+                "to acquire",
+                "to accomplish",
+                "to deny"
+              ]
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to scrutinise‘?",
+              "antwort": "genau prüfen",
+              "falsch": [
+                "flüchtig überfliegen",
+                "kurz zusammenfassen",
+                "pauschal verwerfen"
+              ],
+              "erklaerung": "US-Schreibung: „scrutinize“; das Nomen ist „scrutiny“."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to advocate‘?",
+              "antwort": "befürworten, sich einsetzen für",
+              "falsch": [
+                "ablehnen, sich wehren gegen",
+                "bezweifeln, infrage stellen",
+                "vermeiden, aus dem Weg gehen"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚to deteriorate‘?",
+              "antwort": "sich verschlechtern",
+              "falsch": [
+                "sich verbessern",
+                "sich verzögern",
+                "sich verbreiten"
+              ]
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚widerlegen‘ auf Englisch?",
+              "antwort": "to refute",
+              "falsch": [
+                "to refuse",
+                "to reflect",
+                "to confirm"
+              ],
+              "erklaerung": "„to refuse“ heißt „ablehnen, verweigern“."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Präzise Adjektive",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Umfassend & beträchtlich",
+                "text": "‚comprehensive‘ – umfassend. Beispiel: „The book gives a comprehensive overview.“ ‚substantial‘ – beträchtlich, wesentlich. Beispiel: „There is a substantial difference between the two.“"
+              },
+              {
+                "ueberschrift": "Unvermeidlich & machbar",
+                "text": "‚inevitable‘ – unvermeidlich. Beispiel: „Some change is inevitable.“ ‚feasible‘ – machbar, durchführbar. Beispiel: „Is the plan financially feasible?“"
+              },
+              {
+                "ueberschrift": "Mehrdeutig & schlüssig",
+                "text": "‚ambiguous‘ – mehrdeutig. Beispiel: „The wording of the law is ambiguous.“ ‚coherent‘ – schlüssig, zusammenhängend. Beispiel: „Your essay needs a coherent structure.“"
+              },
+              {
+                "ueberschrift": "Schädlich & willkürlich",
+                "text": "‚detrimental‘ – schädlich, nachteilig. Beispiel: „Smoking is detrimental to your health.“ ‚arbitrary‘ – willkürlich. Beispiel: „The decision seemed completely arbitrary.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚comprehensive‘?",
+              "antwort": "umfassend",
+              "falsch": [
+                "verständlich",
+                "vorläufig",
+                "oberflächlich"
+              ],
+              "erklaerung": "„verständlich“ heißt „comprehensible“."
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚substantial‘?",
+              "antwort": "beträchtlich, wesentlich",
+              "falsch": [
+                "geringfügig, unbedeutend",
+                "sachlich, nüchtern",
+                "vorübergehend, kurzzeitig"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚unvermeidlich‘ auf Englisch?",
+              "antwort": "inevitable",
+              "falsch": [
+                "invaluable",
+                "invariable",
+                "inaccessible"
+              ],
+              "erklaerung": "„invaluable“ heißt „unschätzbar wertvoll“ – nicht „wertlos“."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚machbar, durchführbar‘ auf Englisch?",
+              "antwort": "feasible",
+              "falsch": [
+                "flexible",
+                "fallible",
+                "visible"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚mehrdeutig‘ auf Englisch?",
+              "antwort": "ambiguous",
+              "falsch": [
+                "ambitious",
+                "ambivalent",
+                "anonymous"
+              ],
+              "erklaerung": "„ambivalent“ heißt „zwiegespalten“, „ambitious“ „ehrgeizig“."
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚coherent‘?",
+              "antwort": "schlüssig, zusammenhängend",
+              "falsch": [
+                "widersprüchlich, unlogisch",
+                "ausführlich, detailliert",
+                "abstrakt, theoretisch"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚detrimental‘?",
+              "antwort": "schädlich, nachteilig",
+              "falsch": [
+                "förderlich, nützlich",
+                "entscheidend, ausschlaggebend",
+                "nebensächlich, unwichtig"
+              ]
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚arbitrary‘?",
+              "antwort": "willkürlich",
+              "falsch": [
+                "gerecht",
+                "vorgeschrieben",
+                "kompliziert"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Verbindungswörter & Begriffe",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gegensätze",
+                "text": "‚nevertheless‘ – dennoch, trotzdem. Beispiel: „The task was hard; nevertheless, we finished it.“ ‚whereas‘ – wohingegen, während. Beispiel: „Tom loves the city, whereas his wife prefers the country.“"
+              },
+              {
+                "ueberschrift": "Folgen & Einschränkungen",
+                "text": "‚hence‘ – daher, folglich. Beispiel: „The road was icy, hence the accident.“ ‚albeit‘ – wenn auch, obgleich. Beispiel: „He agreed, albeit reluctantly.“"
+              },
+              {
+                "ueberschrift": "Nachteile & Begründungen",
+                "text": "‚drawback‘ – Nachteil. Beispiel: „The main drawback of the plan is its cost.“ ‚rationale‘ – Begründung, Grundgedanke. Beispiel: „What is the rationale behind this decision?“"
+              },
+              {
+                "ueberschrift": "Vorbehalte & Vorstellungen",
+                "text": "‚caveat‘ – Vorbehalt, Einschränkung. Beispiel: „I agree, with one caveat: we need more time.“ ‚notion‘ – Vorstellung, Begriff. Beispiel: „The notion of privacy has changed over time.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚dennoch, trotzdem‘ auf Englisch?",
+              "antwort": "nevertheless",
+              "falsch": [
+                "furthermore",
+                "therefore",
+                "meanwhile"
+              ]
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚wohingegen, während‘ auf Englisch?",
+              "antwort": "whereas",
+              "falsch": [
+                "whereby",
+                "whereupon",
+                "wherever"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚hence‘?",
+              "antwort": "daher, folglich",
+              "falsch": [
+                "trotzdem, dennoch",
+                "seitdem, seither",
+                "vorher, zuvor"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚albeit‘?",
+              "antwort": "wenn auch, obgleich",
+              "falsch": [
+                "nämlich, und zwar",
+                "sogar, selbst",
+                "sofern, falls"
+              ],
+              "erklaerung": "Zusammengezogen aus „all be it“ – „mag es auch so sein“."
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie sagt man ‚Nachteil‘ auf Englisch?",
+              "antwort": "drawback",
+              "falsch": [
+                "setback",
+                "feedback",
+                "fallback"
+              ],
+              "erklaerung": "Ein „setback“ ist ein Rückschlag."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚rationale‘?",
+              "antwort": "Begründung, Grundgedanke",
+              "falsch": [
+                "Vernunft, Verstand",
+                "Rationierung, Zuteilung",
+                "Bilanz, Abrechnung"
+              ]
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚caveat‘?",
+              "antwort": "Vorbehalt, Einschränkung",
+              "falsch": [
+                "Beweis, Nachweis",
+                "Zusammenfassung, Überblick",
+                "Ausnahmegenehmigung, Sondererlaubnis"
+              ],
+              "erklaerung": "Lateinisch „caveat“ – „er möge sich hüten“."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet ‚notion‘?",
+              "antwort": "Vorstellung, Begriff",
+              "falsch": [
+                "Notiz, Vermerk",
+                "Notlage, Bedrängnis",
+                "Nachricht, Mitteilung"
+              ],
+              "erklaerung": "Eine Notiz heißt „note“."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

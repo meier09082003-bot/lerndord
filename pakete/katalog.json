@@ -214,7 +214,12 @@
         "de": "Grundgesetz, BGB im Alltag, Verkehr, Arbeit und Miete – deutsches Recht, das man kennen sollte.",
         "en": "Basic Law, civil code in everyday life, traffic, work and tenancy – German law worth knowing."
       },
-      "bald": true
+      "gebaeude": 10,
+      "karten": 263,
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "organisationen",
@@ -247,7 +252,12 @@
         "de": "Nützliche englische Wörter und Redewendungen mit deutscher Bedeutung.",
         "en": "Advanced English words and expressions with explanations."
       },
-      "bald": true
+      "gebaeude": 10,
+      "karten": 240,
+      "sprachen": [
+        "de",
+        "en"
+      ]
     }
   ]
 }

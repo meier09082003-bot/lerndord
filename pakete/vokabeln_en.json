@@ -1,0 +1,3894 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Lexicon Hill",
+    "fach": "Advanced English Vocabulary",
+    "kategorie": "sprachen",
+    "beschreibung": "Sophisticated English words and expressions for everyday life, work, study, travel, media, business and politics – plus idioms and commonly confused words.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Lexicon",
+      "rolle": "Keeper of the dictionary",
+      "begruessung": "Welcome to Lexicon Hill! Every house here speaks with eloquence.",
+      "sprueche": [
+        "A word a day keeps the blank stare away.",
+        "Precision is power.",
+        "Better late than never."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "barista",
+      "name": "Mabel Moodsworth",
+      "rolle": "Barista of moods and manners",
+      "begruessung": "Welcome! Pull up a chair – every cup here comes with a word for how you feel.",
+      "sprueche": [
+        "Feeling despondent? Try a double shot.",
+        "Nobody leaves my café morose.",
+        "Life’s too short for mundane coffee."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "fahrradkurier",
+      "name": "Miles Deadline",
+      "rolle": "Courier on the career track",
+      "begruessung": "Morning! I deliver memos, minutes and the odd promotion – always on time.",
+      "sprueche": [
+        "Diligent on two wheels, indolent on Sundays.",
+        "Need that expedited? Hop on.",
+        "My next sabbatical? A very long bike ride."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "professorin",
+      "name": "Professor Philippa Footnote",
+      "rolle": "Reader in scholarly vocabulary",
+      "begruessung": "Welcome to the library – where every word comes with a citation.",
+      "sprueche": [
+        "Corroborate first, celebrate later.",
+        "A fallacy a day keeps the debating society busy.",
+        "Silence, please – knowledge is permeating."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "gaertnerin",
+      "name": "Rosemary Rambleton",
+      "rolle": "Gardener and globetrotter",
+      "begruessung": "Hello! Mind the ferns – this greenhouse is the most verdant spot in town.",
+      "sprueche": [
+        "Inclement weather? Perfect for repotting.",
+        "My cactus is arid by choice.",
+        "Every seed has a little wanderlust."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "erfinderin",
+      "name": "Dr Ada Bytewell",
+      "rolle": "Inventor and media wizard",
+      "begruessung": "Hi! Careful with the cables – half my lab is obsolete and the other half is still in beta.",
+      "sprueche": [
+        "It’s not a glitch, it’s an experiment.",
+        "I encrypt my shopping lists.",
+        "Be succinct – my battery is at 3 per cent."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "barista",
+      "name": "Penny Profit",
+      "rolle": "Barista with a head for figures",
+      "begruessung": "Welcome! Today’s special is a frugal espresso with a lucrative twist.",
+      "sprueche": [
+        "Thrift is just generosity towards your future self.",
+        "No avarice here – the refills are free.",
+        "Every cup comes with a receipt and a new word."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "bibliothekarin",
+      "name": "Polly Tix",
+      "rolle": "Librarian of the parliamentary archive",
+      "begruessung": "Shh! Debate is allowed here, but only in whispers.",
+      "sprueche": [
+        "I never filibuster – I just read very long books aloud.",
+        "My only hegemony is over the returns trolley.",
+        "Suffrage means voting, not suffering – usually."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "maskottchen",
+      "name": "Curiosity",
+      "rolle": "Studio cat and collector of idioms",
+      "begruessung": "Curiosity killed the cat – luckily I have nine lives to spare.",
+      "sprueche": [
+        "I never cry wolf. I meow.",
+        "Every idiom has a story – and I’ve heard them all.",
+        "The lion’s share of the cushion is mine, naturally."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "handwerker",
+      "name": "Mick Mixup",
+      "rolle": "Repairman for muddled words",
+      "begruessung": "Hello! Bring me your mixed-up words – I’ll have them sorted by teatime.",
+      "sprueche": [
+        "Affect, effect – I fix both, no extra charge.",
+        "My toolbox holds stationery, and it stays stationary.",
+        "A compliment for my work? That complements my day."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "professorin",
+      "name": "Professor Lexie Con",
+      "rolle": "Astronomer of rare and brilliant words",
+      "begruessung": "Welcome to my observatory, where we study the brightest words in the language.",
+      "sprueche": [
+        "Never be pusillanimous about a long word.",
+        "Fashions fade; a good vocabulary endures.",
+        "Hitherto unknown words are my favourite discoveries."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Everyday life & feelings",
+      "haustyp": "cafe",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "How is being ‘elated’ different from simply being ‘happy’?",
+          "antwort": "‘Elated’ is far stronger: a soaring, almost giddy joy."
+        },
+        {
+          "frage": "Why might a ‘garrulous’ neighbour make you late?",
+          "antwort": "Because they talk at great length – usually about trivial things."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Moods & emotions",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Highs and lows",
+                "text": "‘Elated’ means extremely happy and excited: “She was elated when her offer was accepted.” ‘Despondent’ means in low spirits from loss of hope: “After the third rejection, he grew despondent.” ‘Morose’ means sullen, gloomy and ill-tempered: “He sat in morose silence all evening.”"
+              },
+              {
+                "ueberschrift": "Worry, anger and longing",
+                "text": "‘Apprehensive’ means anxious that something bad will happen: “She felt apprehensive before the operation.” ‘Indignant’ means angry at unfair treatment: “He was indignant at being blamed.” ‘Wistful’ means sadly longing for something lost or past: “She gave a wistful smile at the old photo.”"
+              },
+              {
+                "ueberschrift": "Too comfortable, truly sorry",
+                "text": "‘Complacent’ means smugly self-satisfied and unaware of danger: “Success made the team complacent.” ‘Contrite’ means feeling deep regret for wrongdoing: “He gave a contrite apology.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘elated’ mean?",
+              "antwort": "Extremely happy and excited",
+              "falsch": [
+                "Deeply embarrassed and ashamed",
+                "Slightly anxious and uneasy",
+                "Bitterly disappointed and hurt"
+              ],
+              "erklaerung": "“She was elated when her offer was accepted.”"
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘despondent’ mean?",
+              "antwort": "In low spirits from loss of hope",
+              "falsch": [
+                "Slow to reply to messages",
+                "Fiercely proud of one’s independence",
+                "Calm and fully self-possessed"
+              ],
+              "erklaerung": "“After the third rejection, he grew despondent.”"
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘apprehensive’ mean?",
+              "antwort": "Anxious that something bad will happen",
+              "falsch": [
+                "Eager to take charge of things",
+                "Sorry for a past mistake",
+                "Resentful of others’ success"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘indignant’ mean?",
+              "antwort": "Angry at unfair treatment",
+              "falsch": [
+                "Poor and in need of help",
+                "Calm despite provocation",
+                "Proud of a recent success"
+              ],
+              "erklaerung": "Don’t confuse it with ‘indigent’, which means poor."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘wistful’ mean?",
+              "antwort": "Sadly longing for something lost",
+              "falsch": [
+                "Hopeful about the future",
+                "Clever and quick-witted",
+                "Easily swayed by others"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘smugly self-satisfied and unaware of danger’?",
+              "antwort": "Complacent",
+              "falsch": [
+                "Complaisant",
+                "Compliant",
+                "Complicit"
+              ],
+              "erklaerung": "Not ‘complaisant’, which means eager to please."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘feeling deep regret for wrongdoing’?",
+              "antwort": "Contrite",
+              "falsch": [
+                "Contrived",
+                "Contentious",
+                "Conceited"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘sullen, gloomy and ill-tempered’?",
+              "antwort": "Morose",
+              "falsch": [
+                "Mercurial",
+                "Moribund",
+                "Modest"
+              ],
+              "erklaerung": "“He sat in morose silence all evening.”"
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Character & temperament",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Warm and cool natures",
+                "text": "‘Affable’ means friendly and easy to talk to: “Our affable host greeted everyone by name.” ‘Aloof’ means cool, distant and detached: “She remained aloof from office gossip.” ‘Unassuming’ means modest and not seeking attention: “Despite his fame, he was quiet and unassuming.”"
+              },
+              {
+                "ueberschrift": "Talk and trust",
+                "text": "‘Candid’ means frank and openly honest; a ‘candid’ photo is unposed: “Thank you for your candid feedback.” ‘Garrulous’ means excessively talkative, especially about trivia: “A garrulous passenger chatted all the way to Leeds.” ‘Gullible’ means easily deceived or tricked: “Only the gullible believed the rumour.”"
+              },
+              {
+                "ueberschrift": "Hard to handle",
+                "text": "‘Obstinate’ means stubbornly refusing to yield or change one’s mind: “The obstinate child refused to eat.” ‘Irascible’ means easily made angry: “The irascible chef shouted at everyone.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘affable’ mean?",
+              "antwort": "Friendly and easy to talk to",
+              "falsch": [
+                "Quick to take offence",
+                "Fond of grand gestures",
+                "Unable to keep secrets"
+              ]
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘candid’ mean?",
+              "antwort": "Frank and openly honest",
+              "falsch": [
+                "Sweet and sentimental",
+                "Secretly ambitious",
+                "Shy and reserved"
+              ],
+              "erklaerung": "A ‘candid’ photo is taken naturally, without posing."
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘aloof’ mean?",
+              "antwort": "Cool, distant and detached",
+              "falsch": [
+                "Silly and light-hearted",
+                "Loud and boisterous",
+                "Warm and welcoming"
+              ],
+              "erklaerung": "“She remained aloof from office gossip.”"
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘obstinate’ mean?",
+              "antwort": "Stubbornly refusing to yield",
+              "falsch": [
+                "Willing to compromise",
+                "Overly eager to please",
+                "Refraining from alcohol"
+              ],
+              "erklaerung": "Not to be confused with ‘abstinent’, which means refraining from something."
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘irascible’ mean?",
+              "antwort": "Easily made angry",
+              "falsch": [
+                "Impossible to erase",
+                "Easily amused",
+                "Hard to understand"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘modest and not seeking attention’?",
+              "antwort": "Unassuming",
+              "falsch": [
+                "Unassailable",
+                "Unabashed",
+                "Unrelenting"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘excessively talkative, especially about trivia’?",
+              "antwort": "Garrulous",
+              "falsch": [
+                "Gregarious",
+                "Querulous",
+                "Grandiose"
+              ],
+              "erklaerung": "Not ‘gregarious’, which means sociable and fond of company."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘easily deceived or tricked’?",
+              "antwort": "Gullible",
+              "falsch": [
+                "Guileful",
+                "Gallant",
+                "Fallible"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Daily routines",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ordinary days",
+                "text": "‘Mundane’ means dull, ordinary and routine: “Paying bills and doing laundry are mundane tasks.” An ‘idiosyncrasy’ is a peculiar personal habit or trait: “Humming while he cooks is one of his idiosyncrasies.” To ‘dawdle’ is to waste time by being slow: “Don’t dawdle – the bus leaves in five minutes.”"
+              },
+              {
+                "ueberschrift": "At home",
+                "text": "‘Cluttered’ means crammed untidily with things: “Her desk is always cluttered.” To ‘rummage’ is to search untidily through things: “He rummaged in the drawer for his keys.” To ‘replenish’ is to fill something up again: “We need to replenish our supplies of coffee.”"
+              },
+              {
+                "ueberschrift": "Out and about",
+                "text": "‘Dishevelled’ (US: ‘disheveled’) means untidy in hair or clothes: “He arrived dishevelled after the storm.” To ‘amble’ is to walk at a slow, relaxed pace: “We ambled along the river after lunch.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘mundane’ mean?",
+              "antwort": "Dull, ordinary and routine",
+              "falsch": [
+                "Strange and unsettling",
+                "Exciting and unusual",
+                "Strict and disciplined"
+              ],
+              "erklaerung": "“Paying bills and doing laundry are mundane tasks.”"
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘dishevelled’ mean?",
+              "antwort": "Untidy in hair or clothes",
+              "falsch": [
+                "Dishonestly obtained",
+                "Disappointed and let down",
+                "Broken into pieces"
+              ],
+              "erklaerung": "US spelling: ‘disheveled’."
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘to rummage’ mean?",
+              "antwort": "To search untidily through things",
+              "falsch": [
+                "To think something over slowly",
+                "To sell off old belongings",
+                "To grumble quietly to oneself"
+              ]
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘to replenish’ mean?",
+              "antwort": "To fill something up again",
+              "falsch": [
+                "To empty something completely",
+                "To polish something until shiny",
+                "To reorganise something neatly"
+              ],
+              "erklaerung": "“We need to replenish our supplies of coffee.”"
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘idiosyncrasy’ mean?",
+              "antwort": "A peculiar personal habit or trait",
+              "falsch": [
+                "A foolish and costly mistake",
+                "A shared cultural custom",
+                "A sudden change of mind"
+              ]
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to waste time by being slow’?",
+              "antwort": "Dawdle",
+              "falsch": [
+                "Doodle",
+                "Dabble",
+                "Dangle"
+              ],
+              "erklaerung": "“Don’t dawdle – the bus leaves in five minutes.”"
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to walk at a slow, relaxed pace’?",
+              "antwort": "Amble",
+              "falsch": [
+                "Scurry",
+                "Stride",
+                "Sprint"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘crammed untidily with things’?",
+              "antwort": "Cluttered",
+              "falsch": [
+                "Cultured",
+                "Clattered",
+                "Curdled"
+              ],
+              "erklaerung": "“Her desk is always cluttered.”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Work & career",
+      "haustyp": "studiohaus",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Why would a manager want a ‘versatile’ team member?",
+          "antwort": "Because they can switch smoothly between many different tasks."
+        },
+        {
+          "frage": "What happens when a meeting is ‘adjourned’?",
+          "antwort": "It is paused, to be resumed at a later time."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Skills & work ethic",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Hard work and skill",
+                "text": "‘Diligent’ means careful and hard-working: “She is a diligent researcher.” ‘Proficient’ means highly skilled and competent: “He is proficient in three languages.” A ‘novice’ is a beginner in a job or activity: “As a novice, she asked lots of questions.”"
+              },
+              {
+                "ueberschrift": "Flexible and persistent",
+                "text": "‘Versatile’ means able to adapt to many tasks: “A versatile player can fill any position.” ‘Tenacious’ means persistent and determined: “Her tenacious efforts finally paid off.” ‘Enterprising’ means showing initiative and resourcefulness: “An enterprising student started a tutoring service.”"
+              },
+              {
+                "ueberschrift": "Bouncing back – or lying back",
+                "text": "‘Resilient’ means able to recover quickly from setbacks: “Children are often remarkably resilient.” ‘Indolent’ means lazy and avoiding effort – not to be confused with ‘insolent’ (rude): “The indolent clerk left most of his work undone.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘diligent’ mean?",
+              "antwort": "Careful and hard-working",
+              "falsch": [
+                "Clever but careless",
+                "Polite and well-mannered",
+                "Slow and hesitant"
+              ],
+              "erklaerung": "“She is a diligent researcher.”"
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘proficient’ mean?",
+              "antwort": "Highly skilled and competent",
+              "falsch": [
+                "Bringing in large profits",
+                "Present in large numbers",
+                "Unwilling to learn"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘versatile’ mean?",
+              "antwort": "Able to adapt to many tasks",
+              "falsch": [
+                "Prone to sudden mood swings",
+                "Written in verse",
+                "Easily broken"
+              ],
+              "erklaerung": "Don’t confuse it with ‘volatile’, which means unstable."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘tenacious’ mean?",
+              "antwort": "Persistent and determined",
+              "falsch": [
+                "Tense and nervous",
+                "Thin and weak",
+                "Fond of arguing"
+              ],
+              "erklaerung": "Not ‘tenuous’, which means thin or weak."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘resilient’ mean?",
+              "antwort": "Able to recover quickly from setbacks",
+              "falsch": [
+                "Stubbornly resistant to any change",
+                "Quick to take offence at criticism",
+                "Unwilling to take any risks"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘lazy and avoiding effort’?",
+              "antwort": "Indolent",
+              "falsch": [
+                "Insolent",
+                "Indulgent",
+                "Indigent"
+              ],
+              "erklaerung": "‘Insolent’ means rude and disrespectful."
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘showing initiative and resourcefulness’?",
+              "antwort": "Enterprising",
+              "falsch": [
+                "Entertaining",
+                "Entrenched",
+                "Enigmatic"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a beginner in a job or activity’?",
+              "antwort": "Novice",
+              "falsch": [
+                "Notary",
+                "Veteran",
+                "Novelist"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Meetings & teamwork",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Calling a meeting",
+                "text": "To ‘convene’ is to call people together to meet: “The chair convened an emergency meeting.” To ‘adjourn’ is to suspend a meeting until later: “The meeting was adjourned until Monday.” To ‘collate’ is to collect and combine information: “Please collate the survey results.”"
+              },
+              {
+                "ueberschrift": "Working together",
+                "text": "To ‘liaise’ is to communicate and coordinate with others: “She liaises between the two departments.” ‘Synergy’ is the extra benefit of working together – a combined effect greater than the sum of the parts: “The merger created real synergy.” A ‘subordinate’ is a person lower in rank: “A good manager listens to subordinates.”"
+              },
+              {
+                "ueberschrift": "Getting things done faster",
+                "text": "To ‘expedite’ is to speed up a process: “Can you expedite my order?” To ‘streamline’ is to make a process simpler and more efficient: “We streamlined the booking system.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘to liaise’ mean?",
+              "antwort": "To communicate and coordinate",
+              "falsch": [
+                "To tell a deliberate lie",
+                "To sign a formal contract",
+                "To delay a decision"
+              ],
+              "erklaerung": "“She liaises between the two departments.”"
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘synergy’ mean?",
+              "antwort": "The extra benefit of working together",
+              "falsch": [
+                "A clash between team members",
+                "A shared source of electrical energy",
+                "A short summary of key points"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘to expedite’ mean?",
+              "antwort": "To speed up a process",
+              "falsch": [
+                "To explain in great detail",
+                "To remove from a group",
+                "To check something carefully"
+              ],
+              "erklaerung": "“Can you expedite my order?”"
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘to convene’ mean?",
+              "antwort": "To call people together to meet",
+              "falsch": [
+                "To persuade someone to agree",
+                "To change into another form",
+                "To make something easier"
+              ]
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘to collate’ mean?",
+              "antwort": "To collect and combine information",
+              "falsch": [
+                "To fall apart suddenly",
+                "To work closely as a team",
+                "To cancel at short notice"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to suspend a meeting until later’?",
+              "antwort": "Adjourn",
+              "falsch": [
+                "Adjust",
+                "Abandon",
+                "Adhere"
+              ],
+              "erklaerung": "“The meeting was adjourned until Monday.”"
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a person lower in rank’?",
+              "antwort": "Subordinate",
+              "falsch": [
+                "Superior",
+                "Coordinate",
+                "Superfluous"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to make a process simpler and more efficient’?",
+              "antwort": "Streamline",
+              "falsch": [
+                "Sideline",
+                "Outline",
+                "Underline"
+              ],
+              "erklaerung": "Originally, ‘streamlined’ described a shape that moves smoothly through air or water."
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Career & advancement",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Holding a post",
+                "text": "‘Tenure’ is the time a person holds a post; at universities it also means a permanent post: “During her tenure as director, sales doubled.” A ‘prerogative’ is a special right belonging to a role or person: “Choosing the team is the captain’s prerogative.” To ‘supersede’ is to take the place of something older: “The new rules supersede the old ones.”"
+              },
+              {
+                "ueberschrift": "Time away and handing over",
+                "text": "A ‘sabbatical’ is extended leave for study or travel: “The professor spent her sabbatical in Japan.” To ‘relinquish’ is to give something up voluntarily: “He relinquished control of the company.”"
+              },
+              {
+                "ueberschrift": "Who gets ahead",
+                "text": "A ‘protégé’ is a person guided and supported by a mentor: “She was the famous architect’s protégé.” ‘Nepotism’ is favouring relatives when giving jobs: “The firm was accused of nepotism.” ‘Acumen’ is keen insight and good judgement: “His business acumen made him successful.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘tenure’ mean?",
+              "antwort": "The time a person holds a post",
+              "falsch": [
+                "A formal job interview",
+                "A ten-year contract",
+                "A written job reference"
+              ],
+              "erklaerung": "At universities, ‘tenure’ also means a permanent post."
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘sabbatical’ mean?",
+              "antwort": "Extended leave for study or travel",
+              "falsch": [
+                "A trial period at a new job",
+                "An early, voluntary retirement",
+                "A formal written warning"
+              ],
+              "erklaerung": "“The professor spent her sabbatical in Japan.”"
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘protégé’ mean?",
+              "antwort": "A person guided by a mentor",
+              "falsch": [
+                "A person who protects others",
+                "A rival in the same field",
+                "A person who has just resigned"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘nepotism’ mean?",
+              "antwort": "Favouring relatives when giving jobs",
+              "falsch": [
+                "Excessive love of oneself",
+                "Hostility towards newcomers",
+                "Rigid obedience to rules"
+              ],
+              "erklaerung": "From Italian ‘nipote’ (nephew): popes once gave posts to their ‘nephews’."
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘acumen’ mean?",
+              "antwort": "Keen insight and good judgement",
+              "falsch": [
+                "A sharp pain in the head",
+                "The highest point of success",
+                "Fluency in many languages"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to give something up voluntarily’?",
+              "antwort": "Relinquish",
+              "falsch": [
+                "Relish",
+                "Rekindle",
+                "Reiterate"
+              ],
+              "erklaerung": "“He relinquished control of the company.”"
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to take the place of something older’?",
+              "antwort": "Supersede",
+              "falsch": [
+                "Supervise",
+                "Superimpose",
+                "Suppress"
+              ],
+              "erklaerung": "Spelling trap: it ends in ‘-sede’, not ‘-cede’."
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a special right belonging to a role or person’?",
+              "antwort": "Prerogative",
+              "falsch": [
+                "Precedent",
+                "Predicament",
+                "Premonition"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Study & science",
+      "haustyp": "bibliothek",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Why is ‘empirical’ evidence so valued in science?",
+          "antwort": "Because it comes from observation and experiment, not just theory."
+        },
+        {
+          "frage": "How is an ‘erudite’ person different from a merely clever one?",
+          "antwort": "They are deeply learned – full of knowledge gained from long study."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Learning & scholarship",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The learned and the amateur",
+                "text": "‘Erudite’ means having great learning from study: “Her lectures are erudite but entertaining.” A ‘dilettante’ is a dabbler without serious commitment: “He’s a dilettante who tries a new hobby every month.” An ‘autodidact’ is a self-taught person: “The autodidact learned physics from library books.”"
+              },
+              {
+                "ueberschrift": "Teaching",
+                "text": "‘Didactic’ means intended to teach or instruct, sometimes in a preachy way: “The novel is rather didactic.” ‘Pedagogy’ is the method and practice of teaching: “The course covers modern pedagogy.” ‘Pedantic’ means overly concerned with minor details or rules: “Correcting every comma is a bit pedantic.”"
+              },
+              {
+                "ueberschrift": "Reading and writing honestly",
+                "text": "To ‘peruse’ traditionally means to read something carefully, although it is often misused for ‘skim’: “She perused the contract before signing.” ‘Plagiarism’ is passing off someone else’s work as your own: “The essay was rejected for plagiarism.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘erudite’ mean?",
+              "antwort": "Having great learning from study",
+              "falsch": [
+                "Rough and unpolished",
+                "Eager to argue",
+                "Easily distracted"
+              ],
+              "erklaerung": "“Her lectures are erudite but entertaining.”"
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘pedantic’ mean?",
+              "antwort": "Overly concerned with minor details",
+              "falsch": [
+                "Boringly ordinary and uninspired",
+                "Gentle and patient with learners",
+                "Fond of very long walks"
+              ],
+              "erklaerung": "“Correcting every comma is a bit pedantic.”"
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘didactic’ mean?",
+              "antwort": "Intended to teach or instruct",
+              "falsch": [
+                "Ruling with absolute power",
+                "Divided into two parts",
+                "Meant purely to entertain"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘to peruse’ traditionally mean?",
+              "antwort": "To read something carefully",
+              "falsch": [
+                "To chase after something",
+                "To talk someone into something",
+                "To write a short summary"
+              ],
+              "erklaerung": "It is often misused for ‘skim’, but its traditional sense is ‘read thoroughly’."
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘dilettante’ mean?",
+              "antwort": "A dabbler without serious commitment",
+              "falsch": [
+                "A strict, demanding teacher",
+                "A dedicated lifelong expert",
+                "A harsh critic of modern art"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a self-taught person’?",
+              "antwort": "Autodidact",
+              "falsch": [
+                "Autocrat",
+                "Automaton",
+                "Polymath"
+              ],
+              "erklaerung": "From Greek ‘autos’ (self) and ‘didaskein’ (to teach)."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘the method and practice of teaching’?",
+              "antwort": "Pedagogy",
+              "falsch": [
+                "Pedigree",
+                "Paediatrics",
+                "Demagogy"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘passing off someone else’s work as your own’?",
+              "antwort": "Plagiarism",
+              "falsch": [
+                "Pluralism",
+                "Pragmatism",
+                "Pessimism"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Reasoning & research",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Evidence",
+                "text": "‘Empirical’ means based on observation or experiment: “We need empirical data, not guesses.” To ‘corroborate’ is to confirm with further evidence: “A second witness corroborated her story.” To ‘refute’ is to prove a statement false – strictly, not merely to deny it: “The theory was refuted by new data.”"
+              },
+              {
+                "ueberschrift": "Beyond the data",
+                "text": "To ‘extrapolate’ is to infer beyond the known data: “You can’t extrapolate from such a small sample.” An ‘anomaly’ is something that deviates from the norm: “The warm January was an anomaly.”"
+              },
+              {
+                "ueberschrift": "Good and bad arguments",
+                "text": "A ‘fallacy’ is a mistaken belief or faulty argument: “It’s a fallacy that we only use 10 per cent of our brains.” ‘Cogent’ means clear, logical and convincing: “She made a cogent case for reform.” ‘Rigorous’ means extremely thorough and exact: “The drug passed rigorous testing.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘empirical’ mean?",
+              "antwort": "Based on observation or experiment",
+              "falsch": [
+                "Relating to an empire",
+                "Based purely on theory",
+                "Accepted without question"
+              ],
+              "erklaerung": "“We need empirical data, not guesses.”"
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘to corroborate’ mean?",
+              "antwort": "To confirm with further evidence",
+              "falsch": [
+                "To work together on a task",
+                "To wear away gradually",
+                "To contradict a claim"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘to extrapolate’ mean?",
+              "antwort": "To infer beyond the known data",
+              "falsch": [
+                "To remove something by force",
+                "To insert something into a text",
+                "To exaggerate wildly"
+              ],
+              "erklaerung": "Not ‘interpolate’, which means estimating between known values."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘anomaly’ mean?",
+              "antwort": "Something that deviates from the norm",
+              "falsch": [
+                "A person whose name is unknown",
+                "A feeling of strong hostility",
+                "A widely accepted rule"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘fallacy’ mean?",
+              "antwort": "A mistaken belief or faulty argument",
+              "falsch": [
+                "A proven scientific law",
+                "A brief lapse of memory",
+                "A gradual decline in quality"
+              ],
+              "erklaerung": "“It’s a fallacy that we only use 10 per cent of our brains.”"
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to prove a statement false’?",
+              "antwort": "Refute",
+              "falsch": [
+                "Reflect",
+                "Refine",
+                "Reaffirm"
+              ],
+              "erklaerung": "Strictly, ‘refute’ means to disprove, not merely to deny."
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘clear, logical and convincing’?",
+              "antwort": "Cogent",
+              "falsch": [
+                "Covert",
+                "Cognate",
+                "Contingent"
+              ]
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘extremely thorough and exact’?",
+              "antwort": "Rigorous",
+              "falsch": [
+                "Vigorous",
+                "Rancorous",
+                "Ruinous"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Science in everyday words",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Reactions and change",
+                "text": "A ‘catalyst’ is something that triggers or speeds up change: “The protest was a catalyst for reform.” ‘Inert’ means inactive or unable to react: “Helium is an inert gas.” ‘Entropy’, in everyday use, is a gradual decline into disorder: “Without maintenance, the garden slid into entropy.”"
+              },
+              {
+                "ueberschrift": "Liquids and light",
+                "text": "‘Viscous’ means thick, sticky and slow to flow – not ‘vicious’: “Honey is more viscous than water.” ‘Opaque’ means not letting light through, and figuratively hard to understand: “Heavy, opaque curtains kept the room dark.” To ‘permeate’ is to spread throughout something: “The smell of coffee permeated the house.”"
+              },
+              {
+                "ueberschrift": "Living and learning together",
+                "text": "‘Symbiosis’ is a close, mutually beneficial relationship: “Bees and flowers live in symbiosis.” ‘Osmosis’, figuratively, is the gradual, unconscious absorption of ideas: “She learned Italian by osmosis.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘catalyst’ mean?",
+              "antwort": "Something that triggers or speeds up change",
+              "falsch": [
+                "A complete list of items for sale",
+                "A sudden, violent disaster",
+                "A substance that stops all change"
+              ],
+              "erklaerung": "“The protest was a catalyst for reform.”"
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘inert’ mean?",
+              "antwort": "Inactive or unable to react",
+              "falsch": [
+                "Highly reactive and unstable",
+                "Stored deep inside",
+                "Recently created"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘symbiosis’ mean in everyday use?",
+              "antwort": "A close, mutually beneficial relationship",
+              "falsch": [
+                "A copy that is exactly identical",
+                "A disease shared by two species",
+                "A fierce rivalry between species"
+              ],
+              "erklaerung": "In biology the term can also cover one-sided relationships, such as parasitism."
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘entropy’ mean in everyday use?",
+              "antwort": "A gradual decline into disorder",
+              "falsch": [
+                "A sudden burst of energy",
+                "The point of entry",
+                "A steady growth in order"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘viscous’ mean?",
+              "antwort": "Thick, sticky and slow to flow",
+              "falsch": [
+                "Cruel and aggressive",
+                "Clear and see-through",
+                "Light and quick to evaporate"
+              ],
+              "erklaerung": "Don’t confuse it with ‘vicious’ (cruel)."
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to spread throughout something’?",
+              "antwort": "Permeate",
+              "falsch": [
+                "Perpetrate",
+                "Perforate",
+                "Perpetuate"
+              ],
+              "erklaerung": "“The smell of coffee permeated the house.”"
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘not letting light through’?",
+              "antwort": "Opaque",
+              "falsch": [
+                "Translucent",
+                "Transparent",
+                "Iridescent"
+              ],
+              "erklaerung": "Figuratively, ‘opaque’ writing is hard to understand."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘gradual, unconscious absorption of ideas’?",
+              "antwort": "Osmosis",
+              "falsch": [
+                "Hypnosis",
+                "Mitosis",
+                "Prognosis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Travel & nature",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Where does the word ‘odyssey’ come from?",
+          "antwort": "From Homer’s ‘Odyssey’, the epic of Odysseus’s ten-year journey home."
+        },
+        {
+          "frage": "What is the opposite of a ‘verdant’ landscape?",
+          "antwort": "An ‘arid’ one – dry, with little rain and sparse plant life."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Journeys",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "On the road",
+                "text": "‘Itinerant’ means travelling from place to place: “Itinerant workers followed the harvest.” To ‘traverse’ is to travel across or through: “They traversed the desert on camels.” An ‘odyssey’ is a long, eventful journey: “Our trip home became a three-day odyssey.”"
+              },
+              {
+                "ueberschrift": "Short and long stays",
+                "text": "A ‘jaunt’ is a short trip taken for pleasure: “We took a jaunt to the seaside.” A ‘sojourn’ is a temporary stay somewhere: “After a brief sojourn in Paris, she returned home.” An ‘expatriate’ is a person living outside their native country: “The town has a large community of British expatriates.”"
+              },
+              {
+                "ueberschrift": "The urge to go",
+                "text": "‘Wanderlust’, borrowed from German, is a strong desire to travel: “Wanderlust took him to forty countries.” ‘Intrepid’ means fearless and adventurous: “The intrepid explorer crossed the Arctic.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘sojourn’ mean?",
+              "antwort": "A temporary stay somewhere",
+              "falsch": [
+                "A daily written record",
+                "A long, exhausting march",
+                "A permanent move abroad"
+              ],
+              "erklaerung": "“After a brief sojourn in Paris, she returned home.”"
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘odyssey’ mean?",
+              "antwort": "A long, eventful journey",
+              "falsch": [
+                "A strange, unpleasant smell",
+                "A poem in praise of someone",
+                "A guided tour of ruins"
+              ],
+              "erklaerung": "Named after Homer’s epic about Odysseus."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘intrepid’ mean?",
+              "antwort": "Fearless and adventurous",
+              "falsch": [
+                "Hesitant and timid",
+                "Weary from travel",
+                "Lost and disoriented"
+              ]
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘expatriate’ mean?",
+              "antwort": "A person living outside their native country",
+              "falsch": [
+                "A person who betrays their country",
+                "A tourist on a short visit abroad",
+                "A citizen returning to their homeland"
+              ],
+              "erklaerung": "Often shortened to ‘expat’; it is not ‘ex-patriot’."
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘to traverse’ mean?",
+              "antwort": "To travel across or through",
+              "falsch": [
+                "To turn back halfway",
+                "To write in verse",
+                "To break the rules"
+              ]
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a strong desire to travel’?",
+              "antwort": "Wanderlust",
+              "falsch": [
+                "Homesickness",
+                "Wonderment",
+                "Weariness"
+              ],
+              "erklaerung": "Borrowed from German."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a short trip taken for pleasure’?",
+              "antwort": "Jaunt",
+              "falsch": [
+                "Taunt",
+                "Haunt",
+                "Gaunt"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘travelling from place to place’?",
+              "antwort": "Itinerant",
+              "falsch": [
+                "Itinerary",
+                "Intermittent",
+                "Inherent"
+              ],
+              "erklaerung": "An ‘itinerary’, by contrast, is a planned route."
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Landscapes",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Green and dry",
+                "text": "‘Verdant’ means green with lush vegetation: “We drove through the verdant hills of Ireland.” ‘Arid’ means very dry, with little rain: “Cacti thrive in arid regions.” ‘Bucolic’ means charmingly rural and pastoral: “The painting shows a bucolic scene of sheep and meadows.”"
+              },
+              {
+                "ueberschrift": "Wild and lonely",
+                "text": "‘Pristine’ means unspoiled and in its original state: “The island’s beaches are pristine.” ‘Desolate’ means bleak, empty and lifeless: “A desolate moor stretched to the horizon.” ‘Rugged’, of landscape, means rough, rocky and uneven: “We hiked along the rugged coast of Scotland.”"
+              },
+              {
+                "ueberschrift": "Reading the land",
+                "text": "‘Topography’ is the arrangement of an area’s physical features: “The topography of the Alps makes travel slow.” An ‘estuary’ is the tidal mouth of a large river, where fresh water meets the sea: “Seabirds gather on the mudflats of the Thames estuary.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘verdant’ mean?",
+              "antwort": "Green with lush vegetation",
+              "falsch": [
+                "Covered in snow and ice",
+                "Rocky and mountainous",
+                "Dry and dusty"
+              ],
+              "erklaerung": "“We drove through the verdant hills of Ireland.”"
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘arid’ mean?",
+              "antwort": "Very dry, with little rain",
+              "falsch": [
+                "Warm and humid",
+                "Densely wooded",
+                "Cold and windswept"
+              ]
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘pristine’ mean?",
+              "antwort": "Unspoiled and in its original state",
+              "falsch": [
+                "Ancient and in ruins",
+                "Recently cleared for farming",
+                "Crowded with tourists"
+              ],
+              "erklaerung": "“The island’s beaches are pristine.”"
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘desolate’ mean?",
+              "antwort": "Bleak, empty and lifeless",
+              "falsch": [
+                "Lush and full of life",
+                "Steep and rocky",
+                "Hot and humid"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘rugged’ mean, of landscape?",
+              "antwort": "Rough, rocky and uneven",
+              "falsch": [
+                "Flat and featureless",
+                "Soft and marshy",
+                "Gently rolling"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘charmingly rural and pastoral’?",
+              "antwort": "Bucolic",
+              "falsch": [
+                "Bubonic",
+                "Bulbous",
+                "Balmy"
+              ],
+              "erklaerung": "From Greek ‘boukolos’, a herdsman."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘the tidal mouth of a large river’?",
+              "antwort": "Estuary",
+              "falsch": [
+                "Tributary",
+                "Aquifer",
+                "Reservoir"
+              ],
+              "erklaerung": "A ‘tributary’, by contrast, flows into a larger river."
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘the arrangement of an area’s physical features’?",
+              "antwort": "Topography",
+              "falsch": [
+                "Typography",
+                "Toponymy",
+                "Tomography"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Weather & wildlife",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Rough and mild weather",
+                "text": "‘Inclement’, of weather, means cold, wet or stormy: “The match was cancelled due to inclement weather.” A ‘deluge’ is a severe flood or downpour, or an overwhelming amount of something: “A sudden deluge turned the streets into rivers.” Figuratively: “After the advert, we received a deluge of emails.” ‘Temperate’ means mild, without extremes of heat or cold: “Britain has a temperate climate.”"
+              },
+              {
+                "ueberschrift": "Seasons and sleep",
+                "text": "‘Deciduous’ means shedding its leaves every year: “Beeches are deciduous trees.” ‘Dormant’ means temporarily inactive: “The volcano has been dormant for centuries.” To ‘hibernate’ is to spend the winter in a sleep-like state: “Hedgehogs hibernate until spring.”"
+              },
+              {
+                "ueberschrift": "Who lives where – and when",
+                "text": "‘Indigenous’ means native to a particular place: “Kangaroos are indigenous to Australia.” ‘Nocturnal’ means active at night: “Most owls are nocturnal hunters.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘inclement’ mean, of weather?",
+              "antwort": "Cold, wet or stormy",
+              "falsch": [
+                "Mild and pleasant",
+                "Changing very slowly",
+                "Hot and dry"
+              ],
+              "erklaerung": "“The match was cancelled due to inclement weather.”"
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘deluge’ mean?",
+              "antwort": "A severe flood or downpour",
+              "falsch": [
+                "A false and stubborn belief",
+                "A long dry spell",
+                "A light morning mist"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘dormant’ mean?",
+              "antwort": "Temporarily inactive",
+              "falsch": [
+                "Permanently extinct",
+                "Constantly active",
+                "Highly poisonous"
+              ],
+              "erklaerung": "“The volcano has been dormant for centuries.”"
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘deciduous’ mean?",
+              "antwort": "Shedding its leaves every year",
+              "falsch": [
+                "Keeping its leaves all year",
+                "Growing only in deserts",
+                "Producing edible fruit"
+              ],
+              "erklaerung": "The opposite is ‘evergreen’."
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘indigenous’ mean?",
+              "antwort": "Native to a particular place",
+              "falsch": [
+                "Recently introduced by humans",
+                "Poor and needy",
+                "Hard to digest"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘active at night’?",
+              "antwort": "Nocturnal",
+              "falsch": [
+                "Diurnal",
+                "Nocturne",
+                "Nomadic"
+              ],
+              "erklaerung": "‘Diurnal’ is the opposite: active during the day."
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to spend the winter in a sleep-like state’?",
+              "antwort": "Hibernate",
+              "falsch": [
+                "Hyperventilate",
+                "Germinate",
+                "Migrate"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘mild, without extremes of heat or cold’?",
+              "antwort": "Temperate",
+              "falsch": [
+                "Temperamental",
+                "Tempestuous",
+                "Tropical"
+              ],
+              "erklaerung": "‘Tempestuous’ means stormy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Media & technology",
+      "haustyp": "labor",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "What happens when a gadget becomes ‘obsolete’?",
+          "antwort": "It is out of date and no longer used – replaced by something newer."
+        },
+        {
+          "frage": "Why do journalists prize an ‘exposé’?",
+          "antwort": "Because it reveals hidden wrongdoing to the public."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "The digital world",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Old and new",
+                "text": "‘Obsolete’ means out of date and no longer used: “Fax machines are largely obsolete.” ‘Intuitive’, of software, means easy to use without instructions: “The app has an intuitive design.” ‘Proliferation’ is a rapid increase in number or spread: “The proliferation of smartphones changed daily life.”"
+              },
+              {
+                "ueberschrift": "Inside the machine",
+                "text": "An ‘algorithm’ is a step-by-step procedure for solving a problem, named after the Persian mathematician al-Khwarizmi: “A search algorithm ranks the results.” To ‘encrypt’ is to convert data into a secret code: “Messages are encrypted end to end.” A ‘glitch’ is a sudden, minor malfunction: “A glitch froze the screen for a second.”"
+              },
+              {
+                "ueberschrift": "Speed and capacity",
+                "text": "‘Latency’ is the delay before a data transfer begins: “Low latency matters for online gaming.” ‘Bandwidth’ is the data capacity of a connection – and, figuratively, a person’s capacity for work: “I don’t have the bandwidth for another project.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘obsolete’ mean?",
+              "antwort": "Out of date and no longer used",
+              "falsch": [
+                "Absolutely certain",
+                "Hard to see clearly",
+                "Old but highly valued"
+              ],
+              "erklaerung": "“Fax machines are largely obsolete.”"
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘to encrypt’ mean?",
+              "antwort": "To convert data into a secret code",
+              "falsch": [
+                "To bury in a tomb",
+                "To delete data permanently",
+                "To copy data to a backup"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘latency’ mean in computing?",
+              "antwort": "The delay before data transfer begins",
+              "falsch": [
+                "The total storage capacity",
+                "The newest software version",
+                "The brightness of a screen"
+              ],
+              "erklaerung": "Low latency matters for video calls and online gaming."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘bandwidth’ mean in computing?",
+              "antwort": "The data capacity of a connection",
+              "falsch": [
+                "The width of a screen frame",
+                "The audience of a radio station",
+                "The number of users online"
+              ],
+              "erklaerung": "Figuratively: “I don’t have the bandwidth for this” – no time or energy."
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘intuitive’ mean, of software?",
+              "antwort": "Easy to use without instructions",
+              "falsch": [
+                "Designed for experts only",
+                "Able to read users’ minds",
+                "Available free of charge"
+              ]
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a sudden, minor malfunction’?",
+              "antwort": "Glitch",
+              "falsch": [
+                "Gimmick",
+                "Glimpse",
+                "Gadget"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a step-by-step procedure for solving a problem’?",
+              "antwort": "Algorithm",
+              "falsch": [
+                "Logarithm",
+                "Algebra",
+                "Archive"
+              ],
+              "erklaerung": "Named after the Persian mathematician al-Khwarizmi."
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a rapid increase in number or spread’?",
+              "antwort": "Proliferation",
+              "falsch": [
+                "Procrastination",
+                "Perforation",
+                "Prohibition"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "The language of media",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Short or long",
+                "text": "‘Succinct’ means brief and clearly expressed: “Keep your answers succinct.” ‘Verbose’ means using more words than needed: “The report was verbose and hard to follow.” ‘Eloquent’ means fluent and persuasive in speech or writing: “She gave an eloquent speech.”"
+              },
+              {
+                "ueberschrift": "Saying it differently",
+                "text": "A ‘euphemism’ is a mild word replacing a harsh one: “‘Passed away’ is a euphemism for ‘died’.” ‘Hyperbole’ (hy-PER-bo-lee) is deliberate exaggeration for effect: “‘I’ve told you a million times’ is hyperbole.” ‘Cryptic’ means mysterious and hard to interpret: “He left a cryptic message.”"
+              },
+              {
+                "ueberschrift": "Whose language?",
+                "text": "‘Jargon’ is specialist language that outsiders find hard to understand: “The contract was full of legal jargon.” ‘Colloquial’ means informal, as used in ordinary conversation: “‘Gonna’ is colloquial for ‘going to’.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘succinct’ mean?",
+              "antwort": "Brief and clearly expressed",
+              "falsch": [
+                "Sweet and juicy",
+                "Long and rambling",
+                "Vague and evasive"
+              ],
+              "erklaerung": "“Keep your answers succinct.”"
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘verbose’ mean?",
+              "antwort": "Using more words than needed",
+              "falsch": [
+                "Spoken rather than written",
+                "Written in rhyming verse",
+                "Painfully short and blunt"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘cryptic’ mean?",
+              "antwort": "Mysterious and hard to interpret",
+              "falsch": [
+                "Clear and straightforward",
+                "Short and witty",
+                "Openly hostile"
+              ],
+              "erklaerung": "“He left a cryptic message.”"
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘euphemism’ mean?",
+              "antwort": "A mild word replacing a harsh one",
+              "falsch": [
+                "A feeling of intense joy",
+                "A word that imitates a sound",
+                "A pleasant-sounding melody"
+              ],
+              "erklaerung": "‘Passed away’ is a common euphemism for ‘died’."
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘hyperbole’ mean?",
+              "antwort": "Deliberate exaggeration for effect",
+              "falsch": [
+                "A curved mathematical line",
+                "Deliberate understatement for effect",
+                "Excessive physical activity"
+              ],
+              "erklaerung": "Pronounced ‘hy-PER-bo-lee’; a ‘hyperbola’ is the curve."
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘specialist language that outsiders find hard to understand’?",
+              "antwort": "Jargon",
+              "falsch": [
+                "Gist",
+                "Jingle",
+                "Rhetoric"
+              ]
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘informal, as used in ordinary conversation’?",
+              "antwort": "Colloquial",
+              "falsch": [
+                "Colossal",
+                "Collegial",
+                "Colonial"
+              ],
+              "erklaerung": "“‘Gonna’ is colloquial for ‘going to’.”"
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘fluent and persuasive in speech or writing’?",
+              "antwort": "Eloquent",
+              "falsch": [
+                "Elegant",
+                "Elusive",
+                "Effervescent"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "News & journalism",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Spreading the news",
+                "text": "To ‘disseminate’ is to spread information widely: “The findings were disseminated online.” ‘Sensationalism’ is provoking excitement at the cost of accuracy: “The tabloid was criticised for sensationalism.” A ‘pundit’ is an expert who often comments publicly: “TV pundits analysed the match.”"
+              },
+              {
+                "ueberschrift": "Getting it right",
+                "text": "‘Verbatim’ means in exactly the same words: “She quoted the speech verbatim.” To ‘retract’ is to formally withdraw a statement: “The newspaper retracted the false claim.” ‘Impartial’ means neutral and not favouring any side: “A judge must be impartial.”"
+              },
+              {
+                "ueberschrift": "Opinions and revelations",
+                "text": "An ‘editorial’ is an article giving the editors’ opinion: “Today’s editorial criticises the plan.” An ‘exposé’ is a report revealing hidden wrongdoing: “Her exposé uncovered the scandal.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘sensationalism’ mean?",
+              "antwort": "Provoking excitement at the cost of accuracy",
+              "falsch": [
+                "Reporting only fully verified facts",
+                "Writing about the five senses",
+                "Using a dry, neutral style"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘to disseminate’ mean?",
+              "antwort": "To spread information widely",
+              "falsch": [
+                "To hide information carefully",
+                "To pretend or deceive",
+                "To divide into equal parts"
+              ],
+              "erklaerung": "Not ‘dissemble’, which means to hide one’s true feelings."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘exposé’ mean?",
+              "antwort": "A report revealing hidden wrongdoing",
+              "falsch": [
+                "A large art exhibition",
+                "A formal public apology",
+                "A summary of the day’s news"
+              ],
+              "erklaerung": "“Her exposé uncovered the scandal.”"
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘pundit’ mean?",
+              "antwort": "An expert who often comments publicly",
+              "falsch": [
+                "Someone fond of making puns",
+                "A person who places bets",
+                "A newly hired reporter"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘verbatim’ mean?",
+              "antwort": "In exactly the same words",
+              "falsch": [
+                "In shortened summary form",
+                "In a later edition",
+                "By word of mouth"
+              ],
+              "erklaerung": "From Latin ‘verbum’, word."
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to formally withdraw a statement’?",
+              "antwort": "Retract",
+              "falsch": [
+                "Retort",
+                "Redact",
+                "Restate"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘an article giving the editors’ opinion’?",
+              "antwort": "Editorial",
+              "falsch": [
+                "Obituary",
+                "Tabloid",
+                "Bulletin"
+              ],
+              "erklaerung": "“Today’s editorial criticises the plan.”"
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘neutral and not favouring any side’?",
+              "antwort": "Impartial",
+              "falsch": [
+                "Imperial",
+                "Impetuous",
+                "Impertinent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Business & Money",
+      "haustyp": "cafe",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "What is a ‘bear market’?",
+          "antwort": "A market in which prices are falling."
+        },
+        {
+          "frage": "What does ‘thrift’ mean?",
+          "antwort": "Careful and economical use of money."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Wealth & Thrift",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Saving and squandering",
+                "text": "‘frugal’ – sparing and economical with money. Example: “My grandparents lived a frugal life and wasted nothing.” ‘profligate’ – recklessly wasteful with money. Example: “The profligate heir spent his fortune in two years.”"
+              },
+              {
+                "ueberschrift": "Rich and poor",
+                "text": "‘affluent’ – wealthy and prosperous. Example: “They live in an affluent suburb.” ‘impecunious’ – having little or no money. Example: “The impecunious poet could not pay his rent.”"
+              },
+              {
+                "ueberschrift": "Money matters",
+                "text": "‘pecuniary’ – relating to money. Example: “He had no pecuniary interest in the deal.” ‘lucrative’ – producing a great deal of profit. Example: “She left teaching for a more lucrative career.”"
+              },
+              {
+                "ueberschrift": "Greed and good luck",
+                "text": "‘avarice’ – extreme greed for wealth. Example: “His avarice cost him all his friends.” ‘windfall’ – an unexpected gain of money. Example: “A tax refund gave us a small windfall.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘frugal’ mean?",
+              "antwort": "Sparing and economical with money",
+              "falsch": [
+                "Generous with gifts",
+                "Fond of luxury",
+                "Deeply in debt"
+              ]
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘recklessly wasteful with money’?",
+              "antwort": "Profligate",
+              "falsch": [
+                "Prolific",
+                "Prodigious",
+                "Propitious"
+              ],
+              "erklaerung": "Not to be confused with ‘prolific’, meaning highly productive."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘affluent’ mean?",
+              "antwort": "Wealthy and prosperous",
+              "falsch": [
+                "Fluent in many languages",
+                "Living in poverty",
+                "Influential in politics"
+              ],
+              "erklaerung": "From Latin ‘affluere’, to flow towards – money flows in."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘having little or no money’?",
+              "antwort": "Impecunious",
+              "falsch": [
+                "Impeccable",
+                "Imperious",
+                "Impervious"
+              ],
+              "erklaerung": "From Latin ‘pecunia’, money, with the negative prefix ‘im-’."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘pecuniary’ mean?",
+              "antwort": "Relating to money",
+              "falsch": [
+                "Relating to punishment",
+                "Relating to the Church",
+                "Strange or unusual"
+              ]
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "What does ‘lucrative’ mean?",
+              "antwort": "Producing a great deal of profit",
+              "falsch": [
+                "Losing money steadily",
+                "Legally doubtful",
+                "Luxurious and costly"
+              ]
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘extreme greed for wealth’?",
+              "antwort": "Avarice",
+              "falsch": [
+                "Largesse",
+                "Penury",
+                "Prudence"
+              ],
+              "erklaerung": "The adjective is ‘avaricious’."
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "What does ‘windfall’ mean?",
+              "antwort": "An unexpected gain of money",
+              "falsch": [
+                "A sudden heavy loss",
+                "A regular monthly payment",
+                "A loan without interest"
+              ],
+              "erklaerung": "Originally fruit blown down by the wind – free for the taking."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Trade & Commerce",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Merchants and goods",
+                "text": "‘mercantile’ – relating to trade or merchants. Example: “Venice was a great mercantile power.” ‘commodity’ – a raw material or product that can be traded. Example: “Coffee and copper are both commodities.”"
+              },
+              {
+                "ueberschrift": "Bans and taxes",
+                "text": "‘embargo’ – an official ban on trade with a country. Example: “The UN imposed an arms embargo.” ‘tariff’ – a tax on imports or exports. Example: “The government raised tariffs on steel imports.”"
+              },
+              {
+                "ueberschrift": "Swaps and giants",
+                "text": "‘barter’ – to trade goods without using money. Example: “The villagers bartered fish for grain.” ‘conglomerate’ – a corporation made up of many different businesses. Example: “The conglomerate owns hotels, newspapers and a bank.”"
+              },
+              {
+                "ueberschrift": "Too much, too little",
+                "text": "‘glut’ – an excessive supply. Example: “A glut of oil caused prices to collapse.” ‘dearth’ – a scarcity or lack. Example: “There is a dearth of affordable housing.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘mercantile’ mean?",
+              "antwort": "Relating to trade or merchants",
+              "falsch": [
+                "Relating to hired soldiers",
+                "Relating to farming",
+                "Relating to manufacturing"
+              ],
+              "erklaerung": "Don’t confuse it with ‘mercenary’, a soldier who fights for pay."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘commodity’ mean?",
+              "antwort": "A raw material or product that can be traded",
+              "falsch": [
+                "A comfortable, spacious room",
+                "A tax on luxury goods",
+                "A long-term business loan"
+              ]
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘an official ban on trade with a country’?",
+              "antwort": "Embargo",
+              "falsch": [
+                "Quota",
+                "Subsidy",
+                "Tariff"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘tariff’ mean?",
+              "antwort": "A tax on imports or exports",
+              "falsch": [
+                "A ban on all foreign trade",
+                "A payment to support farmers",
+                "A limit on import quantities"
+              ]
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to trade goods without using money’?",
+              "antwort": "Barter",
+              "falsch": [
+                "Banter",
+                "Auction",
+                "Pawn"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "What does ‘conglomerate’ mean?",
+              "antwort": "A corporation made up of many different businesses",
+              "falsch": [
+                "A secret price-fixing agreement",
+                "A small family-run firm",
+                "A bankrupt company’s debts"
+              ]
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "What does ‘glut’ mean?",
+              "antwort": "An excessive supply",
+              "falsch": [
+                "A severe shortage",
+                "A sudden price rise",
+                "A trade deficit"
+              ]
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a scarcity or lack’?",
+              "antwort": "Dearth",
+              "falsch": [
+                "Surfeit",
+                "Dross",
+                "Wealth"
+              ],
+              "erklaerung": "Related to ‘dear’: when goods are scarce, they become dear."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Finance & Fraud",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Public money and debts",
+                "text": "‘fiscal’ – relating to government revenue and taxes. Example: “The government announced new fiscal measures.” ‘arrears’ – money that is owed and overdue. Example: “They were three months in arrears with the rent.”"
+              },
+              {
+                "ueberschrift": "Trust and theft",
+                "text": "‘fiduciary’ – involving trust, especially over money held for others. Example: “A trustee has a fiduciary duty to the beneficiaries.” ‘embezzle’ – to steal money entrusted to one’s care. Example: “The treasurer embezzled club funds for years.”"
+              },
+              {
+                "ueberschrift": "Debts and security",
+                "text": "‘insolvent’ – unable to pay one’s debts. Example: “The firm was declared insolvent.” ‘collateral’ – something pledged as security for a loan. Example: “They used their house as collateral.”"
+              },
+              {
+                "ueberschrift": "Costs and interest",
+                "text": "‘defray’ – to pay (costs or expenses). Example: “The company will defray your travel expenses.” ‘usury’ – lending money at excessively high interest. Example: “Medieval law often banned usury.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘fiscal’ mean?",
+              "antwort": "Relating to government revenue and taxes",
+              "falsch": [
+                "Relating to physical fitness",
+                "Relating to criminal law",
+                "Relating to foreign trade"
+              ],
+              "erklaerung": "From Latin ‘fiscus’, the treasury (literally a basket)."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘money that is owed and overdue’?",
+              "antwort": "Arrears",
+              "falsch": [
+                "Assets",
+                "Dividends",
+                "Rebates"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘fiduciary’ mean?",
+              "antwort": "Involving trust, especially over money held for others",
+              "falsch": [
+                "Involving fraud, especially against investors",
+                "Relating to customs duties on imported goods",
+                "Paid in advance, before goods are delivered"
+              ],
+              "erklaerung": "From Latin ‘fides’, faith or trust."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to steal money entrusted to one’s care’?",
+              "antwort": "Embezzle",
+              "falsch": [
+                "Embellish",
+                "Endorse",
+                "Extort"
+              ],
+              "erklaerung": "‘Embellish’, by contrast, means to decorate."
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘insolvent’ mean?",
+              "antwort": "Unable to pay one’s debts",
+              "falsch": [
+                "Rude and disrespectful",
+                "Exempt from taxes",
+                "Rich in cash"
+              ],
+              "erklaerung": "Don’t confuse it with ‘insolent’, meaning rude."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "What does ‘collateral’ mean?",
+              "antwort": "Something pledged as security for a loan",
+              "falsch": [
+                "A share of company profits",
+                "A penalty for late payment",
+                "A formal audit of accounts"
+              ]
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to pay (costs or expenses)’?",
+              "antwort": "Defray",
+              "falsch": [
+                "Defraud",
+                "Defer",
+                "Deflate"
+              ],
+              "erklaerung": "‘Defer’ means to postpone; ‘defraud’ means to cheat."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "What does ‘usury’ mean?",
+              "antwort": "Lending money at excessively high interest",
+              "falsch": [
+                "Refusing to repay a loan",
+                "Charging no interest at all",
+                "Hoarding gold coins"
+              ],
+              "erklaerung": "The adjective is ‘usurious’."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Politics & Society",
+      "haustyp": "bibliothek",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "What is ‘realpolitik’?",
+          "antwort": "Politics based on practical rather than moral goals."
+        },
+        {
+          "frage": "What does ‘bicameral’ mean?",
+          "antwort": "Having two legislative chambers."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Elections & Debate",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Votes and voters",
+                "text": "‘suffrage’ – the right to vote in elections. Example: “Women’s suffrage was introduced in Germany in 1918.” ‘plebiscite’ – a direct vote by the whole electorate on a question. Example: “The region held a plebiscite on independence.”"
+              },
+              {
+                "ueberschrift": "Districts and doorsteps",
+                "text": "‘gerrymander’ – to redraw electoral districts for unfair advantage. Example: “The ruling party gerrymandered the map before the election.” ‘canvass’ – to seek votes from people, e.g. door to door. Example: “Volunteers canvassed every street in the town.”"
+              },
+              {
+                "ueberschrift": "Delays and abstentions",
+                "text": "‘filibuster’ – to delay a vote by making very long speeches. Example: “Senators filibustered the bill for days.” ‘abstain’ – to formally choose not to vote. Example: “Three members abstained in the final vote.”"
+              },
+              {
+                "ueberschrift": "Bitter words",
+                "text": "‘polemic’ – a strong written or spoken attack on an opinion. Example: “Her essay was a fierce polemic against censorship.” ‘acrimonious’ – angry and bitter. Example: “The divorce was long and acrimonious.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘suffrage’ mean?",
+              "antwort": "The right to vote in elections",
+              "falsch": [
+                "Prolonged suffering",
+                "A vote of no confidence",
+                "Compulsory military service"
+              ],
+              "erklaerung": "The more militant British campaigners for women’s votes were called ‘suffragettes’."
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘plebiscite’ mean?",
+              "antwort": "A direct vote by the whole electorate on a question",
+              "falsch": [
+                "A vote taken by members of parliament alone",
+                "An official count of the whole population",
+                "A council of ordinary citizens chosen by lot"
+              ],
+              "erklaerung": "From Latin ‘plebs’, the common people."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘gerrymander’ mean?",
+              "antwort": "To redraw electoral districts for unfair advantage",
+              "falsch": [
+                "To delay a vote by long speeches",
+                "To bribe election officials",
+                "To count the votes twice"
+              ],
+              "erklaerung": "Named after Governor Elbridge Gerry, whose 1812 district was said to look like a salamander."
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘canvass’ mean?",
+              "antwort": "To seek votes from people, e.g. door to door",
+              "falsch": [
+                "To paint on stretched cloth",
+                "To withdraw from an election race",
+                "To ban a candidate from standing"
+              ],
+              "erklaerung": "Don’t confuse it with ‘canvas’, the cloth painters use."
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to delay a vote by making very long speeches’?",
+              "antwort": "Filibuster",
+              "falsch": [
+                "Lobby",
+                "Heckle",
+                "Impeach"
+              ]
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to formally choose not to vote’?",
+              "antwort": "Abstain",
+              "falsch": [
+                "Abdicate",
+                "Absolve",
+                "Abet"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a strong written or spoken attack on an opinion’?",
+              "antwort": "Polemic",
+              "falsch": [
+                "Panegyric",
+                "Synopsis",
+                "Treatise"
+              ],
+              "erklaerung": "A ‘panegyric’ is the opposite: a speech of lavish praise."
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "What does ‘acrimonious’ mean?",
+              "antwort": "Angry and bitter",
+              "falsch": [
+                "Calm and polite",
+                "Long and tedious",
+                "Witty and lively"
+              ],
+              "erklaerung": "From Latin ‘acer’, sharp."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "State & Power",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Dominance and authority",
+                "text": "‘hegemony’ – dominance of one group or state over others. Example: “Rome’s hegemony over the Mediterranean lasted for centuries.” ‘sovereignty’ – supreme authority over a territory. Example: “The island declared its sovereignty.”"
+              },
+              {
+                "ueberschrift": "The few and the force",
+                "text": "‘oligarchy’ – rule by a small group. Example: “The country was run by an oligarchy of rich families.” ‘junta’ – a military group ruling after seizing power. Example: “The junta suspended the constitution.”"
+              },
+              {
+                "ueberschrift": "Flatterers and agitators",
+                "text": "‘sycophant’ – a person who flatters the powerful for gain. Example: “The king was surrounded by sycophants.” ‘demagogue’ – a leader who exploits popular prejudices. Example: “The demagogue stirred up the crowd with lies.”"
+              },
+              {
+                "ueberschrift": "Bias and plunder",
+                "text": "‘partisan’ – strongly biased in favour of one party. Example: “The debate became bitterly partisan.” ‘kleptocracy’ – rule by leaders who steal from the state. Example: “Under the kleptocracy, ministers stole millions in foreign aid.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘hegemony’ mean?",
+              "antwort": "Dominance of one group or state over others",
+              "falsch": [
+                "Equal sharing of power",
+                "Rule by the very old",
+                "A union of independent states"
+              ]
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘supreme authority over a territory’?",
+              "antwort": "Sovereignty",
+              "falsch": [
+                "Suffrage",
+                "Secession",
+                "Solidarity"
+              ]
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘oligarchy’ mean?",
+              "antwort": "Rule by a small group",
+              "falsch": [
+                "Rule by the people",
+                "Rule by religious leaders",
+                "Rule by a single monarch"
+              ],
+              "erklaerung": "Greek ‘oligoi’, the few + ‘archein’, to rule."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘junta’ mean?",
+              "antwort": "A military group ruling after seizing power",
+              "falsch": [
+                "A council of elected elders",
+                "A coalition of parties",
+                "A secret police force"
+              ],
+              "erklaerung": "From Spanish ‘junta’, a council or meeting."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a person who flatters the powerful for gain’?",
+              "antwort": "Sycophant",
+              "falsch": [
+                "Dissident",
+                "Insurgent",
+                "Zealot"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a leader who exploits popular prejudices’?",
+              "antwort": "Demagogue",
+              "falsch": [
+                "Pedagogue",
+                "Bureaucrat",
+                "Plutocrat"
+              ],
+              "erklaerung": "Greek ‘dēmos’, people + ‘agōgos’, leading."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "What does ‘partisan’ mean as an adjective?",
+              "antwort": "Strongly biased in favour of one party",
+              "falsch": [
+                "Neutral and even-handed",
+                "Divided into equal parts",
+                "Elected for a single term"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "What does ‘kleptocracy’ mean?",
+              "antwort": "Rule by leaders who steal from the state",
+              "erklaerung": "From Greek ‘kleptēs’, thief + ‘kratos’, power.",
+              "falsch": [
+                "Rule by the wealthiest citizens",
+                "Rule by army officers",
+                "Rule by elected experts"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Society & Justice",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Equality and exclusion",
+                "text": "‘egalitarian’ – believing all people deserve equal rights. Example: “She dreamed of an egalitarian society.” ‘disenfranchise’ – to deprive of the right to vote. Example: “The new law disenfranchised thousands of citizens.”"
+              },
+              {
+                "ueberschrift": "Outsiders",
+                "text": "‘ostracise’ – to exclude from a group or society. Example: “He was ostracised by his colleagues.” ‘xenophobia’ – fear or hatred of foreigners. Example: “Politicians must not stir up xenophobia.”"
+              },
+              {
+                "ueberschrift": "Dissent and giving",
+                "text": "‘dissident’ – a person who opposes official policy. Example: “The dissident spent years in prison.” ‘philanthropy’ – charitable giving to promote human welfare. Example: “Her philanthropy funded three hospitals.”"
+              },
+              {
+                "ueberschrift": "Crime and mercy",
+                "text": "‘clemency’ – mercy shown in punishing someone. Example: “The governor granted clemency to the prisoner.” ‘recidivism’ – the tendency of offenders to reoffend. Example: “Prison education programmes aim to reduce recidivism.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘egalitarian’ mean?",
+              "antwort": "Believing all people deserve equal rights",
+              "falsch": [
+                "Favouring rule by an elite",
+                "Excessively self-centred",
+                "Opposed to all government"
+              ]
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘disenfranchise’ mean?",
+              "antwort": "To deprive of the right to vote",
+              "falsch": [
+                "To grant voting rights",
+                "To release from an obligation",
+                "To strip of a noble title"
+              ]
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to exclude from a group or society’?",
+              "antwort": "Ostracise",
+              "falsch": [
+                "Exonerate",
+                "Emancipate",
+                "Ossify"
+              ],
+              "erklaerung": "In ancient Athens, citizens voted to banish someone by writing his name on a potsherd (‘ostrakon’). US spelling: ‘ostracize’."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘xenophobia’ mean?",
+              "antwort": "Fear or hatred of foreigners",
+              "falsch": [
+                "Fear of enclosed spaces",
+                "Love of foreign cultures",
+                "Hatred of authority"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘dissident’ mean?",
+              "antwort": "A person who opposes official policy",
+              "falsch": [
+                "A loyal party official",
+                "A paid government informer",
+                "A newly elected deputy"
+              ]
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘charitable giving to promote human welfare’?",
+              "antwort": "Philanthropy",
+              "falsch": [
+                "Misanthropy",
+                "Philately",
+                "Philology"
+              ],
+              "erklaerung": "‘Misanthropy’, by contrast, is a hatred of humankind."
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "What does ‘clemency’ mean?",
+              "antwort": "Mercy shown in punishing someone",
+              "falsch": [
+                "Strict enforcement of the law",
+                "A formal accusation",
+                "A delay in a trial"
+              ]
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "What does ‘recidivism’ mean?",
+              "antwort": "The tendency of offenders to reoffend",
+              "falsch": [
+                "Refusal to obey orders",
+                "A gradual economic decline",
+                "Withdrawal from society"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Idioms",
+      "haustyp": "studiohaus",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "What is an idiom?",
+          "antwort": "A fixed phrase whose meaning differs from that of its words."
+        },
+        {
+          "frage": "What does ‘to break the ice’ mean?",
+          "antwort": "To ease the tension when people first meet."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Body Idioms",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Empty words and distance",
+                "text": "‘to pay lip service’ – to express support without acting on it. Example: “The firm pays lip service to equality but never promotes women.” ‘to keep someone at arm’s length’ – to avoid becoming close to someone. Example: “She keeps her new neighbours at arm’s length.”"
+              },
+              {
+                "ueberschrift": "Narrow escapes and grudges",
+                "text": "‘by the skin of one’s teeth’ – only just; by a very narrow margin. Example: “We caught the last train by the skin of our teeth.” ‘to have a chip on one’s shoulder’ – to harbour a lasting grievance. Example: “He has had a chip on his shoulder since he was left out of the team.”"
+              },
+              {
+                "ueberschrift": "Risks and composure",
+                "text": "‘to stick one’s neck out’ – to take a risk by speaking or acting boldly. Example: “She stuck her neck out to defend a colleague.” ‘to keep a stiff upper lip’ – to stay outwardly calm in hardship. Example: “He kept a stiff upper lip throughout the crisis.”"
+              },
+              {
+                "ueberschrift": "Forgiveness and weak spots",
+                "text": "‘to turn the other cheek’ – to refrain from retaliating when wronged. Example: “When he was insulted, he chose to turn the other cheek.” ‘an Achilles’ heel’ – a weak point in an otherwise strong person or thing. Example: “Poor defending is the team’s Achilles’ heel.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to pay lip service’ mean?",
+              "antwort": "To express support without acting on it",
+              "falsch": [
+                "To criticise someone behind their back",
+                "To speak only when spoken to",
+                "To keep a promise to the letter"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Which idiom means ‘to avoid becoming close to someone’?",
+              "antwort": "To keep someone at arm’s length",
+              "falsch": [
+                "To give someone a hand",
+                "To keep someone on their toes",
+                "To twist someone’s arm"
+              ]
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘by the skin of one’s teeth’ mean?",
+              "antwort": "By a very narrow margin",
+              "erklaerung": "The phrase goes back to English translations of the Book of Job (19:20).",
+              "falsch": [
+                "Easily and with time to spare",
+                "Through sheer stubbornness",
+                "In complete silence"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to have a chip on one’s shoulder’ mean?",
+              "antwort": "To harbour a lasting grievance",
+              "erklaerung": "Possibly from a 19th-century American custom of daring others to knock a wood chip off one’s shoulder.",
+              "falsch": [
+                "To carry a heavy responsibility",
+                "To be in a cheerful mood",
+                "To be easily distracted"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Which idiom means ‘to take a risk by speaking or acting boldly’?",
+              "antwort": "To stick one’s neck out",
+              "falsch": [
+                "To keep one’s head down",
+                "To have one’s head in the clouds",
+                "To be a pain in the neck"
+              ]
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to keep a stiff upper lip’ mean?",
+              "antwort": "To stay outwardly calm in hardship",
+              "erklaerung": "Long associated with British reserve – a trembling lip would betray emotion.",
+              "falsch": [
+                "To refuse to admit a mistake",
+                "To speak with great authority",
+                "To sulk in silence"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to turn the other cheek’ mean?",
+              "antwort": "To refrain from retaliating when wronged",
+              "erklaerung": "From the Sermon on the Mount in the Bible (Matthew 5:39).",
+              "falsch": [
+                "To ignore a friend in public",
+                "To change one’s opinion suddenly",
+                "To take revenge in secret"
+              ]
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Which idiom means ‘a weak point in an otherwise strong person or thing’?",
+              "antwort": "An Achilles’ heel",
+              "erklaerung": "In Greek legend, the hero Achilles could be wounded only in his heel.",
+              "falsch": [
+                "A Gordian knot",
+                "The Midas touch",
+                "A Freudian slip"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Animal Idioms",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "False alarms and useless gifts",
+                "text": "‘to cry wolf’ – to raise false alarms. Example: “If you cry wolf too often, no one will believe you.” ‘a white elephant’ – a costly possession that is useless or hard to get rid of. Example: “The new stadium became a white elephant.”"
+              },
+              {
+                "ueberschrift": "Surprises and lost causes",
+                "text": "‘a dark horse’ – a little-known competitor who unexpectedly succeeds. Example: “The young candidate proved a dark horse.” ‘to flog a dead horse’ – to waste effort on a lost cause. Example: “Arguing with him is flogging a dead horse.”"
+              },
+              {
+                "ueberschrift": "Fake tears and big portions",
+                "text": "‘crocodile tears’ – an insincere show of sorrow. Example: “He shed crocodile tears at his rival’s defeat.” ‘the lion’s share’ – the largest part of something. Example: “The eldest son got the lion’s share of the estate.”"
+              },
+              {
+                "ueberschrift": "Chases and sources",
+                "text": "‘a wild goose chase’ – a hopeless, futile search. Example: “The fake map sent us on a wild goose chase.” ‘straight from the horse’s mouth’ – directly from the most reliable source. Example: “I heard it straight from the horse’s mouth: the director herself.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to cry wolf’ mean?",
+              "antwort": "To raise false alarms",
+              "falsch": [
+                "To show sudden courage",
+                "To ask for help too late",
+                "To betray a close friend"
+              ],
+              "erklaerung": "From Aesop’s fable of the shepherd boy who falsely shouted ‘Wolf!’."
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘a white elephant’ mean?",
+              "antwort": "A costly possession that is useless or hard to get rid of",
+              "falsch": [
+                "An obvious problem that nobody wants to mention",
+                "A rare and valuable stroke of good luck",
+                "A harmless lie told to spare someone’s feelings"
+              ],
+              "erklaerung": "Kings of Siam were said to give sacred white elephants to courtiers they wished to ruin."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘a dark horse’ mean?",
+              "antwort": "A little-known competitor who unexpectedly succeeds",
+              "falsch": [
+                "A sure favourite to win",
+                "A person with a criminal past",
+                "An outdated political idea"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Which idiom means ‘to waste effort on a lost cause’?",
+              "antwort": "To flog a dead horse",
+              "falsch": [
+                "To hold your horses",
+                "To put the cart before the horse",
+                "To look a gift horse in the mouth"
+              ],
+              "erklaerung": "US English usually says ‘to beat a dead horse’."
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘crocodile tears’ mean?",
+              "antwort": "An insincere show of sorrow",
+              "falsch": [
+                "Tears of great joy",
+                "Sudden uncontrollable rage",
+                "Deep and lasting grief"
+              ],
+              "erklaerung": "Based on the old myth that crocodiles weep while eating their prey."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Which idiom means ‘the largest part of something’?",
+              "antwort": "The lion’s share",
+              "falsch": [
+                "The tip of the iceberg",
+                "The bottom line",
+                "The salt of the earth"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘a wild goose chase’ mean?",
+              "antwort": "A hopeless, futile search",
+              "falsch": [
+                "A thrilling race to the finish",
+                "A trap set for criminals",
+                "A quick and successful hunt"
+              ]
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘straight from the horse’s mouth’ mean?",
+              "antwort": "Directly from the most reliable source",
+              "falsch": [
+                "From a rumour of doubtful origin",
+                "Spoken rudely and bluntly",
+                "Offered without being asked"
+              ],
+              "erklaerung": "Probably because a horse’s age can be judged by looking at its teeth."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Conflict & Conversation",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Fights and peace",
+                "text": "‘to throw down the gauntlet’ – to issue a challenge. Example: “The newcomer threw down the gauntlet to the market leader.” ‘to bury the hatchet’ – to end a quarrel and make peace. Example: “After years of feuding, the brothers buried the hatchet.”"
+              },
+              {
+                "ueberschrift": "Arguing and doubting",
+                "text": "‘to play devil’s advocate’ – to argue for a view one does not hold, to test it. Example: “I agree really – I’m just playing devil’s advocate.” ‘to take something with a pinch of salt’ – to be sceptical about something. Example: “Take his promises with a pinch of salt.”"
+              },
+              {
+                "ueberschrift": "Misunderstandings and haste",
+                "text": "‘to get the wrong end of the stick’ – to misunderstand something. Example: “She got the wrong end of the stick and thought I was leaving.” ‘to jump the gun’ – to act too soon. Example: “The paper jumped the gun and announced the result early.”"
+              },
+              {
+                "ueberschrift": "Suspense and stolen glory",
+                "text": "‘to be on tenterhooks’ – to be anxiously waiting. Example: “We were on tenterhooks until the results came out.” ‘to steal someone’s thunder’ – to take the attention or credit meant for someone else. Example: “He stole my thunder by announcing my idea first.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to throw down the gauntlet’ mean?",
+              "antwort": "To issue a challenge",
+              "falsch": [
+                "To admit defeat",
+                "To end a long friendship",
+                "To make a formal apology"
+              ],
+              "erklaerung": "Medieval knights are said to have thrown down a glove (‘gauntlet’) to challenge an opponent."
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Which idiom means ‘to end a quarrel and make peace’?",
+              "antwort": "To bury the hatchet",
+              "falsch": [
+                "To burn one’s bridges",
+                "To break the mould",
+                "To hold the fort"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to play devil’s advocate’ mean?",
+              "antwort": "To argue for a view one does not hold, to test it",
+              "falsch": [
+                "To defend a guilty person in court",
+                "To tempt someone into wrongdoing",
+                "To change sides for profit"
+              ],
+              "erklaerung": "The Catholic Church once appointed an official ‘devil’s advocate’ to argue against canonisations."
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to take something with a pinch of salt’ mean?",
+              "antwort": "To be sceptical about something",
+              "falsch": [
+                "To make something more exciting",
+                "To accept something completely",
+                "To deal with something gently"
+              ],
+              "erklaerung": "US English usually says ‘with a grain of salt’."
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to get the wrong end of the stick’ mean?",
+              "antwort": "To misunderstand something",
+              "falsch": [
+                "To lose one’s temper",
+                "To lose an argument",
+                "To make a bad bargain"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Which idiom means ‘to act too soon’?",
+              "antwort": "To jump the gun",
+              "falsch": [
+                "To jump ship",
+                "To stick to one’s guns",
+                "To jump on the bandwagon"
+              ],
+              "erklaerung": "From athletes starting a race before the starting pistol fires."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Which idiom means ‘to be anxiously waiting’?",
+              "antwort": "To be on tenterhooks",
+              "falsch": [
+                "To be on the ball",
+                "To be on cloud nine",
+                "To be on the mend"
+              ],
+              "erklaerung": "Tenterhooks held cloth stretched tight on a frame while it dried."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "What does the idiom ‘to steal someone’s thunder’ mean?",
+              "antwort": "To take the attention or credit meant for someone else",
+              "falsch": [
+                "To silence a rival by shouting them down",
+                "To ruin someone’s reputation with rumours",
+                "To frighten someone with a sudden loud noise"
+              ],
+              "erklaerung": "According to the usual story, playwright John Dennis complained in the early 18th century that a rival theatre had stolen his new thunder effect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Commonly Confused Words",
+      "haustyp": "werkstatt",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "What are homophones?",
+          "antwort": "Words that sound the same but differ in meaning."
+        },
+        {
+          "frage": "What is a malapropism?",
+          "antwort": "The comic misuse of a similar-sounding word."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Confused Verbs",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Effect and complement",
+                "text": "‘to effect’ – to bring about or cause (a change). Example: “The new manager effected major reforms.” ‘to complement’ – to complete or go well with. Example: “The wine complements the fish perfectly.”"
+              },
+              {
+                "ueberschrift": "Drawing out and flouting",
+                "text": "‘to elicit’ – to draw out a response or information. Example: “The question elicited a surprising answer.” ‘to flout’ – to openly disregard a rule. Example: “Some drivers flout the speed limits.”"
+              },
+              {
+                "ueberschrift": "Informing and escaping",
+                "text": "‘to apprise’ – to inform or tell. Example: “Please apprise me of any changes.” ‘to elude’ – to escape or avoid skilfully. Example: “The thief eluded the police for weeks.”"
+              },
+              {
+                "ueberschrift": "Before and forbidden",
+                "text": "‘to precede’ – to come before in time or order. Example: “A short speech preceded the concert.” ‘to proscribe’ – to forbid or prohibit. Example: “The law proscribes the sale of alcohol to minors.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Which verb means ‘to bring about or cause (a change)’?",
+              "antwort": "Effect",
+              "falsch": [
+                "Affect",
+                "Infect",
+                "Defect"
+              ],
+              "erklaerung": "‘Affect’ means to influence; as a verb, ‘effect’ means to make happen."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "What does the verb ‘to complement’ mean?",
+              "antwort": "To complete or go well with",
+              "falsch": [
+                "To express praise or admiration",
+                "To make more complicated",
+                "To comply with a rule"
+              ],
+              "erklaerung": "Memory hook: a complement completes; a compliment is nice."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘to elicit’ mean?",
+              "antwort": "To draw out a response or information",
+              "falsch": [
+                "To make illegal",
+                "To explain in detail",
+                "To delete completely"
+              ],
+              "erklaerung": "Not to be confused with ‘illicit’, meaning illegal."
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘to flout’ mean?",
+              "antwort": "To openly disregard a rule",
+              "falsch": [
+                "To show off ostentatiously",
+                "To follow a rule strictly",
+                "To float lazily"
+              ],
+              "erklaerung": "‘Flaunt’ means to show off – the two are often mixed up."
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘to apprise’ mean?",
+              "antwort": "To inform or tell",
+              "falsch": [
+                "To learn a craft or trade",
+                "To praise highly",
+                "To arrest a suspect"
+              ],
+              "erklaerung": "‘Appraise’ means to assess the value of something."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to escape or avoid skilfully’?",
+              "antwort": "Elude",
+              "falsch": [
+                "Allude",
+                "Delude",
+                "Exude"
+              ],
+              "erklaerung": "‘Allude’ means to refer to something indirectly."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "What does ‘to precede’ mean?",
+              "antwort": "To come before in time or order",
+              "falsch": [
+                "To go forward or continue",
+                "To take legal action",
+                "To exceed a limit"
+              ],
+              "erklaerung": "‘Proceed’ means to go on or continue."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "What does ‘to proscribe’ mean?",
+              "antwort": "To forbid or prohibit",
+              "falsch": [
+                "To recommend a remedy",
+                "To write in advance",
+                "To announce publicly"
+              ],
+              "erklaerung": "‘Prescribe’ means to recommend or order, e.g. a medicine."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Confused Nouns",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Rules and advice",
+                "text": "‘principle’ – a fundamental truth or rule. Example: “She refused on principle.” ‘counsel’ – advice or guidance. Example: “She gave me wise counsel.”"
+              },
+              {
+                "ueberschrift": "Paper and blame",
+                "text": "‘stationery’ – writing paper and office supplies. Example: “The office ordered new stationery.” ‘censure’ – formal, severe disapproval. Example: “The minister faced censure from parliament.”"
+              },
+              {
+                "ueberschrift": "Conditions and canons",
+                "text": "‘prerequisite’ – something required as a prior condition. Example: “A degree is a prerequisite for the post.” ‘canon’ – an accepted body of works or rules. Example: “Shakespeare is central to the literary canon.”"
+              },
+              {
+                "ueberschrift": "Names and sweets",
+                "text": "‘epithet’ – a descriptive nickname or phrase. Example: “Alexander earned the epithet ‘the Great’.” ‘dessert’ – a sweet course eaten after a meal. Example: “We had apple pie for dessert.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "What is a ‘principle’?",
+              "antwort": "A fundamental truth or rule",
+              "falsch": [
+                "The head of a school",
+                "The main sum of a loan",
+                "The first in rank"
+              ],
+              "erklaerung": "‘Principal’ means the head of a school, the main sum of a loan, or ‘main’."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "What does the noun ‘counsel’ mean?",
+              "antwort": "Advice or guidance",
+              "falsch": [
+                "An elected local assembly",
+                "A formal written complaint",
+                "A government official abroad"
+              ],
+              "erklaerung": "A ‘council’ is an assembly; a ‘consul’ is an official abroad."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘stationery’ mean?",
+              "antwort": "Writing paper and office supplies",
+              "falsch": [
+                "Equipment that does not move",
+                "A small railway station",
+                "Fixed office furniture"
+              ],
+              "erklaerung": "Memory hook: stationEry is for lEtters; stationAry means stAnding still."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘censure’ mean?",
+              "antwort": "Formal, severe disapproval",
+              "falsch": [
+                "Removal of objectionable material",
+                "An official count of the population",
+                "A formal pardon"
+              ],
+              "erklaerung": "To ‘censor’ is to suppress content; a ‘census’ counts people."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘something required as a prior condition’?",
+              "antwort": "Prerequisite",
+              "falsch": [
+                "Perquisite",
+                "Requisition",
+                "Precedent"
+              ],
+              "erklaerung": "A ‘perquisite’ (‘perk’) is an extra benefit of a job."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "What is a ‘canon’?",
+              "antwort": "An accepted body of works or rules",
+              "falsch": [
+                "A large mounted gun",
+                "A deep, narrow gorge",
+                "A formal military salute"
+              ],
+              "erklaerung": "With two n’s, a ‘cannon’ is a big gun."
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a descriptive nickname or phrase’?",
+              "antwort": "Epithet",
+              "falsch": [
+                "Epitaph",
+                "Epigram",
+                "Epilogue"
+              ],
+              "erklaerung": "An ‘epitaph’ is the inscription on a tombstone."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘a sweet course eaten after a meal’?",
+              "antwort": "Dessert",
+              "falsch": [
+                "Desert",
+                "Descent",
+                "Digest"
+              ],
+              "erklaerung": "Memory hook: dessert has two s’s because you always want seconds."
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Confused Adjectives",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Separate or about to happen?",
+                "text": "‘discrete’ – separate and distinct. Example: “The process has three discrete stages.” ‘imminent’ – about to happen. Example: “A storm is imminent.”"
+              },
+              {
+                "ueberschrift": "Wise or easily fooled?",
+                "text": "‘judicious’ – showing good judgement. Example: “It was a judicious decision to wait for more data.” ‘credulous’ – too ready to believe things. Example: “Credulous buyers fell for the scam.”"
+              },
+              {
+                "ueberschrift": "Twisting and trivial",
+                "text": "‘tortuous’ – full of twists and turns. Example: “A tortuous mountain road led to the village.” ‘venial’ – minor and forgivable. Example: “Being late is a venial sin compared with lying.”"
+              },
+              {
+                "ueberschrift": "Innocent and unwilling",
+                "text": "‘ingenuous’ – innocent and unsuspecting. Example: “Her ingenuous question made everyone smile.” ‘averse’ – strongly disliking or unwilling. Example: “He is not averse to taking risks.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘discrete’ mean?",
+              "antwort": "Separate and distinct",
+              "falsch": [
+                "Tactful and careful",
+                "Continuous and unbroken",
+                "Kept strictly secret"
+              ],
+              "erklaerung": "‘Discreet’ means tactful and careful not to attract attention."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘about to happen’?",
+              "antwort": "Imminent",
+              "falsch": [
+                "Eminent",
+                "Immanent",
+                "Immense"
+              ],
+              "erklaerung": "‘Eminent’ means famous and respected."
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘judicious’ mean?",
+              "antwort": "Showing good judgement",
+              "erklaerung": "‘Judicial’ means relating to courts and judges.",
+              "falsch": [
+                "Relating to courts of law",
+                "Quick to pass judgement",
+                "Overly cautious"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘credulous’ mean?",
+              "antwort": "Too ready to believe things",
+              "falsch": [
+                "Believable and convincing",
+                "Deserving praise",
+                "Openly doubtful"
+              ],
+              "erklaerung": "‘Credible’ means believable; ‘creditable’ means deserving praise."
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘tortuous’ mean?",
+              "antwort": "Full of twists and turns",
+              "falsch": [
+                "Causing extreme pain",
+                "Moving extremely slowly",
+                "Strict and inflexible"
+              ],
+              "erklaerung": "‘Torturous’ means causing torture or extreme pain."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "What does ‘venial’ mean?",
+              "antwort": "Minor and forgivable",
+              "falsch": [
+                "Open to bribery",
+                "Relating to the veins",
+                "Worthy of deep respect"
+              ],
+              "erklaerung": "‘Venal’ means open to bribery."
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘innocent and unsuspecting’?",
+              "antwort": "Ingenuous",
+              "falsch": [
+                "Ingenious",
+                "Indigenous",
+                "Disingenuous"
+              ],
+              "erklaerung": "‘Ingenious’ means clever and inventive."
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘strongly disliking or unwilling’?",
+              "antwort": "Averse",
+              "falsch": [
+                "Adverse",
+                "Avid",
+                "Aware"
+              ],
+              "erklaerung": "‘Adverse’ means harmful or unfavourable, as in ‘adverse effects’."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Advanced Words",
+      "haustyp": "observatorium",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "What does ‘sesquipedalian’ mean?",
+          "antwort": "Given to using long words."
+        },
+        {
+          "frage": "What is a ‘lexicon’?",
+          "antwort": "The vocabulary of a language or a person."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Verbs for Argument",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Claims and rejections",
+                "text": "‘to posit’ – to put forward as a basis for argument. Example: “The author posits that cities will shrink.” ‘to repudiate’ – to reject or refuse to accept. Example: “The party repudiated the extremist’s views.”"
+              },
+              {
+                "ueberschrift": "Clarity and fog",
+                "text": "‘to elucidate’ – to make clear by explaining. Example: “Could you elucidate your last point?” ‘to obfuscate’ – to deliberately make something unclear. Example: “The report obfuscates the real costs.”"
+              },
+              {
+                "ueberschrift": "Dodging and clearing",
+                "text": "‘to equivocate’ – to use vague language to avoid committing oneself. Example: “The minister equivocated when asked about the scandal.” ‘to vindicate’ – to clear of blame or prove right. Example: “Later research vindicated her theory.”"
+              },
+              {
+                "ueberschrift": "Worse and better",
+                "text": "‘to exacerbate’ – to make a problem worse. Example: “Cutting staff will only exacerbate the delays.” ‘to ameliorate’ – to make something bad better. Example: “New laws aimed to ameliorate working conditions.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘to posit’ mean?",
+              "antwort": "To put forward as a basis for argument",
+              "erklaerung": "From Latin ‘ponere’, to place – like ‘position’.",
+              "falsch": [
+                "To withdraw a claim",
+                "To prove beyond doubt",
+                "To summarise briefly"
+              ]
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to reject or refuse to accept’?",
+              "antwort": "Repudiate",
+              "falsch": [
+                "Reiterate",
+                "Reciprocate",
+                "Recuperate"
+              ]
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘to elucidate’ mean?",
+              "antwort": "To make clear by explaining",
+              "erklaerung": "From Latin ‘lux’, light – it sheds light on a matter.",
+              "falsch": [
+                "To make deliberately vague",
+                "To exaggerate for effect",
+                "To leave out details"
+              ]
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to deliberately make something unclear’?",
+              "antwort": "Obfuscate",
+              "falsch": [
+                "Obviate",
+                "Elucidate",
+                "Oscillate"
+              ],
+              "erklaerung": "Its opposite is ‘elucidate’, to make clear."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘to equivocate’ mean?",
+              "antwort": "To use vague language to avoid committing oneself",
+              "falsch": [
+                "To treat two different things as equal",
+                "To state the facts plainly and directly",
+                "To shout someone down in a debate"
+              ]
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "What does ‘to vindicate’ mean?",
+              "antwort": "To clear of blame or prove right",
+              "erklaerung": "Not to be confused with ‘vindictive’, meaning wanting revenge.",
+              "falsch": [
+                "To speak ill of someone",
+                "To accuse formally",
+                "To sell at a profit"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "What does ‘to exacerbate’ mean?",
+              "antwort": "To make a problem worse",
+              "falsch": [
+                "To make better",
+                "To speed up",
+                "To remove entirely"
+              ]
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘to make something bad better’?",
+              "antwort": "Ameliorate",
+              "falsch": [
+                "Exacerbate",
+                "Amalgamate",
+                "Adulterate"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Precise Adjectives",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Generous and stubborn",
+                "text": "‘magnanimous’ – generous and forgiving, especially to a rival. Example: “She was magnanimous in victory.” ‘recalcitrant’ – stubbornly uncooperative. Example: “The recalcitrant pupil refused to hand in any homework.”"
+              },
+              {
+                "ueberschrift": "Hopeful and daring",
+                "text": "‘sanguine’ – optimistic, especially in a difficult situation. Example: “She remained sanguine about her chances.” ‘audacious’ – showing a bold willingness to take risks. Example: “It was an audacious plan to cross the desert alone.”"
+              },
+              {
+                "ueberschrift": "Cowardly and whining",
+                "text": "‘pusillanimous’ – lacking courage; cowardly. Example: “The pusillanimous leader backed down at once.” ‘querulous’ – complaining in a whining way. Example: “The querulous passenger grumbled about everything.”"
+              },
+              {
+                "ueberschrift": "Liars and perfectionists",
+                "text": "‘mendacious’ – untruthful; given to lying. Example: “The mendacious witness was charged with perjury.” ‘fastidious’ – very attentive to detail and hard to please. Example: “He is fastidious about his appearance.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘magnanimous’ mean?",
+              "antwort": "Generous and forgiving, especially to a rival",
+              "falsch": [
+                "Enormous in size",
+                "Arrogant and boastful",
+                "Indifferent to others"
+              ],
+              "erklaerung": "Latin ‘magnus’, great + ‘animus’, soul."
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘stubbornly uncooperative’?",
+              "antwort": "Recalcitrant",
+              "falsch": [
+                "Reticent",
+                "Recumbent",
+                "Resplendent"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "What does ‘sanguine’ mean?",
+              "antwort": "Optimistic, especially in a difficult situation",
+              "falsch": [
+                "Gloomy and pessimistic",
+                "Quick-tempered",
+                "Deeply religious"
+              ],
+              "erklaerung": "Old medicine linked a cheerful temperament to blood (Latin ‘sanguis’)."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘audacious’ mean?",
+              "antwort": "Showing a bold willingness to take risks",
+              "erklaerung": "From Latin ‘audax’, bold.",
+              "falsch": [
+                "Trembling with fear",
+                "Lazy and unmotivated",
+                "Shy and withdrawn"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘lacking courage; cowardly’?",
+              "antwort": "Pusillanimous",
+              "falsch": [
+                "Unanimous",
+                "Pugnacious",
+                "Punctilious"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "What does ‘querulous’ mean?",
+              "antwort": "Complaining in a whining way",
+              "erklaerung": "Despite its look, it has nothing to do with queries: it comes from Latin ‘queri’, to complain.",
+              "falsch": [
+                "Fond of asking questions",
+                "Cheerful and easy-going",
+                "Quick to forgive"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘untruthful; given to lying’?",
+              "antwort": "Mendacious",
+              "falsch": [
+                "Mendicant",
+                "Meretricious",
+                "Munificent"
+              ],
+              "erklaerung": "A ‘mendicant’, by contrast, is a beggar."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "What does ‘fastidious’ mean?",
+              "antwort": "Very attentive to detail and hard to please",
+              "falsch": [
+                "Careless and sloppy",
+                "Extremely quick",
+                "Easily bored"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Connectives & Concepts",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Despite and until now",
+                "text": "‘notwithstanding’ – in spite of; despite. Example: “Notwithstanding the rain, the match went ahead.” ‘hitherto’ – until now; up to this time. Example: “The letters reveal a hitherto unknown side of the poet.”"
+              },
+              {
+                "ueberschrift": "From now on, up to a point",
+                "text": "‘henceforth’ – from now on; from this time forward. Example: “Henceforth, all meetings will start at nine.” ‘insofar as’ – to the extent that. Example: “I agree with you insofar as the costs are concerned.”"
+              },
+              {
+                "ueberschrift": "Splits and clichés",
+                "text": "‘dichotomy’ – a division into two contrasting parts. Example: “The essay questions the dichotomy between work and play.” ‘platitude’ – a dull, overused remark. Example: “His speech was full of platitudes.”"
+              },
+              {
+                "ueberschrift": "Out of time, left behind",
+                "text": "‘anachronism’ – something placed in the wrong historical period. Example: “A wristwatch in a film about ancient Rome is an anachronism.” ‘vestige’ – a trace of something that has disappeared. Example: “Not a vestige of the old castle remains.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "What does ‘notwithstanding’ mean?",
+              "antwort": "In spite of; despite",
+              "erklaerung": "It can also follow its noun: ‘his objections notwithstanding’.",
+              "falsch": [
+                "Because of; owing to",
+                "In addition to; besides",
+                "Instead of; rather than"
+              ]
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "What does ‘hitherto’ mean?",
+              "antwort": "Until now; up to this time",
+              "erklaerung": "Typical in formal writing: ‘a hitherto unknown species’.",
+              "falsch": [
+                "From now on; in future",
+                "For that reason; therefore",
+                "In this place; here"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Which word means ‘from now on; from this time forward’?",
+              "antwort": "Henceforth",
+              "falsch": [
+                "Hitherto",
+                "Heretofore",
+                "Whereby"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "What does ‘insofar as’ mean?",
+              "antwort": "To the extent that",
+              "erklaerung": "British English often writes it as ‘in so far as’.",
+              "falsch": [
+                "Even though",
+                "As soon as",
+                "Unless"
+              ]
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "What does ‘dichotomy’ mean?",
+              "antwort": "A division into two contrasting parts",
+              "erklaerung": "From Greek ‘dicha’, in two + ‘temnein’, to cut.",
+              "falsch": [
+                "A blend of many different ideas",
+                "A disagreement between two people",
+                "A choice between many options"
+              ]
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "What does ‘platitude’ mean?",
+              "antwort": "A dull, overused remark",
+              "falsch": [
+                "A flat area of high land",
+                "A remark of great originality",
+                "A formal apology"
+              ],
+              "erklaerung": "Related to French ‘plat’, flat."
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "What does ‘anachronism’ mean?",
+              "antwort": "Something placed in the wrong historical period",
+              "falsch": [
+                "A word made by rearranging letters",
+                "A timeline of events in order",
+                "A deliberate exaggeration"
+              ],
+              "erklaerung": "Greek ‘ana’, back + ‘chronos’, time."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "What does ‘vestige’ mean?",
+              "antwort": "A trace of something that has disappeared",
+              "falsch": [
+                "A ceremonial garment",
+                "An entrance hall",
+                "A sudden beginning"
+              ],
+              "erklaerung": "The adjective is ‘vestigial’, as in vestigial organs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
