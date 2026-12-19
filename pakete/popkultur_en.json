@@ -1,0 +1,3904 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Cult City",
+    "fach": "Pop Culture",
+    "kategorie": "kunst",
+    "beschreibung": "Film, TV series, comics, video games, bestsellers, the internet, fashion, sports moments and German pop culture.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Blockbuster",
+      "rolle": "Keeper of the red carpet",
+      "begruessung": "Welcome to Cult City! Every square here is a cult spot.",
+      "sprueche": [
+        "Grab the popcorn, learn the cards!",
+        "Classics never get old – they just get reviewed.",
+        "Today you're the star of your own city."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "oma",
+      "name": "Nana Nitrate",
+      "rolle": "Retired film projectionist",
+      "begruessung": "Come in, dear! We still run real film here – rattle and all.",
+      "sprueche": [
+        "I used to handle the reels – now I just handle the remote.",
+        "Sound? We didn’t need it. We had the piano player.",
+        "Here’s looking at you, kid – now get studying."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "bibliothekarin",
+      "name": "Goldie Statuette",
+      "rolle": "Keeper of the award archives",
+      "begruessung": "Welcome to the archive! Every trophy is on file here – and I know who earned it.",
+      "sprueche": [
+        "I’d like to thank my mother … and my card index.",
+        "Palm, Lion, Bear – I run a very tidy zoo.",
+        "Shh! Tears are reserved for acceptance speeches."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "studentin",
+      "name": "Bea Binge",
+      "rolle": "Media student and series addict",
+      "begruessung": "Hi! Just one more episode, then we’ll study – promise.",
+      "sprueche": [
+        "Sleep is for people without cliffhangers.",
+        "My CV? Mostly seasons.",
+        "Sunday at 8:15 pm? That’s Tatort time in Germany!"
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "maskottchen",
+      "name": "Captain Meowvel",
+      "rolle": "Superhero cat of the comic café",
+      "begruessung": "Meow! With great paws comes great responsibility – sit down and I’ll tell you all about heroes.",
+      "sprueche": [
+        "My weakness? Catnip. My Kryptonite, so to speak.",
+        "I’ve got nine lives – enough for every reboot.",
+        "Zap! Pow! Purr!"
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "handwerker",
+      "name": "Pete the Plumber",
+      "rolle": "Arcade repairman and retro gamer",
+      "begruessung": "Hi there! I fix arcade machines – and pipes only if there’s a mushroom behind them.",
+      "sprueche": [
+        "Game over? Nah – just insert another coin.",
+        "Blowing on the cartridge doesn’t help. It never did.",
+        "Every level has a boss – today it’s you."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "bibliothekarin",
+      "name": "Paige Turner",
+      "rolle": "Keeper of the Bestseller Shelves",
+      "begruessung": "Welcome! There are more worlds on these shelves than planks – please don't feed the dragons.",
+      "sprueche": [
+        "A book is a portal you can close again.",
+        "Spoilers are subject to a late fee.",
+        "I don't read much – just one whole universe every evening."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "maskottchen",
+      "name": "Sir Scrollsworth",
+      "rolle": "Chief Meme Researcher",
+      "begruessung": "Meow! Welcome to the lab – here the internet goes under the microscope, and cat videos are required reading.",
+      "sprueche": [
+        "Half the internet is cats. I'm still researching the other half.",
+        "Think first, then share – that's how I handle my fur, too.",
+        "I only purr at strong passwords."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "studentin",
+      "name": "Stella Stitch",
+      "rolle": "Fashion design student",
+      "begruessung": "Hi! Come into the studio – we stitch history together here, one seam at a time.",
+      "sprueche": [
+        "Fashion fades, style remains – Coco said that, not me.",
+        "You can recognise good design in the dark. Just ask the Coca-Cola bottle.",
+        "I'll wear black until they invent something darker."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "fahrradkurier",
+      "name": "Rory Replay",
+      "rolle": "Sports reporter on two wheels",
+      "begruessung": "On your marks, get set, go! In my workshop, every great sporting moment gets rebuilt.",
+      "sprueche": [
+        "A match lasts 90 minutes – my stories about it last much longer.",
+        "I ride the Tour de France too. Well – the Tour de Neighbourhood.",
+        "The ball goes in the net – and the facts go in your head."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "oma",
+      "name": "Granny Gertie Gemütlich",
+      "rolle": "Café owner and keeper of German pop culture",
+      "begruessung": "Come in, sit down! Coffee, cake and a slice of German pop culture – all home-made.",
+      "sprueche": [
+        "Gemütlichkeit isn't a word, dear, it's a way of life.",
+        "Gummy bears count as fruit. It says “fruit gum” on the bag!",
+        "In my café, every day is a little bit like 11 November."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Film Classics",
+      "haustyp": "studiohaus",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Why was silent film never really silent?",
+          "antwort": "Because cinemas almost always had live music – from a single piano to a full orchestra."
+        },
+        {
+          "frage": "What is a “blockbuster”?",
+          "antwort": "A heavily advertised film that opens in a huge number of cinemas at once and draws a mass audience."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "The Birth of Cinema",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The first screenings",
+                "text": "On 28 December 1895, Auguste and Louis Lumière showed films to a paying audience for the first time, at the Grand Café in Paris. As early as November 1895, the brothers Max and Emil Skladanowsky had presented moving pictures at the Wintergarten in Berlin. The Frenchman Georges Méliès, a stage magician by trade, discovered film as a stage for tricks and made “A Trip to the Moon” in 1902."
+              },
+              {
+                "ueberschrift": "German silent cinema",
+                "text": "In the 1920s, German cinema was among the most influential in the world. Robert Wiene’s “The Cabinet of Dr. Caligari” (1920), with its crooked, painted sets, became the textbook example of Expressionism. In 1922 Friedrich Wilhelm Murnau created the first great vampire film, “Nosferatu”, and in 1927 Fritz Lang made the science-fiction epic “Metropolis”."
+              },
+              {
+                "ueberschrift": "Montage, comedy and sound",
+                "text": "The Soviet director Sergei Eisenstein turned montage into an art – the Odessa Steps sequence in “Battleship Potemkin” (1925) is famous. Even so, silent film was never truly silent: cinemas usually had live music. In 1927, “The Jazz Singer” starring Al Jolson brought synchronised speech and song to the screen and heralded the end of the silent era. In 1940, Charlie Chaplin mocked Adolf Hitler in “The Great Dictator”, his first true sound film."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Who first showed films to a paying audience in Paris on 28 December 1895?",
+              "antwort": "Auguste and Louis Lumière",
+              "erklaerung": "The Skladanowskys screened their pictures in November – but in Berlin.",
+              "falsch": [
+                "Max and Emil Skladanowsky",
+                "Charles and Émile Pathé",
+                "Harry and Jack Warner"
+              ]
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Which stage magician made “A Trip to the Moon” in 1902?",
+              "antwort": "Georges Méliès",
+              "erklaerung": "Méliès developed and popularised many film tricks, such as the stop trick and multiple exposure.",
+              "falsch": [
+                "Alice Guy",
+                "Abel Gance",
+                "Jean Renoir"
+              ]
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Which style is “The Cabinet of Dr. Caligari” (1920) famous for?",
+              "antwort": "Expressionism",
+              "falsch": [
+                "Neorealism",
+                "Surrealism",
+                "Film noir"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Who directed the 1922 vampire film “Nosferatu”?",
+              "antwort": "Friedrich Wilhelm Murnau",
+              "erklaerung": "Lacking the rights to “Dracula”, the vampire was renamed Count Orlok.",
+              "falsch": [
+                "Georg Wilhelm Pabst",
+                "Robert Wiene",
+                "Paul Wegener"
+              ]
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Who directed the 1927 science-fiction epic “Metropolis”?",
+              "antwort": "Fritz Lang",
+              "falsch": [
+                "Ernst Lubitsch",
+                "Josef von Sternberg",
+                "Billy Wilder"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Which Soviet director made “Battleship Potemkin” (1925)?",
+              "antwort": "Sergei Eisenstein",
+              "falsch": [
+                "Dziga Vertov",
+                "Vsevolod Pudovkin",
+                "Andrei Tarkovsky"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Which 1927 film, with synchronised singing and dialogue, ushered in the era of sound films?",
+              "antwort": "“The Jazz Singer”",
+              "falsch": [
+                "“The Blue Angel”",
+                "“City Lights”",
+                "“Singin’ in the Rain”"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "In which film did Charlie Chaplin mock Adolf Hitler in 1940?",
+              "antwort": "“The Great Dictator”",
+              "erklaerung": "Chaplin later said he could not have made it had he known the full extent of the Nazi crimes.",
+              "falsch": [
+                "“Modern Times”",
+                "“The Gold Rush”",
+                "“City Lights”"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Hollywood’s Golden Age",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Great epics and musicals",
+                "text": "1939 is considered Hollywood’s greatest year. “Gone with the Wind”, with Vivien Leigh as Scarlett O’Hara, tells a story of the American Civil War. In the same year, Judy Garland sang “Over the Rainbow” in “The Wizard of Oz”."
+              },
+              {
+                "ueberschrift": "Classics of the 1940s",
+                "text": "Orson Welles directed “Citizen Kane” (1941) and played the newspaper tycoon Charles Foster Kane himself; Kane’s last word, “Rosebud”, is the film’s central mystery. In “Casablanca” (1942), Humphrey Bogart tells Ingrid Bergman: “Here’s looking at you, kid.”"
+              },
+              {
+                "ueberschrift": "Stars and suspense",
+                "text": "Billy Wilder’s comedy “Some Like It Hot” (1959) ends with the famous line “Nobody’s perfect.” In 1960 Alfred Hitchcock shocked audiences with the shower scene in “Psycho”. In 1961 Audrey Hepburn became a style icon as Holly Golightly in “Breakfast at Tiffany’s”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Which 1939 Civil War epic made Vivien Leigh famous as Scarlett O’Hara?",
+              "antwort": "“Gone with the Wind”",
+              "erklaerung": "Scarlett’s closing line: “After all, tomorrow is another day!”",
+              "falsch": [
+                "“Ben-Hur”",
+                "“The Grapes of Wrath”",
+                "“Spartacus”"
+              ]
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Which song does Judy Garland sing in “The Wizard of Oz” (1939)?",
+              "antwort": "“Over the Rainbow”",
+              "falsch": [
+                "“Singin’ in the Rain”",
+                "“Moon River”",
+                "“As Time Goes By”"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Who directed and starred in “Citizen Kane” (1941)?",
+              "antwort": "Orson Welles",
+              "falsch": [
+                "John Huston",
+                "Howard Hawks",
+                "Frank Capra"
+              ]
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "What word does Charles Foster Kane say as he dies in “Citizen Kane”?",
+              "antwort": "“Rosebud”",
+              "erklaerung": "Only at the very end does the audience learn it is the name of his childhood sled.",
+              "falsch": [
+                "“Xanadu”",
+                "“Mother”",
+                "“Freedom”"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "In which film does Humphrey Bogart say “Here’s looking at you, kid”?",
+              "antwort": "“Casablanca”",
+              "falsch": [
+                "“The Maltese Falcon”",
+                "“To Have and Have Not”",
+                "“The Big Sleep”"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the closing line of Billy Wilder’s “Some Like It Hot” (1959)?",
+              "antwort": "“Nobody’s perfect.”",
+              "falsch": [
+                "“Here’s looking at you, kid.”",
+                "“Frankly, my dear, I don’t give a damn.”",
+                "“Round up the usual suspects.”"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Which 1960 Hitchcock film features the famous shower scene?",
+              "antwort": "“Psycho”",
+              "erklaerung": "Hitchcock spent about a week shooting this short scene.",
+              "falsch": [
+                "“The Birds”",
+                "“Vertigo”",
+                "“Rear Window”"
+              ]
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Who played Holly Golightly in “Breakfast at Tiffany’s” (1961)?",
+              "antwort": "Audrey Hepburn",
+              "erklaerung": "Her little black dress from the film is one of the most famous dresses in film history.",
+              "falsch": [
+                "Grace Kelly",
+                "Marilyn Monroe",
+                "Elizabeth Taylor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Blockbusters & Cult Films",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The age of the blockbuster",
+                "text": "Steven Spielberg’s “Jaws” (1975) is considered the first summer blockbuster: a film launched in a huge number of cinemas at once, backed by a big advertising campaign. George Lucas followed in 1977 with “Star Wars”. In the sequel “The Empire Strikes Back” (1980), Darth Vader reveals that he is Luke’s father."
+              },
+              {
+                "ueberschrift": "Cult films of the 70s and 80s",
+                "text": "Francis Ford Coppola’s “The Godfather” (1972) tells the story of the Corleone crime family. In “Back to the Future” (1985), Marty McFly travels through time in a modified DeLorean – as soon as the car hits 88 miles per hour. James Cameron directed “The Terminator” (1984) and later “Titanic” (1997) and “Avatar” (2009)."
+              },
+              {
+                "ueberschrift": "The 90s",
+                "text": "Quentin Tarantino’s “Pulp Fiction” (1994) achieved cult status, not least thanks to John Travolta and Uma Thurman’s twist dance. In “The Matrix” (1999), Neo must choose between two pills: the blue one lets him go on living in the illusion, the red one shows him the truth – he takes the red one."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Which 1975 Spielberg film is considered the first summer blockbuster?",
+              "antwort": "“Jaws”",
+              "erklaerung": "The mechanical shark broke down so often that Spielberg showed it sparingly – which heightened the suspense.",
+              "falsch": [
+                "“E.T. the Extra-Terrestrial”",
+                "“Close Encounters of the Third Kind”",
+                "“Raiders of the Lost Ark”"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Who wrote and directed “Star Wars” (1977)?",
+              "antwort": "George Lucas",
+              "falsch": [
+                "Steven Spielberg",
+                "Ridley Scott",
+                "Francis Ford Coppola"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "In which film does Darth Vader reveal that he is Luke’s father?",
+              "antwort": "“The Empire Strikes Back”",
+              "erklaerung": "The actual line is “No, I am your father.”",
+              "falsch": [
+                "“Star Wars” (1977)",
+                "“Return of the Jedi”",
+                "“The Phantom Menace”"
+              ]
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Which crime family is at the centre of “The Godfather” (1972)?",
+              "antwort": "The Corleones",
+              "erklaerung": "The Tattaglias and Barzinis are rival families in the film.",
+              "falsch": [
+                "The Tattaglias",
+                "The Barzinis",
+                "The Sopranos"
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Which car serves as the time machine in “Back to the Future” (1985)?",
+              "antwort": "A DeLorean",
+              "falsch": [
+                "A Ford Mustang",
+                "A VW Beetle",
+                "A Cadillac"
+              ]
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Which director made “The Terminator”, “Titanic” and “Avatar”?",
+              "antwort": "James Cameron",
+              "falsch": [
+                "Ridley Scott",
+                "Steven Spielberg",
+                "Peter Jackson"
+              ]
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "In which Tarantino film do John Travolta and Uma Thurman dance the twist?",
+              "antwort": "“Pulp Fiction”",
+              "falsch": [
+                "“Kill Bill”",
+                "“Jackie Brown”",
+                "“Reservoir Dogs”"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Which pill does Neo take in “The Matrix” (1999) to learn the truth?",
+              "antwort": "The red pill",
+              "erklaerung": "“Taking the red pill” has since become an idiom for facing an uncomfortable truth.",
+              "falsch": [
+                "The blue pill",
+                "The green pill",
+                "The white pill"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Film Awards & Directors",
+      "haustyp": "bibliothek",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "According to legend, how did the Oscar get its nickname?",
+          "antwort": "An Academy employee is said to have remarked that the statuette looked like her uncle Oscar."
+        },
+        {
+          "frage": "Why is the Berlinale’s prize a bear?",
+          "antwort": "Because the bear is Berlin’s heraldic animal."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "The Oscars",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Hollywood’s top award",
+                "text": "The Oscar’s official name is the Academy Award; it is presented by the Academy of Motion Picture Arts and Sciences. At the first ceremony in 1929, the aviation drama “Wings” won the award for best picture. During the Second World War metal was scarce, so for a few years the statuettes were made of painted plaster; after the war, winners could exchange them for metal ones."
+              },
+              {
+                "ueberschrift": "Oscar records",
+                "text": "“Ben-Hur” (1960) and “Titanic” (1998) each won eleven Oscars; in 2004 “The Lord of the Rings: The Return of the King” drew level with them. Walt Disney has won more Oscars than any other person (as of 2023). Katharine Hepburn was the first performer to win four Oscars for best actress."
+              },
+              {
+                "ueberschrift": "International successes",
+                "text": "In 2007 Florian Henckel von Donnersmarck’s Stasi drama “The Lives of Others” won the Oscar for best foreign language film. In 2020 the South Korean film “Parasite” by Bong Joon-ho made history as the first non-English-language film to win the Oscar for best picture."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the official name of the Oscar?",
+              "antwort": "Academy Award",
+              "falsch": [
+                "Golden Globe Award",
+                "Hollywood Film Award",
+                "Motion Picture Award"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Which film won best picture at the very first Oscar ceremony in 1929?",
+              "antwort": "“Wings”",
+              "erklaerung": "“All Quiet on the Western Front” won only at the 1930 ceremony.",
+              "falsch": [
+                "“Metropolis”",
+                "“The General”",
+                "“All Quiet on the Western Front”"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "What were Oscar statuettes made of during the Second World War?",
+              "antwort": "Painted plaster",
+              "erklaerung": "After the war, winners could exchange them for metal statuettes.",
+              "falsch": [
+                "Varnished wood",
+                "Tinted glass",
+                "Glazed porcelain"
+              ]
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Which film won eleven Oscars in 2004 – as many as only “Ben-Hur” and “Titanic” before it?",
+              "antwort": "“The Lord of the Rings: The Return of the King”",
+              "erklaerung": "It won in every one of the eleven categories it was nominated in.",
+              "falsch": [
+                "“Schindler’s List”",
+                "“Gladiator”",
+                "“The Godfather Part II”"
+              ]
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Who has won the most Oscars (as of 2023)?",
+              "antwort": "Walt Disney",
+              "erklaerung": "He received 22 competitive Oscars plus several honorary awards.",
+              "falsch": [
+                "Steven Spielberg",
+                "John Williams",
+                "Meryl Streep"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Who was the first performer to win four Oscars for best actress?",
+              "antwort": "Katharine Hepburn",
+              "falsch": [
+                "Meryl Streep",
+                "Bette Davis",
+                "Ingrid Bergman"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Which German film won the Oscar for best foreign language film in 2007?",
+              "antwort": "“The Lives of Others”",
+              "erklaerung": "The drama follows a Stasi captain who spies on a writer.",
+              "falsch": [
+                "“Good Bye, Lenin!”",
+                "“Downfall”",
+                "“Run Lola Run”"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Which film was the first non-English-language film to win best picture, in 2020?",
+              "antwort": "“Parasite”",
+              "falsch": [
+                "“Roma”",
+                "“Amour”",
+                "“Drive My Car”"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Festivals & Awards",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Big Three",
+                "text": "The Venice Film Festival has existed since 1932 and is considered the oldest film festival in the world; its top prize is the Golden Lion. Cannes awards the Palme d’Or (Golden Palm), and the Berlinale, founded in 1951, presents the Golden Bear – the bear being Berlin’s heraldic animal."
+              },
+              {
+                "ueberschrift": "German successes",
+                "text": "Wim Wenders won the Palme d’Or in Cannes in 1984 with “Paris, Texas”; for “Wings of Desire” he received the best director award there in 1987. The German Film Award is also known as the “Lola”, after its statuette."
+              },
+              {
+                "ueberschrift": "Independents and mockery",
+                "text": "The Sundance Film Festival, founded in Utah in 1978, is considered the most important festival for independent US cinema; since the mid-1980s it has been run by the Sundance Institute, founded by Robert Redford. Since 1981 the Golden Raspberry (“Razzie”) has “honoured” the worst films and performances of each year."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "What is the top prize of the Cannes Film Festival called?",
+              "antwort": "Palme d’Or",
+              "falsch": [
+                "Golden Shell",
+                "Golden Leopard",
+                "Crystal Globe"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Which film festival is considered the oldest in the world?",
+              "antwort": "Venice",
+              "falsch": [
+                "Cannes",
+                "Toronto",
+                "Locarno"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "What is the top prize of the Venice Film Festival called?",
+              "antwort": "Golden Lion",
+              "erklaerung": "The lion is Venice’s heraldic animal – the symbol of St Mark.",
+              "falsch": [
+                "Golden Gondola",
+                "Golden Shell",
+                "Golden Leopard"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "What is the top prize of the Berlinale called?",
+              "antwort": "Golden Bear",
+              "falsch": [
+                "Golden Eagle",
+                "Golden Camera",
+                "Golden Leopard"
+              ]
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "What is the German Film Award called, after its statuette?",
+              "antwort": "Lola",
+              "falsch": [
+                "Bambi",
+                "Romy",
+                "Berta"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "For which film did Wim Wenders win the Palme d’Or in 1984?",
+              "antwort": "“Paris, Texas”",
+              "erklaerung": "For “Wings of Desire” he won best director at Cannes in 1987.",
+              "falsch": [
+                "“Wings of Desire”",
+                "“Alice in the Cities”",
+                "“Buena Vista Social Club”"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Which independent US film festival is run by the institute Robert Redford founded?",
+              "antwort": "Sundance",
+              "erklaerung": "The name goes back to Redford’s role as the Sundance Kid; Tribeca, by contrast, was co-founded by Robert De Niro.",
+              "falsch": [
+                "Tribeca",
+                "Telluride",
+                "South by Southwest"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Which mock award “honours” the worst films of the year?",
+              "antwort": "Golden Raspberry",
+              "falsch": [
+                "Rotten Tomato",
+                "Sour Lemon",
+                "Golden Gherkin"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Great Directors",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Masters from around the world",
+                "text": "Stanley Kubrick made “2001: A Space Odyssey” in 1968. The Japanese director Akira Kurosawa created “Seven Samurai” in 1954, one of the most influential films ever made. In Federico Fellini’s “La Dolce Vita” (1960), Anita Ekberg wades through Rome’s Trevi Fountain."
+              },
+              {
+                "ueberschrift": "New waves",
+                "text": "In the late 1950s, young French directors such as François Truffaut and Jean-Luc Godard renewed cinema – the movement is called the Nouvelle Vague (“New Wave”). In New German Cinema of the 1960s to 80s, Rainer Werner Fassbinder made “The Marriage of Maria Braun” (1979). In “Fitzcarraldo” (1982), Werner Herzog had a steamship hauled over a mountain in the jungle."
+              },
+              {
+                "ueberschrift": "Award-winning pioneers",
+                "text": "Hayao Miyazaki of Studio Ghibli won the Golden Bear in 2002 and the Oscar for best animated feature in 2003 with “Spirited Away”. In 2010 Kathryn Bigelow became the first woman to win the Oscar for best director, for “The Hurt Locker”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Who directed “2001: A Space Odyssey” (1968)?",
+              "antwort": "Stanley Kubrick",
+              "erklaerung": "The on-board computer HAL 9000 became the archetype of the menacing AI.",
+              "falsch": [
+                "Ridley Scott",
+                "George Lucas",
+                "Andrei Tarkovsky"
+              ]
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Which Japanese director made “Seven Samurai” in 1954?",
+              "antwort": "Akira Kurosawa",
+              "erklaerung": "Hollywood remade it in 1960 as the western “The Magnificent Seven”.",
+              "falsch": [
+                "Yasujirō Ozu",
+                "Kenji Mizoguchi",
+                "Takeshi Kitano"
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Which director had Anita Ekberg wade through the Trevi Fountain in “La Dolce Vita”?",
+              "antwort": "Federico Fellini",
+              "falsch": [
+                "Roberto Rossellini",
+                "Michelangelo Antonioni",
+                "Pier Paolo Pasolini"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the French film movement around Truffaut and Godard called?",
+              "antwort": "Nouvelle Vague",
+              "falsch": [
+                "Cinéma vérité",
+                "Neorealism",
+                "Dogme 95"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Which New German Cinema director made “The Marriage of Maria Braun”?",
+              "antwort": "Rainer Werner Fassbinder",
+              "erklaerung": "Fassbinder made more than 40 films in less than 15 years.",
+              "falsch": [
+                "Werner Herzog",
+                "Wim Wenders",
+                "Volker Schlöndorff"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "In which Herzog film is a steamship hauled over a mountain?",
+              "antwort": "“Fitzcarraldo”",
+              "erklaerung": "Herzog refused to use models and had a real ship moved.",
+              "falsch": [
+                "“Aguirre, the Wrath of God”",
+                "“Nosferatu the Vampyre”",
+                "“Cobra Verde”"
+              ]
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Who won the Golden Bear and an Oscar with “Spirited Away”?",
+              "antwort": "Hayao Miyazaki",
+              "falsch": [
+                "Isao Takahata",
+                "Makoto Shinkai",
+                "Katsuhiro Ōtomo"
+              ]
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Who became the first woman to win the Oscar for best director, in 2010?",
+              "antwort": "Kathryn Bigelow",
+              "erklaerung": "By 2023, Chloé Zhao (2021) and Jane Campion (2022) had followed.",
+              "falsch": [
+                "Sofia Coppola",
+                "Lina Wertmüller",
+                "Greta Gerwig"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "TV & Series",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Why are soap operas called that?",
+          "antwort": "Because early US radio serials were sponsored by soap and detergent manufacturers."
+        },
+        {
+          "frage": "How long is a typical sitcom episode?",
+          "antwort": "About 20 to 25 minutes – exactly half an hour with commercials."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Television History",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The beginnings",
+                "text": "In March 1935 the “Fernsehsender Paul Nipkow” went on air in Berlin – one of the world’s first regular television services, ahead of the BBC in London (1936). After the war, the German news programme “Tagesschau” (ARD) first aired on 26 December 1952 – at first three times a week, daily from 1956. On 25 August 1967, Vice Chancellor Willy Brandt pressed the button to launch colour television at the radio and TV fair in Berlin – but the button was a dummy, and a technician had already switched over moments earlier."
+              },
+              {
+                "ueberschrift": "Sunday crime and Saturday show",
+                "text": "Since 1970 ARD has aired “Tatort” on Sunday evenings, with investigating teams from different cities taking turns. The game show “Wetten, dass..?” (“Wanna Bet?”) was invented by Frank Elstner, who also hosted it first in 1981; Thomas Gottschalk later made it a nationwide hit."
+              },
+              {
+                "ueberschrift": "Children’s TV and cult classics",
+                "text": "Jim Henson created the Muppets, who from 1969 also populated the US children’s programme “Sesame Street”. Since 1971 the German broadcaster WDR has explained the world in “Die Sendung mit der Maus” (“The Show with the Mouse”) through funny and factual stories. Every New Year’s Eve, German channels show the English-language sketch “Dinner for One” – which for a long time was hardly known in Britain."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "In which city did one of the world’s first regular television services start in 1935?",
+              "antwort": "Berlin",
+              "falsch": [
+                "London",
+                "Paris",
+                "New York"
+              ]
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Which ARD news programme has been on air since 1952?",
+              "antwort": "“Tagesschau”",
+              "erklaerung": "“Aktuelle Kamera” was East German television’s news programme.",
+              "falsch": [
+                "“Tagesthemen”",
+                "“heute journal”",
+                "“Aktuelle Kamera”"
+              ]
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Who pressed the button to launch colour television in West Germany in 1967?",
+              "antwort": "Willy Brandt",
+              "erklaerung": "The button was a dummy – a technician switched over slightly too early.",
+              "falsch": [
+                "Konrad Adenauer",
+                "Ludwig Erhard",
+                "Kurt Georg Kiesinger"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Which ARD crime series has run since 1970 with teams from different cities taking turns?",
+              "antwort": "“Tatort”",
+              "falsch": [
+                "“Derrick”",
+                "“Der Alte”",
+                "“SOKO München”"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Who invented “Wetten, dass..?” and became its first host in 1981?",
+              "antwort": "Frank Elstner",
+              "falsch": [
+                "Thomas Gottschalk",
+                "Hans-Joachim Kulenkampff",
+                "Rudi Carrell"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Which puppet characters by Jim Henson became world-famous through “Sesame Street”?",
+              "antwort": "The Muppets",
+              "falsch": [
+                "The Teletubbies",
+                "The Smurfs",
+                "The Wombles"
+              ]
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Which WDR children’s show has explained the world through “funny and factual stories” since 1971?",
+              "antwort": "“Die Sendung mit der Maus”",
+              "erklaerung": "The elephant got its own show for the very youngest only in 2007.",
+              "falsch": [
+                "“Löwenzahn”",
+                "“Unser Sandmännchen”",
+                "“Die Sendung mit dem Elefanten”"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Which English-language sketch is traditionally shown on German TV on New Year’s Eve?",
+              "antwort": "“Dinner for One”",
+              "erklaerung": "“Little Lord Fauntleroy”, by contrast, is a German Christmas TV classic.",
+              "falsch": [
+                "“Little Lord Fauntleroy”",
+                "“Dead Parrot”",
+                "“The Ministry of Silly Walks”"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Cult Series",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sitcoms",
+                "text": "In “Friends”, the six friends meet at the Central Perk café in New York. “Seinfeld” became known as the “show about nothing” because it tells stories of everyday life without much plot. Matt Groening’s animated series “The Simpsons” is set in the fictional town of Springfield."
+              },
+              {
+                "ueberschrift": "Science fiction and mystery",
+                "text": "In “Star Trek” (from 1966), the pointy-eared Vulcan Spock serves as first officer under Captain Kirk. David Lynch’s “Twin Peaks” (1990) kept its audience on edge with the question “Who killed Laura Palmer?”"
+              },
+              {
+                "ueberschrift": "The golden age of TV",
+                "text": "In “Breaking Bad” (from 2008), chemistry teacher Walter White becomes a drug manufacturer. “Game of Thrones” (from 2011) is based on George R. R. Martin’s fantasy book series “A Song of Ice and Fire”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "What is the name of the gang’s regular café in “Friends”?",
+              "antwort": "Central Perk",
+              "erklaerung": "Monk’s Café belongs to “Seinfeld”, Luke’s Diner to “Gilmore Girls”.",
+              "falsch": [
+                "Monk’s Café",
+                "Luke’s Diner",
+                "MacLaren’s"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Which sitcom became known as the “show about nothing”?",
+              "antwort": "“Seinfeld”",
+              "falsch": [
+                "“Frasier”",
+                "“Cheers”",
+                "“The Nanny”"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "In which fictional town do the Simpsons live?",
+              "antwort": "Springfield",
+              "erklaerung": "In the show, Shelbyville is Springfield’s hated neighbouring town.",
+              "falsch": [
+                "Shelbyville",
+                "Quahog",
+                "South Park"
+              ]
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Who created “The Simpsons”?",
+              "antwort": "Matt Groening",
+              "erklaerung": "He named Homer, Marge, Lisa and Maggie after members of his own family.",
+              "falsch": [
+                "Seth MacFarlane",
+                "Trey Parker",
+                "Mike Judge"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Who is the pointy-eared first officer under Captain Kirk in “Star Trek”?",
+              "antwort": "Spock",
+              "falsch": [
+                "Data",
+                "Worf",
+                "Scotty"
+              ]
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Which question kept “Twin Peaks” viewers on edge in 1990?",
+              "antwort": "“Who killed Laura Palmer?”",
+              "erklaerung": "“Who shot J. R.?” was the big mystery of “Dallas” in 1980.",
+              "falsch": [
+                "“Who shot J. R.?”",
+                "“Where is Laura Palmer?”",
+                "“Who is Gossip Girl?”"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "What is Walter White’s job at the start of “Breaking Bad”?",
+              "antwort": "Chemistry teacher",
+              "falsch": [
+                "Pharmacist",
+                "Biology teacher",
+                "Lab technician"
+              ]
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Which book series is “Game of Thrones” based on?",
+              "antwort": "“A Song of Ice and Fire”",
+              "erklaerung": "The show ended in 2019 – before George R. R. Martin had finished the book series.",
+              "falsch": [
+                "“The Wheel of Time”",
+                "“The Mists of Avalon”",
+                "“The Witcher”"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Streaming & TV Lingo",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "From mail order to streaming",
+                "text": "Netflix was founded in 1997 and started out renting DVDs by mail. In 2013 it launched the political drama “House of Cards” about the ruthless Frank Underwood. In 2017 came its first German original series, the time-travel drama “Dark”, set in the fictional small town of Winden. The South Korean series “Squid Game” became a worldwide phenomenon in 2021."
+              },
+              {
+                "ueberschrift": "How series work",
+                "text": "A cliffhanger ends an episode at the most exciting moment. Watching many episodes in one go is called binge-watching. The person in overall creative and organisational charge of a series is the showrunner."
+              },
+              {
+                "ueberschrift": "Offshoots",
+                "text": "A spin-off puts characters – often minor ones – from an existing series at the centre of a new one. A famous example is “Better Call Saul” (from 2015), which tells the backstory of the lawyer Saul Goodman from “Breaking Bad”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "How did Netflix, founded in 1997, start out?",
+              "antwort": "Renting DVDs by mail",
+              "falsch": [
+                "Running video rental stores",
+                "Running a cable channel",
+                "Streaming music"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Which Netflix series (from 2013) follows the ruthless politician Frank Underwood?",
+              "antwort": "“House of Cards”",
+              "erklaerung": "It was based on a British series of the same name from 1990.",
+              "falsch": [
+                "“Designated Survivor”",
+                "“Borgen”",
+                "“The West Wing”"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the first German Netflix original series (2017), set in the small town of Winden?",
+              "antwort": "“Dark”",
+              "falsch": [
+                "“Babylon Berlin”",
+                "“How to Sell Drugs Online (Fast)”",
+                "“Stranger Things”"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Which country does the Netflix series “Squid Game” (2021) come from?",
+              "antwort": "South Korea",
+              "falsch": [
+                "Japan",
+                "China",
+                "Taiwan"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "What do you call an episode ending that breaks off at the most exciting moment?",
+              "antwort": "Cliffhanger",
+              "erklaerung": "Literally: someone left hanging from a cliff.",
+              "falsch": [
+                "Plot twist",
+                "Teaser",
+                "Recap"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "What is it called when you watch many episodes of a series in one go?",
+              "antwort": "Binge-watching",
+              "falsch": [
+                "Channel surfing",
+                "Second screening",
+                "Time-shifting"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Who is in overall creative and organisational charge of a series?",
+              "antwort": "The showrunner",
+              "falsch": [
+                "The script doctor",
+                "The line producer",
+                "The casting director"
+              ]
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Which series is a spin-off of “Breaking Bad”?",
+              "antwort": "“Better Call Saul”",
+              "falsch": [
+                "“Ozark”",
+                "“Fargo”",
+                "“Narcos”"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Comics & Superheroes",
+      "haustyp": "cafe",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Where does the word “comic” come from?",
+          "antwort": "From the fact that the first newspaper strips were funny stories – “comic” means humorous."
+        },
+        {
+          "frage": "What is Batman’s real name?",
+          "antwort": "Bruce Wayne – a billionaire from Gotham City."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "European Comics",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Forerunners and Belgium",
+                "text": "Wilhelm Busch’s picture story “Max and Moritz” (1865) is considered a forerunner of the comic. Belgium became a centre of European comics: from 1929 Hergé drew “The Adventures of Tintin”; Tintin’s best friend is the cursing Captain Haddock. Peyo invented the Smurfs in 1958, and Morris created Lucky Luke, the man who shoots faster than his shadow."
+              },
+              {
+                "ueberschrift": "Asterix",
+                "text": "“Asterix” first appeared in 1959 – written by René Goscinny and drawn by Albert Uderzo. A small Gaulish village holds out against the Romans because the druid Getafix (Miraculix in German) brews a magic potion that gives superhuman strength."
+              },
+              {
+                "ueberschrift": "Comics in German",
+                "text": "From 1951, translator Erika Fuchs shaped the German language of the Donald Duck comics. She popularised verb stems used as sound words, such as “seufz” (sigh) or “grübel” (ponder) – jokingly called the “Erikativ” after her."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Which picture story by Wilhelm Busch (1865) is considered a forerunner of the comic?",
+              "antwort": "“Max and Moritz”",
+              "erklaerung": "“Struwwelpeter” is by Heinrich Hoffmann.",
+              "falsch": [
+                "“Struwwelpeter”",
+                "“Father and Son”",
+                "“Fix and Foxi”"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Who drew “The Adventures of Tintin”?",
+              "antwort": "Hergé",
+              "erklaerung": "His pen name is the French pronunciation of his reversed initials: Georges Remi → R. G.",
+              "falsch": [
+                "André Franquin",
+                "Morris",
+                "Edgar P. Jacobs"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the name of Tintin’s cursing best friend?",
+              "antwort": "Captain Haddock",
+              "erklaerung": "He is famous for his curse “Billions of blistering blue barnacles!”",
+              "falsch": [
+                "Captain Nemo",
+                "Captain Bluebear",
+                "Captain Ahab"
+              ]
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Who invented the Smurfs in 1958?",
+              "antwort": "Peyo",
+              "falsch": [
+                "André Franquin",
+                "Morris",
+                "Jean Roba"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Which comic character shoots faster than his shadow?",
+              "antwort": "Lucky Luke",
+              "erklaerung": "Billy the Kid appears in the stories as a cheeky villain.",
+              "falsch": [
+                "Lieutenant Blueberry",
+                "Billy the Kid",
+                "Buffalo Bill"
+              ]
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Who created “Asterix” in 1959?",
+              "antwort": "René Goscinny and Albert Uderzo",
+              "falsch": [
+                "Hergé and Edgar P. Jacobs",
+                "Morris and André Franquin",
+                "Peyo and Jean Roba"
+              ]
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "What is the name of the druid who brews the magic potion in “Asterix”?",
+              "antwort": "Getafix",
+              "erklaerung": "In the French original he is called Panoramix.",
+              "falsch": [
+                "Geriatrix",
+                "Vitalstatistix",
+                "Cacofonix"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Which translator shaped the language of the German Donald Duck comics from 1951?",
+              "antwort": "Erika Fuchs",
+              "erklaerung": "Sound words like “seufz” (sigh) are jokingly called the “Erikativ” after her.",
+              "falsch": [
+                "Gudrun Penndorf",
+                "Mirjam Pressler",
+                "Elke Heidenreich"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Superheroes",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "DC: Superman and Batman",
+                "text": "Superman first appeared in 1938 in “Action Comics” #1, created by Jerry Siegel and Joe Shuster. As Clark Kent he works as a reporter at the “Daily Planet”; his most famous weakness is Kryptonite, a mineral from his home planet Krypton. Batman followed in 1939 – his arch-enemy is the grinning Joker."
+              },
+              {
+                "ueberschrift": "Marvel",
+                "text": "On the cover of “Captain America Comics” #1, which went on sale in December 1940, the hero punches Adolf Hitler – about a year before the USA entered the Second World War. In 1962 Stan Lee and Steve Ditko created Spider-Man. His guiding principle: “With great power comes great responsibility.”"
+              },
+              {
+                "ueberschrift": "The X-Men",
+                "text": "The “X-Men” (from 1963) are mutants: people born with special powers who are often feared and shunned because of them. The comics thus became a story about prejudice and minorities."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Who created Superman in 1938?",
+              "antwort": "Jerry Siegel and Joe Shuster",
+              "erklaerung": "Bob Kane and Bill Finger, by contrast, created Batman.",
+              "falsch": [
+                "Stan Lee and Jack Kirby",
+                "Bob Kane and Bill Finger",
+                "Joe Simon and Jack Kirby"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Which newspaper does Clark Kent work for?",
+              "antwort": "The “Daily Planet”",
+              "erklaerung": "The “Daily Bugle” is where Spider-Man’s Peter Parker works.",
+              "falsch": [
+                "The “Daily Bugle”",
+                "The “Gotham Gazette”",
+                "The “New York Times”"
+              ]
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Which material can weaken Superman?",
+              "antwort": "Kryptonite",
+              "falsch": [
+                "Vibranium",
+                "Adamantium",
+                "Mithril"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Who is Batman’s grinning arch-enemy?",
+              "antwort": "The Joker",
+              "falsch": [
+                "The Riddler",
+                "The Penguin",
+                "Two-Face"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Whom does Captain America punch on the cover of his very first issue?",
+              "antwort": "Adolf Hitler",
+              "falsch": [
+                "Benito Mussolini",
+                "Joseph Stalin",
+                "Emperor Hirohito"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "With which artist did Stan Lee create Spider-Man in 1962?",
+              "antwort": "Steve Ditko",
+              "falsch": [
+                "Don Heck",
+                "John Romita",
+                "Bob Kane"
+              ]
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "What is Spider-Man’s guiding principle?",
+              "antwort": "“With great power comes great responsibility.”",
+              "falsch": [
+                "“With great power comes great freedom.”",
+                "“With great power comes great glory.”",
+                "“With great might comes great right.”"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "What are the people born with special powers called in the “X-Men” comics?",
+              "antwort": "Mutants",
+              "erklaerung": "Inhumans and metahumans are different groups from the Marvel and DC universes.",
+              "falsch": [
+                "Inhumans",
+                "Metahumans",
+                "Kryptonians"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Manga, Graphic Novels & Film",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Manga",
+                "text": "Japanese comics are called manga and are traditionally read from right to left. Osamu Tezuka, who created “Astro Boy” in 1952, is known as the “God of Manga”. Eiichirō Oda’s “One Piece” (from 1997) follows the pirate Luffy in search of the legendary treasure known as the “One Piece”."
+              },
+              {
+                "ueberschrift": "Graphic novels",
+                "text": "Art Spiegelman’s “Maus” tells the story of the Holocaust, depicting Jews as mice and Nazis as cats. In 1992 it received a special Pulitzer Prize. Alan Moore wrote the classics “Watchmen” and “V for Vendetta”."
+              },
+              {
+                "ueberschrift": "Heroes on screen",
+                "text": "In 1978 Christopher Reeve played Superman on the big screen. Heath Ledger received a posthumous Oscar for best supporting actor for playing the Joker in “The Dark Knight” (2008). “Iron Man” launched the Marvel Cinematic Universe in 2008, a long series of interconnected films."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "In which direction are manga traditionally read?",
+              "antwort": "From right to left",
+              "falsch": [
+                "From left to right",
+                "From bottom to top",
+                "Diagonally from the top left"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Which artist is known as the “God of Manga” and created “Astro Boy”?",
+              "antwort": "Osamu Tezuka",
+              "erklaerung": "Tezuka shaped the typical big-eyed manga style.",
+              "falsch": [
+                "Akira Toriyama",
+                "Eiichirō Oda",
+                "Hayao Miyazaki"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Which manga by Eiichirō Oda follows the pirate Luffy?",
+              "antwort": "“One Piece”",
+              "falsch": [
+                "“Naruto”",
+                "“Dragon Ball”",
+                "“Bleach”"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Which graphic novel about the Holocaust received a special Pulitzer Prize in 1992?",
+              "antwort": "“Maus”",
+              "erklaerung": "Art Spiegelman tells the story of his father, an Auschwitz survivor.",
+              "falsch": [
+                "“Persepolis”",
+                "“Watchmen”",
+                "“Fun Home”"
+              ]
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Who wrote the graphic novels “Watchmen” and “V for Vendetta”?",
+              "antwort": "Alan Moore",
+              "erklaerung": "The Guy Fawkes mask from “V for Vendetta” later became a symbol of protest.",
+              "falsch": [
+                "Frank Miller",
+                "Neil Gaiman",
+                "Grant Morrison"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Who played Superman on the big screen in 1978?",
+              "antwort": "Christopher Reeve",
+              "falsch": [
+                "Henry Cavill",
+                "Dean Cain",
+                "Brandon Routh"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Who received a posthumous Oscar for playing the Joker in “The Dark Knight”?",
+              "antwort": "Heath Ledger",
+              "erklaerung": "Joaquin Phoenix also won an Oscar as the Joker in 2020 – as best actor, in “Joker”.",
+              "falsch": [
+                "Joaquin Phoenix",
+                "Jack Nicholson",
+                "Jared Leto"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Which film launched the Marvel Cinematic Universe in 2008?",
+              "antwort": "“Iron Man”",
+              "falsch": [
+                "“The Incredible Hulk”",
+                "“Thor”",
+                "“The Avengers”"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Video Games",
+      "haustyp": "werkstatt",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "What is an “Easter egg” in a video game?",
+          "antwort": "A hidden secret – a famous one is the developer’s name hidden in the Atari game “Adventure”."
+        },
+        {
+          "frage": "What is a “boss” in a video game?",
+          "antwort": "A particularly strong enemy at the end of a level or stage."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Pioneers & Arcades",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The beginnings",
+                "text": "As early as 1958, physicist William Higinbotham showed “Tennis for Two” on an oscilloscope – one of the very first video games. In 1972 Ralph Baer’s Magnavox Odyssey became the first home console for the TV. In the same year, Nolan Bushnell and Ted Dabney founded Atari, whose table-tennis arcade machine “Pong” became the first big arcade hit."
+              },
+              {
+                "ueberschrift": "The golden age of arcades",
+                "text": "In 1978 “Space Invaders” sent waves of aliens marching down towards the player. “Pac-Man” followed in 1980: its creator Toru Iwatani is said to have been inspired by a pizza with one slice missing."
+              },
+              {
+                "ueberschrift": "Crash and new beginnings",
+                "text": "In 1983 the US video game market collapsed. The symbol of the crash was the hastily developed Atari game “E.T. the Extra-Terrestrial” (1982), unsold cartridges of which were buried in a landfill in Alamogordo, New Mexico. In 1984 Alexey Pajitnov programmed “Tetris” in the Soviet Union."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Which game did physicist William Higinbotham show on an oscilloscope in 1958?",
+              "antwort": "“Tennis for Two”",
+              "erklaerung": "It was shown at an open day of a US research laboratory.",
+              "falsch": [
+                "“Spacewar!”",
+                "“OXO”",
+                "“Computer Space”"
+              ]
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "What was the first home video game console for the TV (1972)?",
+              "antwort": "Magnavox Odyssey",
+              "falsch": [
+                "Atari 2600",
+                "Fairchild Channel F",
+                "Mattel Intellivision"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Who founded Atari together with Ted Dabney in 1972?",
+              "antwort": "Nolan Bushnell",
+              "erklaerung": "Steve Jobs later worked briefly at Atari as a technician.",
+              "falsch": [
+                "Steve Jobs",
+                "Ralph Baer",
+                "Allan Alcorn"
+              ]
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Which Atari table-tennis machine became the first big arcade hit in 1972?",
+              "antwort": "“Pong”",
+              "falsch": [
+                "“Breakout”",
+                "“Asteroids”",
+                "“Night Driver”"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Which 1978 arcade game sent waves of aliens marching down the screen?",
+              "antwort": "“Space Invaders”",
+              "falsch": [
+                "“Asteroids”",
+                "“Defender”",
+                "“Missile Command”"
+              ]
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "What is the creator of Pac-Man said to have been inspired by?",
+              "antwort": "A pizza with one slice missing",
+              "erklaerung": "Toru Iwatani wanted a game that would also appeal to women and casual players – hence the theme of eating.",
+              "falsch": [
+                "A cake with a bite taken out",
+                "A notched coin",
+                "Half a pancake"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Which 1982 Atari game is seen as the symbol of the 1983 video game crash?",
+              "antwort": "“E.T. the Extra-Terrestrial”",
+              "erklaerung": "An excavation in 2014 really did turn up buried cartridges.",
+              "falsch": [
+                "“Pitfall!”",
+                "“River Raid”",
+                "“Frogger”"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Which country does “Tetris” (1984) come from?",
+              "antwort": "The Soviet Union",
+              "erklaerung": "Alexey Pajitnov programmed it at the Academy of Sciences in Moscow.",
+              "falsch": [
+                "Japan",
+                "The USA",
+                "Hungary"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Nintendo, Sega & Sony",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Mario’s world",
+                "text": "Mario first appeared in 1981 in the arcade game “Donkey Kong”, back then under the name Jumpman. Since “Mario Bros.” (1983) he has been a plumber. He was created by Nintendo designer Shigeru Miyamoto, who also created “The Legend of Zelda” – where, by the way, you don’t play Zelda but the hero Link."
+              },
+              {
+                "ueberschrift": "Handhelds and pocket monsters",
+                "text": "The Game Boy was launched in 1989; at launch in North America and Europe it came bundled with “Tetris”. The first Pokémon games were also released on the Game Boy, in 1996. The series’ mascot, Pikachu, is an Electric type."
+              },
+              {
+                "ueberschrift": "The competition",
+                "text": "In 1991 Sega hit back with Sonic, a blue hedgehog who races through the levels. Sony entered the market with the PlayStation (1994) – it came about after a collaboration with Nintendo on a CD drive for Nintendo’s console fell through."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "In which game did Mario make his first appearance in 1981?",
+              "antwort": "“Donkey Kong”",
+              "falsch": [
+                "“Super Mario Bros.”",
+                "“Mario Bros.”",
+                "“Pac-Man”"
+              ]
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "What has Mario’s job been since “Mario Bros.” (1983)?",
+              "antwort": "Plumber",
+              "falsch": [
+                "Electrician",
+                "Chimney sweep",
+                "Janitor"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Which Nintendo designer created Mario and “The Legend of Zelda”?",
+              "antwort": "Shigeru Miyamoto",
+              "erklaerung": "Hideo Kojima is the creator of “Metal Gear”.",
+              "falsch": [
+                "Satoru Iwata",
+                "Hideo Kojima",
+                "Yu Suzuki"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "What is the name of the hero you play in “The Legend of Zelda”?",
+              "antwort": "Link",
+              "erklaerung": "Zelda is the princess, Ganon the villain and Epona Link’s horse.",
+              "falsch": [
+                "Zelda",
+                "Ganon",
+                "Epona"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Which game came bundled with the Game Boy at its launch in North America and Europe?",
+              "antwort": "“Tetris”",
+              "falsch": [
+                "“Super Mario Land”",
+                "“Pokémon Red”",
+                "“Kirby’s Dream Land”"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "What type is the Pokémon Pikachu?",
+              "antwort": "Electric",
+              "falsch": [
+                "Fire",
+                "Normal",
+                "Psychic"
+              ]
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "What kind of animal is Sega’s mascot Sonic?",
+              "antwort": "A hedgehog",
+              "erklaerung": "His friend Tails is a fox, his rival Knuckles an echidna.",
+              "falsch": [
+                "A fox",
+                "An echidna",
+                "A porcupine"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Which collaboration that fell through gave rise to Sony’s PlayStation?",
+              "antwort": "A CD drive project with Nintendo",
+              "falsch": [
+                "A console project with Microsoft",
+                "A handheld project with Atari",
+                "A computer project with Apple"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Modern Gaming",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Big names",
+                "text": "Will Wright created “SimCity” (1989) and “The Sims” (2000). “Minecraft” was developed by the Swede Markus “Notch” Persson and released in its full version in 2011. “World of Warcraft” (2004) is an MMORPG – an online role-playing game in which huge numbers of people play in the same world at once."
+              },
+              {
+                "ueberschrift": "Game styles",
+                "text": "In “battle royale” games such as “Fortnite” or “PUBG”, many players compete until only one is left. Playing through a game as fast as possible is called a speedrun."
+              },
+              {
+                "ueberschrift": "Games in Germany",
+                "text": "Crytek, a studio founded in Coburg in 1999 that later moved to Frankfurt, developed the shooters “Far Cry” (2004) and “Crysis” (2007). The first Gamescom games fair was held in Cologne in 2009; its predecessor was the Games Convention in Leipzig. In Germany, the legally binding age ratings for video games come out of the USK (Entertainment Software Self-Regulation Body) rating procedure – formally they are issued by the federal states’ youth protection authorities through their representatives at the USK. For films, the FSK plays this role."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Which designer created “SimCity” and “The Sims”?",
+              "antwort": "Will Wright",
+              "falsch": [
+                "Sid Meier",
+                "Peter Molyneux",
+                "Richard Garriott"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Who originally developed “Minecraft”?",
+              "antwort": "Markus “Notch” Persson",
+              "erklaerung": "In 2014 Microsoft bought the studio Mojang, along with “Minecraft”.",
+              "falsch": [
+                "John Carmack",
+                "Gabe Newell",
+                "Toby Fox"
+              ]
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Which genre does “World of Warcraft” (2004) belong to?",
+              "antwort": "MMORPG",
+              "erklaerung": "The earlier “Warcraft” games, by contrast, were real-time strategy games.",
+              "falsch": [
+                "Real-time strategy",
+                "First-person shooter",
+                "MOBA"
+              ]
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the game style called in which many players fight until only one is left?",
+              "antwort": "Battle royale",
+              "erklaerung": "The name comes from the Japanese novel and film “Battle Royale”.",
+              "falsch": [
+                "Tower defence",
+                "Capture the flag",
+                "Deathmatch"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "What is it called when you play through a game as fast as possible?",
+              "antwort": "Speedrun",
+              "falsch": [
+                "Let’s Play",
+                "Grinding",
+                "Walkthrough"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Which German studio developed “Far Cry” (2004) and “Crysis” (2007)?",
+              "antwort": "Crytek",
+              "erklaerung": "Blue Byte is known for “The Settlers”, Piranha Bytes for “Gothic”.",
+              "falsch": [
+                "Blue Byte",
+                "Piranha Bytes",
+                "Daedalic Entertainment"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "In which city was the first Gamescom held, in 2009?",
+              "antwort": "Cologne",
+              "erklaerung": "Until 2008, the Games Convention in Leipzig was Germany’s big games fair.",
+              "falsch": [
+                "Leipzig",
+                "Berlin",
+                "Hanover"
+              ]
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Which body examines video games in Germany for their legally binding age ratings?",
+              "antwort": "The USK",
+              "falsch": [
+                "The FSK",
+                "PEGI",
+                "The Federal Network Agency"
+              ],
+              "erklaerung": "Formally, the federal states’ youth protection authorities issue the ratings – through their permanent representatives at the USK."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Bestsellers & Fantasy Worlds",
+      "haustyp": "bibliothek",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Who wrote “The Lord of the Rings”?",
+          "antwort": "J. R. R. Tolkien."
+        },
+        {
+          "frage": "What is the school of witchcraft and wizardry in the Harry Potter novels called?",
+          "antwort": "Hogwarts."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Middle-earth & Narnia",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The road to Middle-earth",
+                "text": "J. R. R. Tolkien was Professor of Anglo-Saxon (Old English) at the University of Oxford and a passionate philologist. In 1937 he published “The Hobbit”, which took readers to Middle-earth for the first time. “The Lord of the Rings” followed in 1954–55 in three volumes."
+              },
+              {
+                "ueberschrift": "The One Ring",
+                "text": "The One Ring was forged by the Dark Lord Sauron to rule the other Rings of Power. It was made in the fires of Mount Doom in Mordor – and only there can it be destroyed. That task falls to the hobbit Frodo Baggins."
+              },
+              {
+                "ueberschrift": "Languages and friends",
+                "text": "For his Elves, Tolkien invented complete languages with grammar and vocabulary, above all Quenya and Sindarin. At Oxford he belonged to the Inklings, a literary circle that often met at the pub “The Eagle and Child”. There he read from his manuscripts to friends such as C. S. Lewis."
+              },
+              {
+                "ueberschrift": "Narnia",
+                "text": "C. S. Lewis wrote the seven-volume “Chronicles of Narnia”. In the best-known book, “The Lion, the Witch and the Wardrobe” (1950), four siblings enter an enchanted land through a wardrobe. There the lion Aslan, creator and saviour of Narnia, defeats the evil White Witch."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "With which book did J. R. R. Tolkien first take readers to Middle-earth in 1937?",
+              "antwort": "“The Hobbit”",
+              "falsch": [
+                "“The Silmarillion”",
+                "“The Children of Húrin”",
+                "“Farmer Giles of Ham”"
+              ],
+              "erklaerung": "“The Silmarillion” only appeared in 1977, after Tolkien's death."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "At which university was Tolkien Professor of Anglo-Saxon?",
+              "antwort": "Oxford",
+              "falsch": [
+                "Cambridge",
+                "Edinburgh",
+                "St Andrews"
+              ]
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the name of the Dark Lord who forged the One Ring?",
+              "antwort": "Sauron",
+              "falsch": [
+                "Saruman",
+                "Morgoth",
+                "The Witch-king of Angmar"
+              ],
+              "erklaerung": "Saruman is a treacherous wizard; Morgoth was Sauron's former master."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Where was the One Ring forged – the only place it can be destroyed?",
+              "antwort": "In the fires of Mount Doom",
+              "falsch": [
+                "In the Mines of Moria",
+                "In the tower of Isengard",
+                "In the forges of Rivendell"
+              ]
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "What are the two main Elvish languages Tolkien invented?",
+              "antwort": "Quenya and Sindarin",
+              "falsch": [
+                "Khuzdul and Westron",
+                "Adûnaic and Rohirric",
+                "Entish and the Black Speech"
+              ],
+              "erklaerung": "Tolkien said he invented the stories to give his languages a world to live in."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "What was the Oxford literary circle that Tolkien and C. S. Lewis belonged to?",
+              "antwort": "The Inklings",
+              "falsch": [
+                "The Bloomsbury Group",
+                "The Pre-Raphaelites",
+                "The Lost Generation"
+              ]
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "How do the children reach Narnia in “The Lion, the Witch and the Wardrobe”?",
+              "antwort": "Through a wardrobe",
+              "falsch": [
+                "Through a magic mirror",
+                "Through a trapdoor in the cellar",
+                "Through a well in the garden"
+              ]
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "What kind of creature is Aslan, the creator and saviour of Narnia?",
+              "antwort": "A lion",
+              "falsch": [
+                "A stag",
+                "An eagle",
+                "A unicorn"
+              ],
+              "erklaerung": "Lewis intended Aslan as a Christian saviour figure."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Wizards & Dragons",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Harry Potter",
+                "text": "J. K. Rowling's series begins in 1997 with “Harry Potter and the Philosopher's Stone” (US: “Sorcerer's Stone”) and runs to seven books. The Hogwarts Express leaves from London's King's Cross station, from Platform 9¾. At Hogwarts, the Sorting Hat places Harry in Gryffindor – not Slytherin, Ravenclaw or Hufflepuff."
+              },
+              {
+                "ueberschrift": "Quidditch and a pen name",
+                "text": "The wizarding sport of Quidditch uses three kinds of ball: the Quaffle, the Bludgers and the Golden Snitch. As soon as a Seeker catches the Snitch, the game is over. From 2013 Rowling also published crime novels under the pen name Robert Galbraith."
+              },
+              {
+                "ueberschrift": "Westeros",
+                "text": "In 1996 George R. R. Martin began his series “A Song of Ice and Fire” with “A Game of Thrones”. It tells of the struggle for the Iron Throne of the Seven Kingdoms on the continent of Westeros. To the east, across the Narrow Sea, lies the continent of Essos."
+              },
+              {
+                "ueberschrift": "The Discworld",
+                "text": "Terry Pratchett wrote over 40 comic novels set on the Discworld. This flat world rests on the backs of four giant elephants. The elephants in turn stand on the shell of the enormous turtle Great A'Tuin, which swims through space."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "What is the title of the first Harry Potter book (1997)?",
+              "antwort": "“Harry Potter and the Philosopher's Stone”",
+              "falsch": [
+                "“Harry Potter and the Chamber of Secrets”",
+                "“Harry Potter and the Prisoner of Azkaban”",
+                "“Harry Potter and the Goblet of Fire”"
+              ],
+              "erklaerung": "In the USA it was published as “… and the Sorcerer's Stone”."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "From which London station does the Hogwarts Express depart?",
+              "antwort": "King's Cross",
+              "falsch": [
+                "Paddington",
+                "Victoria",
+                "Waterloo"
+              ],
+              "erklaerung": "Platform 9¾ can only be reached through the barrier between platforms 9 and 10."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Which house does the Sorting Hat put Harry Potter in?",
+              "antwort": "Gryffindor",
+              "falsch": [
+                "Slytherin",
+                "Ravenclaw",
+                "Hufflepuff"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Which ball ends a Quidditch match as soon as a Seeker catches it?",
+              "antwort": "The Golden Snitch",
+              "falsch": [
+                "The Quaffle",
+                "The Bludger",
+                "The Golden Griffin"
+              ]
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Under which pen name did J. K. Rowling publish crime novels from 2013 onwards?",
+              "antwort": "Robert Galbraith",
+              "falsch": [
+                "Richard Bachman",
+                "Mary Westmacott",
+                "Lemony Snicket"
+              ],
+              "erklaerung": "Richard Bachman was Stephen King's pen name, Mary Westmacott Agatha Christie's."
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "What is George R. R. Martin's series about the struggle for the Iron Throne called?",
+              "antwort": "“A Song of Ice and Fire”",
+              "falsch": [
+                "“The Wheel of Time”",
+                "“The Malazan Book of the Fallen”",
+                "“The Iron Druid Chronicles”"
+              ],
+              "erklaerung": "The first volume, “A Game of Thrones” (1996), later gave the TV series its name."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "On which continent do the Seven Kingdoms lie in Martin's novels?",
+              "antwort": "Westeros",
+              "falsch": [
+                "Essos",
+                "Earthsea",
+                "Middle-earth"
+              ]
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "What does Terry Pratchett's Discworld rest on?",
+              "antwort": "Four elephants on a giant turtle",
+              "falsch": [
+                "The back of a sleeping dragon",
+                "The shoulders of a giant",
+                "A branch of a world tree"
+              ],
+              "erklaerung": "The image draws on old Hindu myths of world elephants and a world turtle."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Bestseller Classics",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Master detectives",
+                "text": "Arthur Conan Doyle's Sherlock Holmes lives at 221B Baker Street in London, together with Dr Watson. Agatha Christie, the “Queen of Crime”, created the vain detective Hercule Poirot, a Belgian – not a Frenchman. In Dan Brown's “The Da Vinci Code” (2003), Harvard symbologist Robert Langdon deciphers secret signs."
+              },
+              {
+                "ueberschrift": "World bestsellers",
+                "text": "Brazilian author Paulo Coelho had a worldwide success in 1988 with “The Alchemist”, about a shepherd boy on a treasure hunt. Many novels by horror master Stephen King are set in his home state of Maine, such as “It” in the fictional town of Derry. In Suzanne Collins's “The Hunger Games” (2008), Katniss Everdeen fights for survival in a deadly TV show."
+              },
+              {
+                "ueberschrift": "Fantasy from Germany",
+                "text": "German author Michael Ende wrote “Momo” (1973), in which the Men in Grey steal people's time, and “The Neverending Story” (1979). In it the boy Atreyu rides the white luckdragon Falkor (German: Fuchur) through Fantastica. Cornelia Funke's “Inkheart” (2003) is about Mo, who reads characters out of books when he reads aloud."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "What is Sherlock Holmes's address?",
+              "antwort": "221B Baker Street",
+              "falsch": [
+                "10 Downing Street",
+                "186 Fleet Street",
+                "3 Abbey Road"
+              ],
+              "erklaerung": "He shares the flat there with his friend Dr Watson."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Which country does Agatha Christie's detective Hercule Poirot come from?",
+              "antwort": "Belgium",
+              "falsch": [
+                "France",
+                "Switzerland",
+                "Luxembourg"
+              ],
+              "erklaerung": "Poirot is constantly annoyed when people take him for a Frenchman."
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the name of the Harvard symbologist in Dan Brown's “The Da Vinci Code”?",
+              "antwort": "Robert Langdon",
+              "falsch": [
+                "Jack Ryan",
+                "Jason Bourne",
+                "Robert Neville"
+              ]
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Which country is Paulo Coelho, author of “The Alchemist”, from?",
+              "antwort": "Brazil",
+              "falsch": [
+                "Portugal",
+                "Argentina",
+                "Colombia"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "In which US state are many of Stephen King's novels set, such as “It”?",
+              "antwort": "Maine",
+              "falsch": [
+                "Vermont",
+                "Oregon",
+                "Massachusetts"
+              ],
+              "erklaerung": "King was born in Maine and has lived there most of his life."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the name of the heroine of “The Hunger Games”?",
+              "antwort": "Katniss Everdeen",
+              "falsch": [
+                "Tris Prior",
+                "Bella Swan",
+                "Clary Fray"
+              ]
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Who steals people's time in Michael Ende's “Momo”?",
+              "antwort": "The Men in Grey",
+              "falsch": [
+                "The Black Riders",
+                "The Mist Spirits",
+                "The Clockmakers of Nowhere"
+              ],
+              "erklaerung": "With the help of Master Hora, Momo gives people back their time."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "What is the luckdragon called in Michael Ende's “The Neverending Story”?",
+              "antwort": "Falkor",
+              "falsch": [
+                "Smaug",
+                "Glaurung",
+                "Tabaluga"
+              ],
+              "erklaerung": "In the German original he is called Fuchur."
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "What special gift does Mo have in Cornelia Funke's “Inkheart”?",
+              "antwort": "He reads characters out of books",
+              "falsch": [
+                "He turns people into letters",
+                "He writes the future into books",
+                "He talks to printed animals"
+              ],
+              "erklaerung": "That is why he is called “Silvertongue”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Internet & Social Media",
+      "haustyp": "labor",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "What does the abbreviation “WWW” stand for?",
+          "antwort": "World Wide Web."
+        },
+        {
+          "frage": "What is a meme?",
+          "antwort": "A picture, video or phrase that spreads quickly online and gets changed along the way."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "How the Net Began",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "From ARPANET to the internet",
+                "text": "The internet goes back to ARPANET, a computer network launched in 1969 on behalf of the US Department of Defense. In 1971 Ray Tomlinson sent the first email between two computers and introduced the @ sign for it. Germany's first internet email arrived at the University of Karlsruhe on 3 August 1984."
+              },
+              {
+                "ueberschrift": "The World Wide Web",
+                "text": "The World Wide Web is not the same as the internet but a service that runs on it. Tim Berners-Lee invented it in 1989 at the CERN research centre near Geneva so that scientists could share documents. Web pages are written in HTML, the “Hypertext Markup Language”."
+              },
+              {
+                "ueberschrift": "Searching and looking things up",
+                "text": "Larry Page and Sergey Brin, two PhD students at Stanford University, founded Google in 1998. The name plays on “googol”, the number 1 followed by 100 zeros. In 2001 Jimmy Wales and Larry Sanger launched the free online encyclopedia Wikipedia, which anyone can edit."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "What was the US computer network, launched in 1969, from which the internet grew?",
+              "antwort": "ARPANET",
+              "falsch": [
+                "BITNET",
+                "Usenet",
+                "CompuServe"
+              ],
+              "erklaerung": "The first message was meant to be “LOGIN” – the system crashed after “LO”."
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Which symbol did Ray Tomlinson introduce for email addresses in 1971?",
+              "antwort": "The @ sign",
+              "falsch": [
+                "The # sign",
+                "The & sign",
+                "The slash /"
+              ]
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "At which university did Germany's first internet email arrive in 1984?",
+              "antwort": "The University of Karlsruhe",
+              "falsch": [
+                "TU Munich",
+                "RWTH Aachen",
+                "FU Berlin"
+              ],
+              "erklaerung": "The message from the USA had the subject line “Wilkomen in CSNET!” – misspelt German for “Welcome”."
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "At which research centre did Tim Berners-Lee invent the World Wide Web?",
+              "antwort": "CERN near Geneva",
+              "falsch": [
+                "MIT near Boston",
+                "Stanford University",
+                "Xerox PARC in California"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "How does the World Wide Web relate to the internet?",
+              "antwort": "It is a service that runs on the internet",
+              "falsch": [
+                "It is an older name for the internet",
+                "It is the cable network that carries the internet",
+                "It is the forerunner the internet grew out of"
+              ]
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "What does the abbreviation HTML stand for?",
+              "antwort": "Hypertext Markup Language",
+              "falsch": [
+                "Hyperlink Transfer Mail Language",
+                "High-Level Text Machine Language",
+                "Hypertext Media Link"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Who founded Google in 1998?",
+              "antwort": "Larry Page and Sergey Brin",
+              "falsch": [
+                "Bill Gates and Paul Allen",
+                "Steve Jobs and Steve Wozniak",
+                "Jerry Yang and David Filo"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "What term does the name “Google” play on?",
+              "antwort": "“Googol”, a 1 followed by 100 zeros",
+              "falsch": [
+                "“Gogol”, a Russian writer",
+                "“Googly”, a type of delivery in cricket",
+                "“Goggle”, as in protective glasses"
+              ]
+            },
+            {
+              "id": "g7r1k9",
+              "typ": "karteikarte",
+              "frage": "Who launched the online encyclopedia Wikipedia in 2001?",
+              "antwort": "Jimmy Wales and Larry Sanger",
+              "falsch": [
+                "Tim Berners-Lee and Robert Cailliau",
+                "Pierre Omidyar and Jeff Skoll",
+                "Chad Hurley and Steve Chen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Social Networks",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The big launches",
+                "text": "Mark Zuckerberg launched Facebook in 2004 as a student network at Harvard University. A year later YouTube went online; its first video, “Me at the zoo”, shows co-founder Jawed Karim in front of the elephants at San Diego Zoo. In Germany, StudiVZ (“student directory”) became a popular network for university students from 2005."
+              },
+              {
+                "ueberschrift": "Twitter becomes X",
+                "text": "At first, Twitter allowed only 140 characters per message, derived from the 160-character limit of text messages (SMS). In 2007 user Chris Messina suggested grouping topics with the # sign – the hashtag was born. In 2023 Twitter was renamed X."
+              },
+              {
+                "ueberschrift": "Companies and takeovers",
+                "text": "In 2012 Facebook bought the photo app Instagram for about one billion dollars. In 2021 the Facebook company renamed itself Meta. The video app TikTok was developed by the Chinese company ByteDance and was merged with the lip-sync app Musical.ly in 2018."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "At which university did Mark Zuckerberg launch Facebook in 2004?",
+              "antwort": "Harvard University",
+              "falsch": [
+                "Yale University",
+                "Stanford University",
+                "Princeton University"
+              ]
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Which animals appear in the first YouTube video, “Me at the zoo” (2005)?",
+              "antwort": "Elephants",
+              "falsch": [
+                "Giraffes",
+                "Pandas",
+                "Penguins"
+              ],
+              "erklaerung": "The video is only 19 seconds long."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "What was the German social network for university students that launched in 2005?",
+              "antwort": "StudiVZ",
+              "falsch": [
+                "SchülerVZ",
+                "Wer-kennt-wen",
+                "StayFriends"
+              ]
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Where did Twitter's original 140-character limit come from?",
+              "antwort": "The 160-character limit of SMS",
+              "falsch": [
+                "The line length of old typewriters",
+                "The width of early mobile screens",
+                "The word limit of old telegrams"
+              ],
+              "erklaerung": "20 characters were left for the username; in 2017 the limit was doubled to 280."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Who suggested in 2007 grouping topics on Twitter with the # sign?",
+              "antwort": "Chris Messina",
+              "falsch": [
+                "Jack Dorsey",
+                "Biz Stone",
+                "Evan Williams"
+              ],
+              "erklaerung": "Dorsey, Stone and Williams were among Twitter's founders – the hashtag came from a user."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "What was Twitter renamed in 2023?",
+              "antwort": "X",
+              "falsch": [
+                "Threads",
+                "Bluesky",
+                "Mastodon"
+              ]
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Which app did Facebook buy in 2012 for about one billion dollars?",
+              "antwort": "Instagram",
+              "falsch": [
+                "Snapchat",
+                "Pinterest",
+                "Flickr"
+              ],
+              "erklaerung": "Snapchat turned down a takeover offer from Facebook in 2013."
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "What did the Facebook company rename itself in 2021?",
+              "antwort": "Meta",
+              "falsch": [
+                "Alphabet",
+                "Oculus",
+                "Horizon"
+              ]
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Which country does ByteDance, the company that developed TikTok, come from?",
+              "antwort": "China",
+              "falsch": [
+                "South Korea",
+                "Japan",
+                "Taiwan"
+              ],
+              "erklaerung": "In China, the sister app Douyin had already launched in 2016."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Memes & Net Culture",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Words and symbols",
+                "text": "The term “meme” was coined by biologist Richard Dawkins in 1976 in his book “The Selfish Gene”: an idea that spreads from mind to mind like a gene. Computer scientist Scott Fahlman proposed the smiley :-) in 1982 to mark jokes on online message boards. The first emojis were created in Japan in the late 1990s; “emoji” means “picture character” in Japanese."
+              },
+              {
+                "ueberschrift": "Famous internet phenomena",
+                "text": "In “rickrolling”, a link unexpectedly leads to Rick Astley's music video “Never Gonna Give You Up”. In the 2014 “Ice Bucket Challenge”, millions of people poured ice water over their heads to raise money for research into the nerve disease ALS. In 2013 Oxford Dictionaries chose “selfie” as its Word of the Year."
+              },
+              {
+                "ueberschrift": "Laws of the internet",
+                "text": "The Streisand effect describes how an attempt to suppress information ends up spreading it widely. It is named after Barbra Streisand, who sued over an aerial photo of her house in 2003 – and thereby made it famous. Godwin's law (1990) states: the longer an online discussion goes on, the more likely a comparison with Hitler or the Nazis becomes."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Who coined the term “meme” in 1976?",
+              "antwort": "Richard Dawkins",
+              "falsch": [
+                "Marshall McLuhan",
+                "Douglas Adams",
+                "Noam Chomsky"
+              ],
+              "erklaerung": "The word echoes Greek “mimema” (something imitated) and “gene”."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Who proposed the smiley :-) in 1982 to mark jokes online?",
+              "antwort": "Scott Fahlman",
+              "falsch": [
+                "Harvey Ball",
+                "Ray Tomlinson",
+                "Douglas Engelbart"
+              ],
+              "erklaerung": "Harvey Ball drew the yellow smiley face in 1963 – not the keyboard smiley."
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "In which country were the first emojis created in the late 1990s?",
+              "antwort": "Japan",
+              "falsch": [
+                "South Korea",
+                "The USA",
+                "Finland"
+              ],
+              "erklaerung": "“Emoji” has nothing to do with “emotion”: e = picture, moji = character."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "What is “rickrolling”?",
+              "antwort": "A link that unexpectedly leads to Rick Astley's “Never Gonna Give You Up”",
+              "falsch": [
+                "A link that unexpectedly leads to a cat video",
+                "A link that unexpectedly leads to the “Gangnam Style” video",
+                "A link that unexpectedly installs a computer virus"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Research into which disease did the 2014 “Ice Bucket Challenge” raise money for?",
+              "antwort": "ALS",
+              "falsch": [
+                "Multiple sclerosis",
+                "Parkinson's disease",
+                "Cystic fibrosis"
+              ],
+              "erklaerung": "ALS is an incurable disease of the nerve cells that control the muscles."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Which word did Oxford Dictionaries choose as Word of the Year 2013?",
+              "antwort": "Selfie",
+              "falsch": [
+                "Hashtag",
+                "Podcast",
+                "Unfriend"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "What is it called when trying to suppress information makes it widely known?",
+              "antwort": "The Streisand effect",
+              "falsch": [
+                "The Dunning–Kruger effect",
+                "The Matthew effect",
+                "The butterfly effect"
+              ],
+              "erklaerung": "Before the lawsuit, the aerial photo had been downloaded only six times."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "What does Godwin's law (1990) state?",
+              "antwort": "The longer an online discussion, the likelier a Hitler comparison",
+              "falsch": [
+                "The longer an online discussion, the more factual it becomes",
+                "The longer an online discussion, the likelier a cat picture",
+                "The longer an online discussion, the fewer people read along"
+              ],
+              "erklaerung": "It was formulated by the US lawyer Mike Godwin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Fashion & Design Icons",
+      "haustyp": "studiohaus",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "What does “haute couture” mean?",
+          "antwort": "Hand-made, made-to-measure fashion from the great Paris houses – literally “high dressmaking”."
+        },
+        {
+          "frage": "What fabric are jeans usually made of?",
+          "antwort": "Denim, a sturdy cotton fabric."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Great Fashion Houses",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Coco Chanel",
+                "text": "Gabrielle “Coco” Chanel helped free women from the corset and championed simple elegance. In 1921 she launched the perfume Chanel N° 5. In 1926 she turned the “little black dress” into a classic – Vogue compared it to Ford's car for everyone."
+              },
+              {
+                "ueberschrift": "Paris after the war",
+                "text": "In 1947 Christian Dior showed a collection with a narrow waist and full, long skirts that became famous as the “New Look”. In 1966 Yves Saint Laurent presented “Le Smoking”, a tuxedo suit for women. It made the trouser suit acceptable for evening wear."
+              },
+              {
+                "ueberschrift": "German designers",
+                "text": "Karl Lagerfeld came from Hamburg and was Chanel's creative director from 1983 until his death in 2019. Jil Sander also founded her label in Hamburg; her pared-back, unfussy style earned her the nickname “Queen of Less”."
+              },
+              {
+                "ueberschrift": "Swinging London",
+                "text": "London designer Mary Quant popularised the miniskirt in the 1960s. In the 1970s Vivienne Westwood shaped punk fashion with ripped fabrics, safety pins and studs. Her shop on the King's Road became a meeting point for the scene."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Which garment did Coco Chanel turn into a classic in 1926?",
+              "antwort": "The little black dress",
+              "falsch": [
+                "The trench coat",
+                "The miniskirt",
+                "The wrap dress"
+              ],
+              "erklaerung": "Vogue called it “Chanel's Ford” – simple, for every woman, in one colour."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Which perfume did Coco Chanel launch in 1921?",
+              "antwort": "Chanel N° 5",
+              "falsch": [
+                "Shalimar",
+                "Miss Dior",
+                "Arpège"
+              ],
+              "erklaerung": "Chanel is said to have picked the fifth of several sample scents – hence the name."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Under what name did Christian Dior's 1947 collection become famous?",
+              "antwort": "The New Look",
+              "falsch": [
+                "The Mod Look",
+                "The Garçonne Look",
+                "The Space Age Look"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "What was Yves Saint Laurent's “Le Smoking” (1966)?",
+              "antwort": "A tuxedo suit for women",
+              "falsch": [
+                "A men's fragrance with tobacco notes",
+                "A smoking jacket for men",
+                "An evening gown of silk crêpe"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Which city did Karl Lagerfeld, Chanel's creative director for decades, come from?",
+              "antwort": "Hamburg",
+              "falsch": [
+                "Berlin",
+                "Düsseldorf",
+                "Munich"
+              ],
+              "erklaerung": "His trademarks: white ponytail, dark glasses, high collar."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Which German designer became known as the “Queen of Less”?",
+              "antwort": "Jil Sander",
+              "falsch": [
+                "Jette Joop",
+                "Gabriele Strehle",
+                "Anja Gockel"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Which London designer popularised the miniskirt in the 1960s?",
+              "antwort": "Mary Quant",
+              "falsch": [
+                "Vivienne Westwood",
+                "Stella McCartney",
+                "Zandra Rhodes"
+              ],
+              "erklaerung": "She is said to have named it after her favourite car, the Mini."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Which youth movement is Vivienne Westwood's 1970s fashion closely linked to?",
+              "antwort": "Punk",
+              "falsch": [
+                "The hippies",
+                "The mods",
+                "Grunge"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Wardrobe Classics",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Jeans",
+                "text": "Denim owes its name to the southern French city of Nîmes: “serge de Nîmes”, cloth from Nîmes. Levi Strauss was born in 1829 in Buttenheim in Franconia, Germany, and emigrated to America. In 1873, together with the tailor Jacob Davis, he patented rivets to strengthen work trousers – the birth of blue jeans."
+              },
+              {
+                "ueberschrift": "Names with a story",
+                "text": "In 1946 Louis Réard named his skimpy two-piece after Bikini Atoll in the Pacific, where the USA had just tested atomic bombs. The trench coat is so called because British officers wore it in the trenches of the First World War. The crocodile on René Lacoste's polo shirt recalls his nickname as a tennis player."
+              },
+              {
+                "ueberschrift": "Shoes from Germany",
+                "text": "After a skiing accident in 1945, the German doctor Klaus Märtens developed an air-cushioned shoe sole. From 1960 it became the cult “Dr. Martens” boots in England. The German company Birkenstock is famous for sandals with a cork-and-latex footbed that moulds to the foot."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Which French city does the word “denim” come from?",
+              "antwort": "Nîmes",
+              "falsch": [
+                "Lyon",
+                "Marseille",
+                "Toulouse"
+              ],
+              "erklaerung": "The word “jeans”, by contrast, comes from Genoa, French “Gênes”."
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "In which Franconian village in Germany was jeans pioneer Levi Strauss born?",
+              "antwort": "Buttenheim",
+              "falsch": [
+                "Herzogenaurach",
+                "Bamberg",
+                "Fürth"
+              ],
+              "erklaerung": "His birthplace is now a museum."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "What did Levi Strauss and Jacob Davis patent in 1873?",
+              "antwort": "Rivets to strengthen work trousers",
+              "falsch": [
+                "A zip for work trousers",
+                "An indigo dye for work trousers",
+                "A decorative stitch for back pockets"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "What did Louis Réard name his two-piece swimsuit after in 1946?",
+              "antwort": "An atoll where atomic bombs were tested",
+              "falsch": [
+                "A dancer from a Paris cabaret",
+                "An island off the French Riviera",
+                "A beach in Rio de Janeiro"
+              ],
+              "erklaerung": "Réard reportedly hoped his design would be just as “explosive”."
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Where does the trench coat get its name?",
+              "antwort": "From the trenches of the First World War",
+              "falsch": [
+                "From the raincoats of the London police",
+                "From an English tailor called Trench",
+                "From the oilskins of North Sea fishermen"
+              ]
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Why does René Lacoste's polo shirt bear a crocodile?",
+              "antwort": "As a tennis player Lacoste was nicknamed “the Crocodile”",
+              "falsch": [
+                "As a child Lacoste kept a crocodile as a pet",
+                "The crocodile was the emblem of his tennis club",
+                "Lacoste's family owned a crocodile-leather tannery"
+              ],
+              "erklaerung": "He reportedly got the name from a bet over a crocodile-skin suitcase."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "What did the German doctor Klaus Märtens develop after a skiing accident?",
+              "antwort": "An air-cushioned shoe sole",
+              "falsch": [
+                "A ski boot with buckles",
+                "An orthopaedic knee brace",
+                "A rubber boot with a treaded sole"
+              ],
+              "erklaerung": "The English brand name “Dr. Martens” is an adaptation of “Dr. Märtens”."
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "What is the German company Birkenstock famous for?",
+              "antwort": "Sandals with a cork footbed",
+              "falsch": [
+                "Fleece-lined rubber boots",
+                "Clogs made of limewood",
+                "Lederhosen with braces"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Design Icons",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Beetle",
+                "text": "The VW Beetle was designed by Ferdinand Porsche and his office in the 1930s. With more than 21 million built, it became one of the most-produced cars in the world. The last Beetle rolled off the line in 2003 at the Puebla plant in Mexico."
+              },
+              {
+                "ueberschrift": "Form and function",
+                "text": "As Braun's chief designer, Dieter Rams shaped understated electrical appliances for decades; his motto is “Less, but better”. The curvy Coca-Cola bottle of 1915 was meant to be so distinctive that you could recognise it by touch alone, even in the dark. The Italian scooter Vespa (1946) means “wasp” – because of its shape and its buzzing."
+              },
+              {
+                "ueberschrift": "Toy classics",
+                "text": "The name LEGO comes from the Danish “leg godt”, “play well”. The Barbie doll of 1959 had a German model: Bild Lilli, a doll based on a cartoon character from the German tabloid Bild. The Rubik's Cube was invented in 1974 by the Hungarian architecture professor Ernő Rubik."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Who designed the VW Beetle?",
+              "antwort": "Ferdinand Porsche",
+              "falsch": [
+                "Gottlieb Daimler",
+                "Carl Benz",
+                "Felix Wankel"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Where did the last VW Beetle roll off the production line in 2003?",
+              "antwort": "In Mexico",
+              "falsch": [
+                "In Brazil",
+                "In Wolfsburg",
+                "In South Africa"
+              ],
+              "erklaerung": "In Mexico the Beetle was especially popular as a taxi, nicknamed “Vocho”."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the motto of Braun designer Dieter Rams?",
+              "antwort": "“Less, but better”",
+              "falsch": [
+                "“Less is more”",
+                "“Form follows function”",
+                "“Beauty through simplicity”"
+              ],
+              "erklaerung": "“Less is more” is Mies van der Rohe's, “Form follows function” Louis Sullivan's."
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "How should people be able to recognise the 1915 Coca-Cola bottle?",
+              "antwort": "By touch alone, even in the dark",
+              "falsch": [
+                "By its bright red glass",
+                "By the sound it makes when opened",
+                "By its inventor's name in the glass"
+              ],
+              "erklaerung": "The designers took inspiration from a cocoa pod."
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "What does the name of the scooter “Vespa” mean?",
+              "antwort": "Wasp",
+              "falsch": [
+                "Bee",
+                "Hornet",
+                "Dragonfly"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "What does the name LEGO mean?",
+              "antwort": "“Play well”",
+              "falsch": [
+                "“Build freely”",
+                "“Brick by brick”",
+                "“Small and strong”"
+              ],
+              "erklaerung": "It comes from the Danish “leg godt”."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Which German doll was the model for Barbie (1959)?",
+              "antwort": "Bild Lilli",
+              "falsch": [
+                "The Käthe Kruse doll",
+                "The Schildkröt doll",
+                "The Steiff doll"
+              ],
+              "erklaerung": "Barbie's creator Ruth Handler discovered Lilli on a trip to Europe."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Which country does Ernő Rubik, inventor of the Rubik's Cube, come from?",
+              "antwort": "Hungary",
+              "falsch": [
+                "Czechia",
+                "Romania",
+                "Poland"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Sporting Moments & Big Events",
+      "haustyp": "werkstatt",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "How often are the Summer Olympic Games held?",
+          "antwort": "Every four years."
+        },
+        {
+          "frage": "Which four tournaments make up the Grand Slam in tennis?",
+          "antwort": "The Australian Open, the French Open, Wimbledon and the US Open."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Olympic Moments",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Berlin 1936",
+                "text": "At the 1936 Games in Berlin, the Nazis wanted to show the superiority of the “Aryan race”. Instead, the Black American athlete Jesse Owens became the star with four gold medals. For the first time there was a torch relay that carried the flame from ancient Olympia to the stadium – an idea of the sports official Carl Diem."
+              },
+              {
+                "ueberschrift": "The marathon and record hunting",
+                "text": "Today's marathon distance of 42.195 km goes back to the 1908 London Games: the course ran from Windsor Castle to the royal box in the stadium. At Mexico City in 1968, Dick Fosbury cleared the high-jump bar backwards and head-first – the “Fosbury Flop”. At Montreal in 1976, 14-year-old Romanian Nadia Comăneci scored the first perfect 10.0 in Olympic gymnastics."
+              },
+              {
+                "ueberschrift": "Munich 1972",
+                "text": "The cheerful Munich Games of 1972 had the colourful dachshund Waldi as the first official Olympic mascot. They were overshadowed by the terrorist attack on the Israeli team, in which eleven of its members were killed. Swimmer Mark Spitz won seven gold medals there – only Michael Phelps surpassed that, with eight in Beijing in 2008."
+              },
+              {
+                "ueberschrift": "Boycotts",
+                "text": "The USA, West Germany and many other countries boycotted the 1980 Games in Moscow. The reason was the Soviet invasion of Afghanistan at the end of 1979. Four years later, the Soviet Union and East Germany stayed away from the Los Angeles Games in return."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Which US athlete won four gold medals in Berlin in 1936?",
+              "antwort": "Jesse Owens",
+              "falsch": [
+                "Carl Lewis",
+                "Jim Thorpe",
+                "Bob Beamon"
+              ],
+              "erklaerung": "Carl Lewis repeated the feat in Los Angeles in 1984 – in the same four events."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "At which Games was there the first Olympic torch relay?",
+              "antwort": "The 1936 Games in Berlin",
+              "falsch": [
+                "The 1896 Games in Athens",
+                "The 1928 Games in Amsterdam",
+                "The 1972 Games in Munich"
+              ],
+              "erklaerung": "An Olympic flame already burned in Amsterdam in 1928 – but without a torch relay."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Which Games does the marathon distance of 42.195 km go back to?",
+              "antwort": "London 1908",
+              "falsch": [
+                "Athens 1896",
+                "St. Louis 1904",
+                "Stockholm 1912"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "How did Dick Fosbury clear the high-jump bar in 1968?",
+              "antwort": "Backwards, head first",
+              "falsch": [
+                "Face down, leg first",
+                "Sideways, in a scissor position",
+                "Forwards, with a somersault"
+              ],
+              "erklaerung": "The “Flop” was only possible thanks to soft foam mats instead of sand pits."
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Who scored the first perfect 10.0 in Olympic gymnastics, in Montreal in 1976?",
+              "antwort": "Nadia Comăneci",
+              "falsch": [
+                "Olga Korbut",
+                "Věra Čáslavská",
+                "Larisa Latynina"
+              ],
+              "erklaerung": "The scoreboard could not display 10.00 and showed “1.00”."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "What animal was Waldi, the first official Olympic mascot (Munich 1972)?",
+              "antwort": "A dachshund",
+              "falsch": [
+                "A German shepherd",
+                "A bear",
+                "An eagle"
+              ]
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Which team was the target of a terrorist attack in Munich in 1972?",
+              "antwort": "The Israeli team",
+              "falsch": [
+                "The US team",
+                "The Soviet team",
+                "The West German team"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Whose record of seven gold medals at one Games did Michael Phelps beat in 2008?",
+              "antwort": "Mark Spitz's",
+              "falsch": [
+                "Carl Lewis's",
+                "Paavo Nurmi's",
+                "Ian Thorpe's"
+              ]
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "Why did the USA and West Germany boycott the 1980 Moscow Games?",
+              "antwort": "Because of the Soviet invasion of Afghanistan",
+              "falsch": [
+                "Because of the crushing of the Prague Spring",
+                "Because of the Cuban Missile Crisis",
+                "Because of the building of the Berlin Wall"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Football Legends",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Miracle of Bern",
+                "text": "In 1954 West Germany sensationally won the World Cup final in Bern against the favourites Hungary, coming back from 0–2 to win 3–2. The winning goal was scored by Helmut Rahn – radio reporter Herbert Zimmermann shouted “Aus! Aus! Aus! Das Spiel ist aus!” (“Over! Over! Over! The game is over!”). For many Germans, the title nine years after the war was a moment of new self-confidence."
+              },
+              {
+                "ueberschrift": "Disputed goals",
+                "text": "In the 1966 World Cup final at Wembley, a shot by Geoff Hurst bounced down off the crossbar. The goal making it 3–2 to England was given, though it is disputed whether the ball crossed the line – the “Wembley goal”. In 1986 Diego Maradona scored with his hand in the quarter-final against England and later spoke of the “Hand of God”."
+              },
+              {
+                "ueberschrift": "Great players",
+                "text": "Brazil's Pelé won the World Cup in 1958, 1962 and 1970. In the 2006 World Cup final in Berlin, France's Zinédine Zidane headbutted Italy's Marco Materazzi and was sent off. Because of the joyful mood across the country, Germany's home World Cup of 2006 went down in history as the “Sommermärchen” (“summer fairy tale”)."
+              },
+              {
+                "ueberschrift": "German titles",
+                "text": "In 2003 Germany's women became world champions: Nia Künzer headed the decisive golden goal in the final against Sweden. In 2014 the men won the final against Argentina in Rio de Janeiro 1–0 after extra time. The winning goal was scored by substitute Mario Götze from a cross by André Schürrle."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Which team did West Germany beat in the 1954 World Cup final in Bern?",
+              "antwort": "Hungary",
+              "falsch": [
+                "Brazil",
+                "Austria",
+                "Uruguay"
+              ],
+              "erklaerung": "Hungary had been unbeaten for more than four years."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Who scored the 3–2 winner in the 1954 World Cup final?",
+              "antwort": "Helmut Rahn",
+              "falsch": [
+                "Fritz Walter",
+                "Max Morlock",
+                "Ottmar Walter"
+              ],
+              "erklaerung": "Max Morlock had scored Germany's first goal; Fritz Walter was the captain."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "What is meant by the “Wembley goal”?",
+              "antwort": "England's disputed 3–2 in the 1966 World Cup final",
+              "falsch": [
+                "England's disputed 1–0 in the Euro 1996 final",
+                "West Germany's disputed 3–2 in the 1974 World Cup final",
+                "Italy's disputed 2–1 in the 2006 World Cup final"
+              ],
+              "erklaerung": "The Soviet linesman Tofiq Bahramov signalled the goal."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Against which team did Maradona score his “Hand of God” goal in 1986?",
+              "antwort": "England",
+              "falsch": [
+                "West Germany",
+                "Italy",
+                "Belgium"
+              ],
+              "erklaerung": "Just four minutes later, in the same match, he scored a legendary solo goal."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Which player won the World Cup in 1958, 1962 and 1970?",
+              "antwort": "Pelé",
+              "falsch": [
+                "Garrincha",
+                "Ronaldo",
+                "Romário"
+              ]
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Whom did Zinédine Zidane headbutt in the 2006 World Cup final?",
+              "antwort": "Marco Materazzi",
+              "falsch": [
+                "Gianluigi Buffon",
+                "Fabio Cannavaro",
+                "Andrea Pirlo"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "By what nickname is Germany's home World Cup of 2006 known?",
+              "antwort": "The “summer fairy tale”",
+              "falsch": [
+                "The “winter fairy tale”",
+                "The “miracle of Berlin”",
+                "The “summer of friendship”"
+              ],
+              "erklaerung": "The name was popularised by Sönke Wortmann's documentary film about the tournament."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Who headed Germany's golden goal in the 2003 Women's World Cup final?",
+              "antwort": "Nia Künzer",
+              "falsch": [
+                "Birgit Prinz",
+                "Renate Lingor",
+                "Steffi Jones"
+              ],
+              "erklaerung": "It was the first Women's World Cup final decided by a golden goal."
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Who scored Germany's winner against Argentina in the 2014 World Cup final?",
+              "antwort": "Mario Götze",
+              "falsch": [
+                "Thomas Müller",
+                "Miroslav Klose",
+                "André Schürrle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Legendary Contests",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Boxing and ice hockey",
+                "text": "In 1974 Muhammad Ali beat George Foreman in Kinshasa, capital of what was then Zaire, in the “Rumble in the Jungle”. At the 1980 Winter Games in Lake Placid, US college players beat the mighty Soviet Union at ice hockey. The game went down in history as the “Miracle on Ice”."
+              },
+              {
+                "ueberschrift": "Cycling and athletics",
+                "text": "The Tour de France has existed since 1903; since 1919 the leader has worn the yellow jersey. The colour comes from the yellow paper of the sports newspaper “L'Auto”, which had founded the race. In 1954 Roger Bannister in Oxford became the first person to run a mile in under four minutes."
+              },
+              {
+                "ueberschrift": "Tennis",
+                "text": "Wimbledon traditionally has a strict dress code: players must wear almost entirely white. In 1985 Boris Becker won there – aged just 17 and unseeded. In 1988 Steffi Graf achieved the “Golden Slam”: she won all four Grand Slam tournaments plus Olympic gold in Seoul."
+              },
+              {
+                "ueberschrift": "Formula One",
+                "text": "Michael Schumacher became Formula One world champion seven times. He won his first two titles in 1994 and 1995 with Benetton. From 2000 to 2004 he then won five titles in a row with Ferrari."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Where did the 1974 “Rumble in the Jungle” between Ali and Foreman take place?",
+              "antwort": "Kinshasa",
+              "falsch": [
+                "Manila",
+                "Lagos",
+                "Nairobi"
+              ],
+              "erklaerung": "Manila hosted Ali's 1975 fight against Joe Frazier – the “Thrilla in Manila”."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Which team did US college players beat in the 1980 “Miracle on Ice”?",
+              "antwort": "The Soviet Union",
+              "falsch": [
+                "Canada",
+                "Sweden",
+                "Czechoslovakia"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Why is the Tour de France leader's jersey yellow?",
+              "antwort": "Because of the yellow paper of its founding newspaper “L'Auto”",
+              "falsch": [
+                "Because of the club colour of the first Tour winner",
+                "Because of the company colour of the first main sponsor",
+                "Because of the yellow sunflower fields of southern France"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Which barrier did Roger Bannister break in Oxford in 1954?",
+              "antwort": "The four-minute mile",
+              "falsch": [
+                "The ten-second 100 metres",
+                "The 45-second 400 metres",
+                "The 30-minute 10,000 metres"
+              ],
+              "erklaerung": "Bannister was a medical student at the time and trained alongside his studies."
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "What dress code traditionally applies at Wimbledon?",
+              "antwort": "Almost entirely white clothing",
+              "falsch": [
+                "Clothing in the club colours green and purple",
+                "Long trousers for all men",
+                "Collared shirts in muted colours"
+              ]
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "What made Boris Becker's 1985 Wimbledon win so sensational?",
+              "antwort": "He was only 17 and unseeded",
+              "falsch": [
+                "He won without dropping a single set",
+                "He still played with a wooden racket",
+                "He was the first left-hander to win"
+              ],
+              "erklaerung": "Becker was also the first German to win the Wimbledon men's singles."
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "What is the “Golden Slam” that Steffi Graf achieved in 1988?",
+              "antwort": "All four Grand Slams plus Olympic gold in one year",
+              "falsch": [
+                "All four Grand Slams without dropping a set in one year",
+                "All four Grand Slams in singles and doubles in one year",
+                "All four Grand Slams plus the Fed Cup in one year"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "With which team did Michael Schumacher win five titles in a row from 2000 to 2004?",
+              "antwort": "Ferrari",
+              "falsch": [
+                "Benetton",
+                "McLaren",
+                "Williams"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "German Pop Culture",
+      "haustyp": "cafe",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "In which city is the Oktoberfest held?",
+          "antwort": "In Munich, on the Theresienwiese."
+        },
+        {
+          "frage": "Which sweets from the German city of Bonn does almost every child know?",
+          "antwort": "Haribo's gummy bears."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Festivals & Traditions",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Oktoberfest",
+                "text": "The first Oktoberfest was held in Munich in 1810 to celebrate the wedding of Crown Prince Ludwig of Bavaria and Princess Therese of Saxe-Hildburghausen. That is why the festival meadow is still called the Theresienwiese (“Therese's meadow”). Since 1950, Munich's mayor has tapped the first keg, crying “O'zapft is!” – Bavarian for “It's tapped!”"
+              },
+              {
+                "ueberschrift": "Carnival",
+                "text": "In the Rhineland, the carnival season begins on 11 November at 11:11 a.m. In Cologne, revellers greet each other with “Kölle Alaaf!” (“Cologne above all!”), while in Düsseldorf and Mainz they shout “Helau!”. The highlight is the big parades on Rosenmontag (“Rose Monday”, the Monday before Lent); on Ash Wednesday it is all over."
+              },
+              {
+                "ueberschrift": "Advent and Christmas markets",
+                "text": "The Hamburg theologian Johann Hinrich Wichern is regarded as the inventor of the Advent wreath: in 1839 he made one for the children of his children's home, the “Rauhes Haus”. He placed a candle for every day until Christmas on a cart wheel. Dresden's Striezelmarkt, first recorded in 1434, is named after the “Striezel”, an old word for Christmas stollen."
+              },
+              {
+                "ueberschrift": "The Schrebergarten",
+                "text": "In Germany, allotment gardens are often called Schrebergärten. They are named after the Leipzig doctor Moritz Schreber, who promoted play and exercise in the fresh air. After his death, citizens of Leipzig founded an association in his name in 1864, from which the first gardens emerged."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "What occasion led to the first Oktoberfest in 1810?",
+              "antwort": "The wedding of Crown Prince Ludwig and Therese",
+              "falsch": [
+                "The founding of the Kingdom of Bavaria",
+                "The victory over Napoleon at Leipzig",
+                "The coronation of King Ludwig II"
+              ],
+              "erklaerung": "The wedding was celebrated with a big horse race on a meadow outside the city."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "What does Munich's mayor shout when tapping the first Oktoberfest keg?",
+              "antwort": "“O'zapft is!”",
+              "falsch": [
+                "“Prost, Wiesn!”",
+                "“Oans, zwoa, g'suffa!”",
+                "“Auf geht's!”"
+              ],
+              "erklaerung": "Bavarian for “It's tapped!”."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "When does the carnival season traditionally begin in the Rhineland?",
+              "antwort": "On 11 November at 11:11 a.m.",
+              "falsch": [
+                "On 1 November at 11:11 a.m.",
+                "On 11 November at 12 noon",
+                "On 11 January at 11:11 a.m."
+              ],
+              "erklaerung": "Eleven is considered the “fools' number”."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Which carnival cry do people use to greet each other in Cologne?",
+              "antwort": "“Kölle Alaaf!”",
+              "falsch": [
+                "“Helau!”",
+                "“Narri, Narro!”",
+                "“Ahoi!”"
+              ],
+              "erklaerung": "“Helau!” is shouted in Düsseldorf and Mainz, “Narri, Narro!” in south-west German Fastnacht."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "On which day do the big carnival parades roll through Cologne, Düsseldorf and Mainz?",
+              "antwort": "Rosenmontag (Rose Monday)",
+              "falsch": [
+                "Ash Wednesday",
+                "St Martin's Day",
+                "Maundy Thursday"
+              ]
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Who invented the Advent wreath in Hamburg in 1839?",
+              "antwort": "Johann Hinrich Wichern",
+              "falsch": [
+                "Martin Luther",
+                "Friedrich Fröbel",
+                "Matthias Claudius"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Which Dresden Christmas market is named after an old word for Christmas stollen?",
+              "antwort": "The Striezelmarkt",
+              "falsch": [
+                "The Christkindlesmarkt",
+                "The Lebkuchenmarkt",
+                "The Plätzchenmarkt"
+              ],
+              "erklaerung": "The Christkindlesmarkt is the famous Christmas market in Nuremberg."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Who are Germany's “Schrebergärten” (allotment gardens) named after?",
+              "antwort": "The Leipzig doctor Moritz Schreber",
+              "falsch": [
+                "The botanist Johann Christian von Schreber",
+                "The Berlin gardener Karl Schreber",
+                "The Dresden mayor Paul Schreber"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Cult Objects & Brands",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sweets from Bonn",
+                "text": "Hans Riegel founded a sweet company in Bonn in 1920; the name Haribo comes from the first letters of “Hans Riegel, Bonn”. In 1922 he invented a fruit gum shaped like a dancing bear, the kind people saw at fairs in those days. This later became the world-famous Goldbären (“gold bears”)."
+              },
+              {
+                "ueberschrift": "Toys and plush",
+                "text": "Playmobil figures came onto the market in 1974; they were designed by Hans Beck for the company Geobra Brandstätter from Zirndorf near Nuremberg. Margarete Steiff founded a soft-toy company in Giengen an der Brenz; her nephew Richard designed one of the first teddy bears in 1902. Genuine Steiff animals can be recognised by the “Knopf im Ohr” – the button in the ear."
+              },
+              {
+                "ueberschrift": "Cult from East Germany",
+                "text": "The Ampelmännchen, the little traffic-light man with a hat, was designed in 1961 by the traffic psychologist Karl Peglau in the GDR (East Germany). After reunification, protests saved the popular figure from being abolished. The East German Trabant car, built in Zwickau, had a body made of Duroplast, a plastic reinforced with cotton fibres – hence its mocking nickname “Rennpappe” (“racing cardboard”)."
+              },
+              {
+                "ueberschrift": "Garden gnomes and currywurst",
+                "text": "The village of Gräfenroda in Thuringia is regarded as the home of the clay garden gnome, mass-produced there in the 19th century. According to tradition, currywurst – sausage with curry ketchup – was invented by Herta Heuwer in 1949 at her snack stand in Berlin-Charlottenburg. She later registered her sauce as “Chillup”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "What does the company name “Haribo” stand for?",
+              "antwort": "Hans Riegel, Bonn",
+              "falsch": [
+                "Harald Riedel, Bochum",
+                "Hans Ritter, Bocholt",
+                "Hartmut Ribbeck, Bonn"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "What shape did Hans Riegel's first fruit gum of 1922 have?",
+              "antwort": "A dancing bear",
+              "falsch": [
+                "A seahorse",
+                "A frog",
+                "A circus horse"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Who designed the Playmobil figures launched in 1974?",
+              "antwort": "Hans Beck",
+              "falsch": [
+                "Horst Brandstätter",
+                "Ole Kirk Christiansen",
+                "Käthe Kruse"
+              ],
+              "erklaerung": "Company boss Horst Brandstätter commissioned the figures – Beck designed them."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "How can you recognise a genuine Steiff soft toy?",
+              "antwort": "By the button in its ear",
+              "falsch": [
+                "By the star on its paw",
+                "By the little bell round its neck",
+                "By the label on its tail"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Which part of Germany does the Ampelmännchen with the hat come from?",
+              "antwort": "East Germany (the GDR)",
+              "falsch": [
+                "West Berlin",
+                "Bavaria",
+                "Saarland"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "What material was the Trabant's body made of?",
+              "antwort": "Duroplast, a type of plastic",
+              "falsch": [
+                "Aluminium sheet",
+                "Pressed cardboard",
+                "Plywood"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Which village in Thuringia is regarded as the home of the clay garden gnome?",
+              "antwort": "Gräfenroda",
+              "falsch": [
+                "Lauscha",
+                "Sonneberg",
+                "Ruhla"
+              ],
+              "erklaerung": "Lauscha is famous for glass Christmas ornaments, Sonneberg for toys."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Who is said to have invented currywurst (Berlin, 1949)?",
+              "antwort": "Herta Heuwer",
+              "falsch": [
+                "Lena Brücker",
+                "Melitta Bentz",
+                "Margarete Steiff"
+              ],
+              "erklaerung": "Lena Brücker is a fictional character from Uwe Timm's novella “The Invention of Curried Sausage”, set in Hamburg."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Cult Figures & Language",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Karl May",
+                "text": "In the 19th century, the German writer Karl May wrote adventure novels about the Apache chief Winnetou and his blood brother Old Shatterhand. He knew the Wild West only from books – he did not travel to America until 1908. Since 1952 his stories have been staged at the Karl May Festival in the open-air theatre of Bad Segeberg."
+              },
+              {
+                "ueberschrift": "Struwwelpeter and Loriot",
+                "text": "The Frankfurt doctor Heinrich Hoffmann wrote and drew “Struwwelpeter” (“Shock-headed Peter”) in 1844 as a Christmas present for his son; it was published as a book in 1845. The humorist Loriot, a German comedy legend, was really called Vicco von Bülow – “loriot” is French for the golden oriole, the heraldic bird of his family. He coined the line: “A life without a pug is possible, but pointless.”"
+              },
+              {
+                "ueberschrift": "German words in the world",
+                "text": "The word “Kindergarten” was coined by the educator Friedrich Fröbel in 1840; today it is also used in English. “Schadenfreude” – pleasure at other people's misfortune – made the same journey into English. In the “Youth Word of the Year” vote run by the publisher Langenscheidt, “cringe” won in 2021 – used for anything embarrassing; from 2011 to 2013 the winners had been “Swag”, “YOLO” and “Babo”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "In Karl May's novels, what is the name of the Apache chief who becomes Old Shatterhand's blood brother?",
+              "antwort": "Winnetou",
+              "falsch": [
+                "Tecumseh",
+                "Geronimo",
+                "Sitting Bull"
+              ],
+              "erklaerung": "In Karl May's novels, Intschu-tschuna is Winnetou's father."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Where has the open-air Karl May Festival been held since 1952?",
+              "antwort": "Bad Segeberg",
+              "falsch": [
+                "Bad Hersfeld",
+                "Oberammergau",
+                "Bayreuth"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Which Frankfurt doctor created “Struwwelpeter” in 1844/45?",
+              "antwort": "Heinrich Hoffmann",
+              "falsch": [
+                "Wilhelm Busch",
+                "E. T. A. Hoffmann",
+                "Heinrich Heine"
+              ],
+              "erklaerung": "Wilhelm Busch created “Max and Moritz”; E. T. A. Hoffmann was a Romantic writer."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "What was the real name of the German humorist Loriot?",
+              "antwort": "Vicco von Bülow",
+              "falsch": [
+                "Heinz Erhardt",
+                "Otto Waalkes",
+                "Hape Kerkeling"
+              ]
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "According to Loriot, a life without which animal is “possible, but pointless”?",
+              "antwort": "A pug",
+              "falsch": [
+                "A dachshund",
+                "A poodle",
+                "A cat"
+              ]
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Who coined the word “Kindergarten” in 1840, now also used in English?",
+              "antwort": "Friedrich Fröbel",
+              "falsch": [
+                "Maria Montessori",
+                "Johann Heinrich Pestalozzi",
+                "Rudolf Steiner"
+              ],
+              "erklaerung": "Fröbel saw children as plants that need loving care – hence “children's garden”."
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Which German word for pleasure at others' misfortune is also used in English?",
+              "antwort": "Schadenfreude",
+              "falsch": [
+                "Weltschmerz",
+                "Zeitgeist",
+                "Gemütlichkeit"
+              ],
+              "erklaerung": "Weltschmerz (world-weariness), Zeitgeist (spirit of the age) and Gemütlichkeit (cosiness) also made it into English."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Which word was voted Germany's “Youth Word of the Year” in 2021?",
+              "antwort": "“Cringe”",
+              "falsch": [
+                "“Swag”",
+                "“YOLO”",
+                "“Babo”"
+              ],
+              "erklaerung": "“Swag”, “YOLO” and “Babo” won in the years 2011 to 2013."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

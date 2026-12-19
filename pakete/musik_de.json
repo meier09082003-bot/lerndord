@@ -1,0 +1,3983 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Klangheim",
+    "fach": "Musik",
+    "kategorie": "kunst",
+    "beschreibung": "Musiktheorie, Instrumente, Klassik bis Moderne, Oper und Musical, Jazz, Rock, Hip-Hop, Musik aus Deutschland und große Momente.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Taktstock",
+      "rolle": "Hüter der Partituren",
+      "begruessung": "Willkommen in Klangheim! Hier hat jedes Haus seinen eigenen Ton.",
+      "sprueche": [
+        "Übung macht den Meister – und Wiederholung den Ohrwurm.",
+        "Im Takt bleiben: jeden Tag ein paar Karten.",
+        "Wer zuhört, lernt doppelt."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "bibliothekarin",
+      "name": "Frieda Fermate",
+      "rolle": "Hüterin der Notenbibliothek",
+      "begruessung": "Willkommen in der Notenbibliothek – hier hat jede Pause ihren Wert!",
+      "sprueche": [
+        "Psst! Hier wird nur pianissimo geflüstert.",
+        "Ich halte jeden Ton so lange, wie es nötig ist.",
+        "Ein Kreuz zu viel, und schon bist du in einer anderen Tonart."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "handwerker",
+      "name": "Bruno Bratsche",
+      "rolle": "Instrumentenbauer",
+      "begruessung": "Servus in meiner Werkstatt! Hier wird gesägt, geleimt und gestimmt.",
+      "sprueche": [
+        "Ohne die Bratsche fehlt dem Orchester die Mitte.",
+        "Erst die Oboe, dann das Stimmen – so war’s schon immer.",
+        "Holz klingt, Blech glänzt, Pauke donnert."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "oma",
+      "name": "Oma Gertrud Generalbass",
+      "rolle": "Cembalistin im Ruhestand",
+      "begruessung": "Komm herein, Kind! Bei mir gibt’s Tee, Kekse und eine Fuge.",
+      "sprueche": [
+        "Bach hat zwanzig Kinder gehabt – und trotzdem Zeit für Fugen.",
+        "Ein Menuett am Nachmittag hält jung.",
+        "Früher hatten wir keine Noten für Akkorde – nur Ziffern!"
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "studentin",
+      "name": "Rosa Rubato",
+      "rolle": "Musikstudentin mit Hang zur Romantik",
+      "begruessung": "Hallo! Ich nehme mir beim Tempo gern ein paar Freiheiten – genau wie die Romantiker.",
+      "sprueche": [
+        "Gefühle zuerst, Taktstrich danach.",
+        "Zwölf Töne, alle gleichberechtigt – sehr demokratisch!",
+        "4′33″ ist mein Lieblingsstück zum Lernen."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "barista",
+      "name": "Bella Belcanto",
+      "rolle": "Singende Barista im Opernhaus-Café",
+      "begruessung": "Benvenuti! Bei mir gibt’s den Cappuccino mit Arie – Zugabe inklusive.",
+      "sprueche": [
+        "Nessun dorma – hier schläft keiner, dafür sorgt mein Espresso.",
+        "Erst das Rezitativ, dann der Milchschaum.",
+        "Ein Schluck Belcanto gefällig?"
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "barista",
+      "name": "Ella Espresso",
+      "rolle": "Jazz-Barista",
+      "begruessung": "Komm rein – hier swingt sogar der Milchschaum!",
+      "sprueche": [
+        "Mein Kaffee ist wie der Blues: schwarz, stark und ein bisschen traurig.",
+        "Improvisation ist alles – frag mal meine Rezepte.",
+        "Ein Espresso, zwölf Takte, keine Eile."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "fahrradkurier",
+      "name": "Ritchie Riff",
+      "rolle": "Rock-Kurier",
+      "begruessung": "Lieferung mit Verstärker – ich bring dir die Hits aus Rock und Pop!",
+      "sprueche": [
+        "Drei Akkorde und die Wahrheit – mehr braucht's nicht.",
+        "Meine Fahrradklingel spielt nur Gitarrensoli.",
+        "Ich fahr schneller als ein Punksong – und der dauert zwei Minuten."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "ingenieurin",
+      "name": "Tina Turntable",
+      "rolle": "Klangingenieurin & DJ",
+      "begruessung": "Willkommen im Labor – hier wird gesampelt, gescratcht und geschraubt!",
+      "sprueche": [
+        "Mein Lieblingsgerät? Die 808. Und die Kaffeemaschine.",
+        "Zwei Plattenspieler und ein Mischpult – so fing alles an.",
+        "Bei 128 BPM denke ich am klarsten."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "bibliothekarin",
+      "name": "Hilde Hitparade",
+      "rolle": "Archivarin der deutschen Musik",
+      "begruessung": "Psst! Hier lagern Krautrock, NDW und Schlager – fein säuberlich sortiert.",
+      "sprueche": [
+        "Von Kraftwerk bis Karat – alles hat seinen Platz im Regal.",
+        "Da Da Da – so klingt mein Bücherstempel.",
+        "Atemlos? Nur wenn ich die Leiter zu schnell hochsteige."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "handwerker",
+      "name": "Rocco Roadie",
+      "rolle": "Bühnenbauer & Roadie",
+      "begruessung": "Vorsicht, Kabel! Hier bauen wir die Bühnen für die großen Momente der Musikgeschichte.",
+      "sprueche": [
+        "Schlamm in Woodstock? Seitdem trag ich Gummistiefel.",
+        "Ohne Roadies kein Rock.",
+        "Vom Phonographen bis zum Stream – ich hab alles schon verkabelt."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Musiktheorie-Grundlagen",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist in der Musik ein Intervall?",
+          "antwort": "Der Abstand zwischen zwei Tönen."
+        },
+        {
+          "frage": "Warum klingen zwei Töne im Oktavabstand so „gleich“?",
+          "antwort": "Die Frequenz des oberen Tons ist genau doppelt so hoch."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Noten & Takt",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schlüssel und Notenwerte",
+                "text": "Der Notenschlüssel legt fest, welcher Ton auf welcher Linie steht. Der Bassschlüssel heißt auch F-Schlüssel, weil seine zwei Punkte die Linie des kleinen f umrahmen. Jeder Notenwert halbiert den nächstgrößeren: Eine Ganze entspricht zwei Halben, eine Viertel zwei Achteln, eine Achtel zwei Sechzehnteln."
+              },
+              {
+                "ueberschrift": "Punkt und Triole",
+                "text": "Ein Punkt hinter einer Note verlängert sie um die Hälfte ihres Werts: Eine punktierte Halbe dauert so lange wie drei Viertel. Eine Triole teilt einen Zeitraum ungewöhnlich auf: Drei Noten werden in der Zeit von zwei gleichen Notenwerten gespielt."
+              },
+              {
+                "ueberschrift": "Takt und Betonung",
+                "text": "Die Taktangabe steht am Anfang des Stücks. Im 3/4-Takt nennt die untere Zahl den Notenwert, der gezählt wird (die Viertel), die obere die Anzahl dieser Werte pro Takt (drei). Wird eine eigentlich unbetonte Zählzeit betont, etwa indem ein Ton vorgezogen wird, spricht man von einer Synkope – typisch für Jazz und Pop."
+              },
+              {
+                "ueberschrift": "Tempo",
+                "text": "Das Tempo wird oft auf Italienisch angegeben: Andante heißt „gehend“, also mäßig ruhig; Allegro bedeutet schnell, Largo sehr langsam. Genauer ist die Metronomangabe in Schlägen pro Minute (BPM): Bei ♩ = 120 dauert eine Viertel genau eine halbe Sekunde."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Notenschlüssel wird auch F-Schlüssel genannt?",
+              "antwort": "Der Bassschlüssel",
+              "erklaerung": "Seine zwei Punkte umrahmen die Linie des kleinen f.",
+              "falsch": [
+                "Der Violinschlüssel",
+                "Der Altschlüssel",
+                "Der Tenorschlüssel"
+              ]
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Notenwert dauert halb so lange wie eine Viertelnote?",
+              "antwort": "Die Achtelnote",
+              "falsch": [
+                "Die halbe Note",
+                "Die Sechzehntelnote",
+                "Die punktierte Viertel"
+              ]
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bewirkt ein Punkt hinter einer Note?",
+              "antwort": "Er verlängert sie um die Hälfte ihres Werts",
+              "erklaerung": "Eine punktierte Halbe dauert so lange wie drei Viertel.",
+              "falsch": [
+                "Er verdoppelt ihren Wert",
+                "Er verkürzt sie um die Hälfte ihres Werts",
+                "Er verlängert sie um ein Viertel ihres Werts"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "rechnung",
+              "frage": "Wie viele Sechzehntelnoten passen in einen 3/4-Takt?",
+              "antwort": "3 Viertel × 4 Sechzehntel = 12 Sechzehntel",
+              "ergebnis": 12,
+              "einheit": "Sechzehntel"
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Was gibt im 3/4-Takt die untere Zahl 4 an?",
+              "antwort": "Dass die Viertelnote gezählt wird",
+              "falsch": [
+                "Dass ein Takt vier Schläge hat",
+                "Dass jeder Takt viermal wiederholt wird",
+                "Dass der vierte Schlag betont wird"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Was ist eine Triole?",
+              "antwort": "Drei Noten in der Zeit von zwei gleichen",
+              "erklaerung": "Man zählt sie oft als „Tri-o-le“ auf einen Schlag.",
+              "falsch": [
+                "Drei Noten in der Zeit von vier gleichen",
+                "Drei gleichzeitig gespielte Töne",
+                "Drei Takte mit derselben Melodie"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet die Tempobezeichnung „Andante“?",
+              "antwort": "Gehend, in mäßigem Tempo",
+              "erklaerung": "Italienisch „andare“ heißt „gehen“.",
+              "falsch": [
+                "Sehr schnell und lebhaft",
+                "Sehr langsam und breit",
+                "Allmählich schneller werdend"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Betonung einer eigentlich unbetonten Zählzeit?",
+              "antwort": "Synkope",
+              "falsch": [
+                "Triole",
+                "Auftakt",
+                "Ostinato"
+              ]
+            },
+            {
+              "id": "g1r1k9",
+              "typ": "rechnung",
+              "frage": "Ein Stück steht im 4/4-Takt mit ♩ = 120 (Schläge pro Minute). Wie viele Sekunden dauert ein Takt?",
+              "antwort": "60 s : 120 = 0,5 s pro Viertel; 4 × 0,5 s = 2 s",
+              "erklaerung": "Bei 120 BPM schlägt das Metronom zweimal pro Sekunde.",
+              "ergebnis": 2,
+              "einheit": "s"
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Intervalle & Tonleitern",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Intervalle in Halbtönen",
+                "text": "Intervalle misst man in Halbtonschritten. Die kleine Terz hat 3, die große Terz 4, die reine Quinte 7 Halbtöne – etwa von c nach g. Eine Quinte lässt sich deshalb aus einer großen und einer kleinen Terz zusammensetzen. Die Oktave umfasst 12 Halbtöne; ihr oberer Ton schwingt doppelt so schnell wie der untere, so wird aus a′ mit 440 Hz das a″ mit 880 Hz."
+              },
+              {
+                "ueberschrift": "Der Tritonus",
+                "text": "Das Intervall aus genau sechs Halbtönen, etwa f–h, teilt die Oktave in zwei Hälften. Weil es sehr spannungsreich klingt, trägt es den Beinamen „Diabolus in musica“ – der Teufel in der Musik."
+              },
+              {
+                "ueberschrift": "Dur, Moll und Pentatonik",
+                "text": "Die Dur-Tonleiter folgt dem Muster Ganzton–Ganzton–Halbton–Ganzton–Ganzton–Ganzton–Halbton (G-G-H-G-G-G-H). Jede Durtonart hat eine Paralleltonart in Moll mit denselben Vorzeichen: Zu C-Dur gehört a-Moll. Spielt man nur die schwarzen Tasten des Klaviers, erklingt eine pentatonische Leiter aus fünf Tönen, wie sie in vielen Volksmusiken vorkommt."
+              },
+              {
+                "ueberschrift": "Vorzeichen und Quintenzirkel",
+                "text": "Der Quintenzirkel ordnet die Tonarten nach der Zahl ihrer Vorzeichen: Jede Quinte aufwärts kommt ein Kreuz hinzu, jede Quinte abwärts ein b. G-Dur, eine Quinte über C-Dur, hat deshalb genau ein Kreuz: fis."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Welches Intervall liegt zwischen den Tönen c und g?",
+              "antwort": "Eine reine Quinte",
+              "falsch": [
+                "Eine reine Quarte",
+                "Eine große Sexte",
+                "Eine große Terz"
+              ]
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "rechnung",
+              "frage": "Eine große Terz hat 4 Halbtöne, eine kleine Terz 3. Wie viele Halbtöne hat eine Quinte aus großer plus kleiner Terz?",
+              "antwort": "4 + 3 = 7 Halbtöne",
+              "erklaerung": "So ist auch jeder Dur-Dreiklang gebaut: große Terz unten, kleine Terz oben.",
+              "ergebnis": 7,
+              "einheit": "Halbtöne"
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Intervall trägt den Beinamen „Diabolus in musica“?",
+              "antwort": "Der Tritonus",
+              "erklaerung": "Mit sechs Halbtönen teilt er die Oktave genau in zwei Hälften.",
+              "falsch": [
+                "Die kleine Sekunde",
+                "Die große Septime",
+                "Die reine Quarte"
+              ]
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Folge von Ganz- (G) und Halbtonschritten (H) hat die Dur-Tonleiter?",
+              "antwort": "G-G-H-G-G-G-H",
+              "falsch": [
+                "G-H-G-G-H-G-G",
+                "G-G-G-H-G-G-H",
+                "G-G-H-G-G-H-G"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Molltonart ist die Paralleltonart von C-Dur?",
+              "antwort": "a-Moll",
+              "erklaerung": "Beide Tonarten kommen ganz ohne Vorzeichen aus.",
+              "falsch": [
+                "c-Moll",
+                "e-Moll",
+                "d-Moll"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Vorzeichen hat G-Dur?",
+              "antwort": "Ein Kreuz: fis",
+              "falsch": [
+                "Ein b: b",
+                "Zwei Kreuze: fis und cis",
+                "Ein Kreuz: cis"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche Tonleiter erklingt, wenn man nur die schwarzen Klaviertasten spielt?",
+              "antwort": "Eine pentatonische Leiter",
+              "erklaerung": "„Penta“ ist griechisch für fünf – so viele schwarze Tasten hat jede Oktave.",
+              "falsch": [
+                "Eine chromatische Leiter",
+                "Eine Ganztonleiter",
+                "Eine harmonische Molltonleiter"
+              ]
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Wonach ordnet der Quintenzirkel die Tonarten?",
+              "antwort": "Nach der Zahl ihrer Vorzeichen",
+              "falsch": [
+                "Nach ihrem Alter",
+                "Nach dem Alphabet ihrer Grundtöne",
+                "Nach der Häufigkeit in der Musik"
+              ]
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "rechnung",
+              "frage": "Der Kammerton a′ schwingt mit 440 Hz. Mit welcher Frequenz schwingt das eine Oktave höhere a″?",
+              "antwort": "440 Hz × 2 = 880 Hz",
+              "ergebnis": 880,
+              "einheit": "Hz"
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Akkorde & Harmonie",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Dreiklänge",
+                "text": "Ein Dreiklang besteht aus Grundton, Terz und Quinte. Der C-Dur-Dreiklang lautet c–e–g. Beim Moll-Dreiklang ist die Terz klein statt groß: c–es–g. Liegt nicht der Grundton, sondern die Terz im Bass, spricht man von einem Sextakkord, der ersten Umkehrung; liegt die Quinte im Bass, von einem Quartsextakkord."
+              },
+              {
+                "ueberschrift": "Die drei Hauptfunktionen",
+                "text": "Die Funktionsharmonik beschreibt Akkorde nach ihrer Rolle in der Tonart: Tonika (I. Stufe, Ruhepunkt), Subdominante (IV. Stufe) und Dominante (V. Stufe, Spannung). Fügt man dem Dominantdreiklang die kleine Septime hinzu, entsteht der Dominantseptakkord, der besonders stark zur Tonika strebt."
+              },
+              {
+                "ueberschrift": "Schlüsse und Tonartwechsel",
+                "text": "Der Schritt von der Dominante zur Tonika (V–I) heißt Ganzschluss oder authentische Kadenz und wirkt endgültig. Andere Schlüsse sind der Plagalschluss (IV–I), der Halbschluss (Ende auf V) und der Trugschluss (V–VI). Wechselt ein Stück von einer Tonart in eine andere, nennt man das Modulation."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Aus welchen Tönen besteht der C-Dur-Dreiklang?",
+              "antwort": "c – e – g",
+              "falsch": [
+                "c – es – g",
+                "c – e – gis",
+                "c – f – a"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Was unterscheidet einen Moll- von einem Dur-Dreiklang?",
+              "antwort": "Seine Terz ist klein statt groß",
+              "erklaerung": "c–e–g wird so zu c–es–g.",
+              "falsch": [
+                "Seine Quinte ist vermindert statt rein",
+                "Sein Grundton liegt einen Halbton tiefer",
+                "Er enthält zusätzlich eine Septime"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Welche drei Hauptfunktionen kennt die Funktionsharmonik?",
+              "antwort": "Tonika, Subdominante, Dominante",
+              "falsch": [
+                "Tonika, Mediante, Dominante",
+                "Tonika, Subdominante, Parallele",
+                "Grundton, Terz, Quinte"
+              ]
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Auf welcher Stufe der Tonleiter steht die Dominante?",
+              "antwort": "Auf der fünften Stufe",
+              "erklaerung": "In C-Dur ist das der G-Dur-Akkord.",
+              "falsch": [
+                "Auf der vierten Stufe",
+                "Auf der dritten Stufe",
+                "Auf der siebten Stufe"
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Akkord entsteht, wenn man dem Dominantdreiklang die kleine Septime hinzufügt?",
+              "antwort": "Der Dominantseptakkord",
+              "falsch": [
+                "Der verminderte Septakkord",
+                "Der große Septakkord",
+                "Der Quartsextakkord"
+              ]
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der besonders abschließend wirkende Schluss V–I?",
+              "antwort": "Ganzschluss (authentische Kadenz)",
+              "erklaerung": "Beim Trugschluss folgt auf V überraschend die VI. Stufe.",
+              "falsch": [
+                "Plagalschluss",
+                "Halbschluss",
+                "Trugschluss"
+              ]
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt ein Dreiklang, bei dem die Terz im Bass liegt?",
+              "antwort": "Sextakkord (erste Umkehrung)",
+              "falsch": [
+                "Quartsextakkord (zweite Umkehrung)",
+                "Dreiklang in Grundstellung",
+                "Septakkord"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man den Wechsel von einer Tonart in eine andere innerhalb eines Stücks?",
+              "antwort": "Modulation",
+              "falsch": [
+                "Variation",
+                "Imitation",
+                "Improvisation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Instrumente & Orchester",
+      "haustyp": "werkstatt",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Woran erkennt man eine Bratsche neben einer Geige?",
+          "antwort": "Sie ist etwas größer und klingt tiefer – eine Quinte unter der Geige."
+        },
+        {
+          "frage": "Welches Instrument nannte Mozart den „König aller Instrumente“?",
+          "antwort": "Die Orgel."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Saiten & Tasten",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Streicherfamilie",
+                "text": "Im Orchester gibt es vier Streichinstrumente, vom höchsten zum tiefsten: Violine, Bratsche (Viola), Violoncello und Kontrabass. Die Saiten der Violine sind auf g – d′ – a′ – e″ gestimmt, also in Quinten. Statt mit dem Bogen zu streichen, können Streicher die Saiten auch mit dem Finger zupfen – das heißt Pizzicato."
+              },
+              {
+                "ueberschrift": "Die Geigenbauer von Cremona",
+                "text": "Die norditalienische Stadt Cremona war vom 16. bis ins 18. Jahrhundert das Zentrum des Geigenbaus. Dort arbeiteten die Familien Amati und Guarneri sowie Antonio Stradivari, dessen Instrumente heute zu den wertvollsten der Welt gehören."
+              },
+              {
+                "ueberschrift": "Cembalo und Klavier",
+                "text": "Beim Cembalo werden die Saiten von kleinen Kielen angezupft; die Lautstärke lässt sich durch den Anschlag kaum verändern. Um 1700 baute Bartolomeo Cristofori in Florenz das erste Hammerklavier: Filzhämmer schlagen die Saiten an, sodass man leise (piano) und laut (forte) spielen kann – daher der Name Pianoforte. Ein moderner Flügel hat 88 Tasten, davon 52 weiße."
+              },
+              {
+                "ueberschrift": "Die Orgel",
+                "text": "Bei der Orgel erzeugen Pfeifen den Ton, die mit Luft angeblasen werden. Harmonium und Akkordeon klingen dagegen mit schwingenden Metallzungen, die Celesta mit angeschlagenen Metallplatten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche vier Streichinstrumente gehören zum Orchester (von hoch nach tief)?",
+              "antwort": "Violine, Bratsche, Cello, Kontrabass",
+              "falsch": [
+                "Violine, Bratsche, Cello, Harfe",
+                "Violine, Mandoline, Cello, Kontrabass",
+                "Violine, Bratsche, Gitarre, Kontrabass"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Auf welche Töne sind die vier Saiten der Violine gestimmt (von tief nach hoch)?",
+              "antwort": "g – d – a – e",
+              "erklaerung": "Alle Saiten liegen eine Quinte auseinander.",
+              "falsch": [
+                "c – g – d – a",
+                "e – a – d – g",
+                "d – a – e – h"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Zupfen der Saiten bei Streichinstrumenten?",
+              "antwort": "Pizzicato",
+              "erklaerung": "Italienisch „pizzicare“ heißt „kneifen, zupfen“.",
+              "falsch": [
+                "Col legno",
+                "Tremolo",
+                "Spiccato"
+              ]
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt baute Antonio Stradivari seine berühmten Geigen?",
+              "antwort": "In Cremona",
+              "falsch": [
+                "In Venedig",
+                "In Mailand",
+                "In Neapel"
+              ]
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie werden beim Cembalo die Saiten zum Klingen gebracht?",
+              "antwort": "Sie werden von Kielen angezupft",
+              "erklaerung": "Darum kann man auf dem Cembalo kaum leiser oder lauter spielen.",
+              "falsch": [
+                "Sie werden von Filzhämmern angeschlagen",
+                "Sie werden mit einem Bogen gestrichen",
+                "Sie werden durch Luftströme angeregt"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer baute um 1700 in Florenz das erste Hammerklavier?",
+              "antwort": "Bartolomeo Cristofori",
+              "falsch": [
+                "Gottfried Silbermann",
+                "Ignaz Bösendorfer",
+                "Johann Andreas Stein"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Woher hat das Pianoforte seinen Namen?",
+              "antwort": "Man kann darauf leise und laut spielen",
+              "falsch": [
+                "Es war zuerst nur für leise Hausmusik gedacht",
+                "Sein Erfinder hieß Forte",
+                "Es wurde in der Stadt Piano erfunden"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "rechnung",
+              "frage": "Ein moderner Flügel hat 88 Tasten, davon 52 weiße. Wie viele schwarze Tasten hat er?",
+              "antwort": "88 − 52 = 36 schwarze Tasten",
+              "erklaerung": "Sieben volle Oktaven mit je 5 schwarzen Tasten ergeben 35, dazu kommt eine ganz unten.",
+              "ergebnis": 36,
+              "einheit": "Tasten"
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "Bei welchem Tasteninstrument erzeugen angeblasene Pfeifen den Ton?",
+              "antwort": "Bei der Orgel",
+              "falsch": [
+                "Bei der Celesta",
+                "Beim Akkordeon",
+                "Beim Harmonium"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Bläser & Schlagwerk",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Holz und Blech",
+                "text": "Holz- und Blechbläser unterscheidet man nach der Tonerzeugung, nicht nach dem Material. Bei Blechblasinstrumenten schwingen die Lippen des Spielers im Kesselmundstück. Oboe und Fagott haben ein Doppelrohrblatt, Klarinette und Saxofon ein einfaches Rohrblatt. Das Saxofon erfand der Belgier Adolphe Sax um 1840 – obwohl aus Metall, zählt es zu den Holzbläsern."
+              },
+              {
+                "ueberschrift": "Die Blechbläser",
+                "text": "Trompete, Horn und Tuba ändern die Tonhöhe mit Ventilen. Die Posaune nutzt stattdessen einen Zug, mit dem die Rohrlänge stufenlos verändert wird. Die Tuba ist das tiefste Blechblasinstrument des Orchesters."
+              },
+              {
+                "ueberschrift": "Der Stimmton",
+                "text": "Vor dem Konzert gibt traditionell die Oboe den Stimmton a vor, nach dem sich das ganze Orchester stimmt. Ihr klarer, obertonreicher Klang ist gut zu hören und ihre Tonhöhe lässt sich kaum verändern."
+              },
+              {
+                "ueberschrift": "Schlagwerk",
+                "text": "Die meisten Trommeln haben keine feste Tonhöhe. Die Pauke dagegen lässt sich auf bestimmte Töne stimmen, heute meist per Pedal. Unter den Stabspielen hat das Xylofon Platten aus Holz; Glockenspiel und Vibrafon haben Metallplatten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Wodurch entsteht bei Blechblasinstrumenten der Ton?",
+              "antwort": "Durch die schwingenden Lippen des Spielers",
+              "falsch": [
+                "Durch ein schwingendes Rohrblatt",
+                "Durch Anblasen einer scharfen Kante",
+                "Durch eine schwingende Metallzunge"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Holzblasinstrumente haben ein Doppelrohrblatt?",
+              "antwort": "Oboe und Fagott",
+              "falsch": [
+                "Klarinette und Saxofon",
+                "Querflöte und Piccoloflöte",
+                "Klarinette und Bassklarinette"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Instrument erfand der Belgier Adolphe Sax um 1840?",
+              "antwort": "Das Saxofon",
+              "erklaerung": "Obwohl aus Metall, ist es wegen seines Rohrblatts ein Holzblasinstrument.",
+              "falsch": [
+                "Die Klarinette",
+                "Das Sousafon",
+                "Das Englischhorn"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Welches Blechblasinstrument verändert die Tonhöhe mit einem Zug statt mit Ventilen?",
+              "antwort": "Die Posaune",
+              "falsch": [
+                "Die Trompete",
+                "Das Waldhorn",
+                "Das Flügelhorn"
+              ]
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Welches ist das tiefste Blechblasinstrument des Orchesters?",
+              "antwort": "Die Tuba",
+              "falsch": [
+                "Das Waldhorn",
+                "Das Euphonium",
+                "Die Basstrompete"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Instrument gibt im Orchester traditionell den Stimmton a vor?",
+              "antwort": "Die Oboe",
+              "erklaerung": "Ihr klarer Klang ist im ganzen Orchester gut zu hören.",
+              "falsch": [
+                "Die Klarinette",
+                "Die Querflöte",
+                "Das Fagott"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Schlaginstrument lässt sich – anders als die meisten Trommeln – auf bestimmte Töne stimmen?",
+              "antwort": "Die Pauke",
+              "falsch": [
+                "Die kleine Trommel",
+                "Die große Trommel",
+                "Das Tamburin"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Welches Stabspiel hat Platten aus Holz?",
+              "antwort": "Das Xylofon",
+              "erklaerung": "Griechisch „xylon“ heißt „Holz“.",
+              "falsch": [
+                "Das Vibrafon",
+                "Das Glockenspiel",
+                "Die Celesta"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Das Orchester",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sitzordnung und Rollen",
+                "text": "Im Sinfonieorchester sitzen die Streicher ganz vorn im Halbkreis um den Dirigenten, dahinter Holzbläser, Blechbläser und Schlagwerk. Der erste Geiger am vorderen Pult heißt Konzertmeister: Er leitet das Stimmen, spielt Violinsoli und vermittelt zwischen Dirigent und Orchester. Eine große Streichergruppe hat etwa 16 erste und 14 zweite Violinen, 12 Bratschen, 10 Celli und 8 Kontrabässe."
+              },
+              {
+                "ueberschrift": "Partitur und Fachwörter",
+                "text": "Der Dirigent liest aus der Partitur, in der alle Stimmen übereinander notiert sind; jeder Musiker hat dagegen nur seine eigene Stimme vor sich. Steht „tutti“ in den Noten, spielen alle gemeinsam."
+              },
+              {
+                "ueberschrift": "Das Orchester kennenlernen",
+                "text": "In Sergei Prokofjews „Peter und der Wolf“ (1936) steht jede Figur für ein Instrument: Die Ente ist die Oboe, der Vogel die Querflöte, die Katze die Klarinette, Peter die Streicher. Benjamin Brittens „The Young Person’s Guide to the Orchestra“ stellt die Instrumente nacheinander anhand eines Themas von Henry Purcell vor."
+              },
+              {
+                "ueberschrift": "Ein Konzert für die Welt",
+                "text": "Jedes Jahr am 1. Januar spielen die Wiener Philharmoniker im Goldenen Saal des Wiener Musikvereins ihr Neujahrskonzert, vor allem mit Walzern und Polkas der Strauss-Familie. Es wird in viele Länder übertragen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Welche Instrumentengruppe sitzt im Sinfonieorchester ganz vorn am Dirigenten?",
+              "antwort": "Die Streicher",
+              "falsch": [
+                "Die Holzbläser",
+                "Die Blechbläser",
+                "Das Schlagwerk"
+              ]
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der erste Geiger, der das Stimmen leitet und die Violinsoli spielt?",
+              "antwort": "Konzertmeister",
+              "erklaerung": "Er sitzt links vom Dirigenten am ersten Pult.",
+              "falsch": [
+                "Kapellmeister",
+                "Korrepetitor",
+                "Intendant"
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet „tutti“ in den Noten?",
+              "antwort": "Alle spielen gemeinsam",
+              "erklaerung": "Italienisch für „alle“.",
+              "falsch": [
+                "Nur der Solist spielt",
+                "Alle spielen sehr leise",
+                "Die Streicher pausieren"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Was ist eine Partitur?",
+              "antwort": "Die Noten mit allen Stimmen übereinander",
+              "falsch": [
+                "Die Noten für ein einzelnes Instrument",
+                "Ein Verzeichnis aller Werke eines Komponisten",
+                "Der Programmtext eines Konzerts"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Welches Werk von Benjamin Britten stellt Kindern die Instrumente des Orchesters vor?",
+              "antwort": "„The Young Person’s Guide to the Orchestra“",
+              "falsch": [
+                "„Der Karneval der Tiere“",
+                "„Boléro“",
+                "„Simple Symphony“"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "In welchem Werk von Sergei Prokofjew wird die Ente von der Oboe gespielt?",
+              "antwort": "„Peter und der Wolf“",
+              "erklaerung": "Der Vogel ist die Querflöte, die Katze die Klarinette.",
+              "falsch": [
+                "„Romeo und Julia“",
+                "„Die Liebe zu den drei Orangen“",
+                "„Leutnant Kishe“"
+              ]
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "rechnung",
+              "frage": "Ein großes Orchester hat 16 erste und 14 zweite Violinen, 12 Bratschen, 10 Celli und 8 Kontrabässe. Wie viele Streicher sind das?",
+              "antwort": "16 + 14 + 12 + 10 + 8 = 60 Streicher",
+              "ergebnis": 60,
+              "einheit": "Streicher"
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Orchester spielt jedes Jahr am 1. Januar das berühmte Wiener Neujahrskonzert?",
+              "antwort": "Die Wiener Philharmoniker",
+              "erklaerung": "Walzer und Polkas der Strauss-Familie stehen im Mittelpunkt.",
+              "falsch": [
+                "Die Berliner Philharmoniker",
+                "Die Wiener Symphoniker",
+                "Die Staatskapelle Dresden"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Barock & Klassik",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Welche drei großen Komponisten wurden im selben Jahr 1685 geboren?",
+          "antwort": "Johann Sebastian Bach, Georg Friedrich Händel und Domenico Scarlatti."
+        },
+        {
+          "frage": "Warum heißt die Wiener Klassik nach Wien?",
+          "antwort": "Haydn, Mozart und Beethoven wirkten alle drei über lange Zeit in Wien."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Musik des Barock",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Epoche und Generalbass",
+                "text": "Das musikalische Barock reicht etwa von 1600 bis 1750; als Endpunkt gilt oft der Tod Johann Sebastian Bachs 1750. Typisch ist der Generalbass (Basso continuo): eine durchgehende Bassstimme, über der Cembalo oder Orgel die Akkorde nach Ziffern improvisieren."
+              },
+              {
+                "ueberschrift": "Johann Sebastian Bach",
+                "text": "Bach wurde 1685 in Eisenach geboren, wirkte unter anderem in Weimar und Köthen und war ab 1723 Thomaskantor in Leipzig. 1721 widmete er dem Markgrafen von Brandenburg sechs Konzerte, die Brandenburgischen Konzerte. Im „Wohltemperierten Klavier“ zeigte er mit Präludien und Fugen, dass man in allen 24 Dur- und Molltonarten spielen kann."
+              },
+              {
+                "ueberschrift": "Händel, Vivaldi, Telemann",
+                "text": "Georg Friedrich Händel machte in London Karriere. Seine „Wassermusik“ erklang 1717 bei einer Bootsfahrt König Georgs I. auf der Themse; sein Oratorium „Messiah“ enthält das berühmte „Halleluja“. Der Venezianer Antonio Vivaldi schrieb die „Vier Jahreszeiten“. Der Magdeburger Georg Philipp Telemann, ab 1721 Musikdirektor in Hamburg, war zu Lebzeiten berühmter als Bach."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Ereignis lässt man das musikalische Barock oft enden?",
+              "antwort": "Mit Bachs Tod 1750",
+              "falsch": [
+                "Mit Händels Tod 1759",
+                "Mit Vivaldis Tod 1741",
+                "Mit Mozarts Geburt 1756"
+              ]
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die durchgehende Bassstimme des Barock, über der Akkorde improvisiert werden?",
+              "antwort": "Generalbass (Basso continuo)",
+              "erklaerung": "Ziffern über den Bassnoten zeigen, welche Akkorde gemeint sind.",
+              "falsch": [
+                "Cantus firmus",
+                "Orgelpunkt",
+                "Alberti-Bass"
+              ]
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Wer komponierte „Die vier Jahreszeiten“?",
+              "antwort": "Antonio Vivaldi",
+              "falsch": [
+                "Arcangelo Corelli",
+                "Tomaso Albinoni",
+                "Giuseppe Tartini"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt war Johann Sebastian Bach ab 1723 Thomaskantor?",
+              "antwort": "Leipzig",
+              "erklaerung": "Dort blieb er bis zu seinem Tod 1750.",
+              "falsch": [
+                "Weimar",
+                "Köthen",
+                "Eisenach"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Oratorium Händels enthält den berühmten „Halleluja“-Chor?",
+              "antwort": "„Messiah“ (Der Messias)",
+              "falsch": [
+                "„Solomon“",
+                "„Israel in Egypt“",
+                "„Saul“"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Wozu erklang 1717 Händels „Wassermusik“?",
+              "antwort": "Zu einer Bootsfahrt des Königs auf der Themse",
+              "erklaerung": "Für das Feuerwerk von 1749 schrieb er die „Feuerwerksmusik“.",
+              "falsch": [
+                "Zu einem Feuerwerk im Londoner Green Park",
+                "Zur Krönung König Georgs II.",
+                "Zur Einweihung eines Hafens in Hamburg"
+              ]
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die sechs Konzerte, die Bach 1721 einem Markgrafen widmete?",
+              "antwort": "Brandenburgische Konzerte",
+              "falsch": [
+                "Goldberg-Variationen",
+                "Die Kunst der Fuge",
+                "Das Musikalische Opfer"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Was zeigte Bach mit dem „Wohltemperierten Klavier“?",
+              "antwort": "Dass man in allen 24 Tonarten spielen kann",
+              "erklaerung": "Es enthält Präludien und Fugen in jeder Dur- und Molltonart.",
+              "falsch": [
+                "Dass man nur in Tonarten ohne Vorzeichen spielen sollte",
+                "Dass das Cembalo dem Hammerklavier überlegen ist",
+                "Dass Fugen nur in Moll klingen"
+              ]
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Barockkomponist aus Magdeburg war Musikdirektor in Hamburg und zu Lebzeiten berühmter als Bach?",
+              "antwort": "Georg Philipp Telemann",
+              "falsch": [
+                "Dietrich Buxtehude",
+                "Johann Pachelbel",
+                "Heinrich Schütz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Wiener Klassik",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Joseph Haydn",
+                "text": "Haydn, Mozart und Beethoven bilden die Wiener Klassik. Joseph Haydn gilt als „Vater der Sinfonie“ und des Streichquartetts. Jahrzehntelang war er Kapellmeister der Fürsten Esterházy. 1797 schrieb er das Kaiserlied „Gott erhalte Franz den Kaiser“ – seine Melodie ist heute die der deutschen Nationalhymne."
+              },
+              {
+                "ueberschrift": "Wolfgang Amadeus Mozart",
+                "text": "Mozarts Werke werden nach dem Köchelverzeichnis (KV) nummeriert, das Ludwig von Köchel 1862 veröffentlichte. In seinem Todesjahr 1791 arbeitete Mozart am Requiem in d-Moll, das unvollendet blieb und von seinem Schüler Franz Xaver Süßmayr ergänzt wurde."
+              },
+              {
+                "ueberschrift": "Ludwig van Beethoven",
+                "text": "Beethoven litt ab etwa 1798 an zunehmender Taubheit; 1802 schrieb er darüber das Heiligenstädter Testament. Seine 3. Sinfonie, die „Eroica“, wollte er zunächst Napoleon widmen. Im Finale der 9. Sinfonie vertonte er Schillers Gedicht „An die Freude“. Diese Melodie ist heute die Europahymne."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche drei Komponisten bilden die Wiener Klassik?",
+              "antwort": "Haydn, Mozart und Beethoven",
+              "falsch": [
+                "Haydn, Mozart und Schubert",
+                "Gluck, Mozart und Beethoven",
+                "Haydn, Salieri und Beethoven"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Wer gilt als „Vater der Sinfonie“ und des Streichquartetts?",
+              "antwort": "Joseph Haydn",
+              "falsch": [
+                "Carl Philipp Emanuel Bach",
+                "Johann Stamitz",
+                "Christoph Willibald Gluck"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Für welche Fürstenfamilie war Haydn jahrzehntelang Kapellmeister?",
+              "antwort": "Für die Esterházy",
+              "erklaerung": "Ihr Schloss Eszterháza liegt im heutigen Ungarn.",
+              "falsch": [
+                "Für die Habsburger",
+                "Für die Liechtenstein",
+                "Für die Schwarzenberg"
+              ]
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Werk Haydns stammt die Melodie der deutschen Nationalhymne?",
+              "antwort": "Aus dem Kaiserlied von 1797",
+              "erklaerung": "Den heutigen Text dichtete Hoffmann von Fallersleben 1841.",
+              "falsch": [
+                "Aus der „Abschiedssinfonie“",
+                "Aus dem Oratorium „Die Schöpfung“",
+                "Aus der „Sinfonie mit dem Paukenschlag“"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Wofür steht das Kürzel „KV“ bei Mozarts Werken?",
+              "antwort": "Für das Köchelverzeichnis",
+              "erklaerung": "Ludwig von Köchel ordnete die Werke 1862 chronologisch.",
+              "falsch": [
+                "Für „Klavierversion“",
+                "Für „Konzertverzeichnis“",
+                "Für „Kirchenvertonung“"
+              ]
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Werk ließ Mozart bei seinem Tod 1791 unvollendet?",
+              "antwort": "Das Requiem in d-Moll",
+              "erklaerung": "Sein Schüler Süßmayr vollendete es.",
+              "falsch": [
+                "Die Krönungsmesse",
+                "Die „Jupiter“-Sinfonie",
+                "„Eine kleine Nachtmusik“"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche Sinfonie Beethovens wollte er zunächst Napoleon widmen?",
+              "antwort": "Die 3. Sinfonie („Eroica“)",
+              "erklaerung": "Als Napoleon sich 1804 zum Kaiser ausrufen ließ, strich Beethoven die Widmung.",
+              "falsch": [
+                "Die 5. Sinfonie („Schicksal“)",
+                "Die 6. Sinfonie („Pastorale“)",
+                "Die 7. Sinfonie"
+              ]
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Welches Gedicht vertonte Beethoven im Finale seiner 9. Sinfonie?",
+              "antwort": "Schillers „An die Freude“",
+              "erklaerung": "Die Melodie ist heute die Europahymne.",
+              "falsch": [
+                "Goethes „Prometheus“",
+                "Schillers „Das Lied von der Glocke“",
+                "Goethes „Erlkönig“"
+              ]
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "Woran litt Beethoven ab etwa 1798 zunehmend?",
+              "antwort": "An fortschreitender Taubheit",
+              "erklaerung": "Im Heiligenstädter Testament von 1802 schrieb er über seine Verzweiflung.",
+              "falsch": [
+                "An fortschreitender Erblindung",
+                "An einer Lähmung der rechten Hand",
+                "An schwerem Gedächtnisverlust"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Formen & Gattungen",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Fuge und Suite",
+                "text": "In einer Fuge wird ein kurzes Thema nacheinander von allen Stimmen imitiert und kunstvoll verarbeitet – Bach war ihr größter Meister. Die barocke Suite reiht Tanzsätze aneinander; ihr Kern sind Allemande, Courante, Sarabande und Gigue."
+              },
+              {
+                "ueberschrift": "Konzert",
+                "text": "Im barocken Concerto grosso steht eine kleine Solistengruppe (Concertino) dem ganzen Orchester gegenüber. Im Solokonzert der Klassik spielt der Solist gegen Ende eines Satzes oft eine Kadenz: eine virtuose, ursprünglich improvisierte Passage ohne Orchester."
+              },
+              {
+                "ueberschrift": "Sonatenhauptsatzform und Sinfonie",
+                "text": "Der Kopfsatz von Sonaten und Sinfonien folgt meist der Sonatenhauptsatzform mit Exposition (Themen werden vorgestellt), Durchführung (sie werden verarbeitet) und Reprise (sie kehren wieder). Die klassische Sinfonie hat meist vier Sätze; an dritter Stelle steht ein Menuett, später bei Beethoven oft ein Scherzo. Ein Rondo lässt einen Refrain zwischen wechselnden Teilen immer wiederkehren (A-B-A-C-A)."
+              },
+              {
+                "ueberschrift": "Das Streichquartett",
+                "text": "Das Streichquartett, von Haydn zur Hauptgattung der Kammermusik gemacht, ist mit zwei Violinen, einer Bratsche und einem Violoncello besetzt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Was kennzeichnet eine Fuge?",
+              "antwort": "Ein Thema wird nacheinander in allen Stimmen imitiert",
+              "falsch": [
+                "Ein Solist wechselt sich mit dem Orchester ab",
+                "Eine Melodie wird nur von Akkorden begleitet",
+                "Alle Stimmen singen dieselbe Melodie gleichzeitig"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche drei Hauptteile hat die Sonatenhauptsatzform?",
+              "antwort": "Exposition, Durchführung, Reprise",
+              "erklaerung": "In der Durchführung werden die Themen zerlegt und verarbeitet.",
+              "falsch": [
+                "Exposition, Variation, Coda",
+                "Einleitung, Fuge, Reprise",
+                "Thema, Durchführung, Finale"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das barocke Konzert, in dem eine Solistengruppe dem ganzen Orchester gegenübersteht?",
+              "antwort": "Concerto grosso",
+              "falsch": [
+                "Solokonzert",
+                "Orchestersuite",
+                "Triosonate"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie ist ein Streichquartett besetzt?",
+              "antwort": "Zwei Violinen, Bratsche, Cello",
+              "falsch": [
+                "Violine, Bratsche, Cello, Kontrabass",
+                "Zwei Violinen, Cello, Kontrabass",
+                "Violine, zwei Bratschen, Cello"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Satz steht in der klassischen Sinfonie meist an dritter Stelle?",
+              "antwort": "Ein Menuett",
+              "erklaerung": "Beethoven ersetzte es oft durch ein schnelleres Scherzo.",
+              "falsch": [
+                "Ein langsamer Satz",
+                "Eine Fuge",
+                "Ein Sonatenhauptsatz"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Was kennzeichnet ein Rondo?",
+              "antwort": "Ein Refrain kehrt zwischen wechselnden Teilen wieder",
+              "erklaerung": "Schema: A-B-A-C-A.",
+              "falsch": [
+                "Zwei Themen erklingen nur ein einziges Mal",
+                "Die Melodie liegt durchgehend im Bass",
+                "Jeder Teil steht in einer anderen Taktart"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche vier Tanzsätze bilden den Kern der barocken Suite?",
+              "antwort": "Allemande, Courante, Sarabande, Gigue",
+              "falsch": [
+                "Allemande, Walzer, Sarabande, Polka",
+                "Menuett, Courante, Ländler, Galopp",
+                "Pavane, Mazurka, Polonaise, Gigue"
+              ]
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Was ist im Solokonzert eine Kadenz?",
+              "antwort": "Eine virtuose Solopassage ohne Orchester",
+              "erklaerung": "Ursprünglich wurde sie vom Solisten improvisiert.",
+              "falsch": [
+                "Der gemeinsame Schlussakkord des Orchesters",
+                "Ein langsamer Mittelsatz für Solo und Orchester",
+                "Das Nachstimmen vor dem letzten Satz"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Romantik & 20. Jahrhundert",
+      "haustyp": "studiohaus",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Was wollte die Musik der Romantik vor allem ausdrücken?",
+          "antwort": "Gefühle, Naturerleben, Sehnsucht und das Fantastische."
+        },
+        {
+          "frage": "Welches Instrument wurde im 19. Jahrhundert zum Star der bürgerlichen Wohnzimmer?",
+          "antwort": "Das Klavier."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Lied & Klavier",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Franz Schubert",
+                "text": "Franz Schubert machte das Kunstlied zur großen Gattung. Schon mit 18 Jahren vertonte er 1815 Goethes Ballade „Erlkönig“; die hämmernden Klaviertriolen malen den Galopp des Pferdes. 1827 entstand sein Liederzyklus „Winterreise“ über einen einsamen Wanderer im Winter."
+              },
+              {
+                "ueberschrift": "Virtuosen am Klavier",
+                "text": "Frédéric Chopin schrieb fast ausschließlich für Klavier – Nocturnes, Mazurken, Polonaisen – und wird „Poet des Klaviers“ genannt. Franz Liszt war der erste Klavier-Superstar: In den 1840er-Jahren lösten seine Konzerte eine Massenbegeisterung aus, die Heinrich Heine „Lisztomanie“ nannte. Clara Schumann, geborene Wieck, war eine der bedeutendsten Pianistinnen ihrer Zeit und mit Robert Schumann verheiratet."
+              },
+              {
+                "ueberschrift": "Mendelssohn und die Bach-Renaissance",
+                "text": "Felix Mendelssohn Bartholdy führte 1829 in Berlin Bachs „Matthäus-Passion“ wieder auf, rund hundert Jahre nach ihrer Entstehung. Das Ereignis löste eine Wiederentdeckung Bachs aus."
+              },
+              {
+                "ueberschrift": "Programmmusik",
+                "text": "Programmmusik ist Instrumentalmusik, die eine außermusikalische Geschichte, ein Bild oder eine Idee darstellt – das Gegenteil von „absoluter Musik“. Ein Schlüsselwerk ist Hector Berlioz’ „Symphonie fantastique“ (1830), die die Opiumträume eines unglücklich verliebten Künstlers erzählt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Schuberts Liederzyklus von 1827 über einen einsamen Wanderer?",
+              "antwort": "„Winterreise“",
+              "falsch": [
+                "„Schwanengesang“",
+                "„Dichterliebe“",
+                "„Frauenliebe und -leben“"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Goethe-Ballade vertonte Schubert mit 18 Jahren mit galoppierenden Klaviertriolen?",
+              "antwort": "„Erlkönig“",
+              "erklaerung": "Vater, Sohn, Erlkönig und Erzähler singt ein einziger Sänger.",
+              "falsch": [
+                "„Gretchen am Spinnrade“",
+                "„Der König in Thule“",
+                "„Prometheus“"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Komponist schrieb fast nur für Klavier und heißt „Poet des Klaviers“?",
+              "antwort": "Frédéric Chopin",
+              "falsch": [
+                "Johannes Brahms",
+                "Robert Schumann",
+                "Felix Mendelssohn Bartholdy"
+              ]
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Klaviervirtuose löste in den 1840er-Jahren eine Massenbegeisterung aus, für die Heinrich Heine ein eigenes Wort prägte?",
+              "antwort": "Franz Liszt",
+              "erklaerung": "Heine nannte sie „Lisztomanie“.",
+              "falsch": [
+                "Frédéric Chopin",
+                "Sigismond Thalberg",
+                "Anton Rubinstein"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche bedeutende Pianistin war mit Robert Schumann verheiratet?",
+              "antwort": "Clara Schumann (geb. Wieck)",
+              "falsch": [
+                "Fanny Hensel (geb. Mendelssohn)",
+                "Cosima Wagner (geb. Liszt)",
+                "Alma Mahler (geb. Schindler)"
+              ]
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches Bach-Werk führte Mendelssohn 1829 in Berlin wieder auf?",
+              "antwort": "Die „Matthäus-Passion“",
+              "erklaerung": "Damit begann die Wiederentdeckung Bachs.",
+              "falsch": [
+                "Die „Johannes-Passion“",
+                "Die h-Moll-Messe",
+                "Das „Weihnachtsoratorium“"
+              ]
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Was versteht man unter Programmmusik?",
+              "antwort": "Instrumentalmusik, die eine Geschichte oder ein Bild darstellt",
+              "falsch": [
+                "Instrumentalmusik ohne jeden außermusikalischen Inhalt",
+                "Vokalmusik zu einem vorgegebenen Text",
+                "Musik, die für ein Konzertprogramm bestellt wurde"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches Werk von Hector Berlioz (1830) gilt als Schlüsselwerk der Programmmusik?",
+              "antwort": "„Symphonie fantastique“",
+              "erklaerung": "Sie erzählt die Opiumträume eines unglücklich verliebten Künstlers.",
+              "falsch": [
+                "„La Damnation de Faust“",
+                "„Les Troyens“",
+                "„Les Nuits d’été“"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Spätromantik & Nationales",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Deutschland und Österreich",
+                "text": "Der Hamburger Johannes Brahms schrieb „Ein deutsches Requiem“ auf Bibeltexte in deutscher Sprache. Anton Bruckner, Organist aus Oberösterreich, verehrte Richard Wagner und widmete ihm seine 3. Sinfonie. Gustav Mahler, auch Direktor der Wiener Hofoper, schrieb gewaltige Sinfonien; seine Achte trägt den Beinamen „Sinfonie der Tausend“. Richard Strauss’ Tondichtung „Also sprach Zarathustra“ wurde durch Stanley Kubricks Film „2001: Odyssee im Weltraum“ weltberühmt."
+              },
+              {
+                "ueberschrift": "Russland",
+                "text": "Pjotr Tschaikowsky schrieb die Ballette „Schwanensee“, „Dornröschen“ und „Der Nussknacker“, der in der Weihnachtsnacht spielt. Modest Mussorgsky vertonte in „Bilder einer Ausstellung“ (1874) Bilder seines verstorbenen Freundes Viktor Hartmann; bekannt ist heute vor allem die Orchesterfassung von Maurice Ravel."
+              },
+              {
+                "ueberschrift": "Nationale Schulen",
+                "text": "Viele Komponisten griffen die Volksmusik ihrer Heimat auf. Bedřich Smetana beschrieb in „Die Moldau“, einem Teil des Zyklus „Mein Vaterland“, den Lauf des Flusses durch Böhmen. Antonín Dvořák schrieb 1893 in den USA seine 9. Sinfonie „Aus der Neuen Welt“. Der Norweger Edvard Grieg komponierte die Musik zu Henrik Ibsens „Peer Gynt“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Komponist aus Hamburg schrieb „Ein deutsches Requiem“?",
+              "antwort": "Johannes Brahms",
+              "erklaerung": "Statt der lateinischen Totenmesse nutzte er deutsche Bibeltexte.",
+              "falsch": [
+                "Felix Mendelssohn Bartholdy",
+                "Max Reger",
+                "Max Bruch"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Ballett von Tschaikowsky spielt in der Weihnachtsnacht?",
+              "antwort": "„Der Nussknacker“",
+              "falsch": [
+                "„Schwanensee“",
+                "„Dornröschen“",
+                "„Giselle“"
+              ]
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Werk von Bedřich Smetana beschreibt den Lauf eines Flusses durch Böhmen?",
+              "antwort": "„Die Moldau“",
+              "falsch": [
+                "„An der schönen blauen Donau“",
+                "„Finlandia“",
+                "„Rheinische Sinfonie“"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Welcher norwegische Komponist schrieb die Musik zu Ibsens „Peer Gynt“?",
+              "antwort": "Edvard Grieg",
+              "erklaerung": "Daraus stammt „In der Halle des Bergkönigs“.",
+              "falsch": [
+                "Jean Sibelius",
+                "Carl Nielsen",
+                "Christian Sinding"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Sinfonie schrieb Antonín Dvořák 1893 in den USA?",
+              "antwort": "„Aus der Neuen Welt“",
+              "falsch": [
+                "„Die Unvollendete“",
+                "„Pathétique“",
+                "„Titan“"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Wer vertonte in „Bilder einer Ausstellung“ Bilder seines verstorbenen Freundes?",
+              "antwort": "Modest Mussorgsky",
+              "erklaerung": "Berühmt ist vor allem Ravels Orchesterfassung.",
+              "falsch": [
+                "Nikolai Rimski-Korsakow",
+                "Alexander Borodin",
+                "Sergei Rachmaninow"
+              ]
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Komponist und Wiener Hofoperndirektor schrieb die „Sinfonie der Tausend“?",
+              "antwort": "Gustav Mahler",
+              "falsch": [
+                "Richard Strauss",
+                "Hugo Wolf",
+                "Alexander Zemlinsky"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Tondichtung von Richard Strauss machte der Film „2001: Odyssee im Weltraum“ berühmt?",
+              "antwort": "„Also sprach Zarathustra“",
+              "erklaerung": "Berühmt ist ihr gewaltiger Sonnenaufgang zu Beginn.",
+              "falsch": [
+                "„Ein Heldenleben“",
+                "„Till Eulenspiegels lustige Streiche“",
+                "„Don Juan“"
+              ]
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Komponist aus Oberösterreich widmete seine 3. Sinfonie Richard Wagner?",
+              "antwort": "Anton Bruckner",
+              "erklaerung": "Er war auch ein gefeierter Organist.",
+              "falsch": [
+                "Hugo Wolf",
+                "Franz Schmidt",
+                "Johann Strauss (Sohn)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Aufbruch in die Moderne",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Frankreich",
+                "text": "Claude Debussy („Clair de lune“, „La Mer“) gilt als Hauptvertreter des musikalischen Impressionismus mit schwebenden, farbigen Klängen. Maurice Ravels „Boléro“ (1928) wiederholt eine Melodie immer wieder über einem gleichbleibenden Rhythmus der kleinen Trommel und steigert sich nur durch die Instrumentierung."
+              },
+              {
+                "ueberschrift": "Skandal und neue Systeme",
+                "text": "1913 löste Igor Strawinskys Ballett „Le Sacre du printemps“ mit seinen wilden Rhythmen bei der Pariser Uraufführung einen Skandal aus. In Wien entwickelte Arnold Schönberg in den 1920er-Jahren die Zwölftontechnik, in der alle zwölf Töne der Oktave gleichberechtigt sind. Mit seinen Schülern Alban Berg und Anton Webern bildet er die „Zweite Wiener Schule“."
+              },
+              {
+                "ueberschrift": "Neue Wege",
+                "text": "In John Cages „4′33″“ (1952) spielen die Musiker keinen Ton – zu hören sind nur die Geräusche der Umgebung. Steve Reich und Philip Glass prägten die Minimal Music mit ständig wiederholten, sich langsam verändernden Mustern. Carl Orffs „Carmina Burana“ (1937) beginnt und endet mit dem Chor „O Fortuna“. George Gershwin verband 1924 in der „Rhapsody in Blue“ Jazz und Konzertmusik; sie beginnt mit einem Klarinettentriller und einem langen Aufwärtslauf, den Klarinettisten traditionell als Glissando spielen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Komponist gilt als Hauptvertreter des musikalischen Impressionismus?",
+              "antwort": "Claude Debussy",
+              "erklaerung": "Er selbst mochte das Etikett „Impressionismus“ übrigens nicht.",
+              "falsch": [
+                "Erik Satie",
+                "Gabriel Fauré",
+                "Camille Saint-Saëns"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Stück Maurice Ravels wiederholt eine Melodie über einem gleichbleibenden Trommelrhythmus?",
+              "antwort": "„Boléro“",
+              "falsch": [
+                "„La Valse“",
+                "„Pavane pour une infante défunte“",
+                "„Daphnis et Chloé“"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Ballett Igor Strawinskys löste 1913 in Paris einen Skandal aus?",
+              "antwort": "„Le Sacre du printemps“",
+              "erklaerung": "Wilde Rhythmen und ungewohnte Tänze empörten das Publikum.",
+              "falsch": [
+                "„Der Feuervogel“",
+                "„Petruschka“",
+                "„Pulcinella“"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Kompositionstechnik entwickelte Arnold Schönberg in den 1920er-Jahren?",
+              "antwort": "Die Zwölftontechnik",
+              "erklaerung": "Alle zwölf Töne der Oktave sind darin gleichberechtigt.",
+              "falsch": [
+                "Die Aleatorik",
+                "Die Spektralmusik",
+                "Die Musique concrète"
+              ]
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Welche Schüler bilden mit Schönberg die „Zweite Wiener Schule“?",
+              "antwort": "Alban Berg und Anton Webern",
+              "falsch": [
+                "Paul Hindemith und Kurt Weill",
+                "Gustav Mahler und Richard Strauss",
+                "Béla Bartók und Zoltán Kodály"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Was hört das Publikum in John Cages „4′33″“?",
+              "antwort": "Nur die Geräusche der Umgebung",
+              "erklaerung": "Die Musiker spielen während der ganzen Dauer keinen Ton.",
+              "falsch": [
+                "Einen einzigen, lang gehaltenen Ton",
+                "Ein Klavierstück aus lauten Clustern",
+                "Eine Tonbandcollage aus Straßenlärm"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche Stilrichtung mit ständig wiederholten Mustern prägten Steve Reich und Philip Glass?",
+              "antwort": "Die Minimal Music",
+              "falsch": [
+                "Die Musique concrète",
+                "Der Neoklassizismus",
+                "Die Aleatorik"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Chorwerk von Carl Orff beginnt mit „O Fortuna“?",
+              "antwort": "„Carmina Burana“",
+              "erklaerung": "Die Texte stammen aus einer mittelalterlichen Handschrift.",
+              "falsch": [
+                "„Catulli Carmina“",
+                "„Ein deutsches Requiem“",
+                "„Trionfo di Afrodite“"
+              ]
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "Welches Werk George Gershwins von 1924 verbindet Jazz und Konzertmusik?",
+              "antwort": "„Rhapsody in Blue“",
+              "erklaerung": "Den Aufwärtslauf der Klarinette zu Beginn spielt man traditionell als Glissando.",
+              "falsch": [
+                "„Ein Amerikaner in Paris“",
+                "„Porgy and Bess“",
+                "„Appalachian Spring“"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Oper & Musical",
+      "haustyp": "cafe",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Was unterscheidet eine Oper von einem Theaterstück mit Musik?",
+          "antwort": "In der Oper wird die Handlung (fast) durchgehend gesungen."
+        },
+        {
+          "frage": "Was bedeutet das italienische Wort „opera“ eigentlich?",
+          "antwort": "Einfach „Werk“."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Wie die Oper begann",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Geburt in Florenz",
+                "text": "Die Oper entstand um 1600 in Florenz: Ein Kreis von Gelehrten und Musikern, die „Camerata“, wollte das antike griechische Drama wiederbeleben. Als erstes großes Meisterwerk der Gattung gilt Claudio Monteverdis „L’Orfeo“, 1607 in Mantua uraufgeführt."
+              },
+              {
+                "ueberschrift": "Bausteine der Oper",
+                "text": "Den Text einer Oper nennt man Libretto („Büchlein“). Im Rezitativ wird sprechnah gesungen und die Handlung vorangetrieben; in der Arie hält die Zeit an, und eine Figur zeigt ihre Gefühle. Belcanto („schöner Gesang“) bezeichnet einen Gesangsstil mit Wert auf Klangschönheit, Legato und kunstvolle Verzierungen."
+              },
+              {
+                "ueberschrift": "Mozart und Rossini",
+                "text": "Mozarts „Zauberflöte“ (1791) ist ein Singspiel: Gesungene Nummern wechseln mit gesprochenen Dialogen. Darin singt die Königin der Nacht ihre Rachearie bis zum hohen f‴. „Die Hochzeit des Figaro“ beruht auf einer Komödie von Beaumarchais – ebenso wie Gioachino Rossinis „Der Barbier von Sevilla“ (1816)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt entstand um 1600 die Oper?",
+              "antwort": "In Florenz",
+              "erklaerung": "Die „Camerata“ wollte das griechische Drama wiederbeleben.",
+              "falsch": [
+                "In Venedig",
+                "In Rom",
+                "In Neapel"
+              ]
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Oper Claudio Monteverdis von 1607 gilt als erstes großes Meisterwerk der Gattung?",
+              "antwort": "„L’Orfeo“",
+              "falsch": [
+                "„L’Arianna“",
+                "„Il ritorno d’Ulisse in patria“",
+                "„L’incoronazione di Poppea“"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man den Text einer Oper?",
+              "antwort": "Libretto",
+              "erklaerung": "Italienisch für „Büchlein“.",
+              "falsch": [
+                "Partitur",
+                "Ouvertüre",
+                "Programmheft"
+              ]
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der sprechnahe Gesang, der in der Oper die Handlung vorantreibt?",
+              "antwort": "Rezitativ",
+              "falsch": [
+                "Arie",
+                "Kavatine",
+                "Duett"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche Figur in Mozarts „Zauberflöte“ singt bis zum hohen f‴?",
+              "antwort": "Die Königin der Nacht",
+              "erklaerung": "Ihre Rachearie „Der Hölle Rache“ ist gefürchtet schwer.",
+              "falsch": [
+                "Pamina",
+                "Papagena",
+                "Die Erste Dame"
+              ]
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Zu welcher Gattung gehört Mozarts „Zauberflöte“ mit ihren gesprochenen Dialogen?",
+              "antwort": "Singspiel",
+              "falsch": [
+                "Opera seria",
+                "Opera buffa",
+                "Grand opéra"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Mozart-Oper beruht auf einer Komödie von Beaumarchais?",
+              "antwort": "„Die Hochzeit des Figaro“",
+              "falsch": [
+                "„Così fan tutte“",
+                "„Don Giovanni“",
+                "„Die Entführung aus dem Serail“"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Wer komponierte die Oper „Der Barbier von Sevilla“ von 1816?",
+              "antwort": "Gioachino Rossini",
+              "erklaerung": "Figaro ist hier noch Barbier – bei Mozart ist er schon Kammerdiener.",
+              "falsch": [
+                "Gaetano Donizetti",
+                "Vincenzo Bellini",
+                "Domenico Cimarosa"
+              ]
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet „Belcanto“?",
+              "antwort": "Schöner Gesang mit Legato und Verzierungen",
+              "falsch": [
+                "Lauter, dramatischer Sprechgesang",
+                "Gesang ohne Instrumentalbegleitung",
+                "Gesang ausschließlich in der Kopfstimme"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Verdi, Wagner & Puccini",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Giuseppe Verdi",
+                "text": "Verdis „Nabucco“ (1842) enthält den Gefangenenchor „Va, pensiero“, der in Italien fast wie eine zweite Hymne gilt. „Aida“, die im alten Ägypten spielt, wurde 1871 in Kairo uraufgeführt."
+              },
+              {
+                "ueberschrift": "Richard Wagner",
+                "text": "Wagners „Ring des Nibelungen“ besteht aus vier Opern: „Das Rheingold“, „Die Walküre“, „Siegfried“ und „Götterdämmerung“. Typisch sind Leitmotive – kurze Tonfolgen, die für eine Figur, einen Gegenstand oder eine Idee stehen. Für seine Werke ließ Wagner in Bayreuth ein eigenes Festspielhaus bauen, das 1876 eröffnet wurde. Der „Walkürenritt“ wurde durch den Film „Apocalypse Now“ weltbekannt."
+              },
+              {
+                "ueberschrift": "Puccini und Bizet",
+                "text": "Giacomo Puccinis „La Bohème“ erzählt von armen Künstlern im Pariser Quartier Latin. In seiner letzten Oper „Turandot“ erklingt die Tenorarie „Nessun dorma“. Georges Bizets „Carmen“ spielt in Sevilla; die Titelfigur singt die berühmte „Habanera“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Verdi-Oper wurde 1871 in Kairo uraufgeführt?",
+              "antwort": "„Aida“",
+              "erklaerung": "Sie spielt im alten Ägypten.",
+              "falsch": [
+                "„Otello“",
+                "„Rigoletto“",
+                "„Il trovatore“"
+              ]
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Verdi-Oper stammt der Gefangenenchor „Va, pensiero“?",
+              "antwort": "„Nabucco“",
+              "falsch": [
+                "„Macbeth“",
+                "„Don Carlos“",
+                "„Falstaff“"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Oper beginnt Wagners „Ring des Nibelungen“?",
+              "antwort": "„Das Rheingold“",
+              "erklaerung": "Wagner nannte sie den „Vorabend“ der drei folgenden Tage.",
+              "falsch": [
+                "„Die Walküre“",
+                "„Siegfried“",
+                "„Götterdämmerung“"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt bei Wagner eine kurze Tonfolge, die für eine Figur oder Idee steht?",
+              "antwort": "Leitmotiv",
+              "falsch": [
+                "Ostinato",
+                "Ritornell",
+                "Refrain"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt ließ Wagner ein eigenes Festspielhaus bauen?",
+              "antwort": "Bayreuth",
+              "erklaerung": "Es wurde 1876 mit dem ersten kompletten „Ring“ eröffnet.",
+              "falsch": [
+                "München",
+                "Dresden",
+                "Weimar"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Stück Wagners wurde durch den Film „Apocalypse Now“ weltbekannt?",
+              "antwort": "Der „Walkürenritt“",
+              "falsch": [
+                "Der „Brautchor“",
+                "Der „Pilgerchor“",
+                "„Isoldes Liebestod“"
+              ]
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "In welcher Puccini-Oper erklingt die Arie „Nessun dorma“?",
+              "antwort": "„Turandot“",
+              "erklaerung": "Puccini starb, bevor er die Oper vollenden konnte.",
+              "falsch": [
+                "„Tosca“",
+                "„Madama Butterfly“",
+                "„Manon Lescaut“"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Puccini-Oper erzählt von armen Künstlern im Pariser Quartier Latin?",
+              "antwort": "„La Bohème“",
+              "falsch": [
+                "„Tosca“",
+                "„Gianni Schicchi“",
+                "„La fanciulla del West“"
+              ]
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "Welche Oper von Georges Bizet spielt in Sevilla und enthält die „Habanera“?",
+              "antwort": "„Carmen“",
+              "falsch": [
+                "„Die Perlenfischer“",
+                "„Faust“",
+                "„Manon“"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Operette & Musical",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Operette",
+                "text": "Die Operette ist die leichtere, heitere Schwester der Oper mit gesprochenen Dialogen. Jacques Offenbachs „Orpheus in der Unterwelt“ (1858) enthält den berühmten Cancan. In Johann Strauss’ (Sohn) „Die Fledermaus“ (1874) rächt sich Dr. Falke für einen alten Streich mit einer Intrige auf einem Maskenball."
+              },
+              {
+                "ueberschrift": "Zwischen Theater und Musical",
+                "text": "Bertolt Brecht und Kurt Weill schrieben 1928 „Die Dreigroschenoper“; sie beginnt mit der „Moritat von Mackie Messer“. Leonard Bernsteins „West Side Story“ (1957) verlegt „Romeo und Julia“ in die New Yorker Upper West Side. „My Fair Lady“ beruht auf George Bernard Shaws „Pygmalion“: Ein Professor bringt einem Blumenmädchen feines Englisch bei. „The Sound of Music“ erzählt die Geschichte der Familie Trapp in Salzburg."
+              },
+              {
+                "ueberschrift": "Große Musicals",
+                "text": "Andrew Lloyd Webbers „Cats“ beruht auf T. S. Eliots Gedichtband „Old Possum’s Book of Practical Cats“. Sein „Phantom der Oper“ spielt in der Pariser Oper. „Les Misérables“ nach dem Roman von Victor Hugo zeigt Frankreich im 19. Jahrhundert; Höhepunkt ist der Juniaufstand von 1832 in Paris."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Operette von Jacques Offenbach stammt der berühmte Cancan?",
+              "antwort": "„Orpheus in der Unterwelt“",
+              "falsch": [
+                "„Hoffmanns Erzählungen“",
+                "„Die schöne Helena“",
+                "„Die Großherzogin von Gerolstein“"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Operette von Johann Strauss rächt sich Dr. Falke auf einem Maskenball?",
+              "antwort": "„Die Fledermaus“",
+              "erklaerung": "Falke trägt den Spitznamen „Fledermaus“ seit einem Maskenball-Streich.",
+              "falsch": [
+                "„Eine Nacht in Venedig“",
+                "„Der Zigeunerbaron“",
+                "„Wiener Blut“"
+              ]
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Werk von Brecht und Weill beginnt mit der „Moritat von Mackie Messer“?",
+              "antwort": "„Die Dreigroschenoper“",
+              "erklaerung": "Sie wurde 1928 in Berlin uraufgeführt.",
+              "falsch": [
+                "„Aufstieg und Fall der Stadt Mahagonny“",
+                "„Happy End“",
+                "„Die sieben Todsünden“"
+              ]
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Welches Musical von Leonard Bernstein verlegt „Romeo und Julia“ nach New York?",
+              "antwort": "„West Side Story“",
+              "falsch": [
+                "„Candide“",
+                "„On the Town“",
+                "„Wonderful Town“"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Dichter lieferte die Textvorlage für Andrew Lloyd Webbers „Cats“?",
+              "antwort": "T. S. Eliot",
+              "erklaerung": "Vorlage ist sein Gedichtband „Old Possum’s Book of Practical Cats“.",
+              "falsch": [
+                "Rudyard Kipling",
+                "Lewis Carroll",
+                "Edward Lear"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Welches Musical nach Shaws „Pygmalion“ handelt von einem Blumenmädchen und einem Sprachprofessor?",
+              "antwort": "„My Fair Lady“",
+              "falsch": [
+                "„Hello, Dolly!“",
+                "„Oliver!“",
+                "„Mary Poppins“"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Musical nach Victor Hugo gipfelt im Pariser Juniaufstand von 1832?",
+              "antwort": "„Les Misérables“",
+              "erklaerung": "Im Mittelpunkt steht der ehemalige Sträfling Jean Valjean.",
+              "falsch": [
+                "„Der Glöckner von Notre Dame“",
+                "„Miss Saigon“",
+                "„Evita“"
+              ]
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Musical von Andrew Lloyd Webber spielt in der Pariser Oper?",
+              "antwort": "„Das Phantom der Oper“",
+              "falsch": [
+                "„Sunset Boulevard“",
+                "„Jesus Christ Superstar“",
+                "„Starlight Express“"
+              ]
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "Welches Musical erzählt die Geschichte der Familie Trapp in Salzburg?",
+              "antwort": "„The Sound of Music“",
+              "falsch": [
+                "„Cabaret“",
+                "„Anatevka“",
+                "„Elisabeth“"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Blues & Jazz",
+      "haustyp": "cafe",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Aus welcher Region der USA stammt der Blues ursprünglich?",
+          "antwort": "Aus dem tiefen Süden, besonders aus dem Mississippi-Delta."
+        },
+        {
+          "frage": "Welche Stadt gilt als Wiege des Jazz?",
+          "antwort": "New Orleans in Louisiana."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Der Blues",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Woher der Blues kommt",
+                "text": "Der Blues entstand gegen Ende des 19. Jahrhunderts unter Afroamerikanern im Süden der USA, besonders im Mississippi-Delta. Seine Wurzeln liegen in Arbeitsliedern, den Rufgesängen auf den Feldern (Field Hollers) und Spirituals. Typisch sind die Blue Notes: leicht erniedrigte Terzen, Quinten und Septimen, die zwischen Dur und Moll schweben."
+              },
+              {
+                "ueberschrift": "Form und Spielweise",
+                "text": "Das häufigste Schema ist der Zwölftakt-Blues, der auf drei Akkorden beruht: Tonika, Subdominante und Dominante (Stufen I, IV und V). Eine typische Strophe folgt der Form AAB: Die erste Zeile wird wiederholt, die dritte antwortet darauf. Viele Delta-Gitarristen spielten Slide-Gitarre und ließen dabei einen Flaschenhals (Bottleneck) oder ein Metallröhrchen über die Saiten gleiten."
+              },
+              {
+                "ueberschrift": "Legenden des Blues",
+                "text": "Um Robert Johnson rankt sich die Legende, er habe seine Seele an einer Wegkreuzung dem Teufel verkauft, um so gut Gitarre spielen zu können. Bessie Smith wurde in den 1920er-Jahren als „Kaiserin des Blues“ gefeiert. Muddy Waters prägte in Chicago den elektrisch verstärkten Blues; nach seinem Song „Rollin' Stone“ benannten sich die Rolling Stones. B. B. King taufte seine Gitarren auf den Namen „Lucille“ – nach einer Frau, um die sich 1949 zwei Männer in einem Tanzsaal prügelten, wobei ein Feuer ausbrach."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die leicht erniedrigten Töne, die den typischen Klang des Blues ausmachen?",
+              "antwort": "Blue Notes",
+              "falsch": [
+                "Ghost Notes",
+                "Leittöne",
+                "Vorschlagsnoten"
+              ],
+              "erklaerung": "Erniedrigt werden vor allem Terz, Quinte und Septime."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Auf welchen drei Akkorden beruht der Zwölftakt-Blues?",
+              "antwort": "Tonika, Subdominante und Dominante",
+              "falsch": [
+                "Tonika, Mediante und Leitton",
+                "Tonika, Parallele und Dominante",
+                "Subdominante, Dominante und Tritonus"
+              ],
+              "erklaerung": "Als Stufen geschrieben: I, IV und V."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche Form hat eine typische Blues-Strophe?",
+              "antwort": "AAB – Zeile eins wird wiederholt, Zeile drei antwortet",
+              "falsch": [
+                "ABAB – zwei Zeilenpaare wechseln sich ab",
+                "ABC – drei verschiedene Zeilen ohne Wiederholung",
+                "ABA – die erste Zeile kehrt am Ende wieder"
+              ]
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Aus welchen Gesangstraditionen ging der Blues unter anderem hervor?",
+              "antwort": "Arbeitslieder, Field Hollers und Spirituals",
+              "falsch": [
+                "Minnesang, Madrigale und Choräle",
+                "Seemannslieder, Jodler und Bänkellieder",
+                "Polkas, Walzer und irische Balladen"
+              ]
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Spielweise, bei der ein Flaschenhals oder Metallröhrchen über die Gitarrensaiten gleitet?",
+              "antwort": "Slide-Gitarre (Bottleneck)",
+              "falsch": [
+                "Fingerpicking",
+                "Tapping",
+                "Palm Muting"
+              ]
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Um welchen Bluesmusiker rankt sich die Legende, er habe seine Seele an einer Wegkreuzung dem Teufel verkauft?",
+              "antwort": "Robert Johnson",
+              "falsch": [
+                "Lead Belly",
+                "John Lee Hooker",
+                "Howlin' Wolf"
+              ],
+              "erklaerung": "Johnson starb 1938 mit nur 27 Jahren – sein Mythos lebt im Song „Cross Road Blues“ weiter."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Sängerin wurde in den 1920er-Jahren als „Kaiserin des Blues“ gefeiert?",
+              "antwort": "Bessie Smith",
+              "falsch": [
+                "Mahalia Jackson",
+                "Ella Fitzgerald",
+                "Aretha Franklin"
+              ]
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Chicagoer Bluesmusiker lieferte mit seinem Song „Rollin' Stone“ den Namen für die Rolling Stones?",
+              "antwort": "Muddy Waters",
+              "falsch": [
+                "Willie Dixon",
+                "Bo Diddley",
+                "Little Walter"
+              ],
+              "erklaerung": "Er gilt als Vater des elektrischen Chicago Blues."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Bluesgitarrist taufte seine Gitarren auf den Namen „Lucille“?",
+              "antwort": "B. B. King",
+              "falsch": [
+                "Freddie King",
+                "Buddy Guy",
+                "T-Bone Walker"
+              ],
+              "erklaerung": "Nach Kings eigener Erzählung prügelten sich 1949 in einem Tanzsaal zwei Männer um eine Frau namens Lucille und lösten ein Feuer aus – King rettete seine Gitarre aus den Flammen."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Jazz: New Orleans bis Swing",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Anfänge in New Orleans",
+                "text": "Um 1900 verschmolzen in New Orleans Blues, Ragtime, Marschmusik und kreolische Traditionen zum Jazz. Viele frühe Musiker spielten im Vergnügungsviertel Storyville, das 1917 geschlossen wurde. Im selben Jahr nahm die Original Dixieland Jass Band die erste Jazz-Schallplatte auf."
+              },
+              {
+                "ueberschrift": "Louis Armstrong",
+                "text": "Der Trompeter und Sänger Louis Armstrong, genannt „Satchmo“, machte den Solisten zum Star des Jazz. Mit „Heebie Jeebies“ (1926) machte er den Scat-Gesang populär, bei dem lautmalerische Silben statt eines Textes gesungen werden."
+              },
+              {
+                "ueberschrift": "Die Swing-Ära",
+                "text": "In den 1930er- und 1940er-Jahren waren Big Bands die Popmusik ihrer Zeit. Klarinettist Benny Goodman hieß „King of Swing“; sein Konzert 1938 in der New Yorker Carnegie Hall wurde legendär. Duke Ellington prägte ab 1927 mit seinem Orchester den Cotton Club in Harlem. Glenn Miller („In the Mood“) verschwand 1944 bei einem Flug über den Ärmelkanal spurlos."
+              },
+              {
+                "ueberschrift": "Eine Stimme gegen Unrecht",
+                "text": "Billie Holiday sang 1939 „Strange Fruit“, ein erschütterndes Lied gegen die Lynchmorde an Schwarzen in den Südstaaten. Der Text stammt von dem New Yorker Lehrer Abel Meeropol."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie hieß das Vergnügungsviertel von New Orleans, in dem viele frühe Jazzmusiker spielten?",
+              "antwort": "Storyville",
+              "falsch": [
+                "Harlem",
+                "Beale Street",
+                "Tin Pan Alley"
+              ]
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Band nahm 1917 die erste Jazz-Schallplatte auf?",
+              "antwort": "Original Dixieland Jass Band",
+              "falsch": [
+                "King Oliver's Creole Jazz Band",
+                "Louis Armstrong and His Hot Five",
+                "Jelly Roll Morton's Red Hot Peppers"
+              ],
+              "erklaerung": "Die weiße Band schrieb „Jazz“ damals noch „Jass“."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Unter welchem Spitznamen wurde Louis Armstrong weltberühmt?",
+              "antwort": "Satchmo",
+              "falsch": [
+                "Bird",
+                "Dizzy",
+                "Prez"
+              ],
+              "erklaerung": "Der Name wird meist auf „Satchel Mouth“ (Taschenmund) zurückgeführt."
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Jazzgesang mit lautmalerischen Silben statt eines Textes?",
+              "antwort": "Scat-Gesang",
+              "falsch": [
+                "Vocalese",
+                "Beatboxing",
+                "Sprechgesang"
+              ],
+              "erklaerung": "Louis Armstrong machte ihn 1926 mit „Heebie Jeebies“ populär."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Klarinettist und Bandleader wurde „King of Swing“ genannt?",
+              "antwort": "Benny Goodman",
+              "falsch": [
+                "Artie Shaw",
+                "Woody Herman",
+                "Tommy Dorsey"
+              ],
+              "erklaerung": "Sein Konzert 1938 in der Carnegie Hall machte Jazz in der Konzertwelt salonfähig."
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Bandleader prägte ab 1927 mit seinem Orchester den Cotton Club in Harlem?",
+              "antwort": "Duke Ellington",
+              "falsch": [
+                "Count Basie",
+                "Fletcher Henderson",
+                "Chick Webb"
+              ]
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Big-Band-Leader verschwand 1944 bei einem Flug über den Ärmelkanal?",
+              "antwort": "Glenn Miller",
+              "falsch": [
+                "Tommy Dorsey",
+                "Artie Shaw",
+                "Harry James"
+              ],
+              "erklaerung": "Sein bekanntester Hit ist „In the Mood“."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Sängerin machte 1939 das Lied „Strange Fruit“ gegen die Lynchmorde in den Südstaaten berühmt?",
+              "antwort": "Billie Holiday",
+              "falsch": [
+                "Ella Fitzgerald",
+                "Sarah Vaughan",
+                "Dinah Washington"
+              ],
+              "erklaerung": "Der Text stammt von dem Lehrer Abel Meeropol."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Moderner Jazz",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Bebop",
+                "text": "In den 1940er-Jahren entstand in New Yorker Clubs der Bebop: rasante Tempi, komplexe Harmonien und virtuose Soli – Musik zum Zuhören statt zum Tanzen. Seine Pioniere waren Saxofonist Charlie Parker, genannt „Bird“, und Trompeter Dizzy Gillespie. Gillespies Trompete hatte einen nach oben gebogenen Schalltrichter – die Form entstand 1953 durch ein Missgeschick auf einer Party, doch ihm gefiel der Klang."
+              },
+              {
+                "ueberschrift": "Modal, spirituell, ungerade",
+                "text": "Miles Davis' Album „Kind of Blue“ (1959), das mit dem Stück „So What“ beginnt, wurde zum Meilenstein des modalen Jazz: Statt schneller Akkordwechsel wird lange über einer einzigen Tonleiter improvisiert. John Coltrane nahm 1964 die spirituelle Suite „A Love Supreme“ auf. „Take Five“ des Dave Brubeck Quartet, komponiert von Saxofonist Paul Desmond, steht im ungewöhnlichen 5/4-Takt."
+              },
+              {
+                "ueberschrift": "Freiheit und Strom",
+                "text": "Ornette Coleman gab mit seinem Album „Free Jazz“ einer ganzen Richtung den Namen, die feste Harmonien und Formen aufgab. Um 1970 verband Miles Davis mit „Bitches Brew“ Jazz mit Rock und elektrischen Instrumenten – der Beginn von Fusion, auch Jazz-Rock genannt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Jazzstil entstand in den 1940er-Jahren mit rasanten Tempi, komplexen Harmonien und virtuosen Soli?",
+              "antwort": "Bebop",
+              "falsch": [
+                "Dixieland",
+                "Ragtime",
+                "Bossa Nova"
+              ]
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Saxofonist und Bebop-Pionier trug den Spitznamen „Bird“?",
+              "antwort": "Charlie Parker",
+              "falsch": [
+                "Sonny Rollins",
+                "Lester Young",
+                "Cannonball Adderley"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Bebop-Trompeter spielte eine Trompete mit nach oben gebogenem Schalltrichter?",
+              "antwort": "Dizzy Gillespie",
+              "falsch": [
+                "Chet Baker",
+                "Clifford Brown",
+                "Freddie Hubbard"
+              ],
+              "erklaerung": "Die Form entstand 1953 durch ein Missgeschick – ihm gefiel der Klang."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Welches Album von Miles Davis aus dem Jahr 1959 beginnt mit dem Stück „So What“?",
+              "antwort": "„Kind of Blue“",
+              "falsch": [
+                "„Time Out“",
+                "„Giant Steps“",
+                "„Mingus Ah Um“"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Jazzstil, der statt schneller Akkordwechsel lange über einer einzigen Tonleiter improvisiert?",
+              "antwort": "Modaler Jazz",
+              "falsch": [
+                "Hard Bop",
+                "Cool Jazz",
+                "Latin Jazz"
+              ]
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Saxofonist nahm 1964 die spirituelle Suite „A Love Supreme“ auf?",
+              "antwort": "John Coltrane",
+              "falsch": [
+                "Stan Getz",
+                "Wayne Shorter",
+                "Dexter Gordon"
+              ]
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "In welcher ungewöhnlichen Taktart steht „Take Five“ des Dave Brubeck Quartet?",
+              "antwort": "Im 5/4-Takt",
+              "falsch": [
+                "Im 7/8-Takt",
+                "Im 3/4-Takt",
+                "Im 6/8-Takt"
+              ],
+              "erklaerung": "Komponiert hat das Stück Saxofonist Paul Desmond."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Saxofonist gab mit seinem Album „Free Jazz“ einer ganzen Stilrichtung den Namen?",
+              "antwort": "Ornette Coleman",
+              "falsch": [
+                "Albert Ayler",
+                "Archie Shepp",
+                "Pharoah Sanders"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Verbindung von Jazz mit Rock und elektrischen Instrumenten, die um 1970 aufkam?",
+              "antwort": "Fusion (Jazz-Rock)",
+              "falsch": [
+                "Bossa Nova",
+                "Acid Jazz",
+                "Westcoast-Jazz"
+              ],
+              "erklaerung": "Ein Schlüsselalbum ist „Bitches Brew“ von Miles Davis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Rock & Pop",
+      "haustyp": "studiohaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Welche Musikrichtung verband in den 1950er-Jahren Rhythm and Blues mit Country?",
+          "antwort": "Der Rock 'n' Roll."
+        },
+        {
+          "frage": "Aus welcher englischen Stadt stammen die Beatles?",
+          "antwort": "Aus Liverpool."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Rock 'n' Roll & Sixties",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Rock 'n' Roll",
+                "text": "Anfang der 1950er-Jahre machte der Radio-DJ Alan Freed in Cleveland den Begriff „Rock 'n' Roll“ populär. Elvis Presley nahm 1954 bei Sun Records in Memphis seine ersten Singles auf und wurde zum „King of Rock 'n' Roll“. Chuck Berry schrieb „Johnny B. Goode“ und hüpfte im „Duckwalk“ über die Bühne."
+              },
+              {
+                "ueberschrift": "The Day the Music Died",
+                "text": "Am 3. Februar 1959 starben Buddy Holly – bekannt für seine markante Hornbrille –, Ritchie Valens und The Big Bopper bei einem Flugzeugabsturz in Iowa. Don McLean nannte diesen Tag in seinem Song „American Pie“ später „the day the music died“."
+              },
+              {
+                "ueberschrift": "Beatles, Stones und die British Invasion",
+                "text": "Bevor sie berühmt wurden, spielten die Beatles ab 1960 monatelang in Clubs rund um die Hamburger Reeperbahn, oft viele Stunden pro Nacht. Ab 1964 eroberten sie und viele weitere britische Bands die US-Charts – die „British Invasion“. „Sgt. Pepper's Lonely Hearts Club Band“ (1967) gilt als frühes Konzeptalbum. Die Rolling Stones nutzen seit 1971 eine herausgestreckte Zunge als Logo."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher US-Radio-DJ machte Anfang der 1950er-Jahre den Begriff „Rock 'n' Roll“ populär?",
+              "antwort": "Alan Freed",
+              "falsch": [
+                "Dick Clark",
+                "Wolfman Jack",
+                "Casey Kasem"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Bei welchem Plattenlabel in Memphis nahm Elvis Presley 1954 seine ersten Singles auf?",
+              "antwort": "Sun Records",
+              "falsch": [
+                "Chess Records",
+                "Stax Records",
+                "Atlantic Records"
+              ],
+              "erklaerung": "Labelgründer war der Produzent Sam Phillips."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Gitarrist und Sänger schrieb „Johnny B. Goode“ und wurde für seinen „Duckwalk“ bekannt?",
+              "antwort": "Chuck Berry",
+              "falsch": [
+                "Little Richard",
+                "Bo Diddley",
+                "Jerry Lee Lewis"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Rock-'n'-Roll-Star mit markanter Hornbrille starb 1959 bei dem Absturz, der als „The Day the Music Died“ bekannt wurde?",
+              "antwort": "Buddy Holly",
+              "falsch": [
+                "Eddie Cochran",
+                "Roy Orbison",
+                "Jerry Lee Lewis"
+              ],
+              "erklaerung": "Den Namen prägte Don McLean in seinem Song „American Pie“."
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "In welcher deutschen Stadt spielten die Beatles ab 1960 monatelang in Clubs?",
+              "antwort": "Hamburg",
+              "falsch": [
+                "Berlin",
+                "Köln",
+                "Frankfurt am Main"
+              ],
+              "erklaerung": "Rund um die Reeperbahn spielten sie oft viele Stunden pro Nacht."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Welle britischer Bands, die ab 1964 die US-Charts eroberte?",
+              "antwort": "British Invasion",
+              "falsch": [
+                "Britpop",
+                "Swinging London",
+                "Cool Britannia"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Beatles-Album von 1967 gilt als frühes Konzeptalbum?",
+              "antwort": "„Sgt. Pepper's Lonely Hearts Club Band“",
+              "falsch": [
+                "„Abbey Road“",
+                "„Revolver“",
+                "„Let It Be“"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Band nutzt seit 1971 eine herausgestreckte Zunge als Logo?",
+              "antwort": "The Rolling Stones",
+              "falsch": [
+                "The Who",
+                "The Kinks",
+                "The Animals"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Rock wird laut",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gitarrenhelden",
+                "text": "Jimi Hendrix zündete 1967 beim Monterey Pop Festival auf der Bühne seine Gitarre an. Er starb 1970 mit nur 27 Jahren – wie Janis Joplin, Jim Morrison und später Kurt Cobain und Amy Winehouse. Diese Gruppe früh verstorbener Stars nennt man den „Klub 27“. Led Zeppelin veröffentlichte 1971 „Stairway to Heaven“."
+              },
+              {
+                "ueberschrift": "Metal, Prismen und Rock-Oper",
+                "text": "Black Sabbath aus Birmingham mit Sänger Ozzy Osbourne gilt als Begründerin des Heavy Metal. Pink Floyd zeigte 1973 auf dem Cover von „The Dark Side of the Moon“ ein Prisma, das Licht in Regenbogenfarben zerlegt. Queen veröffentlichte 1975 die fast sechsminütige Single „Bohemian Rhapsody“, die Ballade, Opernpassagen und Hard Rock verbindet."
+              },
+              {
+                "ueberschrift": "Punk und Grunge",
+                "text": "1977 provozierten die Sex Pistols zum Thronjubiläum der Queen mit „God Save the Queen“ und machten Punk weltbekannt. Anfang der 1990er-Jahre eroberte der Grunge aus der Musikszene von Seattle die Welt, mit Bands wie Nirvana („Smells Like Teen Spirit“), Pearl Jam und Soundgarden."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Gitarrist zündete 1967 beim Monterey Pop Festival seine Gitarre an?",
+              "antwort": "Jimi Hendrix",
+              "falsch": [
+                "Eric Clapton",
+                "Jimmy Page",
+                "Carlos Santana"
+              ]
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Gruppe von Musikstars wie Jimi Hendrix, Janis Joplin, Jim Morrison und Kurt Cobain, die alle im selben jungen Alter starben?",
+              "antwort": "Klub 27",
+              "falsch": [
+                "Klub 25",
+                "Klub 30",
+                "Klub 33"
+              ],
+              "erklaerung": "Auch Amy Winehouse starb 2011 mit 27 Jahren."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Welche Band veröffentlichte 1971 „Stairway to Heaven“?",
+              "antwort": "Led Zeppelin",
+              "falsch": [
+                "Deep Purple",
+                "The Doors",
+                "Uriah Heep"
+              ]
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Band aus Birmingham mit Sänger Ozzy Osbourne gilt als Begründerin des Heavy Metal?",
+              "antwort": "Black Sabbath",
+              "falsch": [
+                "Iron Maiden",
+                "Judas Priest",
+                "Motörhead"
+              ]
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Welches Pink-Floyd-Album von 1973 zeigt auf dem Cover ein Prisma, das Licht in Farben zerlegt?",
+              "antwort": "„The Dark Side of the Moon“",
+              "falsch": [
+                "„The Wall“",
+                "„Wish You Were Here“",
+                "„Animals“"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Band veröffentlichte 1975 die fast sechsminütige Single „Bohemian Rhapsody“?",
+              "antwort": "Queen",
+              "falsch": [
+                "Genesis",
+                "Supertramp",
+                "Electric Light Orchestra"
+              ],
+              "erklaerung": "Der Song verbindet Ballade, Opernpassagen und Hard Rock."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche Punkband provozierte 1977 zum Thronjubiläum der Queen mit „God Save the Queen“?",
+              "antwort": "Sex Pistols",
+              "falsch": [
+                "The Clash",
+                "The Damned",
+                "Ramones"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Stadt verbindet man die Grunge-Welle der frühen 1990er-Jahre?",
+              "antwort": "Seattle",
+              "falsch": [
+                "Portland",
+                "Los Angeles",
+                "Detroit"
+              ],
+              "erklaerung": "Aus der Szene dort kamen Nirvana, Pearl Jam und Soundgarden."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Pop-Ikonen",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Soul, Moonwalk und Purple Rain",
+                "text": "Berry Gordy gründete 1959 in Detroit das Label Motown, das mit den Supremes, Stevie Wonder oder den Jackson 5 schwarze Musik in den Mainstream brachte. Michael Jackson zeigte 1983 in der TV-Show „Motown 25“ zu „Billie Jean“ erstmals vor einem Millionenpublikum den Moonwalk und machte ihn weltberühmt. Prince aus Minneapolis veröffentlichte 1984 Album und Film „Purple Rain“."
+              },
+              {
+                "ueberschrift": "Kunstfiguren und Künstlernamen",
+                "text": "David Bowie verkörperte ab 1972 auf der Bühne die Kunstfigur Ziggy Stardust. Viele Stars treten unter Künstlernamen auf: Elton John wurde als Reginald Dwight geboren und setzte seinen neuen Namen aus denen zweier Bandkollegen zusammen. Madonna wird wegen ihrer langen, wandlungsreichen Karriere oft „Queen of Pop“ genannt."
+              },
+              {
+                "ueberschrift": "ABBA und das Musikfernsehen",
+                "text": "Der Bandname ABBA setzt sich aus den Anfangsbuchstaben der Vornamen Agnetha, Björn, Benny und Anni-Frid zusammen. Am 1. August 1981 ging in den USA der Musiksender MTV auf Sendung – passenderweise mit dem Video „Video Killed the Radio Star“ von The Buggles."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Soul-Label, das Berry Gordy 1959 in Detroit gründete?",
+              "antwort": "Motown",
+              "falsch": [
+                "Stax",
+                "Atlantic",
+                "Philadelphia International"
+              ],
+              "erklaerung": "Der Name ist eine Abkürzung von „Motor Town“, dem Spitznamen der Autostadt Detroit."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Welchen Tanzschritt machte Michael Jackson 1983 in der TV-Show „Motown 25“ zu „Billie Jean“ weltberühmt?",
+              "antwort": "Moonwalk",
+              "falsch": [
+                "Robot Dance",
+                "Running Man",
+                "Twist"
+              ]
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Musiker aus Minneapolis veröffentlichte 1984 Album und Film „Purple Rain“?",
+              "antwort": "Prince",
+              "falsch": [
+                "Stevie Wonder",
+                "Lionel Richie",
+                "Rick James"
+              ]
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Kunstfigur verkörperte David Bowie ab 1972 auf der Bühne?",
+              "antwort": "Ziggy Stardust",
+              "falsch": [
+                "Sasha Fierce",
+                "Slim Shady",
+                "Captain Fantastic"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Unter welchem Namen wurde Elton John geboren?",
+              "antwort": "Reginald Dwight",
+              "falsch": [
+                "Farrokh Bulsara",
+                "Gordon Sumner",
+                "David Jones"
+              ],
+              "erklaerung": "Seinen Künstlernamen setzte er aus den Namen zweier Bandkollegen zusammen."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche Sängerin wird oft „Queen of Pop“ genannt?",
+              "antwort": "Madonna",
+              "falsch": [
+                "Whitney Houston",
+                "Cyndi Lauper",
+                "Tina Turner"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Wofür stehen die vier Buchstaben des Bandnamens ABBA?",
+              "antwort": "Für die Vornamen der vier Mitglieder",
+              "falsch": [
+                "Für die Nachnamen der vier Mitglieder",
+                "Für die Geburtsorte der vier Mitglieder",
+                "Für die Vornamen ihrer vier Kinder"
+              ],
+              "erklaerung": "Agnetha, Björn, Benny und Anni-Frid."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Musikvideo ging MTV am 1. August 1981 auf Sendung?",
+              "antwort": "„Video Killed the Radio Star“",
+              "falsch": [
+                "„Thriller“",
+                "„Take On Me“",
+                "„Bohemian Rhapsody“"
+              ],
+              "erklaerung": "Gesungen von The Buggles – ein Lied über das Ende des Radiozeitalters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Hip-Hop & Elektronik",
+      "haustyp": "labor",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "In welchem Stadtteil von New York entstand in den 1970er-Jahren der Hip-Hop?",
+          "antwort": "In der Bronx."
+        },
+        {
+          "frage": "Was ist ein Synthesizer?",
+          "antwort": "Ein Instrument, das Klänge elektronisch erzeugt."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Wie Hip-Hop entstand",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Eine Party in der Bronx",
+                "text": "Am 11. August 1973 legte der aus Jamaika stammende DJ Kool Herc auf einer Party in der Bronx auf – das Datum gilt als Geburtsstunde des Hip-Hop. Er verlängerte den Break, den rein rhythmischen Trommelteil eines Funk-Songs, indem er zwei Exemplare derselben Platte abwechselnd abspielte. Wenig später erfand Grand Wizzard Theodore das Scratching, bei dem eine Platte rhythmisch hin- und herbewegt wird."
+              },
+              {
+                "ueberschrift": "Vier Elemente",
+                "text": "Zur Hip-Hop-Kultur zählt man klassisch vier Elemente: Rap (MCing), DJing, Breakdance und Graffiti. Afrika Bambaataa verband 1982 in „Planet Rock“ Rap mit elektronischen Klängen und griff dafür Melodien der deutschen Band Kraftwerk auf."
+              },
+              {
+                "ueberschrift": "Erste Hits",
+                "text": "1979 landete die Sugarhill Gang mit „Rapper's Delight“ den Song, der als erster großer Rap-Hit gilt; ganz die erste Rap-Platte war es nicht – kurz zuvor erschien „King Tim III“ der Fatback Band. Grandmaster Flash and the Furious Five brachten 1982 mit „The Message“ sozialkritische Texte über das Leben im Ghetto in den Rap. 1986 nahmen Run-DMC zusammen mit der Rockband Aerosmith „Walk This Way“ neu auf und schlugen eine Brücke zum Rockpublikum."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher DJ gilt mit seiner Party in der Bronx im August 1973 als Begründer des Hip-Hop?",
+              "antwort": "DJ Kool Herc",
+              "falsch": [
+                "Kurtis Blow",
+                "DJ Jazzy Jeff",
+                "DJ Premier"
+              ],
+              "erklaerung": "Er stammte aus Jamaika und brachte die dortige Soundsystem-Kultur mit."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der rein rhythmische Trommelteil eines Funk-Songs, den Kool Herc mit zwei Plattenspielern verlängerte?",
+              "antwort": "Break (Breakbeat)",
+              "falsch": [
+                "Hook",
+                "Bridge",
+                "Outro"
+              ],
+              "erklaerung": "Zu diesen Passagen tanzten die „B-Boys“ – daher der Name Breakdance."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die DJ-Technik, bei der eine Schallplatte rhythmisch hin- und herbewegt wird?",
+              "antwort": "Scratching",
+              "falsch": [
+                "Beatmatching",
+                "Looping",
+                "Pitching"
+              ],
+              "erklaerung": "Als Erfinder gilt Grand Wizzard Theodore."
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche vier Elemente zählt man klassisch zur Hip-Hop-Kultur?",
+              "antwort": "Rap, DJing, Breakdance und Graffiti",
+              "falsch": [
+                "Rap, Beatboxing, Skateboarding und Mode",
+                "Rap, Gesang, Basketball und Graffiti",
+                "Rap, DJing, Streetwear und Film"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche Gruppe landete 1979 mit „Rapper's Delight“ den Song, der als erster großer Rap-Hit gilt?",
+              "antwort": "The Sugarhill Gang",
+              "falsch": [
+                "The Fatback Band",
+                "Beastie Boys",
+                "Public Enemy"
+              ],
+              "erklaerung": "Ganz die erste Rap-Platte war es nicht – kurz zuvor erschien „King Tim III“ der Fatback Band."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche Gruppe brachte 1982 mit „The Message“ sozialkritische Texte in den Rap?",
+              "antwort": "Grandmaster Flash and the Furious Five",
+              "falsch": [
+                "A Tribe Called Quest",
+                "De La Soul",
+                "Boogie Down Productions"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Rap-Gruppe nahm 1986 zusammen mit Aerosmith „Walk This Way“ neu auf?",
+              "antwort": "Run-DMC",
+              "falsch": [
+                "Beastie Boys",
+                "Eric B. & Rakim",
+                "Salt-N-Pepa"
+              ]
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Melodien welcher deutschen Band griff Afrika Bambaataa 1982 in „Planet Rock“ auf?",
+              "antwort": "Kraftwerk",
+              "falsch": [
+                "Tangerine Dream",
+                "Can",
+                "Neu!"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Große Namen des Rap",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Westküste und Ostküste",
+                "text": "Aus Compton bei Los Angeles kam Ende der 1980er-Jahre die Gruppe N.W.A mit Dr. Dre, Ice Cube und Eazy-E, die den Gangsta-Rap prägte. In den 1990ern spaltete eine Rivalität zwischen Rappern der West- und der Ostküste die Szene; Tupac Shakur, Star der Westküste, wurde 1996 in Las Vegas erschossen. In New York gründete sich auf Staten Island der Wu-Tang Clan, benannt nach einem Kung-Fu-Film."
+              },
+              {
+                "ueberschrift": "Namen und Preise",
+                "text": "Eminem heißt mit bürgerlichem Namen Marshall Mathers – aus seinen Initialen M & M wurde der Künstlername. Kendrick Lamar erhielt 2018 für sein Album „DAMN.“ den Pulitzer-Preis für Musik, als erster Preisträger außerhalb von Klassik und Jazz."
+              },
+              {
+                "ueberschrift": "Das Handwerk",
+                "text": "MC steht für „Master of Ceremonies“ – ursprünglich der Zeremonienmeister, der das Publikum anheizt. Beim Beatboxing ahmt man Schlagzeug- und Drumcomputer-Klänge mit Mund und Stimme nach. Sampling bedeutet, Ausschnitte fremder Aufnahmen in einem neuen Stück zu verwenden."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Gruppe aus Compton mit Dr. Dre, Ice Cube und Eazy-E prägte den Gangsta-Rap?",
+              "antwort": "N.W.A",
+              "falsch": [
+                "Cypress Hill",
+                "Public Enemy",
+                "Geto Boys"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Rapper der Westküste wurde 1996 in Las Vegas erschossen?",
+              "antwort": "Tupac Shakur",
+              "falsch": [
+                "Nate Dogg",
+                "Eazy-E",
+                "Snoop Dogg"
+              ]
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Rap-Kollektiv aus Staten Island benannte sich nach einem Kung-Fu-Film?",
+              "antwort": "Wu-Tang Clan",
+              "falsch": [
+                "Mobb Deep",
+                "Gang Starr",
+                "Boot Camp Clik"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Eminem mit bürgerlichem Namen?",
+              "antwort": "Marshall Mathers",
+              "falsch": [
+                "Curtis Jackson",
+                "Shawn Carter",
+                "Calvin Broadus"
+              ],
+              "erklaerung": "Aus seinen Initialen M & M wurde der Künstlername."
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Rapper erhielt 2018 den Pulitzer-Preis für Musik?",
+              "antwort": "Kendrick Lamar",
+              "falsch": [
+                "Kanye West",
+                "Jay-Z",
+                "Drake"
+              ],
+              "erklaerung": "Er war der erste Preisträger außerhalb von Klassik und Jazz."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Wofür steht die Abkürzung MC im Hip-Hop?",
+              "antwort": "Master of Ceremonies",
+              "falsch": [
+                "Music Creator",
+                "Mix Commander",
+                "Main Character"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man das Nachahmen von Schlagzeugklängen mit Mund und Stimme?",
+              "antwort": "Beatboxing",
+              "falsch": [
+                "Scat",
+                "Toasting",
+                "Vocoding"
+              ]
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man das Verwenden von Ausschnitten fremder Aufnahmen in einem neuen Stück?",
+              "antwort": "Sampling",
+              "falsch": [
+                "Remastering",
+                "Dubbing",
+                "Covern"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Elektronische Musik",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Maschinen",
+                "text": "In den 1960er-Jahren entwickelte der US-Ingenieur Robert Moog einen der ersten kommerziell erfolgreichen Synthesizer. Der Drumcomputer TR-808 von Roland (1980) prägte mit seinen tiefen, wummernden Bässen Hip-Hop und Electro. Der kleine Bass-Synthesizer TB-303 lieferte mit seinen quietschend-blubbernden Linien den Sound des Acid House."
+              },
+              {
+                "ueberschrift": "House und Techno",
+                "text": "House entstand Anfang der 1980er-Jahre in Chicago; der Name geht auf den Club The Warehouse zurück, in dem Frankie Knuckles auflegte – er wird „Godfather of House“ genannt. Mitte der 1980er-Jahre entstand in Detroit der Techno, geprägt von Juan Atkins, Derrick May und Kevin Saunderson, den „Belleville Three“."
+              },
+              {
+                "ueberschrift": "Stars, Effekte und Tempo",
+                "text": "Das französische Duo Daft Punk wurde mit seinen Roboterhelmen weltberühmt. Chers „Believe“ (1998) machte Auto-Tune als deutlich hörbaren Stimmeffekt bekannt. Das Tempo eines Tracks misst man in BPM (beats per minute, Schläge pro Minute); House liegt meist bei etwa 120 bis 130 BPM."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher US-Ingenieur entwickelte in den 1960er-Jahren einen der ersten kommerziell erfolgreichen Synthesizer?",
+              "antwort": "Robert Moog",
+              "falsch": [
+                "Les Paul",
+                "Leo Fender",
+                "Ray Kurzweil"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Drumcomputer von Roland aus dem Jahr 1980 prägte Hip-Hop und Electro?",
+              "antwort": "TR-808",
+              "falsch": [
+                "TB-303",
+                "LinnDrum",
+                "MPC60"
+              ],
+              "erklaerung": "Kenner sagen einfach „die 808“."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Welchen Musikstil prägte der quietschend-blubbernde Bass-Synthesizer TB-303?",
+              "antwort": "Acid House",
+              "falsch": [
+                "Eurodance",
+                "Dubstep",
+                "Drum and Bass"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Auf welchen Chicagoer Club geht der Name der House-Musik zurück?",
+              "antwort": "The Warehouse",
+              "falsch": [
+                "Studio 54",
+                "Paradise Garage",
+                "The Haçienda"
+              ]
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher DJ wird „Godfather of House“ genannt?",
+              "antwort": "Frankie Knuckles",
+              "falsch": [
+                "Larry Levan",
+                "Giorgio Moroder",
+                "Carl Cox"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "In welcher US-Stadt entstand Mitte der 1980er-Jahre der Techno?",
+              "antwort": "Detroit",
+              "falsch": [
+                "Chicago",
+                "New York",
+                "Miami"
+              ],
+              "erklaerung": "Die Pioniere Juan Atkins, Derrick May und Kevin Saunderson nennt man die „Belleville Three“."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches französische Duo wurde mit seinen Roboterhelmen weltberühmt?",
+              "antwort": "Daft Punk",
+              "falsch": [
+                "Justice",
+                "Air",
+                "Cassius"
+              ]
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Stimmeffekt wurde durch Chers „Believe“ (1998) weltbekannt?",
+              "antwort": "Auto-Tune",
+              "falsch": [
+                "Talkbox",
+                "Flanger",
+                "Hall"
+              ],
+              "erklaerung": "Eigentlich soll Auto-Tune falsche Töne unauffällig korrigieren."
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "rechnung",
+              "frage": "Ein House-Track läuft mit 125 BPM (Schlägen pro Minute). Wie viele Schläge erklingen in 4 Minuten?",
+              "antwort": "125 · 4 = 500 Schläge",
+              "ergebnis": 500,
+              "einheit": "Schläge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Musik aus Deutschland",
+      "haustyp": "bibliothek",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Welche Düsseldorfer Band gilt als Pionier der elektronischen Popmusik?",
+          "antwort": "Kraftwerk."
+        },
+        {
+          "frage": "Wie heißt die deutsche Popwelle der frühen 1980er-Jahre?",
+          "antwort": "Neue Deutsche Welle (NDW)."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Krautrock & Elektronik",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Krautrock",
+                "text": "Um 1970 entstand in der Bundesrepublik experimentelle Rockmusik, die die britische Musikpresse „Krautrock“ taufte; für die elektronische Spielart war auch „kosmische Musik“ gebräuchlich. In Köln gründeten unter anderem die Stockhausen-Schüler Holger Czukay und Irmin Schmidt die Band Can. Neu! prägte den gleichmäßig treibenden Schlagzeugbeat, den man „Motorik“ nennt. In Berlin schuf Tangerine Dream um Edgar Froese mit Synthesizer-Klangflächen die „Berliner Schule“."
+              },
+              {
+                "ueberschrift": "Kraftwerk",
+                "text": "Ralf Hütter und Florian Schneider gründeten 1970 in Düsseldorf die Band Kraftwerk. Mit dem Album „Autobahn“ (1974), dessen Titelstück über 20 Minuten lang ist, gelang ihr der internationale Durchbruch. Später traten sie als „Mensch-Maschinen“ auf und beeinflussten Synthiepop, Techno und Hip-Hop."
+              },
+              {
+                "ueberschrift": "Bowie in Berlin, Moroder in München",
+                "text": "David Bowie nahm 1977 in den Hansa-Studios nahe der Berliner Mauer das Album „Heroes“ auf. Ebenfalls 1977 produzierte der Südtiroler Giorgio Moroder in München mit Donna Summer „I Feel Love“, einen fast vollständig mit Synthesizern eingespielten Disco-Hit."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie taufte die britische Musikpresse die experimentelle deutsche Rockmusik um 1970?",
+              "antwort": "Krautrock",
+              "falsch": [
+                "Deutschrock",
+                "Ostrock",
+                "Schlagerrock"
+              ],
+              "erklaerung": "Für die elektronische Spielart, etwa von Tangerine Dream, war auch der Begriff „kosmische Musik“ gebräuchlich."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Kölner Band gründeten unter anderem zwei Schüler des Komponisten Karlheinz Stockhausen?",
+              "antwort": "Can",
+              "falsch": [
+                "Faust",
+                "Amon Düül II",
+                "Popol Vuh"
+              ]
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der gleichmäßig treibende Schlagzeugbeat, der vor allem mit der Band Neu! verbunden wird?",
+              "antwort": "Motorik",
+              "falsch": [
+                "Shuffle",
+                "Halftime",
+                "Breakbeat"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Berliner Band um Edgar Froese prägte mit Synthesizer-Klangflächen die „Berliner Schule“?",
+              "antwort": "Tangerine Dream",
+              "falsch": [
+                "Popol Vuh",
+                "Faust",
+                "Amon Düül II"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Wer gründete 1970 in Düsseldorf die Band Kraftwerk?",
+              "antwort": "Ralf Hütter und Florian Schneider",
+              "falsch": [
+                "Holger Czukay und Irmin Schmidt",
+                "Dieter Moebius und Hans-Joachim Roedelius",
+                "Klaus Schulze und Conrad Schnitzler"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Album gelang Kraftwerk 1974 der internationale Durchbruch?",
+              "antwort": "„Autobahn“",
+              "falsch": [
+                "„Die Mensch-Maschine“",
+                "„Radio-Aktivität“",
+                "„Computerwelt“"
+              ],
+              "erklaerung": "Das Titelstück ist über 20 Minuten lang."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "In welchem Berliner Tonstudio nahe der Mauer nahm David Bowie 1977 „Heroes“ auf?",
+              "antwort": "In den Hansa-Studios",
+              "falsch": [
+                "In den Abbey Road Studios",
+                "In Conny's Studio",
+                "Im Funkhaus Nalepastraße"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt produzierte Giorgio Moroder 1977 mit Donna Summer den Synthesizer-Hit „I Feel Love“?",
+              "antwort": "München",
+              "falsch": [
+                "Berlin",
+                "Hamburg",
+                "Köln"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Von NDW bis Deutschrap",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Neue Deutsche Welle",
+                "text": "Anfang der 1980er-Jahre eroberte die Neue Deutsche Welle (NDW) mit deutschen Texten die Charts. Nena landete mit „99 Luftballons“ (1983) einen weltweiten Hit. Die Band Trio aus dem niedersächsischen Dorf Großenkneten wurde 1982 mit dem minimalistischen „Da Da Da“ international bekannt. Peter Schillings „Major Tom (völlig losgelöst)“ spielt auf David Bowies „Space Oddity“ an."
+              },
+              {
+                "ueberschrift": "Deutschsprachige Rockpoeten",
+                "text": "Herbert Grönemeyer benannte sein Durchbruchsalbum 1984 nach der Stadt, in der er aufwuchs: „4630 Bochum“ – samt der alten Postleitzahl. Udo Lindenberg bat 1983 im „Sonderzug nach Pankow“ Staatschef Erich Honecker um einen Auftritt in der DDR; die Melodie stammt von „Chattanooga Choo Choo“. Der Österreicher Falco erreichte 1986 mit „Rock Me Amadeus“ Platz 1 der US-Charts – für ein deutschsprachiges Lied eine große Ausnahme."
+              },
+              {
+                "ueberschrift": "Punk, Rap und Härte",
+                "text": "Die Punkband Die Toten Hosen stammt aus Düsseldorf, ihre Rivalen Die Ärzte aus Berlin. Die Fantastischen Vier aus Stuttgart brachten 1992 mit „Die da!?!“ deutschsprachigen Rap in die Charts. Harte Rockmusik mit deutschen Texten, wie sie etwa Rammstein spielt, nennt man Neue Deutsche Härte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Sängerin landete mit „99 Luftballons“ (1983) einen weltweiten Hit?",
+              "antwort": "Nena",
+              "falsch": [
+                "Nina Hagen",
+                "Annette Humpe",
+                "Ina Deter"
+              ],
+              "erklaerung": "Das Lied handelt von Luftballons, die versehentlich einen Krieg auslösen."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Band aus dem Dorf Großenkneten wurde 1982 mit „Da Da Da“ international bekannt?",
+              "antwort": "Trio",
+              "falsch": [
+                "Ideal",
+                "Extrabreit",
+                "Spliff"
+              ]
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Auf welchen Bowie-Song spielt Peter Schillings NDW-Hit „Major Tom (völlig losgelöst)“ an?",
+              "antwort": "„Space Oddity“",
+              "falsch": [
+                "„Starman“",
+                "„Heroes“",
+                "„Life on Mars?“"
+              ]
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Nach welcher Stadt benannte Herbert Grönemeyer 1984 sein Durchbruchsalbum?",
+              "antwort": "Bochum",
+              "falsch": [
+                "Dortmund",
+                "Essen",
+                "Gelsenkirchen"
+              ],
+              "erklaerung": "Der Titel „4630 Bochum“ enthält die alte Postleitzahl der Stadt."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer bat 1983 im „Sonderzug nach Pankow“ Erich Honecker um einen Auftritt in der DDR?",
+              "antwort": "Udo Lindenberg",
+              "falsch": [
+                "Marius Müller-Westernhagen",
+                "Peter Maffay",
+                "Wolfgang Niedecken"
+              ],
+              "erklaerung": "Die Melodie stammt vom Swing-Klassiker „Chattanooga Choo Choo“."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Österreicher erreichte 1986 mit „Rock Me Amadeus“ Platz 1 der US-Charts?",
+              "antwort": "Falco",
+              "falsch": [
+                "Rainhard Fendrich",
+                "Wolfgang Ambros",
+                "Udo Jürgens"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Stadt stammt die Punkband Die Toten Hosen?",
+              "antwort": "Düsseldorf",
+              "falsch": [
+                "Berlin",
+                "Köln",
+                "Hamburg"
+              ]
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Stuttgarter Gruppe brachte 1992 mit „Die da!?!“ deutschsprachigen Rap in die Charts?",
+              "antwort": "Die Fantastischen Vier",
+              "falsch": [
+                "Advanced Chemistry",
+                "Fettes Brot",
+                "Freundeskreis"
+              ]
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man harte Rockmusik mit deutschen Texten, wie sie etwa Rammstein spielt?",
+              "antwort": "Neue Deutsche Härte",
+              "falsch": [
+                "Neue Deutsche Welle",
+                "Deutschpunk",
+                "Hamburger Schule"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Schlager, Ost & Eurovision",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schlager",
+                "text": "Schlager ist deutschsprachige Unterhaltungsmusik mit eingängigen Melodien und meist heiteren Texten über Liebe, Heimat und Fernweh. Ab 1969 präsentierte Dieter Thomas Heck die „ZDF-Hitparade“, in der Schlagerstars live auftraten. Helene Fischer veröffentlichte 2013 „Atemlos durch die Nacht“, das zum Dauerbrenner auf Partys und in Stadien wurde."
+              },
+              {
+                "ueberschrift": "Eurovision",
+                "text": "Udo Jürgens gewann den Grand Prix Eurovision 1966 für Österreich mit „Merci, Chérie“. Die erste Siegerin für Deutschland war 1982 Nicole mit „Ein bißchen Frieden“. 2010 gewann Lena mit „Satellite“ den Eurovision Song Contest für Deutschland."
+              },
+              {
+                "ueberschrift": "Rock aus Ost und West",
+                "text": "In der DDR entstand eine eigene Rockszene, der Ostrock. Die Band Karat schrieb „Über sieben Brücken musst du gehn“, das Peter Maffay 1980 auch im Westen zum Hit machte. Die Scorpions aus Hannover besangen in der Ballade „Wind of Change“ das Ende des Kalten Krieges; der Song erschien 1990 auf dem Album „Crazy World“ und 1991 als Single."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die deutschsprachige Unterhaltungsmusik mit eingängigen Melodien und Texten über Liebe, Heimat und Fernweh?",
+              "antwort": "Schlager",
+              "falsch": [
+                "Chanson",
+                "Bänkelsang",
+                "Operette"
+              ],
+              "erklaerung": "Das Wort bedeutet ursprünglich so viel wie „Treffer“ oder „Hit“."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Moderator präsentierte ab 1969 die „ZDF-Hitparade“?",
+              "antwort": "Dieter Thomas Heck",
+              "falsch": [
+                "Thomas Gottschalk",
+                "Hans Rosenthal",
+                "Ilja Richter"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Welche Schlagersängerin veröffentlichte 2013 den Party-Dauerbrenner „Atemlos durch die Nacht“?",
+              "antwort": "Helene Fischer",
+              "falsch": [
+                "Andrea Berg",
+                "Vanessa Mai",
+                "Beatrice Egli"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Lied gewann Udo Jürgens 1966 den Grand Prix Eurovision für Österreich?",
+              "antwort": "„Merci, Chérie“",
+              "falsch": [
+                "„Griechischer Wein“",
+                "„Aber bitte mit Sahne“",
+                "„Ich war noch niemals in New York“"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Wer gewann 1982 als erste Interpretin für Deutschland den Eurovision Song Contest?",
+              "antwort": "Nicole",
+              "falsch": [
+                "Katja Ebstein",
+                "Mary Roos",
+                "Joy Fleming"
+              ],
+              "erklaerung": "Ihr Siegerlied hieß „Ein bißchen Frieden“."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Lied gewann Lena 2010 den Eurovision Song Contest für Deutschland?",
+              "antwort": "„Satellite“",
+              "falsch": [
+                "„Taken by a Stranger“",
+                "„Wadde hadde dudde da?“",
+                "„Ghost“"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche DDR-Band schrieb „Über sieben Brücken musst du gehn“?",
+              "antwort": "Karat",
+              "falsch": [
+                "Puhdys",
+                "City",
+                "Silly"
+              ],
+              "erklaerung": "Peter Maffay machte das Lied 1980 auch im Westen zum Hit."
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Band aus Hannover besang in der Ballade „Wind of Change“ das Ende des Kalten Krieges?",
+              "antwort": "Scorpions",
+              "falsch": [
+                "Accept",
+                "Helloween",
+                "Bonfire"
+              ],
+              "erklaerung": "Der Song erschien 1990 auf dem Album „Crazy World“ und 1991 als Single."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Festivals & Meilensteine",
+      "haustyp": "werkstatt",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Wie heißt das legendäre Festival vom August 1969 im Bundesstaat New York?",
+          "antwort": "Woodstock."
+        },
+        {
+          "frage": "Was erfand Thomas Edison 1877?",
+          "antwort": "Den Phonographen – das erste Gerät, das Schall aufnehmen und wiedergeben konnte."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Legendäre Festivals",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Jahr 1969",
+                "text": "Das Woodstock-Festival im August 1969 fand nicht im Ort Woodstock statt, sondern auf der Farm des Milchbauern Max Yasgur bei Bethel im Bundesstaat New York. Als letzter Act des Festivals spielte Jimi Hendrix eine verzerrte E-Gitarren-Version der US-Nationalhymne „The Star-Spangled Banner“. Im Dezember 1969 wurde ein Gratiskonzert der Rolling Stones in Altamont (Kalifornien) von Gewalt überschattet: Als Ordner waren Hells Angels eingesetzt, und vor der Bühne wurde ein Besucher erstochen."
+              },
+              {
+                "ueberschrift": "Glastonbury und Live Aid",
+                "text": "Auf der Worthy Farm von Michael Eavis im Südwesten Englands fand 1970 erstmals das Glastonbury Festival statt; seitdem wird es fast jedes Jahr veranstaltet, mit gelegentlichen Pausenjahren. Bob Geldof organisierte mit Midge Ure am 13. Juli 1985 das Benefizkonzert Live Aid für die Hungernden in Äthiopien – gleichzeitig im Londoner Wembley-Stadion und in Philadelphia."
+              },
+              {
+                "ueberschrift": "Festivals in Deutschland",
+                "text": "Das Metal-Festival Wacken Open Air findet seit 1990 im gleichnamigen Dorf in Schleswig-Holstein statt. Rock am Ring entstand 1985 an der Rennstrecke Nürburgring in der Eifel. Die Berliner Loveparade begann 1989 mit rund 150 Ravern auf dem Kurfürstendamm unter dem Motto „Friede, Freude, Eierkuchen“; gegründet hat sie DJ Dr. Motte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "In welchem Ort fand das Woodstock-Festival 1969 tatsächlich statt?",
+              "antwort": "Bethel (New York)",
+              "falsch": [
+                "Woodstock (New York)",
+                "Monterey (Kalifornien)",
+                "Newport (Rhode Island)"
+              ],
+              "erklaerung": "Gastgeber war der Milchbauer Max Yasgur."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Stück spielte Jimi Hendrix in Woodstock als verzerrte E-Gitarren-Version?",
+              "antwort": "„The Star-Spangled Banner“",
+              "falsch": [
+                "„God Save the Queen“",
+                "„Amazing Grace“",
+                "„America the Beautiful“"
+              ],
+              "erklaerung": "Das ist die Nationalhymne der USA."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Bei welchem Gratiskonzert der Rolling Stones wurde 1969 ein Besucher erstochen, während Hells Angels als Ordner eingesetzt waren?",
+              "antwort": "Altamont",
+              "falsch": [
+                "Monterey",
+                "Isle of Wight",
+                "Woodstock"
+              ],
+              "erklaerung": "Altamont gilt als düsteres Gegenstück zum friedlichen Woodstock."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Welches englische Festival fand 1970 erstmals auf der Worthy Farm von Michael Eavis statt?",
+              "antwort": "Glastonbury",
+              "falsch": [
+                "Reading",
+                "Download",
+                "Isle of Wight"
+              ],
+              "erklaerung": "Seitdem findet es fast jährlich statt – mit gelegentlichen Pausenjahren, etwa damit sich die Wiesen erholen."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Wer organisierte 1985 das Benefizkonzert Live Aid für die Hungernden in Äthiopien?",
+              "antwort": "Bob Geldof",
+              "falsch": [
+                "Bono",
+                "Sting",
+                "Peter Gabriel"
+              ],
+              "erklaerung": "Mitorganisator war Midge Ure; gespielt wurde in London und Philadelphia."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "In welchem Bundesland findet das Metal-Festival Wacken Open Air statt?",
+              "antwort": "Schleswig-Holstein",
+              "falsch": [
+                "Niedersachsen",
+                "Mecklenburg-Vorpommern",
+                "Brandenburg"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "An welcher Rennstrecke entstand 1985 das Festival Rock am Ring?",
+              "antwort": "Am Nürburgring",
+              "falsch": [
+                "Am Hockenheimring",
+                "Am Sachsenring",
+                "Am Lausitzring"
+              ]
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Unter welchem Motto zog die erste Loveparade 1989 über den Berliner Kurfürstendamm?",
+              "antwort": "„Friede, Freude, Eierkuchen“",
+              "falsch": [
+                "„Tanz die Mauer weg“",
+                "„Liebe, Frieden, Techno“",
+                "„Berlin bleibt wach“"
+              ],
+              "erklaerung": "Gegründet hat die Loveparade DJ Dr. Motte."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Vom Phonographen zum Stream",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Walze und Schallplatte",
+                "text": "Thomas Edisons Phonograph von 1877 ritzte den Schall in eine mit Stanniol (Zinnfolie) umwickelte Walze. Der in Hannover geborene Emil Berliner entwickelte 1887 das Grammophon mit flacher Platte, die sich leicht vervielfältigen ließ. Später lösten die Vinyl-Langspielplatte (LP) mit 33⅓ und die Single mit 45 Umdrehungen pro Minute die Schellackplatte mit 78 Umdrehungen ab."
+              },
+              {
+                "ueberschrift": "Kassette, Walkman und CD",
+                "text": "Philips stellte 1963 die Compact Cassette vor. Mit dem Walkman brachte Sony 1979 Musik zum Mitnehmen auf die Straße. Die von Philips und Sony entwickelte CD kam 1982 auf den Markt; ihre Spieldauer von rund 74 Minuten soll der Legende nach so gewählt worden sein, dass Beethovens 9. Sinfonie vollständig daraufpasst."
+              },
+              {
+                "ueberschrift": "Digital und im Netz",
+                "text": "Das MP3-Format wurde maßgeblich am Fraunhofer-Institut in Erlangen entwickelt, unter anderem von Karlheinz Brandenburg. Ab 1999 tauschten Millionen Menschen über die von Shawn Fanning gegründete Tauschbörse Napster kostenlos MP3-Dateien. Der Streamingdienst Spotify wurde 2006 in Schweden gegründet."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Worauf zeichnete Edisons Phonograph von 1877 den Schall auf?",
+              "antwort": "Auf eine mit Stanniol umwickelte Walze",
+              "falsch": [
+                "Auf eine flache Schellackplatte",
+                "Auf ein Magnettonband",
+                "Auf eine Lochkarte aus Pappe"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher in Hannover geborene Erfinder entwickelte 1887 das Grammophon mit flacher Platte?",
+              "antwort": "Emil Berliner",
+              "falsch": [
+                "Werner von Siemens",
+                "Alexander Graham Bell",
+                "Oskar Messter"
+              ],
+              "erklaerung": "Flache Platten ließen sich – anders als Walzen – leicht pressen und vervielfältigen."
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Plattentyp läuft mit 45 Umdrehungen pro Minute?",
+              "antwort": "Die Single",
+              "falsch": [
+                "Die Langspielplatte (LP)",
+                "Die Schellackplatte",
+                "Die Edison-Walze"
+              ],
+              "erklaerung": "Die LP dreht sich mit 33⅓, die alte Schellackplatte mit 78 Umdrehungen."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Firma stellte 1963 die Compact Cassette vor?",
+              "antwort": "Philips",
+              "falsch": [
+                "Sony",
+                "Grundig",
+                "Telefunken"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie hieß das tragbare Kassettenabspielgerät, das Sony 1979 herausbrachte?",
+              "antwort": "Walkman",
+              "falsch": [
+                "Discman",
+                "Ghettoblaster",
+                "Minidisc-Player"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Werk soll der Legende nach die Spieldauer der CD von rund 74 Minuten bestimmt haben?",
+              "antwort": "Beethovens 9. Sinfonie",
+              "falsch": [
+                "Mozarts Requiem",
+                "Vivaldis „Vier Jahreszeiten“",
+                "Bachs Matthäus-Passion"
+              ],
+              "erklaerung": "Entwickelt wurde die CD von Philips und Sony; 1982 kam sie auf den Markt."
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "An welchem deutschen Forschungsinstitut wurde das MP3-Format maßgeblich entwickelt?",
+              "antwort": "Am Fraunhofer-Institut",
+              "falsch": [
+                "Am Max-Planck-Institut",
+                "Am Forschungszentrum Jülich",
+                "Am Deutschen Zentrum für Luft- und Raumfahrt"
+              ],
+              "erklaerung": "Einer der wichtigsten Köpfe war Karlheinz Brandenburg in Erlangen."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Über welche von Shawn Fanning gegründete Tauschbörse teilten ab 1999 Millionen Menschen kostenlos MP3-Dateien?",
+              "antwort": "Napster",
+              "falsch": [
+                "Kazaa",
+                "LimeWire",
+                "eMule"
+              ]
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Land stammt der Streamingdienst Spotify?",
+              "antwort": "Schweden",
+              "falsch": [
+                "Norwegen",
+                "Dänemark",
+                "Finnland"
+              ],
+              "erklaerung": "Gegründet wurde Spotify 2006 in Stockholm."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Momente der Musikgeschichte",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Beatles",
+                "text": "Am 9. Februar 1964 sahen rund 73 Millionen US-Amerikaner die Beatles in der „Ed Sullivan Show“. Ihren letzten öffentlichen Auftritt gaben sie im Januar 1969 auf dem Dach ihres Apple-Gebäudes in London, bis die Polizei das Konzert beendete."
+              },
+              {
+                "ueberschrift": "Bob Dylan",
+                "text": "Beim Newport Folk Festival 1965 spielte Bob Dylan mit E-Gitarre und Band – aus Teilen des Folk-Publikums kamen Buhrufe. 2016 erhielt er den Nobelpreis für Literatur „für seine poetischen Neuschöpfungen in der großen amerikanischen Songtradition“."
+              },
+              {
+                "ueberschrift": "Benefiz, Ehrungen und Berlin",
+                "text": "Den Benefizsong „We Are the World“ (1985) schrieben Michael Jackson und Lionel Richie. Die Rock and Roll Hall of Fame steht seit 1995 in Cleveland, wo DJ Alan Freed den Begriff Rock 'n' Roll populär gemacht hatte. Die Trophäe des Grammy, des bekanntesten US-Musikpreises, stellt ein Grammophon dar. 1990 führte Roger Waters Pink Floyds „The Wall“ am Potsdamer Platz in Berlin auf, wo kurz zuvor noch die Mauer gestanden hatte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "In welcher US-Fernsehshow traten die Beatles im Februar 1964 vor rund 73 Millionen Zuschauern auf?",
+              "antwort": "In der „Ed Sullivan Show“",
+              "falsch": [
+                "In der „Tonight Show“",
+                "In „American Bandstand“",
+                "In „Saturday Night Live“"
+              ],
+              "erklaerung": "Der Auftritt gilt als Startschuss der „British Invasion“."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Wo gaben die Beatles im Januar 1969 ihren letzten öffentlichen Auftritt?",
+              "antwort": "Auf dem Dach ihres Apple-Gebäudes in London",
+              "falsch": [
+                "Im Cavern Club in Liverpool",
+                "In der Royal Albert Hall in London",
+                "Im Star-Club in Hamburg"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Bei welchem Festival erntete Bob Dylan 1965 Buhrufe, als er mit E-Gitarre und Band auftrat?",
+              "antwort": "Newport Folk Festival",
+              "falsch": [
+                "Monterey Pop Festival",
+                "Isle of Wight Festival",
+                "Woodstock"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Auszeichnung erhielt Bob Dylan 2016 „für seine poetischen Neuschöpfungen in der großen amerikanischen Songtradition“?",
+              "antwort": "Den Nobelpreis für Literatur",
+              "falsch": [
+                "Den Friedensnobelpreis",
+                "Den Georg-Büchner-Preis",
+                "Den Booker Prize"
+              ]
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb den Benefizsong „We Are the World“ (1985)?",
+              "antwort": "Michael Jackson und Lionel Richie",
+              "falsch": [
+                "Bob Geldof und Midge Ure",
+                "Paul McCartney und Stevie Wonder",
+                "Elton John und Bernie Taupin"
+              ],
+              "erklaerung": "Der Erlös ging an Hungernde in Afrika."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt steht die Rock and Roll Hall of Fame?",
+              "antwort": "Cleveland",
+              "falsch": [
+                "Memphis",
+                "Nashville",
+                "Detroit"
+              ]
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Gerät stellt die Trophäe des Grammy Award dar?",
+              "antwort": "Ein Grammophon",
+              "falsch": [
+                "Ein Mikrofon",
+                "Eine Stimmgabel",
+                "Eine goldene Schallplatte"
+              ]
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Pink-Floyd-Werk führte Roger Waters 1990 am Potsdamer Platz in Berlin auf?",
+              "antwort": "„The Wall“",
+              "falsch": [
+                "„The Dark Side of the Moon“",
+                "„Wish You Were Here“",
+                "„Animals“"
+              ],
+              "erklaerung": "Das Konzert fand acht Monate nach dem Mauerfall statt."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

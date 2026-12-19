@@ -1,0 +1,3983 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Harmony Hall",
+    "fach": "Music",
+    "kategorie": "kunst",
+    "beschreibung": "Music theory, instruments, classical to modern, opera and musicals, jazz, rock, hip-hop, music from Germany and great moments.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Baton",
+      "rolle": "Keeper of the scores",
+      "begruessung": "Welcome to Harmony Hall! Every house here has its own sound.",
+      "sprueche": [
+        "Practice makes perfect – and review makes earworms.",
+        "Stay in rhythm: a few cards every day.",
+        "Listen well and you learn twice."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "bibliothekarin",
+      "name": "Clara Clef",
+      "rolle": "Keeper of the sheet-music library",
+      "begruessung": "Welcome to the sheet-music library – here even the rests have value!",
+      "sprueche": [
+        "Shh! Only pianissimo whispering in here.",
+        "I hold every note exactly as long as it needs.",
+        "One sharp too many and you’re in a different key."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "handwerker",
+      "name": "Victor Viola",
+      "rolle": "Instrument maker",
+      "begruessung": "Welcome to my workshop! Here we saw, glue and tune.",
+      "sprueche": [
+        "Without the viola, the orchestra has no middle.",
+        "First the oboe, then the tuning – it’s always been that way.",
+        "Wood sings, brass shines, timpani thunder."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "oma",
+      "name": "Granny Gigue",
+      "rolle": "Retired harpsichordist",
+      "begruessung": "Come in, dear! I’ve got tea, biscuits and a fugue for you.",
+      "sprueche": [
+        "Bach had twenty children – and still found time for fugues.",
+        "A minuet in the afternoon keeps you young.",
+        "In my day we didn’t write out chords – just figures!"
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "studentin",
+      "name": "Ruby Rubato",
+      "rolle": "Music student with a romantic streak",
+      "begruessung": "Hi! I like to take a few liberties with tempo – just like the Romantics.",
+      "sprueche": [
+        "Feelings first, bar lines later.",
+        "Twelve notes, all equal – very democratic!",
+        "4′33″ is my favourite piece to study to."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "barista",
+      "name": "Aria Latte",
+      "rolle": "Singing barista at the opera café",
+      "begruessung": "Benvenuti! Every cappuccino here comes with an aria – encore included.",
+      "sprueche": [
+        "Nessun dorma – no one sleeps here, thanks to my espresso.",
+        "First the recitative, then the milk foam.",
+        "Fancy a sip of bel canto?"
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "barista",
+      "name": "Ella Espresso",
+      "rolle": "Jazz barista",
+      "begruessung": "Come on in – even the milk foam swings in here!",
+      "sprueche": [
+        "My coffee is like the blues: black, strong and a little sad.",
+        "Improvisation is everything – just ask my recipes.",
+        "One espresso, twelve bars, no hurry."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "fahrradkurier",
+      "name": "Ritchie Riff",
+      "rolle": "Rock courier",
+      "begruessung": "Delivery with amplifier – I'm bringing you the hits of rock and pop!",
+      "sprueche": [
+        "Three chords and the truth – that's all you need.",
+        "My bike bell only plays guitar solos.",
+        "I ride faster than a punk song – and that's two minutes long."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "ingenieurin",
+      "name": "Tina Turntable",
+      "rolle": "Sound engineer & DJ",
+      "begruessung": "Welcome to the lab – we sample, scratch and tinker here!",
+      "sprueche": [
+        "My favourite machine? The 808. And the coffee maker.",
+        "Two turntables and a mixer – that's how it all began.",
+        "I think most clearly at 128 BPM."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "bibliothekarin",
+      "name": "Hilde Hitparade",
+      "rolle": "Archivist of German music",
+      "begruessung": "Shh! Krautrock, German New Wave and Schlager are kept here – all neatly sorted.",
+      "sprueche": [
+        "From Kraftwerk to Karat – everything has its place on the shelf.",
+        "Da Da Da – that's the sound of my library stamp.",
+        "Breathless? Only when I climb the ladder too fast."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "handwerker",
+      "name": "Rocco Roadie",
+      "rolle": "Stage builder & roadie",
+      "begruessung": "Mind the cables! We build the stages for the big moments of music history here.",
+      "sprueche": [
+        "Mud at Woodstock? I've worn wellies ever since.",
+        "No roadies, no rock.",
+        "From phonograph to stream – I've wired up the lot."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Music Theory Basics",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "What is an interval in music?",
+          "antwort": "The distance between two notes."
+        },
+        {
+          "frage": "Why do two notes an octave apart sound so “alike”?",
+          "antwort": "The upper note has exactly twice the frequency."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Notes & Metre",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Clefs and note values",
+                "text": "The clef fixes which note sits on which line. The bass clef is also called the F clef, because its two dots frame the line of the F below middle C. Each note value is half of the next larger one: a whole note equals two half notes, a quarter note two eighth notes, an eighth note two sixteenth notes."
+              },
+              {
+                "ueberschrift": "Dots and triplets",
+                "text": "A dot after a note lengthens it by half its value: a dotted half note lasts as long as three quarter notes. A triplet divides time in an unusual way: three notes are played in the time of two notes of the same value."
+              },
+              {
+                "ueberschrift": "Metre and accent",
+                "text": "The time signature stands at the start of a piece. In 3/4 the lower number names the note value that is counted (the quarter note), the upper number how many of them fill a bar (three). When a normally weak beat is stressed, for instance by anticipating a note, it is called syncopation – typical of jazz and pop."
+              },
+              {
+                "ueberschrift": "Tempo",
+                "text": "Tempo is often given in Italian: andante means “walking”, a moderate pace; allegro means fast, largo very slow. More precise is the metronome mark in beats per minute (BPM): at ♩ = 120 a quarter note lasts exactly half a second."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Which clef is also called the F clef?",
+              "antwort": "The bass clef",
+              "erklaerung": "Its two dots frame the line of the F below middle C.",
+              "falsch": [
+                "The treble clef",
+                "The alto clef",
+                "The tenor clef"
+              ]
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Which note value lasts half as long as a quarter note?",
+              "antwort": "The eighth note",
+              "falsch": [
+                "The half note",
+                "The sixteenth note",
+                "The dotted quarter note"
+              ]
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "What does a dot after a note do?",
+              "antwort": "It lengthens the note by half its value",
+              "erklaerung": "A dotted half note lasts as long as three quarter notes.",
+              "falsch": [
+                "It doubles the note’s value",
+                "It shortens the note by half its value",
+                "It lengthens the note by a quarter of its value"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "rechnung",
+              "frage": "How many sixteenth notes fit into a bar of 3/4?",
+              "antwort": "3 quarters × 4 sixteenths = 12 sixteenth notes",
+              "ergebnis": 12,
+              "einheit": "sixteenth notes"
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "In 3/4 time, what does the lower number 4 tell you?",
+              "antwort": "That the quarter note is counted",
+              "falsch": [
+                "That each bar has four beats",
+                "That each bar is repeated four times",
+                "That the fourth beat is stressed"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "What is a triplet?",
+              "antwort": "Three notes in the time of two",
+              "erklaerung": "Many musicians count it as “trip-o-let” on one beat.",
+              "falsch": [
+                "Three notes in the time of four",
+                "Three notes played at the same time",
+                "Three bars with the same melody"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "What does the tempo marking “andante” mean?",
+              "antwort": "At a walking, moderate pace",
+              "erklaerung": "Italian “andare” means “to walk”.",
+              "falsch": [
+                "Very fast and lively",
+                "Very slow and broad",
+                "Gradually getting faster"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the stressing of a normally weak beat called?",
+              "antwort": "Syncopation",
+              "falsch": [
+                "Triplet",
+                "Upbeat",
+                "Ostinato"
+              ]
+            },
+            {
+              "id": "g1r1k9",
+              "typ": "rechnung",
+              "frage": "A piece is in 4/4 at ♩ = 120 (beats per minute). How many seconds does one bar last?",
+              "antwort": "60 s ÷ 120 = 0.5 s per quarter; 4 × 0.5 s = 2 s",
+              "erklaerung": "At 120 BPM the metronome clicks twice a second.",
+              "ergebnis": 2,
+              "einheit": "s"
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Intervals & Scales",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Intervals in semitones",
+                "text": "Intervals are measured in semitones. A minor third has 3, a major third 4, a perfect fifth 7 semitones – for example from C up to G. A fifth can therefore be built from a major plus a minor third. The octave spans 12 semitones; its upper note vibrates twice as fast as the lower one, so A4 at 440 Hz becomes A5 at 880 Hz."
+              },
+              {
+                "ueberschrift": "The tritone",
+                "text": "The interval of exactly six semitones, such as F–B, splits the octave in half. Because it sounds so tense, it bears the nickname “diabolus in musica” – the devil in music."
+              },
+              {
+                "ueberschrift": "Major, minor and pentatonic",
+                "text": "The major scale follows the pattern whole–whole–half–whole–whole–whole–half (W-W-H-W-W-W-H). Every major key has a relative minor with the same key signature: C major goes with A minor. Playing only the black keys of a piano gives a pentatonic scale of five notes, found in many folk traditions."
+              },
+              {
+                "ueberschrift": "Key signatures and the circle of fifths",
+                "text": "The circle of fifths orders the keys by the number of sharps or flats: each fifth upwards adds a sharp, each fifth downwards a flat. G major, a fifth above C major, therefore has exactly one sharp: F♯."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Which interval lies between the notes C and G (going up)?",
+              "antwort": "A perfect fifth",
+              "falsch": [
+                "A perfect fourth",
+                "A major sixth",
+                "A major third"
+              ]
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "rechnung",
+              "frage": "A major third has 4 semitones, a minor third 3. How many semitones does a fifth made of a major plus a minor third have?",
+              "antwort": "4 + 3 = 7 semitones",
+              "erklaerung": "Every major triad is built this way: major third below, minor third on top.",
+              "ergebnis": 7,
+              "einheit": "semitones"
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Which interval is nicknamed “diabolus in musica”?",
+              "antwort": "The tritone",
+              "erklaerung": "With six semitones it splits the octave exactly in half.",
+              "falsch": [
+                "The minor second",
+                "The major seventh",
+                "The perfect fourth"
+              ]
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Which pattern of whole (W) and half (H) steps does the major scale follow?",
+              "antwort": "W-W-H-W-W-W-H",
+              "falsch": [
+                "W-H-W-W-H-W-W",
+                "W-W-W-H-W-W-H",
+                "W-W-H-W-W-H-W"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Which minor key is the relative minor of C major?",
+              "antwort": "A minor",
+              "erklaerung": "Both keys use no sharps or flats at all.",
+              "falsch": [
+                "C minor",
+                "E minor",
+                "D minor"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the key signature of G major?",
+              "antwort": "One sharp: F♯",
+              "falsch": [
+                "One flat: B♭",
+                "Two sharps: F♯ and C♯",
+                "One sharp: C♯"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Which scale do you get by playing only the black keys of a piano?",
+              "antwort": "A pentatonic scale",
+              "erklaerung": "Greek “penta” means five – the number of black keys per octave.",
+              "falsch": [
+                "A chromatic scale",
+                "A whole-tone scale",
+                "A harmonic minor scale"
+              ]
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "By what does the circle of fifths arrange the keys?",
+              "antwort": "By their number of sharps or flats",
+              "falsch": [
+                "By their historical age",
+                "By the alphabet of their key notes",
+                "By how often they are used"
+              ]
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "rechnung",
+              "frage": "Concert pitch A4 vibrates at 440 Hz. At what frequency does A5, one octave higher, vibrate?",
+              "antwort": "440 Hz × 2 = 880 Hz",
+              "ergebnis": 880,
+              "einheit": "Hz"
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Chords & Harmony",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Triads",
+                "text": "A triad consists of root, third and fifth. The C major triad is C–E–G. In a minor triad the third is minor instead of major: C–E♭–G. If the third rather than the root is in the bass, the chord is in first inversion; if the fifth is in the bass, it is in second inversion."
+              },
+              {
+                "ueberschrift": "The three main functions",
+                "text": "Functional harmony describes chords by their role in the key: tonic (degree I, point of rest), subdominant (degree IV) and dominant (degree V, tension). Adding a minor seventh to the dominant triad produces the dominant seventh chord, which pulls especially strongly towards the tonic."
+              },
+              {
+                "ueberschrift": "Cadences and key changes",
+                "text": "Moving from dominant to tonic (V–I) is the perfect or authentic cadence and sounds final. Other cadences are the plagal cadence (IV–I), the half cadence (ending on V) and the deceptive cadence (V–vi). When a piece moves from one key to another, this is called modulation."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Which notes make up the C major triad?",
+              "antwort": "C – E – G",
+              "falsch": [
+                "C – E♭ – G",
+                "C – E – G♯",
+                "C – F – A"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "What distinguishes a minor triad from a major triad?",
+              "antwort": "Its third is minor instead of major",
+              "erklaerung": "C–E–G becomes C–E♭–G.",
+              "falsch": [
+                "Its fifth is diminished instead of perfect",
+                "Its root is a semitone lower",
+                "It also contains a seventh"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Which three main functions does functional harmony name?",
+              "antwort": "Tonic, subdominant, dominant",
+              "falsch": [
+                "Tonic, mediant, dominant",
+                "Tonic, subdominant, relative",
+                "Root, third, fifth"
+              ]
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "On which degree of the scale is the dominant built?",
+              "antwort": "On the fifth degree",
+              "erklaerung": "In C major that is the G major chord.",
+              "falsch": [
+                "On the fourth degree",
+                "On the third degree",
+                "On the seventh degree"
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Which chord results from adding a minor seventh to the dominant triad?",
+              "antwort": "The dominant seventh chord",
+              "falsch": [
+                "The diminished seventh chord",
+                "The major seventh chord",
+                "The second-inversion chord"
+              ]
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the especially final-sounding cadence V–I called?",
+              "antwort": "Perfect (authentic) cadence",
+              "erklaerung": "In a deceptive cadence, V is surprisingly followed by vi.",
+              "falsch": [
+                "Plagal cadence",
+                "Half cadence",
+                "Deceptive cadence"
+              ]
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "What is a triad with its third in the bass called?",
+              "antwort": "A first-inversion chord",
+              "falsch": [
+                "A second-inversion chord",
+                "A root-position chord",
+                "A seventh chord"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "What is moving from one key to another within a piece called?",
+              "antwort": "Modulation",
+              "falsch": [
+                "Variation",
+                "Imitation",
+                "Improvisation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Instruments & Orchestra",
+      "haustyp": "werkstatt",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "How can you tell a viola from a violin?",
+          "antwort": "It is slightly larger and sounds lower – a fifth below the violin."
+        },
+        {
+          "frage": "Which instrument did Mozart call the “king of all instruments”?",
+          "antwort": "The organ."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Strings & Keys",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The string family",
+                "text": "The orchestra has four bowed string instruments, from highest to lowest: violin, viola, cello and double bass. The violin’s strings are tuned G – D – A – E, in fifths. Instead of bowing, string players can also pluck the strings with a finger – this is called pizzicato."
+              },
+              {
+                "ueberschrift": "The violin makers of Cremona",
+                "text": "From the 16th to the 18th century the northern Italian town of Cremona was the centre of violin making. The Amati and Guarneri families worked there, as did Antonio Stradivari, whose instruments are now among the most valuable in the world."
+              },
+              {
+                "ueberschrift": "Harpsichord and piano",
+                "text": "In a harpsichord the strings are plucked by small quills; touch barely changes the volume. Around 1700 Bartolomeo Cristofori built the first piano in Florence: felt hammers strike the strings, so the player can play softly (piano) and loudly (forte) – hence the name pianoforte. A modern grand piano has 88 keys, 52 of them white."
+              },
+              {
+                "ueberschrift": "The organ",
+                "text": "In an organ the sound comes from pipes blown with air. The harmonium and the accordion, by contrast, sound through vibrating metal reeds, and the celesta through struck metal plates."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Which four bowed string instruments belong to the orchestra (from high to low)?",
+              "antwort": "Violin, viola, cello, double bass",
+              "falsch": [
+                "Violin, viola, cello, harp",
+                "Violin, mandolin, cello, double bass",
+                "Violin, viola, guitar, double bass"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "To which notes are the violin’s four strings tuned (low to high)?",
+              "antwort": "G – D – A – E",
+              "erklaerung": "Each string is a fifth apart from the next.",
+              "falsch": [
+                "C – G – D – A",
+                "E – A – D – G",
+                "D – A – E – B"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "What is plucking the strings of a bowed instrument called?",
+              "antwort": "Pizzicato",
+              "erklaerung": "Italian “pizzicare” means “to pinch, to pluck”.",
+              "falsch": [
+                "Col legno",
+                "Tremolo",
+                "Spiccato"
+              ]
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "In which town did Antonio Stradivari make his famous violins?",
+              "antwort": "In Cremona",
+              "falsch": [
+                "In Venice",
+                "In Milan",
+                "In Naples"
+              ]
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "How are the strings of a harpsichord made to sound?",
+              "antwort": "They are plucked by quills",
+              "erklaerung": "That is why a harpsichord can barely play louder or softer.",
+              "falsch": [
+                "They are struck by felt hammers",
+                "They are bowed",
+                "They are set vibrating by air"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Who built the first piano in Florence around 1700?",
+              "antwort": "Bartolomeo Cristofori",
+              "falsch": [
+                "Gottfried Silbermann",
+                "Ignaz Bösendorfer",
+                "Johann Andreas Stein"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Where does the name “pianoforte” come from?",
+              "antwort": "It can be played both softly and loudly",
+              "falsch": [
+                "It was first meant only for quiet music at home",
+                "Its inventor was called Forte",
+                "It was invented in a town called Piano"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "rechnung",
+              "frage": "A modern grand piano has 88 keys, 52 of them white. How many black keys does it have?",
+              "antwort": "88 − 52 = 36 black keys",
+              "erklaerung": "Seven full octaves with 5 black keys each make 35, plus one at the very bottom.",
+              "ergebnis": 36,
+              "einheit": "keys"
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "In which keyboard instrument do air-blown pipes produce the sound?",
+              "antwort": "The organ",
+              "falsch": [
+                "The celesta",
+                "The accordion",
+                "The harmonium"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Winds & Percussion",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Woodwind and brass",
+                "text": "Woodwind and brass instruments are told apart by how the sound is made, not by their material. In brass instruments the player’s lips vibrate in a cup-shaped mouthpiece. The oboe and bassoon use a double reed, the clarinet and saxophone a single reed. The saxophone was invented by the Belgian Adolphe Sax around 1840 – though made of metal, it counts as a woodwind."
+              },
+              {
+                "ueberschrift": "The brass",
+                "text": "Trumpet, horn and tuba change pitch with valves. The trombone uses a slide instead, which changes the length of the tube smoothly. The tuba is the lowest brass instrument of the orchestra."
+              },
+              {
+                "ueberschrift": "The tuning note",
+                "text": "Before a concert the oboe traditionally sounds the tuning A for the whole orchestra. Its clear, penetrating tone is easy to hear and its pitch is hard to bend."
+              },
+              {
+                "ueberschrift": "Percussion",
+                "text": "Most drums have no definite pitch. The timpani, by contrast, can be tuned to specific notes, nowadays usually with a pedal. Among the mallet instruments, the xylophone has wooden bars, while the glockenspiel and vibraphone have metal ones."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "How is the sound produced in brass instruments?",
+              "antwort": "By the player’s vibrating lips",
+              "falsch": [
+                "By a vibrating reed",
+                "By blowing across a sharp edge",
+                "By a vibrating metal tongue"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Which woodwind instruments use a double reed?",
+              "antwort": "Oboe and bassoon",
+              "falsch": [
+                "Clarinet and saxophone",
+                "Flute and piccolo",
+                "Clarinet and bass clarinet"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Which instrument did the Belgian Adolphe Sax invent around 1840?",
+              "antwort": "The saxophone",
+              "erklaerung": "Though made of metal, its reed makes it a woodwind.",
+              "falsch": [
+                "The clarinet",
+                "The sousaphone",
+                "The cor anglais"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Which brass instrument changes pitch with a slide instead of valves?",
+              "antwort": "The trombone",
+              "falsch": [
+                "The trumpet",
+                "The French horn",
+                "The flugelhorn"
+              ]
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Which is the lowest brass instrument of the orchestra?",
+              "antwort": "The tuba",
+              "falsch": [
+                "The French horn",
+                "The euphonium",
+                "The bass trumpet"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Which instrument traditionally gives the tuning A to the orchestra?",
+              "antwort": "The oboe",
+              "erklaerung": "Its clear tone carries through the whole orchestra.",
+              "falsch": [
+                "The clarinet",
+                "The flute",
+                "The bassoon"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Which percussion instrument, unlike most drums, can be tuned to specific notes?",
+              "antwort": "The timpani",
+              "falsch": [
+                "The snare drum",
+                "The bass drum",
+                "The tambourine"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Which mallet instrument has wooden bars?",
+              "antwort": "The xylophone",
+              "erklaerung": "Greek “xylon” means “wood”.",
+              "falsch": [
+                "The vibraphone",
+                "The glockenspiel",
+                "The celesta"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "The Orchestra",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Seating and roles",
+                "text": "In a symphony orchestra the strings sit at the front in a semicircle around the conductor, with woodwinds, brass and percussion behind them. The first violinist at the front desk is the concertmaster (in Britain: the leader), who leads the tuning, plays violin solos and links conductor and orchestra. A large string section has about 16 first and 14 second violins, 12 violas, 10 cellos and 8 double basses."
+              },
+              {
+                "ueberschrift": "Score and terms",
+                "text": "The conductor reads from the full score, in which all parts are written one above the other; each musician only has their own part. Where the music says “tutti”, everyone plays together."
+              },
+              {
+                "ueberschrift": "Getting to know the orchestra",
+                "text": "In Sergei Prokofiev’s “Peter and the Wolf” (1936) each character is played by an instrument: the duck is the oboe, the bird the flute, the cat the clarinet, Peter the strings. Benjamin Britten’s “The Young Person’s Guide to the Orchestra” introduces the instruments one by one using a theme by Henry Purcell."
+              },
+              {
+                "ueberschrift": "A concert for the world",
+                "text": "Every year on 1 January the Vienna Philharmonic plays its New Year’s Concert in the Golden Hall of the Vienna Musikverein, mainly with waltzes and polkas by the Strauss family. It is broadcast to many countries."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Which section sits right at the front, next to the conductor?",
+              "antwort": "The strings",
+              "falsch": [
+                "The woodwinds",
+                "The brass",
+                "The percussion"
+              ]
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "What is the first violinist who leads the tuning and plays violin solos called?",
+              "antwort": "Concertmaster",
+              "erklaerung": "He or she sits at the first desk, to the conductor’s left.",
+              "falsch": [
+                "Kapellmeister",
+                "Répétiteur",
+                "Artistic director"
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "What does “tutti” mean in the music?",
+              "antwort": "Everyone plays together",
+              "erklaerung": "Italian for “all”.",
+              "falsch": [
+                "Only the soloist plays",
+                "Everyone plays very softly",
+                "The strings are silent"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "What is a full score?",
+              "antwort": "The music with all parts written one above another",
+              "falsch": [
+                "The music for a single instrument",
+                "A catalogue of a composer’s works",
+                "The printed programme of a concert"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Which work by Benjamin Britten introduces children to the instruments of the orchestra?",
+              "antwort": "“The Young Person’s Guide to the Orchestra”",
+              "falsch": [
+                "“The Carnival of the Animals”",
+                "“Boléro”",
+                "“Simple Symphony”"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "In which work by Sergei Prokofiev is the duck played by the oboe?",
+              "antwort": "“Peter and the Wolf”",
+              "erklaerung": "The bird is the flute, the cat the clarinet.",
+              "falsch": [
+                "“Romeo and Juliet”",
+                "“The Love for Three Oranges”",
+                "“Lieutenant Kijé”"
+              ]
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "rechnung",
+              "frage": "A large orchestra has 16 first and 14 second violins, 12 violas, 10 cellos and 8 double basses. How many string players is that?",
+              "antwort": "16 + 14 + 12 + 10 + 8 = 60 string players",
+              "ergebnis": 60,
+              "einheit": "string players"
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Which orchestra plays the famous Vienna New Year’s Concert every 1 January?",
+              "antwort": "The Vienna Philharmonic",
+              "erklaerung": "Waltzes and polkas by the Strauss family take centre stage.",
+              "falsch": [
+                "The Berlin Philharmonic",
+                "The Vienna Symphony",
+                "The Staatskapelle Dresden"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Baroque & Classical",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Which three great composers were all born in 1685?",
+          "antwort": "Johann Sebastian Bach, George Frideric Handel and Domenico Scarlatti."
+        },
+        {
+          "frage": "Why is the Viennese Classical style named after Vienna?",
+          "antwort": "Haydn, Mozart and Beethoven all spent long and important parts of their careers there."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Baroque Music",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The era and the continuo",
+                "text": "Musical Baroque runs from about 1600 to 1750; its end is often marked by the death of Johann Sebastian Bach in 1750. A hallmark is the basso continuo (thorough bass): a continuous bass line over which harpsichord or organ improvise the chords from figures."
+              },
+              {
+                "ueberschrift": "Johann Sebastian Bach",
+                "text": "Bach was born in Eisenach in 1685, worked in Weimar and Köthen among other places, and from 1723 was Thomaskantor (cantor of St Thomas’s) in Leipzig. In 1721 he dedicated six concertos to the Margrave of Brandenburg: the Brandenburg Concertos. In “The Well-Tempered Clavier” he used preludes and fugues to show that one can play in all 24 major and minor keys."
+              },
+              {
+                "ueberschrift": "Handel, Vivaldi, Telemann",
+                "text": "George Frideric Handel made his career in London. His “Water Music” was played in 1717 during a boat trip of King George I on the Thames; his oratorio “Messiah” contains the famous “Hallelujah” chorus. The Venetian Antonio Vivaldi wrote “The Four Seasons”. Georg Philipp Telemann from Magdeburg, music director in Hamburg from 1721, was more famous than Bach in his lifetime."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Which event is often taken as the end of the Baroque era in music?",
+              "antwort": "Bach’s death in 1750",
+              "falsch": [
+                "Handel’s death in 1759",
+                "Vivaldi’s death in 1741",
+                "Mozart’s birth in 1756"
+              ]
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the continuous Baroque bass line over which chords are improvised called?",
+              "antwort": "Basso continuo (thorough bass)",
+              "erklaerung": "Figures above the bass notes show which chords are meant.",
+              "falsch": [
+                "Cantus firmus",
+                "Pedal point",
+                "Alberti bass"
+              ]
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Who composed “The Four Seasons”?",
+              "antwort": "Antonio Vivaldi",
+              "falsch": [
+                "Arcangelo Corelli",
+                "Tomaso Albinoni",
+                "Giuseppe Tartini"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "In which city was Johann Sebastian Bach Thomaskantor from 1723?",
+              "antwort": "Leipzig",
+              "erklaerung": "He stayed there until his death in 1750.",
+              "falsch": [
+                "Weimar",
+                "Köthen",
+                "Eisenach"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Which Handel oratorio contains the famous “Hallelujah” chorus?",
+              "antwort": "“Messiah”",
+              "falsch": [
+                "“Solomon”",
+                "“Israel in Egypt”",
+                "“Saul”"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "For what occasion was Handel’s “Water Music” played in 1717?",
+              "antwort": "A royal boat trip on the Thames",
+              "erklaerung": "For the fireworks of 1749 he wrote the “Music for the Royal Fireworks”.",
+              "falsch": [
+                "A fireworks display in Green Park",
+                "The coronation of King George II",
+                "The opening of a harbour in Hamburg"
+              ]
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "What are the six concertos Bach dedicated to a margrave in 1721 called?",
+              "antwort": "The Brandenburg Concertos",
+              "falsch": [
+                "The Goldberg Variations",
+                "The Art of Fugue",
+                "The Musical Offering"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "What did Bach demonstrate with “The Well-Tempered Clavier”?",
+              "antwort": "That one can play in all 24 keys",
+              "erklaerung": "It has a prelude and fugue in every major and minor key.",
+              "falsch": [
+                "That one should only play in keys without sharps or flats",
+                "That the harpsichord is superior to the piano",
+                "That fugues only work in minor keys"
+              ]
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Which Baroque composer from Magdeburg became music director in Hamburg and was more famous than Bach in his day?",
+              "antwort": "Georg Philipp Telemann",
+              "falsch": [
+                "Dietrich Buxtehude",
+                "Johann Pachelbel",
+                "Heinrich Schütz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Viennese Classics",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Joseph Haydn",
+                "text": "Haydn, Mozart and Beethoven form the Viennese Classical school. Joseph Haydn is called the “father of the symphony” and of the string quartet. For decades he was music director (Kapellmeister) to the Esterházy princes. In 1797 he wrote the “Emperor’s Hymn” (“Gott erhalte Franz den Kaiser”) – its melody is today that of the German national anthem."
+              },
+              {
+                "ueberschrift": "Wolfgang Amadeus Mozart",
+                "text": "Mozart’s works are numbered by the Köchel catalogue (K. or KV), published by Ludwig von Köchel in 1862. In the year of his death, 1791, Mozart worked on the Requiem in D minor, which remained unfinished and was completed by his pupil Franz Xaver Süssmayr."
+              },
+              {
+                "ueberschrift": "Ludwig van Beethoven",
+                "text": "From about 1798 Beethoven suffered from increasing deafness; in 1802 he wrote about it in the Heiligenstadt Testament. He first meant to dedicate his 3rd Symphony, the “Eroica”, to Napoleon. In the finale of his 9th Symphony he set Schiller’s poem “Ode to Joy” (“An die Freude”). This melody is today the Anthem of Europe."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Which three composers make up the Viennese Classical school?",
+              "antwort": "Haydn, Mozart and Beethoven",
+              "falsch": [
+                "Haydn, Mozart and Schubert",
+                "Gluck, Mozart and Beethoven",
+                "Haydn, Salieri and Beethoven"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Who is known as the “father of the symphony” and of the string quartet?",
+              "antwort": "Joseph Haydn",
+              "falsch": [
+                "Carl Philipp Emanuel Bach",
+                "Johann Stamitz",
+                "Christoph Willibald Gluck"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "For which princely family was Haydn music director for decades?",
+              "antwort": "The Esterházy family",
+              "erklaerung": "Their palace of Eszterháza lies in today’s Hungary.",
+              "falsch": [
+                "The Habsburg family",
+                "The Liechtenstein family",
+                "The Schwarzenberg family"
+              ]
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Which Haydn work gave the German national anthem its melody?",
+              "antwort": "The Emperor’s Hymn of 1797",
+              "erklaerung": "The words were written by Hoffmann von Fallersleben in 1841.",
+              "falsch": [
+                "The “Farewell” Symphony",
+                "The oratorio “The Creation”",
+                "The “Surprise” Symphony"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "What does the “K.” (or “KV”) before Mozart’s works refer to?",
+              "antwort": "The Köchel catalogue",
+              "erklaerung": "Ludwig von Köchel listed the works chronologically in 1862.",
+              "falsch": [
+                "“Keyboard version”",
+                "“Concert register”",
+                "“Church setting”"
+              ]
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Which work did Mozart leave unfinished when he died in 1791?",
+              "antwort": "The Requiem in D minor",
+              "erklaerung": "His pupil Süssmayr completed it.",
+              "falsch": [
+                "The Coronation Mass",
+                "The “Jupiter” Symphony",
+                "“Eine kleine Nachtmusik”"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Which of his symphonies did Beethoven first want to dedicate to Napoleon?",
+              "antwort": "The 3rd (“Eroica”)",
+              "erklaerung": "When Napoleon proclaimed himself emperor in 1804, Beethoven struck out the dedication.",
+              "falsch": [
+                "The 5th (“Fate”)",
+                "The 6th (“Pastoral”)",
+                "The 7th"
+              ]
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Which poem did Beethoven set in the finale of his 9th Symphony?",
+              "antwort": "Schiller’s “Ode to Joy”",
+              "erklaerung": "The melody is today the Anthem of Europe.",
+              "falsch": [
+                "Goethe’s “Prometheus”",
+                "Schiller’s “Song of the Bell”",
+                "Goethe’s “The Erl-King”"
+              ]
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "What did Beethoven increasingly suffer from from about 1798?",
+              "antwort": "Progressive deafness",
+              "erklaerung": "In the Heiligenstadt Testament of 1802 he wrote of his despair.",
+              "falsch": [
+                "Progressive blindness",
+                "Paralysis of his right hand",
+                "Severe memory loss"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Forms & Genres",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Fugue and suite",
+                "text": "In a fugue a short theme is imitated by each voice in turn and worked out with great skill – Bach was its greatest master. The Baroque suite is a sequence of dance movements; its core is allemande, courante, sarabande and gigue."
+              },
+              {
+                "ueberschrift": "Concerto",
+                "text": "In the Baroque concerto grosso a small group of soloists (concertino) is set against the full orchestra. In the Classical solo concerto the soloist often plays a cadenza near the end of a movement: a virtuoso passage without orchestra, originally improvised."
+              },
+              {
+                "ueberschrift": "Sonata form and symphony",
+                "text": "The first movement of sonatas and symphonies usually follows sonata form, with exposition (the themes are presented), development (they are worked out) and recapitulation (they return). The Classical symphony usually has four movements; the third is a minuet, later often a scherzo with Beethoven. A rondo brings a refrain back again and again between contrasting sections (A-B-A-C-A)."
+              },
+              {
+                "ueberschrift": "The string quartet",
+                "text": "The string quartet, which Haydn made the leading genre of chamber music, consists of two violins, a viola and a cello."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "What characterises a fugue?",
+              "antwort": "A theme is imitated by each voice in turn",
+              "falsch": [
+                "A soloist alternates with the orchestra",
+                "A melody is simply accompanied by chords",
+                "All voices sing the same melody at once"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "What are the three main sections of sonata form?",
+              "antwort": "Exposition, development, recapitulation",
+              "erklaerung": "In the development the themes are broken up and worked out.",
+              "falsch": [
+                "Exposition, variation, coda",
+                "Introduction, fugue, recapitulation",
+                "Theme, development, finale"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the Baroque concerto in which a group of soloists faces the full orchestra called?",
+              "antwort": "Concerto grosso",
+              "falsch": [
+                "Solo concerto",
+                "Orchestral suite",
+                "Trio sonata"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Which instruments make up a string quartet?",
+              "antwort": "Two violins, viola, cello",
+              "falsch": [
+                "Violin, viola, cello, double bass",
+                "Two violins, cello, double bass",
+                "Violin, two violas, cello"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Which movement usually comes third in a Classical symphony?",
+              "antwort": "A minuet",
+              "erklaerung": "Beethoven often replaced it with a faster scherzo.",
+              "falsch": [
+                "A slow movement",
+                "A fugue",
+                "A sonata-form movement"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "What characterises a rondo?",
+              "antwort": "A refrain returns between contrasting sections",
+              "erklaerung": "Pattern: A-B-A-C-A.",
+              "falsch": [
+                "Two themes are each heard only once",
+                "The melody stays in the bass throughout",
+                "Each section is in a different metre"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Which four dances form the core of the Baroque suite?",
+              "antwort": "Allemande, courante, sarabande, gigue",
+              "falsch": [
+                "Allemande, waltz, sarabande, polka",
+                "Minuet, courante, ländler, galop",
+                "Pavane, mazurka, polonaise, gigue"
+              ]
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "What is a cadenza in a solo concerto?",
+              "antwort": "A virtuoso solo passage without orchestra",
+              "erklaerung": "Originally the soloist improvised it.",
+              "falsch": [
+                "The orchestra’s final chord",
+                "A slow middle movement for soloist and orchestra",
+                "The retuning before the last movement"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Romanticism & 20th Century",
+      "haustyp": "studiohaus",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "What did Romantic music above all want to express?",
+          "antwort": "Feelings, nature, longing and the fantastic."
+        },
+        {
+          "frage": "Which instrument became the star of 19th-century middle-class homes?",
+          "antwort": "The piano."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Song & Piano",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Franz Schubert",
+                "text": "Franz Schubert made the art song (Lied) a major genre. Aged just 18, in 1815, he set Goethe’s ballad “Erlkönig” (“The Erl-King”); the hammering piano triplets paint the galloping horse. In 1827 he wrote his song cycle “Winterreise” (“Winter Journey”) about a lonely wanderer in winter."
+              },
+              {
+                "ueberschrift": "Virtuosos at the keyboard",
+                "text": "Frédéric Chopin wrote almost exclusively for piano – nocturnes, mazurkas, polonaises – and is called the “poet of the piano”. Franz Liszt was the first piano superstar: in the 1840s his concerts sparked a mass frenzy that Heinrich Heine called “Lisztomania”. Clara Schumann, née Wieck, was one of the greatest pianists of her day and was married to Robert Schumann."
+              },
+              {
+                "ueberschrift": "Mendelssohn and the Bach revival",
+                "text": "In 1829 in Berlin, Felix Mendelssohn Bartholdy revived Bach’s “St Matthew Passion”, about a hundred years after it was written. The event sparked a rediscovery of Bach."
+              },
+              {
+                "ueberschrift": "Programme music",
+                "text": "Programme music is instrumental music that depicts a story, picture or idea from outside music – the opposite of “absolute music”. A key work is Hector Berlioz’s “Symphonie fantastique” (1830), which tells the opium dreams of an artist unhappily in love."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "What is Schubert’s 1827 song cycle about a lonely wanderer called?",
+              "antwort": "“Winterreise”",
+              "falsch": [
+                "“Schwanengesang”",
+                "“Dichterliebe”",
+                "“Frauenliebe und -leben”"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Which Goethe ballad did Schubert set at 18 with galloping piano triplets?",
+              "antwort": "“Erlkönig”",
+              "erklaerung": "One singer voices father, son, Erl-King and narrator.",
+              "falsch": [
+                "“Gretchen am Spinnrade”",
+                "“Der König in Thule”",
+                "“Prometheus”"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Which composer wrote almost only for piano and is called the “poet of the piano”?",
+              "antwort": "Frédéric Chopin",
+              "falsch": [
+                "Johannes Brahms",
+                "Robert Schumann",
+                "Felix Mendelssohn Bartholdy"
+              ]
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Which piano virtuoso sparked a mass frenzy in the 1840s for which Heinrich Heine coined a word of its own?",
+              "antwort": "Franz Liszt",
+              "erklaerung": "Heine called it “Lisztomania”.",
+              "falsch": [
+                "Frédéric Chopin",
+                "Sigismond Thalberg",
+                "Anton Rubinstein"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Which great pianist was married to Robert Schumann?",
+              "antwort": "Clara Schumann (née Wieck)",
+              "falsch": [
+                "Fanny Hensel (née Mendelssohn)",
+                "Cosima Wagner (née Liszt)",
+                "Alma Mahler (née Schindler)"
+              ]
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Which Bach work did Mendelssohn revive in Berlin in 1829?",
+              "antwort": "The “St Matthew Passion”",
+              "erklaerung": "It started the rediscovery of Bach.",
+              "falsch": [
+                "The “St John Passion”",
+                "The Mass in B minor",
+                "The “Christmas Oratorio”"
+              ]
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "What is programme music?",
+              "antwort": "Instrumental music that depicts a story or picture",
+              "falsch": [
+                "Instrumental music with no content beyond the music",
+                "Vocal music set to a given text",
+                "Music commissioned for a concert programme"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Which work by Hector Berlioz (1830) is a key work of programme music?",
+              "antwort": "“Symphonie fantastique”",
+              "erklaerung": "It tells the opium dreams of an artist unhappily in love.",
+              "falsch": [
+                "“La Damnation de Faust”",
+                "“Les Troyens”",
+                "“Les Nuits d’été”"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Late Romantics & Nations",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Germany and Austria",
+                "text": "Johannes Brahms from Hamburg wrote “A German Requiem” on Bible texts in German. Anton Bruckner, an organist from Upper Austria, revered Richard Wagner and dedicated his 3rd Symphony to him. Gustav Mahler, also director of the Vienna Court Opera, wrote huge symphonies; his Eighth is nicknamed the “Symphony of a Thousand”. Richard Strauss’s tone poem “Also sprach Zarathustra” became world-famous through Stanley Kubrick’s film “2001: A Space Odyssey”."
+              },
+              {
+                "ueberschrift": "Russia",
+                "text": "Pyotr Tchaikovsky wrote the ballets “Swan Lake”, “The Sleeping Beauty” and “The Nutcracker”, which takes place on Christmas Eve. In “Pictures at an Exhibition” (1874) Modest Mussorgsky set pictures by his late friend Viktor Hartmann to music; today it is best known in Maurice Ravel’s orchestral version."
+              },
+              {
+                "ueberschrift": "National schools",
+                "text": "Many composers drew on the folk music of their homeland. In “Vltava” (“The Moldau”), part of the cycle “Má vlast” (“My Homeland”), Bedřich Smetana depicted the river’s course through Bohemia. Antonín Dvořák wrote his 9th Symphony, “From the New World”, in the USA in 1893. The Norwegian Edvard Grieg composed the music for Henrik Ibsen’s “Peer Gynt”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Which Hamburg-born composer wrote “A German Requiem”?",
+              "antwort": "Johannes Brahms",
+              "erklaerung": "Instead of the Latin Mass for the dead he used German Bible texts.",
+              "falsch": [
+                "Felix Mendelssohn Bartholdy",
+                "Max Reger",
+                "Max Bruch"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Which Tchaikovsky ballet takes place on Christmas Eve?",
+              "antwort": "“The Nutcracker”",
+              "falsch": [
+                "“Swan Lake”",
+                "“The Sleeping Beauty”",
+                "“Giselle”"
+              ]
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Which work by Bedřich Smetana depicts a river flowing through Bohemia?",
+              "antwort": "“Vltava” (“The Moldau”)",
+              "falsch": [
+                "“The Blue Danube”",
+                "“Finlandia”",
+                "“Rhenish Symphony”"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Which Norwegian composer wrote the music for Ibsen’s “Peer Gynt”?",
+              "antwort": "Edvard Grieg",
+              "erklaerung": "It includes “In the Hall of the Mountain King”.",
+              "falsch": [
+                "Jean Sibelius",
+                "Carl Nielsen",
+                "Christian Sinding"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Which symphony did Antonín Dvořák write in the USA in 1893?",
+              "antwort": "“From the New World”",
+              "falsch": [
+                "“Unfinished”",
+                "“Pathétique”",
+                "“Titan”"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Who set pictures by his late friend to music in “Pictures at an Exhibition”?",
+              "antwort": "Modest Mussorgsky",
+              "erklaerung": "Ravel’s orchestral version is especially famous.",
+              "falsch": [
+                "Nikolai Rimsky-Korsakov",
+                "Alexander Borodin",
+                "Sergei Rachmaninoff"
+              ]
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Which composer and Vienna Court Opera director wrote the “Symphony of a Thousand”?",
+              "antwort": "Gustav Mahler",
+              "falsch": [
+                "Richard Strauss",
+                "Hugo Wolf",
+                "Alexander Zemlinsky"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Which Richard Strauss tone poem was made famous by the film “2001: A Space Odyssey”?",
+              "antwort": "“Also sprach Zarathustra”",
+              "erklaerung": "Its mighty opening sunrise is especially famous.",
+              "falsch": [
+                "“Ein Heldenleben”",
+                "“Till Eulenspiegel’s Merry Pranks”",
+                "“Don Juan”"
+              ]
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "karteikarte",
+              "frage": "Which composer from Upper Austria dedicated his 3rd Symphony to Richard Wagner?",
+              "antwort": "Anton Bruckner",
+              "erklaerung": "He was also a celebrated organist.",
+              "falsch": [
+                "Hugo Wolf",
+                "Franz Schmidt",
+                "Johann Strauss II"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Into the Modern Age",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "France",
+                "text": "Claude Debussy (“Clair de lune”, “La Mer”) is regarded as the leading figure of musical Impressionism, with floating, colourful sounds. Maurice Ravel’s “Boléro” (1928) repeats one melody again and again over an unchanging snare-drum rhythm and builds only through its orchestration."
+              },
+              {
+                "ueberschrift": "Scandal and new systems",
+                "text": "In 1913 Igor Stravinsky’s ballet “The Rite of Spring” (“Le Sacre du printemps”), with its savage rhythms, caused a scandal at its Paris premiere. In Vienna in the 1920s Arnold Schoenberg developed the twelve-tone technique, in which all twelve notes of the octave are treated as equal. With his pupils Alban Berg and Anton Webern he forms the “Second Viennese School”."
+              },
+              {
+                "ueberschrift": "New paths",
+                "text": "In John Cage’s “4′33″” (1952) the performers play not a single note – all you hear is the ambient sound. Steve Reich and Philip Glass shaped minimal music with constantly repeated, slowly changing patterns. Carl Orff’s “Carmina Burana” (1937) begins and ends with the chorus “O Fortuna”. In 1924 George Gershwin combined jazz and concert music in “Rhapsody in Blue”, which opens with a clarinet trill and a long upward run that clarinettists traditionally play as a glissando."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Which composer is regarded as the leading figure of musical Impressionism?",
+              "antwort": "Claude Debussy",
+              "erklaerung": "Incidentally, he himself disliked the label “Impressionism”.",
+              "falsch": [
+                "Erik Satie",
+                "Gabriel Fauré",
+                "Camille Saint-Saëns"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Which piece by Maurice Ravel repeats a melody over an unchanging drum rhythm?",
+              "antwort": "“Boléro”",
+              "falsch": [
+                "“La Valse”",
+                "“Pavane for a Dead Princess”",
+                "“Daphnis et Chloé”"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Which ballet by Igor Stravinsky caused a scandal in Paris in 1913?",
+              "antwort": "“The Rite of Spring”",
+              "erklaerung": "Savage rhythms and unfamiliar dancing outraged the audience.",
+              "falsch": [
+                "“The Firebird”",
+                "“Petrushka”",
+                "“Pulcinella”"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Which compositional technique did Arnold Schoenberg develop in the 1920s?",
+              "antwort": "The twelve-tone technique",
+              "erklaerung": "In it all twelve notes of the octave are treated as equal.",
+              "falsch": [
+                "Aleatoric music",
+                "Spectral music",
+                "Musique concrète"
+              ]
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Which pupils form the “Second Viennese School” with Schoenberg?",
+              "antwort": "Alban Berg and Anton Webern",
+              "falsch": [
+                "Paul Hindemith and Kurt Weill",
+                "Gustav Mahler and Richard Strauss",
+                "Béla Bartók and Zoltán Kodály"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "What does the audience hear in John Cage’s “4′33″”?",
+              "antwort": "Only the ambient sounds around them",
+              "erklaerung": "The performers play no notes for the whole duration.",
+              "falsch": [
+                "A single long-held note",
+                "A piano piece made of loud clusters",
+                "A tape collage of street noise"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Which style built on constantly repeated patterns did Steve Reich and Philip Glass shape?",
+              "antwort": "Minimal music",
+              "falsch": [
+                "Musique concrète",
+                "Neoclassicism",
+                "Aleatoric music"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Which choral work by Carl Orff begins with “O Fortuna”?",
+              "antwort": "“Carmina Burana”",
+              "erklaerung": "The texts come from a medieval manuscript.",
+              "falsch": [
+                "“Catulli Carmina”",
+                "“A German Requiem”",
+                "“Trionfo di Afrodite”"
+              ]
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "Which 1924 work by George Gershwin combines jazz and concert music?",
+              "antwort": "“Rhapsody in Blue”",
+              "erklaerung": "The clarinet’s opening upward run is traditionally played as a glissando.",
+              "falsch": [
+                "“An American in Paris”",
+                "“Porgy and Bess”",
+                "“Appalachian Spring”"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Opera & Musicals",
+      "haustyp": "cafe",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "What makes an opera different from a play with music?",
+          "antwort": "In opera the story is sung (almost) all the way through."
+        },
+        {
+          "frage": "What does the Italian word “opera” actually mean?",
+          "antwort": "Simply “work”."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "How Opera Began",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Born in Florence",
+                "text": "Opera was born around 1600 in Florence: a circle of scholars and musicians, the “Camerata”, wanted to revive ancient Greek drama. The first great masterpiece of the genre is considered to be Claudio Monteverdi’s “L’Orfeo”, first performed in Mantua in 1607."
+              },
+              {
+                "ueberschrift": "Building blocks of opera",
+                "text": "The text of an opera is called the libretto (“little book”). In recitative the singing is close to speech and drives the plot forward; in an aria time stands still and a character expresses feelings. Bel canto (“beautiful singing”) is a singing style that values beauty of tone, legato and elaborate ornaments."
+              },
+              {
+                "ueberschrift": "Mozart and Rossini",
+                "text": "Mozart’s “The Magic Flute” (1791) is a Singspiel: sung numbers alternate with spoken dialogue. In it the Queen of the Night sings her vengeance aria up to a high F6. “The Marriage of Figaro” is based on a comedy by Beaumarchais – as is Gioachino Rossini’s “The Barber of Seville” (1816)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "In which city was opera born around 1600?",
+              "antwort": "In Florence",
+              "erklaerung": "The “Camerata” wanted to revive Greek drama.",
+              "falsch": [
+                "In Venice",
+                "In Rome",
+                "In Naples"
+              ]
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Which 1607 opera by Claudio Monteverdi is considered the genre’s first great masterpiece?",
+              "antwort": "“L’Orfeo”",
+              "falsch": [
+                "“L’Arianna”",
+                "“Il ritorno d’Ulisse in patria”",
+                "“L’incoronazione di Poppea”"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the text of an opera called?",
+              "antwort": "Libretto",
+              "erklaerung": "Italian for “little book”.",
+              "falsch": [
+                "Score",
+                "Overture",
+                "Programme"
+              ]
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "What is the speech-like singing that drives an opera’s plot called?",
+              "antwort": "Recitative",
+              "falsch": [
+                "Aria",
+                "Cavatina",
+                "Duet"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Which character in Mozart’s “The Magic Flute” sings up to a high F6?",
+              "antwort": "The Queen of the Night",
+              "erklaerung": "Her vengeance aria “Der Hölle Rache” is notoriously hard.",
+              "falsch": [
+                "Pamina",
+                "Papagena",
+                "The First Lady"
+              ]
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "To which genre does Mozart’s “The Magic Flute”, with its spoken dialogue, belong?",
+              "antwort": "Singspiel",
+              "falsch": [
+                "Opera seria",
+                "Opera buffa",
+                "Grand opéra"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Which Mozart opera is based on a comedy by Beaumarchais?",
+              "antwort": "“The Marriage of Figaro”",
+              "falsch": [
+                "“Così fan tutte”",
+                "“Don Giovanni”",
+                "“The Abduction from the Seraglio”"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Who composed the 1816 opera “The Barber of Seville”?",
+              "antwort": "Gioachino Rossini",
+              "erklaerung": "Here Figaro is still a barber – in Mozart he is already a valet.",
+              "falsch": [
+                "Gaetano Donizetti",
+                "Vincenzo Bellini",
+                "Domenico Cimarosa"
+              ]
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "What does “bel canto” mean?",
+              "antwort": "Beautiful singing with legato and ornaments",
+              "falsch": [
+                "Loud, dramatic half-spoken singing",
+                "Singing without instrumental accompaniment",
+                "Singing only in head voice"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Verdi, Wagner & Puccini",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Giuseppe Verdi",
+                "text": "Verdi’s “Nabucco” (1842) contains the Chorus of the Hebrew Slaves, “Va, pensiero”, which is almost a second anthem in Italy. “Aida”, set in ancient Egypt, was first performed in Cairo in 1871."
+              },
+              {
+                "ueberschrift": "Richard Wagner",
+                "text": "Wagner’s “Ring of the Nibelung” consists of four operas: “Das Rheingold”, “Die Walküre”, “Siegfried” and “Götterdämmerung”. Typical are leitmotifs – short musical ideas that stand for a character, an object or an idea. Wagner had his own festival theatre built in Bayreuth for his works, opening in 1876. The “Ride of the Valkyries” became world-famous through the film “Apocalypse Now”."
+              },
+              {
+                "ueberschrift": "Puccini and Bizet",
+                "text": "Giacomo Puccini’s “La Bohème” tells of poor artists in the Latin Quarter of Paris. His last opera, “Turandot”, contains the tenor aria “Nessun dorma”. Georges Bizet’s “Carmen” is set in Seville; the title character sings the famous “Habanera”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Which Verdi opera was first performed in Cairo in 1871?",
+              "antwort": "“Aida”",
+              "erklaerung": "It is set in ancient Egypt.",
+              "falsch": [
+                "“Otello”",
+                "“Rigoletto”",
+                "“Il trovatore”"
+              ]
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Which Verdi opera contains the Chorus of the Hebrew Slaves, “Va, pensiero”?",
+              "antwort": "“Nabucco”",
+              "falsch": [
+                "“Macbeth”",
+                "“Don Carlos”",
+                "“Falstaff”"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Which opera opens Wagner’s “Ring of the Nibelung”?",
+              "antwort": "“Das Rheingold”",
+              "erklaerung": "Wagner called it the “preliminary evening” to the three days that follow.",
+              "falsch": [
+                "“Die Walküre”",
+                "“Siegfried”",
+                "“Götterdämmerung”"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "What is a short musical idea that stands for a character or idea in Wagner called?",
+              "antwort": "Leitmotif",
+              "falsch": [
+                "Ostinato",
+                "Ritornello",
+                "Refrain"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "In which town did Wagner have his own festival theatre built?",
+              "antwort": "Bayreuth",
+              "erklaerung": "It opened in 1876 with the first complete “Ring”.",
+              "falsch": [
+                "Munich",
+                "Dresden",
+                "Weimar"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Which piece by Wagner became world-famous through the film “Apocalypse Now”?",
+              "antwort": "The “Ride of the Valkyries”",
+              "falsch": [
+                "The “Bridal Chorus”",
+                "The “Pilgrims’ Chorus”",
+                "“Isolde’s Liebestod”"
+              ]
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "In which Puccini opera is the aria “Nessun dorma” sung?",
+              "antwort": "“Turandot”",
+              "erklaerung": "Puccini died before he could finish the opera.",
+              "falsch": [
+                "“Tosca”",
+                "“Madama Butterfly”",
+                "“Manon Lescaut”"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Which Puccini opera tells of poor artists in the Latin Quarter of Paris?",
+              "antwort": "“La Bohème”",
+              "falsch": [
+                "“Tosca”",
+                "“Gianni Schicchi”",
+                "“La fanciulla del West”"
+              ]
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "Which opera by Georges Bizet is set in Seville and contains the “Habanera”?",
+              "antwort": "“Carmen”",
+              "falsch": [
+                "“The Pearl Fishers”",
+                "“Faust”",
+                "“Manon”"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Operetta & Musicals",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Operetta",
+                "text": "Operetta is opera’s lighter, cheerful sister, with spoken dialogue. Jacques Offenbach’s “Orpheus in the Underworld” (1858) contains the famous cancan. In Johann Strauss II’s “Die Fledermaus” (1874) Dr Falke takes revenge for an old prank with an intrigue at a masked ball."
+              },
+              {
+                "ueberschrift": "Between theatre and musical",
+                "text": "Bertolt Brecht and Kurt Weill wrote “The Threepenny Opera” in 1928; it opens with “The Ballad of Mack the Knife”. Leonard Bernstein’s “West Side Story” (1957) moves “Romeo and Juliet” to New York’s Upper West Side. “My Fair Lady” is based on George Bernard Shaw’s “Pygmalion”: a professor teaches a flower girl refined English. “The Sound of Music” tells the story of the Trapp family in Salzburg."
+              },
+              {
+                "ueberschrift": "Big musicals",
+                "text": "Andrew Lloyd Webber’s “Cats” is based on T. S. Eliot’s poetry book “Old Possum’s Book of Practical Cats”. His “The Phantom of the Opera” is set in the Paris Opera. “Les Misérables”, after Victor Hugo’s novel, shows 19th-century France, with the June Rebellion of 1832 in Paris as its climax."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Which operetta by Jacques Offenbach contains the famous cancan?",
+              "antwort": "“Orpheus in the Underworld”",
+              "falsch": [
+                "“The Tales of Hoffmann”",
+                "“La Belle Hélène”",
+                "“The Grand Duchess of Gerolstein”"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "In which Johann Strauss operetta does Dr Falke take revenge at a masked ball?",
+              "antwort": "“Die Fledermaus”",
+              "erklaerung": "Falke has been nicknamed “the bat” since a masquerade prank.",
+              "falsch": [
+                "“A Night in Venice”",
+                "“The Gypsy Baron”",
+                "“Wiener Blut”"
+              ]
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Which work by Brecht and Weill opens with “The Ballad of Mack the Knife”?",
+              "antwort": "“The Threepenny Opera”",
+              "erklaerung": "It premiered in Berlin in 1928.",
+              "falsch": [
+                "“Rise and Fall of the City of Mahagonny”",
+                "“Happy End”",
+                "“The Seven Deadly Sins”"
+              ]
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Which Leonard Bernstein musical moves “Romeo and Juliet” to New York?",
+              "antwort": "“West Side Story”",
+              "falsch": [
+                "“Candide”",
+                "“On the Town”",
+                "“Wonderful Town”"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Which poet’s work is the basis of Andrew Lloyd Webber’s “Cats”?",
+              "antwort": "T. S. Eliot",
+              "erklaerung": "The source is his book “Old Possum’s Book of Practical Cats”.",
+              "falsch": [
+                "Rudyard Kipling",
+                "Lewis Carroll",
+                "Edward Lear"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Which musical based on Shaw’s “Pygmalion” is about a flower girl and a phonetics professor?",
+              "antwort": "“My Fair Lady”",
+              "falsch": [
+                "“Hello, Dolly!”",
+                "“Oliver!”",
+                "“Mary Poppins”"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Which musical after Victor Hugo builds to its climax in the Paris June Rebellion of 1832?",
+              "antwort": "“Les Misérables”",
+              "erklaerung": "At its centre is the former convict Jean Valjean.",
+              "falsch": [
+                "“The Hunchback of Notre Dame”",
+                "“Miss Saigon”",
+                "“Evita”"
+              ]
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Which Andrew Lloyd Webber musical is set in the Paris Opera?",
+              "antwort": "“The Phantom of the Opera”",
+              "falsch": [
+                "“Sunset Boulevard”",
+                "“Jesus Christ Superstar”",
+                "“Starlight Express”"
+              ]
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "Which musical tells the story of the Trapp family in Salzburg?",
+              "antwort": "“The Sound of Music”",
+              "falsch": [
+                "“Cabaret”",
+                "“Fiddler on the Roof”",
+                "“Elisabeth”"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Blues & Jazz",
+      "haustyp": "cafe",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Which region of the USA did the blues originally come from?",
+          "antwort": "The Deep South, especially the Mississippi Delta."
+        },
+        {
+          "frage": "Which city is considered the cradle of jazz?",
+          "antwort": "New Orleans, Louisiana."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "The Blues",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Where the blues comes from",
+                "text": "The blues emerged in the late 19th century among African Americans in the American South, especially in the Mississippi Delta. Its roots lie in work songs, the calls sung out in the fields (field hollers) and spirituals. Typical are the blue notes: slightly flattened thirds, fifths and sevenths that hover between major and minor."
+              },
+              {
+                "ueberschrift": "Form and playing style",
+                "text": "The most common pattern is the twelve-bar blues, built on three chords: the tonic, the subdominant and the dominant (degrees I, IV and V). A typical verse follows an AAB form: the first line is repeated and the third line answers it. Many Delta guitarists played slide guitar, gliding a bottleneck or a metal tube along the strings."
+              },
+              {
+                "ueberschrift": "Blues legends",
+                "text": "Legend has it that Robert Johnson sold his soul to the devil at a crossroads in exchange for his guitar skills. In the 1920s Bessie Smith was celebrated as the “Empress of the Blues”. Muddy Waters shaped the electric blues in Chicago, and the Rolling Stones named themselves after his song “Rollin' Stone”. B. B. King called his guitars “Lucille” – after a woman two men fought over in a dance hall in 1949, starting a fire."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "What are the slightly flattened notes that give the blues its typical sound called?",
+              "antwort": "Blue notes",
+              "falsch": [
+                "Ghost notes",
+                "Leading notes",
+                "Grace notes"
+              ],
+              "erklaerung": "Mainly the third, fifth and seventh are flattened."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Which three chords is the twelve-bar blues built on?",
+              "antwort": "Tonic, subdominant and dominant",
+              "falsch": [
+                "Tonic, mediant and leading note",
+                "Tonic, relative minor and dominant",
+                "Subdominant, dominant and tritone"
+              ],
+              "erklaerung": "Written as scale degrees: I, IV and V."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "What form does a typical blues verse have?",
+              "antwort": "AAB – line one is repeated, line three answers",
+              "falsch": [
+                "ABAB – two pairs of lines alternate",
+                "ABC – three different lines, no repetition",
+                "ABA – the first line returns at the end"
+              ]
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Which singing traditions did the blues grow out of, among others?",
+              "antwort": "Work songs, field hollers and spirituals",
+              "falsch": [
+                "Minnesang, madrigals and chorales",
+                "Sea shanties, yodels and street ballads",
+                "Polkas, waltzes and Irish ballads"
+              ]
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the playing style called in which a bottleneck or metal tube glides along the guitar strings?",
+              "antwort": "Slide guitar (bottleneck)",
+              "falsch": [
+                "Fingerpicking",
+                "Tapping",
+                "Palm muting"
+              ]
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Which blues musician is said to have sold his soul to the devil at a crossroads?",
+              "antwort": "Robert Johnson",
+              "falsch": [
+                "Lead Belly",
+                "John Lee Hooker",
+                "Howlin' Wolf"
+              ],
+              "erklaerung": "Johnson died in 1938 aged only 27 – the myth lives on in his song “Cross Road Blues”."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Which singer was celebrated in the 1920s as the “Empress of the Blues”?",
+              "antwort": "Bessie Smith",
+              "falsch": [
+                "Mahalia Jackson",
+                "Ella Fitzgerald",
+                "Aretha Franklin"
+              ]
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Which Chicago blues musician gave the Rolling Stones their name with his song “Rollin' Stone”?",
+              "antwort": "Muddy Waters",
+              "falsch": [
+                "Willie Dixon",
+                "Bo Diddley",
+                "Little Walter"
+              ],
+              "erklaerung": "He is regarded as the father of Chicago electric blues."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "Which blues guitarist named his guitars “Lucille”?",
+              "antwort": "B. B. King",
+              "falsch": [
+                "Freddie King",
+                "Buddy Guy",
+                "T-Bone Walker"
+              ],
+              "erklaerung": "As King told it, two men fought over a woman named Lucille in a dance hall in 1949 and started a fire – King rescued his guitar from the flames."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Jazz: New Orleans to Swing",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Beginnings in New Orleans",
+                "text": "Around 1900, blues, ragtime, brass-band marches and Creole traditions merged into jazz in New Orleans. Many early musicians played in Storyville, the city's entertainment and red-light district, which was closed in 1917. In the same year the Original Dixieland Jass Band made the first jazz record."
+              },
+              {
+                "ueberschrift": "Louis Armstrong",
+                "text": "Trumpeter and singer Louis Armstrong, nicknamed “Satchmo”, turned the soloist into the star of jazz. With “Heebie Jeebies” (1926) he popularised scat singing, in which wordless syllables are sung instead of lyrics."
+              },
+              {
+                "ueberschrift": "The swing era",
+                "text": "In the 1930s and 1940s big bands were the pop music of their day. Clarinettist Benny Goodman was called the “King of Swing”; his 1938 concert at New York's Carnegie Hall became legendary. From 1927 Duke Ellington and his orchestra defined the sound of the Cotton Club in Harlem. Glenn Miller (“In the Mood”) vanished without trace on a flight over the English Channel in 1944."
+              },
+              {
+                "ueberschrift": "A voice against injustice",
+                "text": "In 1939 Billie Holiday sang “Strange Fruit”, a harrowing song against the lynching of Black Americans in the South. The lyrics were written by the New York teacher Abel Meeropol."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "What was the name of the New Orleans entertainment district where many early jazz musicians played?",
+              "antwort": "Storyville",
+              "falsch": [
+                "Harlem",
+                "Beale Street",
+                "Tin Pan Alley"
+              ]
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "Which band made the first jazz record in 1917?",
+              "antwort": "Original Dixieland Jass Band",
+              "falsch": [
+                "King Oliver's Creole Jazz Band",
+                "Louis Armstrong and His Hot Five",
+                "Jelly Roll Morton's Red Hot Peppers"
+              ],
+              "erklaerung": "The white band still spelled jazz “jass” at the time."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Under which nickname did Louis Armstrong become world-famous?",
+              "antwort": "Satchmo",
+              "falsch": [
+                "Bird",
+                "Dizzy",
+                "Prez"
+              ],
+              "erklaerung": "The name is usually traced back to “satchel mouth”."
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "What is the jazz singing style using wordless syllables instead of lyrics called?",
+              "antwort": "Scat singing",
+              "falsch": [
+                "Vocalese",
+                "Beatboxing",
+                "Spoken word"
+              ],
+              "erklaerung": "Louis Armstrong popularised it in 1926 with “Heebie Jeebies”."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Which clarinettist and bandleader was called the “King of Swing”?",
+              "antwort": "Benny Goodman",
+              "falsch": [
+                "Artie Shaw",
+                "Woody Herman",
+                "Tommy Dorsey"
+              ],
+              "erklaerung": "His 1938 Carnegie Hall concert made jazz respectable in the concert world."
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Which bandleader and his orchestra defined the Cotton Club in Harlem from 1927?",
+              "antwort": "Duke Ellington",
+              "falsch": [
+                "Count Basie",
+                "Fletcher Henderson",
+                "Chick Webb"
+              ]
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Which big-band leader disappeared on a flight over the English Channel in 1944?",
+              "antwort": "Glenn Miller",
+              "falsch": [
+                "Tommy Dorsey",
+                "Artie Shaw",
+                "Harry James"
+              ],
+              "erklaerung": "His best-known hit is “In the Mood”."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Which singer made “Strange Fruit”, a song against lynching in the American South, famous in 1939?",
+              "antwort": "Billie Holiday",
+              "falsch": [
+                "Ella Fitzgerald",
+                "Sarah Vaughan",
+                "Dinah Washington"
+              ],
+              "erklaerung": "The lyrics were written by the teacher Abel Meeropol."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Modern Jazz",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Bebop",
+                "text": "In the 1940s bebop was born in New York clubs: breakneck tempos, complex harmonies and virtuoso solos – music for listening rather than dancing. Its pioneers were saxophonist Charlie Parker, nicknamed “Bird”, and trumpeter Dizzy Gillespie. Gillespie's trumpet had an upturned bell – the shape came from an accident at a party in 1953, but he liked the sound."
+              },
+              {
+                "ueberschrift": "Modal, spiritual, odd-metre",
+                "text": "Miles Davis's album “Kind of Blue” (1959), which opens with “So What”, became a landmark of modal jazz: instead of fast chord changes, the players improvise at length over a single scale. John Coltrane recorded the spiritual suite “A Love Supreme” in 1964. “Take Five” by the Dave Brubeck Quartet, composed by saxophonist Paul Desmond, is in unusual 5/4 time."
+              },
+              {
+                "ueberschrift": "Freedom and electricity",
+                "text": "With his album “Free Jazz”, Ornette Coleman gave a whole movement its name – a movement that abandoned fixed harmonies and forms. Around 1970 Miles Davis's “Bitches Brew” combined jazz with rock and electric instruments – the start of fusion, also called jazz rock."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Which jazz style emerged in the 1940s with breakneck tempos, complex harmonies and virtuoso solos?",
+              "antwort": "Bebop",
+              "falsch": [
+                "Dixieland",
+                "Ragtime",
+                "Bossa nova"
+              ]
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Which saxophonist and bebop pioneer was nicknamed “Bird”?",
+              "antwort": "Charlie Parker",
+              "falsch": [
+                "Sonny Rollins",
+                "Lester Young",
+                "Cannonball Adderley"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Which bebop trumpeter played a trumpet with an upturned bell?",
+              "antwort": "Dizzy Gillespie",
+              "falsch": [
+                "Chet Baker",
+                "Clifford Brown",
+                "Freddie Hubbard"
+              ],
+              "erklaerung": "The shape came from an accident in 1953 – he liked the sound."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Which 1959 Miles Davis album opens with the track “So What”?",
+              "antwort": "“Kind of Blue”",
+              "falsch": [
+                "“Time Out”",
+                "“Giant Steps”",
+                "“Mingus Ah Um”"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "What is the jazz style called that improvises at length over a single scale instead of fast chord changes?",
+              "antwort": "Modal jazz",
+              "falsch": [
+                "Hard bop",
+                "Cool jazz",
+                "Latin jazz"
+              ]
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Which saxophonist recorded the spiritual suite “A Love Supreme” in 1964?",
+              "antwort": "John Coltrane",
+              "falsch": [
+                "Stan Getz",
+                "Wayne Shorter",
+                "Dexter Gordon"
+              ]
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "In which unusual time signature is “Take Five” by the Dave Brubeck Quartet written?",
+              "antwort": "In 5/4 time",
+              "falsch": [
+                "In 7/8 time",
+                "In 3/4 time",
+                "In 6/8 time"
+              ],
+              "erklaerung": "The piece was composed by saxophonist Paul Desmond."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Which saxophonist's album “Free Jazz” gave a whole movement its name?",
+              "antwort": "Ornette Coleman",
+              "falsch": [
+                "Albert Ayler",
+                "Archie Shepp",
+                "Pharoah Sanders"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "What is the blend of jazz with rock and electric instruments that emerged around 1970 called?",
+              "antwort": "Fusion (jazz rock)",
+              "falsch": [
+                "Bossa nova",
+                "Acid jazz",
+                "West Coast jazz"
+              ],
+              "erklaerung": "A key album is Miles Davis's “Bitches Brew”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Rock & Pop",
+      "haustyp": "studiohaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Which style of the 1950s blended rhythm and blues with country music?",
+          "antwort": "Rock 'n' roll."
+        },
+        {
+          "frage": "Which English city did the Beatles come from?",
+          "antwort": "Liverpool."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Rock 'n' Roll & the Sixties",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Rock 'n' roll",
+                "text": "In the early 1950s the radio DJ Alan Freed popularised the term “rock 'n' roll” in Cleveland. Elvis Presley recorded his first singles at Sun Records in Memphis in 1954 and became the “King of Rock 'n' Roll”. Chuck Berry wrote “Johnny B. Goode” and hopped across the stage in his “duckwalk”."
+              },
+              {
+                "ueberschrift": "The Day the Music Died",
+                "text": "On 3 February 1959 Buddy Holly (known for his distinctive horn-rimmed glasses), Ritchie Valens and The Big Bopper died in a plane crash in Iowa. Don McLean later called it “the day the music died” in his song “American Pie”."
+              },
+              {
+                "ueberschrift": "Beatles, Stones and the British Invasion",
+                "text": "Before they were famous, the Beatles spent months from 1960 onwards playing clubs around Hamburg's Reeperbahn, often for many hours a night. From 1964 they and many other British bands conquered the US charts – the “British Invasion”. “Sgt. Pepper's Lonely Hearts Club Band” (1967) is regarded as an early concept album. Since 1971 the Rolling Stones have used a stuck-out tongue as their logo."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Which US radio DJ popularised the term “rock 'n' roll” in the early 1950s?",
+              "antwort": "Alan Freed",
+              "falsch": [
+                "Dick Clark",
+                "Wolfman Jack",
+                "Casey Kasem"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "At which Memphis record label did Elvis Presley record his first singles in 1954?",
+              "antwort": "Sun Records",
+              "falsch": [
+                "Chess Records",
+                "Stax Records",
+                "Atlantic Records"
+              ],
+              "erklaerung": "The label was founded by producer Sam Phillips."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Which guitarist and singer wrote “Johnny B. Goode” and became known for his “duckwalk”?",
+              "antwort": "Chuck Berry",
+              "falsch": [
+                "Little Richard",
+                "Bo Diddley",
+                "Jerry Lee Lewis"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Which rock 'n' roll star with distinctive horn-rimmed glasses died in 1959 in the crash known as “The Day the Music Died”?",
+              "antwort": "Buddy Holly",
+              "falsch": [
+                "Eddie Cochran",
+                "Roy Orbison",
+                "Jerry Lee Lewis"
+              ],
+              "erklaerung": "Don McLean coined the phrase in his song “American Pie”."
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "In which German city did the Beatles play clubs for months from 1960 onwards?",
+              "antwort": "Hamburg",
+              "falsch": [
+                "Berlin",
+                "Cologne",
+                "Frankfurt"
+              ],
+              "erklaerung": "Around the Reeperbahn they often played for many hours a night."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "What is the wave of British bands that conquered the US charts from 1964 called?",
+              "antwort": "The British Invasion",
+              "falsch": [
+                "Britpop",
+                "Swinging London",
+                "Cool Britannia"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Which 1967 Beatles album is regarded as an early concept album?",
+              "antwort": "“Sgt. Pepper's Lonely Hearts Club Band”",
+              "falsch": [
+                "“Abbey Road”",
+                "“Revolver”",
+                "“Let It Be”"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Which band has used a stuck-out tongue as its logo since 1971?",
+              "antwort": "The Rolling Stones",
+              "falsch": [
+                "The Who",
+                "The Kinks",
+                "The Animals"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Rock Gets Loud",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Guitar heroes",
+                "text": "At the 1967 Monterey Pop Festival Jimi Hendrix set his guitar on fire on stage. He died in 1970 aged only 27 – like Janis Joplin, Jim Morrison and later Kurt Cobain and Amy Winehouse. This group of stars who died young is known as the “27 Club”. Led Zeppelin released “Stairway to Heaven” in 1971."
+              },
+              {
+                "ueberschrift": "Metal, prisms and rock opera",
+                "text": "Black Sabbath from Birmingham, with singer Ozzy Osbourne, are regarded as the founders of heavy metal. In 1973 Pink Floyd put a prism splitting light into rainbow colours on the cover of “The Dark Side of the Moon”. In 1975 Queen released the almost six-minute single “Bohemian Rhapsody”, which combines ballad, operatic passages and hard rock."
+              },
+              {
+                "ueberschrift": "Punk and grunge",
+                "text": "In 1977 the Sex Pistols provoked the nation with “God Save the Queen” during the Queen's Silver Jubilee and made punk famous worldwide. In the early 1990s grunge from the Seattle music scene took the world by storm, with bands such as Nirvana (“Smells Like Teen Spirit”), Pearl Jam and Soundgarden."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Which guitarist set his guitar on fire at the 1967 Monterey Pop Festival?",
+              "antwort": "Jimi Hendrix",
+              "falsch": [
+                "Eric Clapton",
+                "Jimmy Page",
+                "Carlos Santana"
+              ]
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "What is the group of music stars such as Jimi Hendrix, Janis Joplin, Jim Morrison and Kurt Cobain, who all died at the same young age, called?",
+              "antwort": "The 27 Club",
+              "falsch": [
+                "The 25 Club",
+                "The 30 Club",
+                "The 33 Club"
+              ],
+              "erklaerung": "Amy Winehouse also died aged 27, in 2011."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Which band released “Stairway to Heaven” in 1971?",
+              "antwort": "Led Zeppelin",
+              "falsch": [
+                "Deep Purple",
+                "The Doors",
+                "Uriah Heep"
+              ]
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Which Birmingham band with singer Ozzy Osbourne is regarded as the founder of heavy metal?",
+              "antwort": "Black Sabbath",
+              "falsch": [
+                "Iron Maiden",
+                "Judas Priest",
+                "Motörhead"
+              ]
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Which 1973 Pink Floyd album has a prism splitting light into colours on its cover?",
+              "antwort": "“The Dark Side of the Moon”",
+              "falsch": [
+                "“The Wall”",
+                "“Wish You Were Here”",
+                "“Animals”"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Which band released the almost six-minute single “Bohemian Rhapsody” in 1975?",
+              "antwort": "Queen",
+              "falsch": [
+                "Genesis",
+                "Supertramp",
+                "Electric Light Orchestra"
+              ],
+              "erklaerung": "The song combines ballad, operatic passages and hard rock."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Which punk band provoked the nation with “God Save the Queen” during the Queen's 1977 Silver Jubilee?",
+              "antwort": "The Sex Pistols",
+              "falsch": [
+                "The Clash",
+                "The Damned",
+                "The Ramones"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Which city is associated with the grunge wave of the early 1990s?",
+              "antwort": "Seattle",
+              "falsch": [
+                "Portland",
+                "Los Angeles",
+                "Detroit"
+              ],
+              "erklaerung": "The scene there produced Nirvana, Pearl Jam and Soundgarden."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Pop Icons",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Soul, moonwalk and Purple Rain",
+                "text": "In 1959 Berry Gordy founded the Motown label in Detroit, which brought Black music into the mainstream with the Supremes, Stevie Wonder and the Jackson 5. In 1983, performing “Billie Jean” on the TV special “Motown 25”, Michael Jackson showed the moonwalk to an audience of millions for the first time and made it world-famous. Prince from Minneapolis released both the album and the film “Purple Rain” in 1984."
+              },
+              {
+                "ueberschrift": "Alter egos and stage names",
+                "text": "From 1972 David Bowie played the stage character Ziggy Stardust. Many stars perform under stage names: Elton John was born Reginald Dwight and put his new name together from those of two bandmates. Madonna is often called the “Queen of Pop” for her long career full of reinventions."
+              },
+              {
+                "ueberschrift": "ABBA and music television",
+                "text": "The band name ABBA is made up of the initials of the first names Agnetha, Björn, Benny and Anni-Frid. On 1 August 1981 the music channel MTV went on air in the USA – fittingly with the video “Video Killed the Radio Star” by The Buggles."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "What is the soul label that Berry Gordy founded in Detroit in 1959 called?",
+              "antwort": "Motown",
+              "falsch": [
+                "Stax",
+                "Atlantic",
+                "Philadelphia International"
+              ],
+              "erklaerung": "The name is short for “Motor Town”, the nickname of the car city Detroit."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Which dance move did Michael Jackson make world-famous on the 1983 TV special “Motown 25” during “Billie Jean”?",
+              "antwort": "The moonwalk",
+              "falsch": [
+                "The robot",
+                "The running man",
+                "The twist"
+              ]
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Which musician from Minneapolis released the album and film “Purple Rain” in 1984?",
+              "antwort": "Prince",
+              "falsch": [
+                "Stevie Wonder",
+                "Lionel Richie",
+                "Rick James"
+              ]
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Which stage character did David Bowie play from 1972?",
+              "antwort": "Ziggy Stardust",
+              "falsch": [
+                "Sasha Fierce",
+                "Slim Shady",
+                "Captain Fantastic"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "What was Elton John's birth name?",
+              "antwort": "Reginald Dwight",
+              "falsch": [
+                "Farrokh Bulsara",
+                "Gordon Sumner",
+                "David Jones"
+              ],
+              "erklaerung": "He put his stage name together from the names of two bandmates."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Which singer is often called the “Queen of Pop”?",
+              "antwort": "Madonna",
+              "falsch": [
+                "Whitney Houston",
+                "Cyndi Lauper",
+                "Tina Turner"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "What do the four letters of the band name ABBA stand for?",
+              "antwort": "The first names of the four members",
+              "falsch": [
+                "The surnames of the four members",
+                "The birthplaces of the four members",
+                "The first names of their four children"
+              ],
+              "erklaerung": "Agnetha, Björn, Benny and Anni-Frid."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Which music video did MTV open with on 1 August 1981?",
+              "antwort": "“Video Killed the Radio Star”",
+              "falsch": [
+                "“Thriller”",
+                "“Take On Me”",
+                "“Bohemian Rhapsody”"
+              ],
+              "erklaerung": "Performed by The Buggles – a song about the end of the radio age."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Hip-Hop & Electronic",
+      "haustyp": "labor",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "In which borough of New York did hip-hop emerge in the 1970s?",
+          "antwort": "The Bronx."
+        },
+        {
+          "frage": "What is a synthesizer?",
+          "antwort": "An instrument that generates sounds electronically."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "How Hip-Hop Began",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "A party in the Bronx",
+                "text": "On 11 August 1973 the Jamaican-born DJ Kool Herc played at a party in the Bronx – the date is regarded as the birth of hip-hop. He stretched out the break, the purely rhythmic drum section of a funk song, by playing two copies of the same record alternately. A little later Grand Wizzard Theodore invented scratching, in which a record is moved rhythmically back and forth."
+              },
+              {
+                "ueberschrift": "Four elements",
+                "text": "Hip-hop culture is classically said to have four elements: rap (MCing), DJing, breakdancing and graffiti. In 1982 Afrika Bambaataa combined rap with electronic sounds in “Planet Rock”, borrowing melodies from the German band Kraftwerk."
+              },
+              {
+                "ueberschrift": "First hits",
+                "text": "In 1979 the Sugarhill Gang released “Rapper's Delight”, regarded as the first big rap hit; it was not quite the very first rap record – the Fatback Band's “King Tim III” came out shortly before. In 1982 Grandmaster Flash and the Furious Five brought socially critical lyrics about life in the ghetto into rap with “The Message”. In 1986 Run-DMC re-recorded “Walk This Way” together with the rock band Aerosmith, building a bridge to rock audiences."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Which DJ is regarded as the founder of hip-hop thanks to his party in the Bronx in August 1973?",
+              "antwort": "DJ Kool Herc",
+              "falsch": [
+                "Kurtis Blow",
+                "DJ Jazzy Jeff",
+                "DJ Premier"
+              ],
+              "erklaerung": "He came from Jamaica and brought its sound-system culture with him."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the purely rhythmic drum section of a funk song that Kool Herc stretched out with two turntables called?",
+              "antwort": "The break (breakbeat)",
+              "falsch": [
+                "The hook",
+                "The bridge",
+                "The outro"
+              ],
+              "erklaerung": "The “b-boys” danced to these sections – hence the name breakdancing."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the DJ technique of moving a record rhythmically back and forth called?",
+              "antwort": "Scratching",
+              "falsch": [
+                "Beatmatching",
+                "Looping",
+                "Pitching"
+              ],
+              "erklaerung": "Grand Wizzard Theodore is credited with inventing it."
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Which four elements are classically counted as part of hip-hop culture?",
+              "antwort": "Rap, DJing, breakdancing and graffiti",
+              "falsch": [
+                "Rap, beatboxing, skateboarding and fashion",
+                "Rap, singing, basketball and graffiti",
+                "Rap, DJing, streetwear and film"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Which group released “Rapper's Delight” in 1979, the song regarded as the first big rap hit?",
+              "antwort": "The Sugarhill Gang",
+              "falsch": [
+                "The Fatback Band",
+                "The Beastie Boys",
+                "Public Enemy"
+              ],
+              "erklaerung": "It was not quite the very first rap record – the Fatback Band's “King Tim III” came out shortly before."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Which group brought socially critical lyrics into rap in 1982 with “The Message”?",
+              "antwort": "Grandmaster Flash and the Furious Five",
+              "falsch": [
+                "A Tribe Called Quest",
+                "De La Soul",
+                "Boogie Down Productions"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Which rap group re-recorded “Walk This Way” together with Aerosmith in 1986?",
+              "antwort": "Run-DMC",
+              "falsch": [
+                "The Beastie Boys",
+                "Eric B. & Rakim",
+                "Salt-N-Pepa"
+              ]
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Melodies by which German band did Afrika Bambaataa borrow for “Planet Rock” in 1982?",
+              "antwort": "Kraftwerk",
+              "falsch": [
+                "Tangerine Dream",
+                "Can",
+                "Neu!"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Big Names in Rap",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "West Coast and East Coast",
+                "text": "In the late 1980s the group N.W.A, with Dr. Dre, Ice Cube and Eazy-E, came out of Compton near Los Angeles and shaped gangsta rap. In the 1990s a rivalry between West Coast and East Coast rappers split the scene; Tupac Shakur, the star of the West Coast, was shot dead in Las Vegas in 1996. In New York the Wu-Tang Clan formed on Staten Island, named after a kung fu film."
+              },
+              {
+                "ueberschrift": "Names and prizes",
+                "text": "Eminem's real name is Marshall Mathers – his initials M & M became his stage name. In 2018 Kendrick Lamar won the Pulitzer Prize for Music for his album “DAMN.”, the first winner from outside classical music and jazz."
+              },
+              {
+                "ueberschrift": "The craft",
+                "text": "MC stands for “Master of Ceremonies” – originally the host who gets the crowd going. Beatboxing means imitating drum and drum-machine sounds with your mouth and voice. Sampling means using snippets of other people's recordings in a new track."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Which group from Compton with Dr. Dre, Ice Cube and Eazy-E shaped gangsta rap?",
+              "antwort": "N.W.A",
+              "falsch": [
+                "Cypress Hill",
+                "Public Enemy",
+                "Geto Boys"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Which West Coast rapper was shot dead in Las Vegas in 1996?",
+              "antwort": "Tupac Shakur",
+              "falsch": [
+                "Nate Dogg",
+                "Eazy-E",
+                "Snoop Dogg"
+              ]
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Which rap collective from Staten Island named itself after a kung fu film?",
+              "antwort": "The Wu-Tang Clan",
+              "falsch": [
+                "Mobb Deep",
+                "Gang Starr",
+                "Boot Camp Clik"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "What is Eminem's real name?",
+              "antwort": "Marshall Mathers",
+              "falsch": [
+                "Curtis Jackson",
+                "Shawn Carter",
+                "Calvin Broadus"
+              ],
+              "erklaerung": "His initials M & M became his stage name."
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Which rapper won the Pulitzer Prize for Music in 2018?",
+              "antwort": "Kendrick Lamar",
+              "falsch": [
+                "Kanye West",
+                "Jay-Z",
+                "Drake"
+              ],
+              "erklaerung": "He was the first winner from outside classical music and jazz."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "What does the abbreviation MC stand for in hip-hop?",
+              "antwort": "Master of Ceremonies",
+              "falsch": [
+                "Music Creator",
+                "Mix Commander",
+                "Main Character"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "What is imitating drum sounds with your mouth and voice called?",
+              "antwort": "Beatboxing",
+              "falsch": [
+                "Scat",
+                "Toasting",
+                "Vocoding"
+              ]
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "What is using snippets of other people's recordings in a new track called?",
+              "antwort": "Sampling",
+              "falsch": [
+                "Remastering",
+                "Dubbing",
+                "Covering"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Electronic Music",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The machines",
+                "text": "In the 1960s the US engineer Robert Moog developed one of the first commercially successful synthesizers. Roland's TR-808 drum machine (1980) shaped hip-hop and electro with its deep, booming bass. The small TB-303 bass synthesizer provided the squelchy lines that define the sound of acid house."
+              },
+              {
+                "ueberschrift": "House and techno",
+                "text": "House emerged in Chicago in the early 1980s; the name goes back to the club The Warehouse, where Frankie Knuckles was the DJ – he is called the “Godfather of House”. In the mid-1980s techno emerged in Detroit, shaped by Juan Atkins, Derrick May and Kevin Saunderson, the “Belleville Three”."
+              },
+              {
+                "ueberschrift": "Stars, effects and tempo",
+                "text": "The French duo Daft Punk became world-famous with their robot helmets. Cher's “Believe” (1998) made Auto-Tune famous as a clearly audible vocal effect. The tempo of a track is measured in BPM (beats per minute); house usually runs at about 120 to 130 BPM."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Which US engineer developed one of the first commercially successful synthesizers in the 1960s?",
+              "antwort": "Robert Moog",
+              "falsch": [
+                "Les Paul",
+                "Leo Fender",
+                "Ray Kurzweil"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Which 1980 Roland drum machine shaped hip-hop and electro?",
+              "antwort": "The TR-808",
+              "falsch": [
+                "The TB-303",
+                "The LinnDrum",
+                "The MPC60"
+              ],
+              "erklaerung": "Insiders simply call it “the 808”."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Which style of music was shaped by the squelchy TB-303 bass synthesizer?",
+              "antwort": "Acid house",
+              "falsch": [
+                "Eurodance",
+                "Dubstep",
+                "Drum and bass"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Which Chicago club gave house music its name?",
+              "antwort": "The Warehouse",
+              "falsch": [
+                "Studio 54",
+                "Paradise Garage",
+                "The Haçienda"
+              ]
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Which DJ is called the “Godfather of House”?",
+              "antwort": "Frankie Knuckles",
+              "falsch": [
+                "Larry Levan",
+                "Giorgio Moroder",
+                "Carl Cox"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "In which US city did techno emerge in the mid-1980s?",
+              "antwort": "Detroit",
+              "falsch": [
+                "Chicago",
+                "New York",
+                "Miami"
+              ],
+              "erklaerung": "The pioneers Juan Atkins, Derrick May and Kevin Saunderson are known as the “Belleville Three”."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Which French duo became world-famous with their robot helmets?",
+              "antwort": "Daft Punk",
+              "falsch": [
+                "Justice",
+                "Air",
+                "Cassius"
+              ]
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Which vocal effect became world-famous through Cher's “Believe” (1998)?",
+              "antwort": "Auto-Tune",
+              "falsch": [
+                "Talk box",
+                "Flanger",
+                "Reverb"
+              ],
+              "erklaerung": "Auto-Tune was actually designed to correct off-key notes inconspicuously."
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "rechnung",
+              "frage": "A house track runs at 125 BPM (beats per minute). How many beats are there in 4 minutes?",
+              "antwort": "125 × 4 = 500 beats",
+              "ergebnis": 500,
+              "einheit": "beats"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Music from Germany",
+      "haustyp": "bibliothek",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Which band from Düsseldorf is regarded as a pioneer of electronic pop music?",
+          "antwort": "Kraftwerk."
+        },
+        {
+          "frage": "What is the German pop wave of the early 1980s called?",
+          "antwort": "Neue Deutsche Welle (NDW) – the “German New Wave”."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Krautrock & Electronics",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Krautrock",
+                "text": "Around 1970 West Germany produced experimental rock music that the British music press dubbed “Krautrock” (“Kraut” being an old English nickname for Germans); for the electronic strand the term “kosmische Musik” (cosmic music) was also used. In Cologne, Holger Czukay and Irmin Schmidt – both students of the avant-garde composer Karlheinz Stockhausen – co-founded the band Can. Neu! shaped the steady, driving drumbeat known as “motorik”. In Berlin, Tangerine Dream, led by Edgar Froese, created the synthesizer soundscapes of the “Berlin School”."
+              },
+              {
+                "ueberschrift": "Kraftwerk",
+                "text": "Ralf Hütter and Florian Schneider founded the band Kraftwerk (German for “power station”) in Düsseldorf in 1970. Their album “Autobahn” (1974), whose title track runs for more than 20 minutes, brought them their international breakthrough. Later they performed as “man-machines” and influenced synth-pop, techno and hip-hop."
+              },
+              {
+                "ueberschrift": "Bowie in Berlin, Moroder in Munich",
+                "text": "In 1977 David Bowie recorded the album “Heroes” at the Hansa Studios near the Berlin Wall. Also in 1977, the South Tyrolean producer Giorgio Moroder made “I Feel Love” with Donna Summer in Munich – a disco hit played almost entirely on synthesizers."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "What did the British music press call the experimental German rock music of around 1970?",
+              "antwort": "Krautrock",
+              "falsch": [
+                "Teutonic rock",
+                "Ostrock",
+                "Schlager rock"
+              ],
+              "erklaerung": "For the electronic strand, such as Tangerine Dream, the term “kosmische Musik” (cosmic music) was also used."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Which Cologne band was co-founded by two students of the composer Karlheinz Stockhausen?",
+              "antwort": "Can",
+              "falsch": [
+                "Faust",
+                "Amon Düül II",
+                "Popol Vuh"
+              ]
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the steady, driving drumbeat mainly associated with the band Neu! called?",
+              "antwort": "Motorik",
+              "falsch": [
+                "Shuffle",
+                "Half-time",
+                "Breakbeat"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Which Berlin band led by Edgar Froese shaped the “Berlin School” with synthesizer soundscapes?",
+              "antwort": "Tangerine Dream",
+              "falsch": [
+                "Popol Vuh",
+                "Faust",
+                "Amon Düül II"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Who founded the band Kraftwerk in Düsseldorf in 1970?",
+              "antwort": "Ralf Hütter and Florian Schneider",
+              "falsch": [
+                "Holger Czukay and Irmin Schmidt",
+                "Dieter Moebius and Hans-Joachim Roedelius",
+                "Klaus Schulze and Conrad Schnitzler"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Which album brought Kraftwerk their international breakthrough in 1974?",
+              "antwort": "“Autobahn”",
+              "falsch": [
+                "“The Man-Machine”",
+                "“Radio-Activity”",
+                "“Computer World”"
+              ],
+              "erklaerung": "The title track runs for more than 20 minutes."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "At which Berlin recording studio near the Wall did David Bowie record “Heroes” in 1977?",
+              "antwort": "The Hansa Studios",
+              "falsch": [
+                "The Abbey Road Studios",
+                "Conny's Studio",
+                "The Funkhaus Nalepastraße"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "In which city did Giorgio Moroder produce the synthesizer hit “I Feel Love” with Donna Summer in 1977?",
+              "antwort": "Munich",
+              "falsch": [
+                "Berlin",
+                "Hamburg",
+                "Cologne"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "From NDW to German Rap",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Neue Deutsche Welle",
+                "text": "In the early 1980s the Neue Deutsche Welle (NDW, “German New Wave”) took the charts by storm with German-language lyrics. Nena scored a worldwide hit with “99 Luftballons” (1983), also released in English as “99 Red Balloons”. The band Trio, from the village of Großenkneten in Lower Saxony, became internationally known in 1982 with the minimalist “Da Da Da”. Peter Schilling's “Major Tom (völlig losgelöst)” refers to David Bowie's “Space Oddity”."
+              },
+              {
+                "ueberschrift": "German-language rock poets",
+                "text": "Herbert Grönemeyer named his 1984 breakthrough album after the city where he grew up: “4630 Bochum” – including the old postcode. In 1983 Udo Lindenberg's “Sonderzug nach Pankow” (“Special Train to Pankow”) asked East German leader Erich Honecker to let him play in the GDR; the tune is borrowed from “Chattanooga Choo Choo”. In 1986 the Austrian Falco reached number 1 in the US charts with “Rock Me Amadeus” – a rare exception for a German-language song."
+              },
+              {
+                "ueberschrift": "Punk, rap and hardness",
+                "text": "The punk band Die Toten Hosen comes from Düsseldorf, their rivals Die Ärzte from Berlin. In 1992 Die Fantastischen Vier (“The Fantastic Four”) from Stuttgart took German-language rap into the charts with “Die da!?!”. Heavy rock music with German lyrics, as played by Rammstein, is called Neue Deutsche Härte (“New German Hardness”)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Which singer scored a worldwide hit with “99 Luftballons” (1983)?",
+              "antwort": "Nena",
+              "falsch": [
+                "Nina Hagen",
+                "Annette Humpe",
+                "Ina Deter"
+              ],
+              "erklaerung": "The song is about balloons that accidentally trigger a war."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Which band from the village of Großenkneten became internationally known in 1982 with “Da Da Da”?",
+              "antwort": "Trio",
+              "falsch": [
+                "Ideal",
+                "Extrabreit",
+                "Spliff"
+              ]
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Which Bowie song does Peter Schilling's German New Wave hit “Major Tom (völlig losgelöst)” refer to?",
+              "antwort": "“Space Oddity”",
+              "falsch": [
+                "“Starman”",
+                "“Heroes”",
+                "“Life on Mars?”"
+              ]
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Which city did Herbert Grönemeyer name his 1984 breakthrough album after?",
+              "antwort": "Bochum",
+              "falsch": [
+                "Dortmund",
+                "Essen",
+                "Gelsenkirchen"
+              ],
+              "erklaerung": "The title “4630 Bochum” includes the city's old postcode."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Who, in the 1983 song “Sonderzug nach Pankow”, asked Erich Honecker for permission to play in East Germany?",
+              "antwort": "Udo Lindenberg",
+              "falsch": [
+                "Marius Müller-Westernhagen",
+                "Peter Maffay",
+                "Wolfgang Niedecken"
+              ],
+              "erklaerung": "The tune is borrowed from the swing classic “Chattanooga Choo Choo”."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Which Austrian reached number 1 in the US charts in 1986 with “Rock Me Amadeus”?",
+              "antwort": "Falco",
+              "falsch": [
+                "Rainhard Fendrich",
+                "Wolfgang Ambros",
+                "Udo Jürgens"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Which city does the punk band Die Toten Hosen come from?",
+              "antwort": "Düsseldorf",
+              "falsch": [
+                "Berlin",
+                "Cologne",
+                "Hamburg"
+              ]
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Which Stuttgart group took German-language rap into the charts in 1992 with “Die da!?!”?",
+              "antwort": "Die Fantastischen Vier",
+              "falsch": [
+                "Advanced Chemistry",
+                "Fettes Brot",
+                "Freundeskreis"
+              ]
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "What is heavy rock with German lyrics, as played by Rammstein, called?",
+              "antwort": "Neue Deutsche Härte (“New German Hardness”)",
+              "falsch": [
+                "Neue Deutsche Welle (“German New Wave”)",
+                "Deutschpunk (“German punk”)",
+                "Hamburger Schule (“Hamburg School”)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Schlager, East & Eurovision",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schlager",
+                "text": "Schlager is German-language popular music with catchy melodies and mostly cheerful lyrics about love, home and wanderlust – roughly the German equivalent of middle-of-the-road pop. From 1969 Dieter Thomas Heck hosted the “ZDF-Hitparade”, a TV chart show on the channel ZDF in which Schlager stars performed live. In 2013 Helene Fischer released “Atemlos durch die Nacht” (“Breathless Through the Night”), which became a lasting party and stadium favourite."
+              },
+              {
+                "ueberschrift": "Eurovision",
+                "text": "Udo Jürgens won the Eurovision Song Contest for Austria in 1966 with “Merci, Chérie”. Germany's first winner was Nicole in 1982 with “Ein bißchen Frieden” (“A Little Peace”). In 2010 Lena won the Eurovision Song Contest for Germany with “Satellite”."
+              },
+              {
+                "ueberschrift": "Rock from East and West",
+                "text": "East Germany (the GDR) developed its own rock scene, known as Ostrock (“East rock”). The band Karat wrote “Über sieben Brücken musst du gehn” (“You Must Cross Seven Bridges”), which Peter Maffay turned into a hit in West Germany as well in 1980. The Scorpions from Hanover sang about the end of the Cold War in the ballad “Wind of Change”, which appeared on the album “Crazy World” in 1990 and as a single in 1991."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "What is the German-language popular music with catchy melodies and lyrics about love, home and wanderlust called?",
+              "antwort": "Schlager",
+              "falsch": [
+                "Chanson",
+                "Bänkelsang (street balladry)",
+                "Operetta"
+              ],
+              "erklaerung": "The word originally means something like “hit” or “smash”."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Which presenter hosted the “ZDF-Hitparade” TV chart show from 1969?",
+              "antwort": "Dieter Thomas Heck",
+              "falsch": [
+                "Thomas Gottschalk",
+                "Hans Rosenthal",
+                "Ilja Richter"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Which Schlager singer released the lasting party favourite “Atemlos durch die Nacht” in 2013?",
+              "antwort": "Helene Fischer",
+              "falsch": [
+                "Andrea Berg",
+                "Vanessa Mai",
+                "Beatrice Egli"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "With which song did Udo Jürgens win the Eurovision Song Contest for Austria in 1966?",
+              "antwort": "“Merci, Chérie”",
+              "falsch": [
+                "“Griechischer Wein”",
+                "“Aber bitte mit Sahne”",
+                "“Ich war noch niemals in New York”"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Who became Germany's first Eurovision Song Contest winner in 1982?",
+              "antwort": "Nicole",
+              "falsch": [
+                "Katja Ebstein",
+                "Mary Roos",
+                "Joy Fleming"
+              ],
+              "erklaerung": "Her winning song was “Ein bißchen Frieden” (“A Little Peace”)."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "With which song did Lena win the Eurovision Song Contest for Germany in 2010?",
+              "antwort": "“Satellite”",
+              "falsch": [
+                "“Taken by a Stranger”",
+                "“Wadde hadde dudde da?”",
+                "“Ghost”"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Which East German band wrote “Über sieben Brücken musst du gehn”?",
+              "antwort": "Karat",
+              "falsch": [
+                "Puhdys",
+                "City",
+                "Silly"
+              ],
+              "erklaerung": "Peter Maffay turned the song into a hit in West Germany as well in 1980."
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Which band from Hanover sang about the end of the Cold War in the ballad “Wind of Change”?",
+              "antwort": "The Scorpions",
+              "falsch": [
+                "Accept",
+                "Helloween",
+                "Bonfire"
+              ],
+              "erklaerung": "The song appeared on the album “Crazy World” in 1990 and as a single in 1991."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Festivals & Milestones",
+      "haustyp": "werkstatt",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "What is the name of the legendary festival held in New York State in August 1969?",
+          "antwort": "Woodstock."
+        },
+        {
+          "frage": "What did Thomas Edison invent in 1877?",
+          "antwort": "The phonograph – the first device that could record and play back sound."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Legendary Festivals",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The year 1969",
+                "text": "The Woodstock festival in August 1969 did not take place in the town of Woodstock but on dairy farmer Max Yasgur's farm near Bethel, New York. As the festival's final act, Jimi Hendrix played a distorted electric-guitar version of the US national anthem, “The Star-Spangled Banner”. In December 1969 a free Rolling Stones concert at Altamont, California, was overshadowed by violence: Hells Angels had been hired as security, and a fan was stabbed to death in front of the stage."
+              },
+              {
+                "ueberschrift": "Glastonbury and Live Aid",
+                "text": "The Glastonbury Festival was first held on Michael Eavis's Worthy Farm in south-west England in 1970; it has taken place almost every year since, with occasional fallow years. On 13 July 1985 Bob Geldof, together with Midge Ure, organised the Live Aid benefit concert for the starving in Ethiopia – held simultaneously at London's Wembley Stadium and in Philadelphia."
+              },
+              {
+                "ueberschrift": "Festivals in Germany",
+                "text": "The metal festival Wacken Open Air has been held since 1990 in the village of the same name in Schleswig-Holstein, northern Germany. Rock am Ring (“Rock at the Ring”) started in 1985 at the Nürburgring race track in the Eifel hills. Berlin's Love Parade began in 1989 with about 150 ravers on the Kurfürstendamm under the motto “Friede, Freude, Eierkuchen” (“Peace, Joy, Pancakes”); it was founded by DJ Dr. Motte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Where did the Woodstock festival actually take place in 1969?",
+              "antwort": "Bethel, New York",
+              "falsch": [
+                "Woodstock, New York",
+                "Monterey, California",
+                "Newport, Rhode Island"
+              ],
+              "erklaerung": "The host was dairy farmer Max Yasgur."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Which piece did Jimi Hendrix play at Woodstock as a distorted electric-guitar version?",
+              "antwort": "“The Star-Spangled Banner”",
+              "falsch": [
+                "“God Save the Queen”",
+                "“Amazing Grace”",
+                "“America the Beautiful”"
+              ],
+              "erklaerung": "That is the US national anthem."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "At which free Rolling Stones concert in 1969 was a fan stabbed to death while Hells Angels were acting as security?",
+              "antwort": "Altamont",
+              "falsch": [
+                "Monterey",
+                "Isle of Wight",
+                "Woodstock"
+              ],
+              "erklaerung": "Altamont is seen as the dark counterpart to peaceful Woodstock."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Which English festival was first held on Michael Eavis's Worthy Farm in 1970?",
+              "antwort": "Glastonbury",
+              "falsch": [
+                "Reading",
+                "Download",
+                "Isle of Wight"
+              ],
+              "erklaerung": "It has been held almost every year since, with occasional breaks, for example fallow years to let the fields recover."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Who organised the 1985 Live Aid benefit concert for the starving in Ethiopia?",
+              "antwort": "Bob Geldof",
+              "falsch": [
+                "Bono",
+                "Sting",
+                "Peter Gabriel"
+              ],
+              "erklaerung": "Midge Ure co-organised it; concerts were held in London and Philadelphia."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "In which German state is the metal festival Wacken Open Air held?",
+              "antwort": "Schleswig-Holstein",
+              "falsch": [
+                "Lower Saxony",
+                "Mecklenburg-Western Pomerania",
+                "Brandenburg"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "At which race track did the festival Rock am Ring start in 1985?",
+              "antwort": "The Nürburgring",
+              "falsch": [
+                "The Hockenheimring",
+                "The Sachsenring",
+                "The Lausitzring"
+              ]
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "What was the motto of the first Love Parade on Berlin's Kurfürstendamm in 1989?",
+              "antwort": "“Friede, Freude, Eierkuchen” (“Peace, Joy, Pancakes”)",
+              "falsch": [
+                "“Tanz die Mauer weg” (“Dance the Wall Away”)",
+                "“Liebe, Frieden, Techno” (“Love, Peace, Techno”)",
+                "“Berlin bleibt wach” (“Berlin Stays Awake”)"
+              ],
+              "erklaerung": "The Love Parade was founded by DJ Dr. Motte."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "From Phonograph to Stream",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Cylinder and disc",
+                "text": "Thomas Edison's phonograph of 1877 cut the sound into a cylinder wrapped in tinfoil. Hanover-born Emile Berliner developed the gramophone with a flat disc in 1887, which was easy to copy. Later the vinyl long-playing record (LP) at 33⅓ and the single at 45 revolutions per minute replaced the shellac disc at 78."
+              },
+              {
+                "ueberschrift": "Cassette, Walkman and CD",
+                "text": "Philips introduced the compact cassette in 1963. With the Walkman, Sony put music in people's pockets in 1979. The CD, developed by Philips and Sony, came onto the market in 1982; legend has it that its playing time of about 74 minutes was chosen so that Beethoven's Ninth Symphony would fit on it in full."
+              },
+              {
+                "ueberschrift": "Digital and online",
+                "text": "The MP3 format was largely developed at the Fraunhofer Institute in Erlangen, Germany, with Karlheinz Brandenburg as one of its key figures. From 1999 millions of people swapped MP3 files for free via Napster, the file-sharing service founded by Shawn Fanning. The streaming service Spotify was founded in Sweden in 2006."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "What did Edison's 1877 phonograph record sound onto?",
+              "antwort": "A cylinder wrapped in tinfoil",
+              "falsch": [
+                "A flat shellac disc",
+                "Magnetic tape",
+                "A cardboard punch card"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Which Hanover-born inventor developed the gramophone with a flat disc in 1887?",
+              "antwort": "Emile Berliner",
+              "falsch": [
+                "Werner von Siemens",
+                "Alexander Graham Bell",
+                "Oskar Messter"
+              ],
+              "erklaerung": "Unlike cylinders, flat discs were easy to press and copy."
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Which type of record plays at 45 revolutions per minute?",
+              "antwort": "The single",
+              "falsch": [
+                "The long-playing record (LP)",
+                "The shellac disc",
+                "The Edison cylinder"
+              ],
+              "erklaerung": "The LP turns at 33⅓, the old shellac disc at 78 revolutions."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Which company introduced the compact cassette in 1963?",
+              "antwort": "Philips",
+              "falsch": [
+                "Sony",
+                "Grundig",
+                "Telefunken"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "What was the portable cassette player that Sony launched in 1979 called?",
+              "antwort": "The Walkman",
+              "falsch": [
+                "The Discman",
+                "The boombox",
+                "The MiniDisc player"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "According to legend, which work determined the CD's playing time of about 74 minutes?",
+              "antwort": "Beethoven's Ninth Symphony",
+              "falsch": [
+                "Mozart's Requiem",
+                "Vivaldi's “Four Seasons”",
+                "Bach's St Matthew Passion"
+              ],
+              "erklaerung": "The CD was developed by Philips and Sony and came onto the market in 1982."
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "At which German research institute was the MP3 format largely developed?",
+              "antwort": "The Fraunhofer Institute",
+              "falsch": [
+                "The Max Planck Institute",
+                "The Jülich Research Centre",
+                "The German Aerospace Center"
+              ],
+              "erklaerung": "One of the key figures was Karlheinz Brandenburg in Erlangen."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Via which file-sharing service, founded by Shawn Fanning, did millions of people swap MP3 files for free from 1999?",
+              "antwort": "Napster",
+              "falsch": [
+                "Kazaa",
+                "LimeWire",
+                "eMule"
+              ]
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Which country does the streaming service Spotify come from?",
+              "antwort": "Sweden",
+              "falsch": [
+                "Norway",
+                "Denmark",
+                "Finland"
+              ],
+              "erklaerung": "Spotify was founded in Stockholm in 2006."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Moments in Music History",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Beatles",
+                "text": "On 9 February 1964 about 73 million Americans watched the Beatles on “The Ed Sullivan Show”. They gave their last public performance in January 1969 on the roof of their Apple building in London, until the police ended the concert."
+              },
+              {
+                "ueberschrift": "Bob Dylan",
+                "text": "At the 1965 Newport Folk Festival Bob Dylan played with an electric guitar and a band – parts of the folk audience booed him. In 2016 he was awarded the Nobel Prize in Literature “for having created new poetic expressions within the great American song tradition”."
+              },
+              {
+                "ueberschrift": "Charity, honours and Berlin",
+                "text": "The charity song “We Are the World” (1985) was written by Michael Jackson and Lionel Richie. Since 1995 the Rock and Roll Hall of Fame has stood in Cleveland, where DJ Alan Freed had popularised the term rock 'n' roll. The trophy of the Grammy, the best-known US music award, depicts a gramophone. In 1990 Roger Waters staged Pink Floyd's “The Wall” at Potsdamer Platz in Berlin, where the Wall had stood until shortly before."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "On which US TV show did the Beatles appear in February 1964 in front of about 73 million viewers?",
+              "antwort": "“The Ed Sullivan Show”",
+              "falsch": [
+                "“The Tonight Show”",
+                "“American Bandstand”",
+                "“Saturday Night Live”"
+              ],
+              "erklaerung": "The appearance is seen as the starting signal of the “British Invasion”."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Where did the Beatles give their last public performance in January 1969?",
+              "antwort": "On the roof of their Apple building in London",
+              "falsch": [
+                "At the Cavern Club in Liverpool",
+                "At the Royal Albert Hall in London",
+                "At the Star-Club in Hamburg"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "At which festival was Bob Dylan booed in 1965 when he played with an electric guitar and a band?",
+              "antwort": "The Newport Folk Festival",
+              "falsch": [
+                "The Monterey Pop Festival",
+                "The Isle of Wight Festival",
+                "Woodstock"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Which award did Bob Dylan receive in 2016 “for having created new poetic expressions within the great American song tradition”?",
+              "antwort": "The Nobel Prize in Literature",
+              "falsch": [
+                "The Nobel Peace Prize",
+                "The Georg Büchner Prize",
+                "The Booker Prize"
+              ]
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Who wrote the charity song “We Are the World” (1985)?",
+              "antwort": "Michael Jackson and Lionel Richie",
+              "falsch": [
+                "Bob Geldof and Midge Ure",
+                "Paul McCartney and Stevie Wonder",
+                "Elton John and Bernie Taupin"
+              ],
+              "erklaerung": "The proceeds went to famine relief in Africa."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "In which city is the Rock and Roll Hall of Fame?",
+              "antwort": "Cleveland",
+              "falsch": [
+                "Memphis",
+                "Nashville",
+                "Detroit"
+              ]
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "What device does the Grammy Award trophy depict?",
+              "antwort": "A gramophone",
+              "falsch": [
+                "A microphone",
+                "A tuning fork",
+                "A gold record"
+              ]
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Which Pink Floyd work did Roger Waters stage at Potsdamer Platz in Berlin in 1990?",
+              "antwort": "“The Wall”",
+              "falsch": [
+                "“The Dark Side of the Moon”",
+                "“Wish You Were Here”",
+                "“Animals”"
+              ],
+              "erklaerung": "The concert took place eight months after the fall of the Berlin Wall."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

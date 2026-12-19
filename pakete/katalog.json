@@ -157,7 +157,12 @@
         "de": "Filme, Serien, Stars, Spiele und Trends, die man kennen sollte.",
         "en": "Films, series, stars, games and trends worth knowing."
       },
-      "bald": true
+      "gebaeude": 10,
+      "karten": 245,
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "musik",
@@ -171,7 +176,12 @@
         "de": "Epochen, Komponisten, Bands, Instrumente und Musiktheorie-Grundlagen.",
         "en": "Eras, composers, bands, instruments and music theory basics."
       },
-      "bald": true
+      "gebaeude": 10,
+      "karten": 255,
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "kunst",

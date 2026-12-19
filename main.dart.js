@@ -151163,7 +151163,7 @@ A.bde.prototype={
 $1(a){return a.b==="buergermeister"},
 $S:337}
 A.bdd.prototype={
-$1(a){var s=A.bj("[\\W_]+",!0,!1,!1,!0)
+$1(a){var s=A.bj("[\\s.,;:!?\"'()\\[\\]\u201e\u201c\u201d\u201a\u2018\u2019\xab\xbb\u2026\u2013\u2014-]+",!0,!1,!1,!1)
 return B.e.bC(A.bt(a.toLowerCase(),s," "))},
 $S:23}
 A.bmj.prototype={

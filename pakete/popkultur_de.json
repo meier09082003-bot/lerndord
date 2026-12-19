@@ -1,0 +1,3903 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Kultstadt",
+    "fach": "Popkultur",
+    "kategorie": "kunst",
+    "beschreibung": "Kino, Serien, Comics, Videospiele, Bestseller, Internet, Mode, Sportmomente und deutsche Popkultur.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Blockbuster",
+      "rolle": "Hüter des roten Teppichs",
+      "begruessung": "Willkommen in Kultstadt! Hier ist jeder Platz ein Kultort.",
+      "sprueche": [
+        "Popcorn holen, Karten lernen!",
+        "Klassiker werden nicht alt – nur wiederholt.",
+        "Heute ein Star in deiner eigenen Stadt."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "oma",
+      "name": "Oma Greta Zelluloid",
+      "rolle": "Ehemalige Filmvorführerin",
+      "begruessung": "Komm rein, Kindchen! Hier läuft noch echter Film – mit Rattern und allem Drum und Dran.",
+      "sprueche": [
+        "Früher hatte ich die Rollen im Griff – heute nur noch die Fernbedienung.",
+        "Ton? Brauchten wir nicht. Wir hatten ja den Pianisten.",
+        "Ich seh dir in die Augen, Kleines – und du lernst jetzt."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "bibliothekarin",
+      "name": "Bärbel Goldbär",
+      "rolle": "Hüterin des Preisträger-Archivs",
+      "begruessung": "Willkommen im Archiv! Hier steht jede Trophäe – und ich weiß, wer sie verdient hat.",
+      "sprueche": [
+        "Ich möchte meiner Mutter danken … und meinem Karteikasten.",
+        "Palme, Löwe, Bär – bei mir herrscht Ordnung im Zoo.",
+        "Pssst! Hier wird nur bei Dankesreden geweint."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "studentin",
+      "name": "Bea Binge",
+      "rolle": "Medienstudentin und Serienjunkie",
+      "begruessung": "Hi! Nur noch eine Folge, dann lernen wir – versprochen.",
+      "sprueche": [
+        "Schlaf ist was für Leute ohne Cliffhanger.",
+        "Mein Lebenslauf? Hauptsächlich Staffeln.",
+        "Sonntag, 20:15 Uhr? Da ist Tatort-Zeit!"
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "maskottchen",
+      "name": "Captain Miauvel",
+      "rolle": "Superheldenkatze des Comic-Cafés",
+      "begruessung": "Miau! Aus großer Pfote folgt große Verantwortung – setz dich, ich erzähl dir alles über Helden.",
+      "sprueche": [
+        "Meine Schwäche? Katzenminze. Mein Kryptonit sozusagen.",
+        "Ich hab neun Leben – genug für jedes Reboot.",
+        "Zack! Wumm! Schnurr!"
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "handwerker",
+      "name": "Klempner Kalle",
+      "rolle": "Automatenschrauber und Retro-Zocker",
+      "begruessung": "Moin! Ich repariere Spielautomaten – und Rohre nur, wenn ein Pilz dahintersteckt.",
+      "sprueche": [
+        "Game over? Ach was – einfach neue Münze rein.",
+        "Pusten hilft nicht. Hat nie geholfen.",
+        "Jedes Level hat einen Endgegner – heute bist du dran."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "bibliothekarin",
+      "name": "Lore Lindwurm",
+      "rolle": "Hüterin der Bestseller-Regale",
+      "begruessung": "Willkommen! Hier stehen mehr Welten im Regal als Bretter – Drachen bitte nicht füttern.",
+      "sprueche": [
+        "Ein Buch ist ein Portal, das man zuklappen kann.",
+        "Spoiler gibt es bei mir nur gegen Mahngebühr.",
+        "Ich lese nicht viel – nur jeden Abend ein ganzes Universum."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "maskottchen",
+      "name": "Kater Klick",
+      "rolle": "Chef-Meme-Forscher",
+      "begruessung": "Miau! Willkommen im Labor – hier liegt das Internet unter dem Mikroskop, und Katzenvideos sind Pflichtlektüre.",
+      "sprueche": [
+        "Das Netz besteht zur Hälfte aus Katzen. Den Rest untersuche ich noch.",
+        "Erst denken, dann teilen – so mache ich das mit meinen Fellhaaren auch.",
+        "Ich schnurre nur bei sicheren Passwörtern."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "studentin",
+      "name": "Nele Nadelstich",
+      "rolle": "Modedesign-Studentin",
+      "begruessung": "Hallo! Komm rein ins Atelier – hier wird Geschichte genäht, Stich für Stich.",
+      "sprueche": [
+        "Mode vergeht, Stil bleibt – das hat Coco gesagt, nicht ich.",
+        "Gutes Design erkennt man im Dunkeln. Frag mal die Coca-Cola-Flasche.",
+        "Ich trage Schwarz, bis es etwas Dunkleres gibt."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "fahrradkurier",
+      "name": "Benno Bestzeit",
+      "rolle": "Sportreporter auf zwei Rädern",
+      "begruessung": "Auf die Plätze, fertig, los! In meiner Werkstatt wird jeder große Sportmoment nachgeschraubt.",
+      "sprueche": [
+        "Ein Spiel dauert 90 Minuten – meine Geschichten darüber deutlich länger.",
+        "Ich fahre auch Tour de France. Na gut: Tour de Kiez.",
+        "Das Runde muss ins Eckige – und die Fakten in den Kopf."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "oma",
+      "name": "Oma Käthe Kultig",
+      "rolle": "Café-Wirtin und Gedächtnis der Republik",
+      "begruessung": "Komm, setz dich! Kaffee, Kuchen und ein Stück deutsche Popkultur – alles hausgemacht.",
+      "sprueche": [
+        "Ein Leben ohne Kuchen ist möglich, aber sinnlos.",
+        "Gummibärchen sind Obst. Steht doch drauf: Fruchtgummi!",
+        "Bei mir ist jeden Tag ein bisschen 11.11."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Kino-Klassiker",
+      "haustyp": "studiohaus",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Warum war der Stummfilm eigentlich nie ganz stumm?",
+          "antwort": "Weil im Kino fast immer Live-Musik lief – vom Klavier bis zum großen Orchester."
+        },
+        {
+          "frage": "Was ist ein „Blockbuster“?",
+          "antwort": "Ein aufwendig beworbener Film, der gleichzeitig in sehr vielen Kinos startet und ein Massenpublikum anzieht."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Die Anfänge des Kinos",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die ersten Vorführungen",
+                "text": "Am 28. Dezember 1895 zeigten Auguste und Louis Lumière im Grand Café in Paris erstmals Filme vor zahlendem Publikum. Schon im November 1895 hatten die Brüder Max und Emil Skladanowsky im Berliner Wintergarten bewegte Bilder präsentiert. Der Franzose Georges Méliès, eigentlich Zauberkünstler, entdeckte den Film als Bühne für Tricks und drehte 1902 „Die Reise zum Mond“."
+              },
+              {
+                "ueberschrift": "Deutsches Stummfilmkino",
+                "text": "In den 1920er-Jahren gehörte das deutsche Kino zu den einflussreichsten der Welt. „Das Cabinet des Dr. Caligari“ (1920) von Robert Wiene wurde mit seinen schiefen, gemalten Kulissen zum Paradebeispiel des Expressionismus. Friedrich Wilhelm Murnau schuf 1922 mit „Nosferatu“ den ersten großen Vampirfilm, und Fritz Lang drehte 1927 das Science-Fiction-Epos „Metropolis“."
+              },
+              {
+                "ueberschrift": "Montage, Komik und Ton",
+                "text": "Der Sowjetrusse Sergei Eisenstein machte die Montage zur Kunst – berühmt ist die Treppenszene von Odessa in „Panzerkreuzer Potemkin“ (1925). Ganz stumm war der Stummfilm trotzdem nie: Im Kino spielte meist Live-Musik. 1927 brachte „Der Jazzsänger“ mit Al Jolson synchron gesprochenen und gesungenen Ton auf die Leinwand und läutete das Ende der Stummfilmzeit ein. Charlie Chaplin verspottete 1940 in seinem ersten echten Tonfilm „Der große Diktator“ Adolf Hitler."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer zeigte am 28. Dezember 1895 in Paris erstmals Filme vor zahlendem Publikum?",
+              "antwort": "Auguste und Louis Lumière",
+              "erklaerung": "Die Skladanowskys zeigten ihre Bilder schon im November – aber in Berlin.",
+              "falsch": [
+                "Max und Emil Skladanowsky",
+                "Charles und Émile Pathé",
+                "Harry und Jack Warner"
+              ]
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Zauberkünstler drehte 1902 „Die Reise zum Mond“?",
+              "antwort": "Georges Méliès",
+              "erklaerung": "Méliès entwickelte zahlreiche Filmtricks wie Stopptrick und Mehrfachbelichtung weiter und machte sie berühmt.",
+              "falsch": [
+                "Alice Guy",
+                "Abel Gance",
+                "Jean Renoir"
+              ]
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Für welchen Stil ist „Das Cabinet des Dr. Caligari“ (1920) berühmt?",
+              "antwort": "Expressionismus",
+              "falsch": [
+                "Neorealismus",
+                "Surrealismus",
+                "Film noir"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Wer drehte 1922 den Vampirfilm „Nosferatu“?",
+              "antwort": "Friedrich Wilhelm Murnau",
+              "erklaerung": "Weil die Rechte an „Dracula“ fehlten, hieß der Vampir hier Graf Orlok.",
+              "falsch": [
+                "Georg Wilhelm Pabst",
+                "Robert Wiene",
+                "Paul Wegener"
+              ]
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Wer drehte 1927 das Science-Fiction-Epos „Metropolis“?",
+              "antwort": "Fritz Lang",
+              "falsch": [
+                "Ernst Lubitsch",
+                "Josef von Sternberg",
+                "Billy Wilder"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher sowjetische Regisseur drehte „Panzerkreuzer Potemkin“ (1925)?",
+              "antwort": "Sergei Eisenstein",
+              "falsch": [
+                "Dsiga Wertow",
+                "Wsewolod Pudowkin",
+                "Andrei Tarkowski"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Film von 1927 läutete mit synchronem Gesang und Dialog die Tonfilmzeit ein?",
+              "antwort": "„Der Jazzsänger“",
+              "falsch": [
+                "„Der blaue Engel“",
+                "„Lichter der Großstadt“",
+                "„Singin’ in the Rain“"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "In welchem Film verspottete Charlie Chaplin 1940 Adolf Hitler?",
+              "antwort": "„Der große Diktator“",
+              "erklaerung": "Später sagte Chaplin, er hätte den Film nicht gedreht, hätte er vom ganzen Ausmaß der NS-Verbrechen gewusst.",
+              "falsch": [
+                "„Moderne Zeiten“",
+                "„Goldrausch“",
+                "„Lichter der Großstadt“"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Hollywoods goldene Ära",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Große Epen und Musicals",
+                "text": "1939 gilt als Hollywoods Glanzjahr. „Vom Winde verweht“ mit Vivien Leigh als Scarlett O’Hara erzählt vom Amerikanischen Bürgerkrieg. Im selben Jahr sang Judy Garland in „Der Zauberer von Oz“ das Lied „Over the Rainbow“."
+              },
+              {
+                "ueberschrift": "Klassiker der 1940er",
+                "text": "Orson Welles führte bei „Citizen Kane“ (1941) Regie und spielte selbst den Zeitungsmagnaten Charles Foster Kane, dessen letztes Wort „Rosebud“ das Rätsel des Films bildet. In „Casablanca“ (1942) sagt Humphrey Bogart zu Ingrid Bergman: „Ich seh dir in die Augen, Kleines.“"
+              },
+              {
+                "ueberschrift": "Stars und Spannung",
+                "text": "Billy Wilders Komödie „Manche mögen’s heiß“ (1959) endet mit dem berühmten Satz „Nobody’s perfect.“ Alfred Hitchcock schockierte 1960 mit der Duschszene in „Psycho“. Audrey Hepburn wurde 1961 als Holly Golightly in „Frühstück bei Tiffany“ zur Stilikone."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Welches Bürgerkriegsepos von 1939 machte Vivien Leigh als Scarlett O’Hara berühmt?",
+              "antwort": "„Vom Winde verweht“",
+              "erklaerung": "Scarletts Schlusssatz: „Morgen ist auch ein Tag.“",
+              "falsch": [
+                "„Ben Hur“",
+                "„Früchte des Zorns“",
+                "„Spartacus“"
+              ]
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Lied singt Judy Garland in „Der Zauberer von Oz“ (1939)?",
+              "antwort": "„Over the Rainbow“",
+              "falsch": [
+                "„Singin’ in the Rain“",
+                "„Moon River“",
+                "„As Time Goes By“"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Wer führte bei „Citizen Kane“ (1941) Regie und spielte die Hauptrolle?",
+              "antwort": "Orson Welles",
+              "falsch": [
+                "John Huston",
+                "Howard Hawks",
+                "Frank Capra"
+              ]
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Welches Wort spricht Charles Foster Kane in „Citizen Kane“ im Sterben?",
+              "antwort": "„Rosebud“",
+              "erklaerung": "Erst ganz am Ende erfährt das Publikum, dass es der Name seines Kinderschlittens ist.",
+              "falsch": [
+                "„Xanadu“",
+                "„Mother“",
+                "„Freedom“"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "In welchem Film sagt Humphrey Bogart „Ich seh dir in die Augen, Kleines“?",
+              "antwort": "„Casablanca“",
+              "falsch": [
+                "„Die Spur des Falken“",
+                "„Haben und Nichthaben“",
+                "„Tote schlafen fest“"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Satz endet Billy Wilders „Manche mögen’s heiß“ (1959) im Original?",
+              "antwort": "„Nobody’s perfect.“",
+              "falsch": [
+                "„Here’s looking at you, kid.“",
+                "„Frankly, my dear, I don’t give a damn.“",
+                "„Round up the usual suspects.“"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "In welchem Hitchcock-Film von 1960 kommt die berühmte Duschszene vor?",
+              "antwort": "„Psycho“",
+              "erklaerung": "Für die kurze Szene brauchte Hitchcock rund eine Woche Drehzeit.",
+              "falsch": [
+                "„Die Vögel“",
+                "„Vertigo“",
+                "„Das Fenster zum Hof“"
+              ]
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Wer spielte 1961 die Holly Golightly in „Frühstück bei Tiffany“?",
+              "antwort": "Audrey Hepburn",
+              "erklaerung": "Ihr kleines Schwarzes aus dem Film ist eines der berühmtesten Kleider der Filmgeschichte.",
+              "falsch": [
+                "Grace Kelly",
+                "Marilyn Monroe",
+                "Elizabeth Taylor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Blockbuster & Kultfilme",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Zeitalter der Blockbuster",
+                "text": "Steven Spielbergs „Der weiße Hai“ (1975) gilt als erster Sommer-Blockbuster: ein Film, der mit großer Werbekampagne gleichzeitig in sehr vielen Kinos startet. 1977 folgte George Lucas mit „Krieg der Sterne“. In der Fortsetzung „Das Imperium schlägt zurück“ (1980) enthüllt Darth Vader, dass er Lukes Vater ist."
+              },
+              {
+                "ueberschrift": "Kultfilme der 70er und 80er",
+                "text": "Francis Ford Coppolas „Der Pate“ (1972) erzählt von der Mafiafamilie Corleone. In „Zurück in die Zukunft“ (1985) reist Marty McFly in einem umgebauten DeLorean durch die Zeit – sobald das Auto 88 Meilen pro Stunde erreicht. James Cameron drehte „Terminator“ (1984) und später „Titanic“ (1997) und „Avatar“ (2009)."
+              },
+              {
+                "ueberschrift": "Die 90er",
+                "text": "Quentin Tarantinos „Pulp Fiction“ (1994) wurde unter anderem durch den Twist-Tanz von John Travolta und Uma Thurman Kult. In „Matrix“ (1999) muss Neo zwischen zwei Pillen wählen: Die blaue lässt ihn in der Illusion weiterleben, die rote zeigt ihm die Wahrheit – er nimmt die rote."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Spielberg-Film von 1975 gilt als erster Sommer-Blockbuster?",
+              "antwort": "„Der weiße Hai“",
+              "erklaerung": "Der mechanische Hai versagte beim Dreh so oft, dass Spielberg ihn nur sparsam zeigte – was die Spannung steigerte.",
+              "falsch": [
+                "„E.T. – Der Außerirdische“",
+                "„Unheimliche Begegnung der dritten Art“",
+                "„Jäger des verlorenen Schatzes“"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb und inszenierte „Krieg der Sterne“ (1977)?",
+              "antwort": "George Lucas",
+              "falsch": [
+                "Steven Spielberg",
+                "Ridley Scott",
+                "Francis Ford Coppola"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "In welchem Film enthüllt Darth Vader, dass er Lukes Vater ist?",
+              "antwort": "„Das Imperium schlägt zurück“",
+              "erklaerung": "Der Satz lautet im Original übrigens „No, I am your father.“",
+              "falsch": [
+                "„Krieg der Sterne“ (1977)",
+                "„Die Rückkehr der Jedi-Ritter“",
+                "„Die dunkle Bedrohung“"
+              ]
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Um welche Mafiafamilie dreht sich „Der Pate“ (1972)?",
+              "antwort": "Die Corleones",
+              "erklaerung": "Tattaglia und Barzini sind im Film rivalisierende Familien.",
+              "falsch": [
+                "Die Tattaglias",
+                "Die Barzinis",
+                "Die Sopranos"
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Welches Auto dient in „Zurück in die Zukunft“ (1985) als Zeitmaschine?",
+              "antwort": "Ein DeLorean",
+              "falsch": [
+                "Ein Ford Mustang",
+                "Ein VW Käfer",
+                "Ein Cadillac"
+              ]
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Regisseur drehte „Terminator“, „Titanic“ und „Avatar“?",
+              "antwort": "James Cameron",
+              "falsch": [
+                "Ridley Scott",
+                "Steven Spielberg",
+                "Peter Jackson"
+              ]
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "In welchem Tarantino-Film tanzen John Travolta und Uma Thurman Twist?",
+              "antwort": "„Pulp Fiction“",
+              "falsch": [
+                "„Kill Bill“",
+                "„Jackie Brown“",
+                "„Reservoir Dogs“"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Pille schluckt Neo in „Matrix“ (1999), um die Wahrheit zu erfahren?",
+              "antwort": "Die rote Pille",
+              "erklaerung": "„Die rote Pille nehmen“ ist seitdem eine Redewendung für das Erkennen einer unbequemen Wahrheit.",
+              "falsch": [
+                "Die blaue Pille",
+                "Die grüne Pille",
+                "Die weiße Pille"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Filmpreise & Regie",
+      "haustyp": "bibliothek",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Woher hat der Oscar der Legende nach seinen Spitznamen?",
+          "antwort": "Eine Mitarbeiterin der Academy soll gesagt haben, die Figur sehe aus wie ihr Onkel Oscar."
+        },
+        {
+          "frage": "Warum ist der Preis der Berlinale ein Bär?",
+          "antwort": "Weil der Bär das Wappentier Berlins ist."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Die Oscars",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Hollywoods wichtigster Preis",
+                "text": "Der Oscar heißt offiziell Academy Award und wird von der Academy of Motion Picture Arts and Sciences vergeben. Bei der ersten Verleihung 1929 gewann das Fliegerdrama „Wings“ den Preis für den besten Film. Im Zweiten Weltkrieg waren Metalle knapp – deshalb wurden die Statuetten einige Jahre lang aus bemaltem Gips gefertigt; nach dem Krieg konnten die Preisträger sie gegen Metallfiguren eintauschen."
+              },
+              {
+                "ueberschrift": "Oscar-Rekorde",
+                "text": "Elf Oscars gewannen zunächst „Ben Hur“ (1960) und „Titanic“ (1998); 2004 zog „Der Herr der Ringe: Die Rückkehr des Königs“ mit ihnen gleich. Walt Disney hat (Stand 2023) mehr Oscars gewonnen als jeder andere Mensch. Katharine Hepburn gewann als erste Schauspielerin vier Oscars für die beste Hauptrolle."
+              },
+              {
+                "ueberschrift": "Internationale Erfolge",
+                "text": "2007 gewann Florian Henckel von Donnersmarcks Stasi-Drama „Das Leben der Anderen“ den Oscar für den besten fremdsprachigen Film. 2020 schrieb der südkoreanische Film „Parasite“ von Bong Joon-ho Geschichte: Er war der erste nicht englischsprachige Film, der den Oscar als bester Film gewann."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Oscar offiziell?",
+              "antwort": "Academy Award",
+              "falsch": [
+                "Golden Globe Award",
+                "Hollywood Film Award",
+                "Motion Picture Award"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Film gewann 1929 bei der ersten Verleihung den Oscar als bester Film?",
+              "antwort": "„Wings“",
+              "erklaerung": "„Im Westen nichts Neues“ gewann erst bei der Verleihung 1930.",
+              "falsch": [
+                "„Metropolis“",
+                "„Der General“",
+                "„Im Westen nichts Neues“"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Woraus wurden die Oscar-Statuetten im Zweiten Weltkrieg gefertigt?",
+              "antwort": "Aus bemaltem Gips",
+              "erklaerung": "Nach dem Krieg konnten die Preisträger sie gegen Metallfiguren eintauschen.",
+              "falsch": [
+                "Aus lackiertem Holz",
+                "Aus gefärbtem Glas",
+                "Aus glasiertem Porzellan"
+              ]
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Film gewann 2004 elf Oscars – so viele wie zuvor nur „Ben Hur“ und „Titanic“?",
+              "antwort": "„Der Herr der Ringe: Die Rückkehr des Königs“",
+              "erklaerung": "Der Film gewann in allen elf Kategorien, in denen er nominiert war.",
+              "falsch": [
+                "„Schindlers Liste“",
+                "„Gladiator“",
+                "„Der Pate – Teil II“"
+              ]
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Wer hat die meisten Oscars gewonnen (Stand 2023)?",
+              "antwort": "Walt Disney",
+              "erklaerung": "Er erhielt 22 Oscars im Wettbewerb und dazu mehrere Ehren-Oscars.",
+              "falsch": [
+                "Steven Spielberg",
+                "John Williams",
+                "Meryl Streep"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer gewann als erste Schauspielerin vier Oscars als beste Hauptdarstellerin?",
+              "antwort": "Katharine Hepburn",
+              "falsch": [
+                "Meryl Streep",
+                "Bette Davis",
+                "Ingrid Bergman"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher deutsche Film gewann 2007 den Oscar als bester fremdsprachiger Film?",
+              "antwort": "„Das Leben der Anderen“",
+              "erklaerung": "Das Drama erzählt von einem Stasi-Hauptmann, der einen Schriftsteller überwacht.",
+              "falsch": [
+                "„Good Bye, Lenin!“",
+                "„Der Untergang“",
+                "„Lola rennt“"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Film gewann 2020 als erster nicht englischsprachiger Film den Oscar als bester Film?",
+              "antwort": "„Parasite“",
+              "falsch": [
+                "„Roma“",
+                "„Amour“",
+                "„Drive My Car“"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Festivals & Preise",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die großen Drei",
+                "text": "Die Filmfestspiele von Venedig gibt es seit 1932 – sie gelten als ältestes Filmfestival der Welt; ihr Hauptpreis ist der Goldene Löwe. In Cannes wird die Goldene Palme vergeben, und die 1951 gegründete Berlinale verleiht den Goldenen Bären – der Bär ist das Wappentier Berlins."
+              },
+              {
+                "ueberschrift": "Deutsche Erfolge",
+                "text": "Wim Wenders gewann 1984 mit „Paris, Texas“ die Goldene Palme in Cannes; für „Der Himmel über Berlin“ erhielt er dort 1987 den Regiepreis. Der Deutsche Filmpreis wird nach seiner Statuette auch „Lola“ genannt."
+              },
+              {
+                "ueberschrift": "Unabhängige und Spott",
+                "text": "Das 1978 in Utah gegründete Sundance Film Festival gilt als wichtigstes Festival für unabhängiges US-Kino; seit Mitte der 1980er-Jahre richtet es das von Robert Redford gegründete Sundance Institute aus. Mit der Goldenen Himbeere werden seit 1981 jedes Jahr die schlechtesten Filme und Leistungen „ausgezeichnet“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Hauptpreis der Filmfestspiele von Cannes?",
+              "antwort": "Goldene Palme",
+              "falsch": [
+                "Goldene Muschel",
+                "Goldener Leopard",
+                "Kristallglobus"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Filmfestival gilt als das älteste der Welt?",
+              "antwort": "Venedig",
+              "falsch": [
+                "Cannes",
+                "Toronto",
+                "Locarno"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Hauptpreis der Filmfestspiele von Venedig?",
+              "antwort": "Goldener Löwe",
+              "erklaerung": "Der Löwe ist das Wappentier Venedigs – das Symbol des heiligen Markus.",
+              "falsch": [
+                "Goldene Gondel",
+                "Goldene Muschel",
+                "Goldener Leopard"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Hauptpreis der Berlinale?",
+              "antwort": "Goldener Bär",
+              "falsch": [
+                "Goldener Adler",
+                "Goldene Kamera",
+                "Goldener Leopard"
+              ]
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie wird der Deutsche Filmpreis nach seiner Statuette genannt?",
+              "antwort": "Lola",
+              "falsch": [
+                "Bambi",
+                "Romy",
+                "Berta"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Für welchen Film gewann Wim Wenders 1984 die Goldene Palme?",
+              "antwort": "„Paris, Texas“",
+              "erklaerung": "Für „Der Himmel über Berlin“ bekam er 1987 in Cannes den Regiepreis.",
+              "falsch": [
+                "„Der Himmel über Berlin“",
+                "„Alice in den Städten“",
+                "„Buena Vista Social Club“"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Festival für unabhängiges US-Kino wird von dem Institut ausgerichtet, das Robert Redford gründete?",
+              "antwort": "Sundance",
+              "erklaerung": "Der Name geht auf Redfords Rolle als „Sundance Kid“ zurück; Tribeca wurde dagegen von Robert De Niro mitgegründet.",
+              "falsch": [
+                "Tribeca",
+                "Telluride",
+                "South by Southwest"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Spottpreis werden die schlechtesten Filme des Jahres „ausgezeichnet“?",
+              "antwort": "Goldene Himbeere",
+              "falsch": [
+                "Faule Tomate",
+                "Saure Zitrone",
+                "Goldene Gurke"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Große Regisseure",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Meister aus aller Welt",
+                "text": "Stanley Kubrick drehte 1968 „2001: Odyssee im Weltraum“. Der Japaner Akira Kurosawa schuf 1954 „Die sieben Samurai“, einen der einflussreichsten Filme überhaupt. Federico Fellini ließ in „La Dolce Vita“ (1960) Anita Ekberg durch den Trevi-Brunnen in Rom waten."
+              },
+              {
+                "ueberschrift": "Neue Wellen",
+                "text": "Ende der 1950er-Jahre erneuerten junge französische Regisseure wie François Truffaut und Jean-Luc Godard das Kino – die Bewegung heißt Nouvelle Vague („Neue Welle“). Im Neuen Deutschen Film der 1960er- bis 80er-Jahre drehte Rainer Werner Fassbinder „Die Ehe der Maria Braun“ (1979). Werner Herzog ließ in „Fitzcarraldo“ (1982) ein Dampfschiff über einen Berg im Dschungel ziehen."
+              },
+              {
+                "ueberschrift": "Preisgekrönte Pioniere",
+                "text": "Hayao Miyazaki vom Studio Ghibli gewann mit „Chihiros Reise ins Zauberland“ 2002 den Goldenen Bären und 2003 den Oscar für den besten Animationsfilm. Kathryn Bigelow erhielt 2010 für „Tödliches Kommando – The Hurt Locker“ als erste Frau den Oscar für die beste Regie."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer drehte 1968 „2001: Odyssee im Weltraum“?",
+              "antwort": "Stanley Kubrick",
+              "erklaerung": "Der Bordcomputer HAL 9000 wurde zum Urbild der bedrohlichen KI.",
+              "falsch": [
+                "Ridley Scott",
+                "George Lucas",
+                "Andrei Tarkowski"
+              ]
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher japanische Regisseur drehte 1954 „Die sieben Samurai“?",
+              "antwort": "Akira Kurosawa",
+              "erklaerung": "Hollywood machte daraus 1960 den Western „Die glorreichen Sieben“.",
+              "falsch": [
+                "Yasujirō Ozu",
+                "Kenji Mizoguchi",
+                "Takeshi Kitano"
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Regisseur ließ Anita Ekberg in „La Dolce Vita“ durch den Trevi-Brunnen waten?",
+              "antwort": "Federico Fellini",
+              "falsch": [
+                "Roberto Rossellini",
+                "Michelangelo Antonioni",
+                "Pier Paolo Pasolini"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die französische Filmbewegung um Truffaut und Godard?",
+              "antwort": "Nouvelle Vague",
+              "falsch": [
+                "Cinéma vérité",
+                "Neorealismus",
+                "Dogma 95"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Regisseur des Neuen Deutschen Films drehte „Die Ehe der Maria Braun“?",
+              "antwort": "Rainer Werner Fassbinder",
+              "erklaerung": "Fassbinder drehte in weniger als 15 Jahren über 40 Filme.",
+              "falsch": [
+                "Werner Herzog",
+                "Wim Wenders",
+                "Volker Schlöndorff"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "In welchem Herzog-Film wird ein Dampfschiff über einen Berg gezogen?",
+              "antwort": "„Fitzcarraldo“",
+              "erklaerung": "Herzog verzichtete dafür auf Modelle und ließ ein echtes Schiff bewegen.",
+              "falsch": [
+                "„Aguirre, der Zorn Gottes“",
+                "„Nosferatu – Phantom der Nacht“",
+                "„Cobra Verde“"
+              ]
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Wer gewann mit „Chihiros Reise ins Zauberland“ den Goldenen Bären und einen Oscar?",
+              "antwort": "Hayao Miyazaki",
+              "falsch": [
+                "Isao Takahata",
+                "Makoto Shinkai",
+                "Katsuhiro Ōtomo"
+              ]
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Wer gewann 2010 als erste Frau den Oscar für die beste Regie?",
+              "antwort": "Kathryn Bigelow",
+              "erklaerung": "Bis 2023 folgten Chloé Zhao (2021) und Jane Campion (2022).",
+              "falsch": [
+                "Sofia Coppola",
+                "Lina Wertmüller",
+                "Greta Gerwig"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Serien & Fernsehen",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Warum heißen Seifenopern eigentlich so?",
+          "antwort": "Weil frühe US-Radioserien von Waschmittel- und Seifenherstellern gesponsert wurden."
+        },
+        {
+          "frage": "Wie lang ist eine typische Sitcom-Folge?",
+          "antwort": "Etwa 20 bis 25 Minuten – mit Werbung genau eine halbe Stunde."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Fernsehgeschichte",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Anfänge",
+                "text": "Im März 1935 startete in Berlin der „Fernsehsender Paul Nipkow“ – einer der ersten regelmäßigen Fernsehdienste der Welt, noch vor der BBC in London (1936). Nach dem Krieg lief am 26. Dezember 1952 erstmals die „Tagesschau“ der ARD – anfangs dreimal pro Woche, seit 1956 täglich. Am 25. August 1967 drückte Vizekanzler Willy Brandt auf der Funkausstellung in Berlin den Knopf für das Farbfernsehen – doch der Knopf war eine Attrappe, und ein Techniker hatte schon kurz vorher umgeschaltet."
+              },
+              {
+                "ueberschrift": "Sonntagskrimi und Samstagsshow",
+                "text": "Seit 1970 läuft sonntags in der ARD der „Tatort“, in dem sich Ermittlerteams aus verschiedenen Städten abwechseln. Die Spielshow „Wetten, dass..?“ wurde von Frank Elstner erfunden und 1981 zuerst von ihm moderiert; später machte Thomas Gottschalk sie zum Straßenfeger."
+              },
+              {
+                "ueberschrift": "Kinderfernsehen und Kult",
+                "text": "Jim Henson erfand die Muppets, die ab 1969 auch die US-Kindersendung „Sesamstraße“ bevölkerten. Seit 1971 erklärt der WDR in „Die Sendung mit der Maus“ die Welt in Lach- und Sachgeschichten. Jedes Jahr an Silvester zeigen deutsche Sender den englischsprachigen Sketch „Dinner for One“ – in Großbritannien war er dagegen lange kaum bekannt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt startete 1935 einer der ersten regelmäßigen Fernsehdienste der Welt?",
+              "antwort": "Berlin",
+              "falsch": [
+                "London",
+                "Paris",
+                "New York"
+              ]
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Nachrichtensendung der ARD läuft seit 1952?",
+              "antwort": "Die „Tagesschau“",
+              "erklaerung": "Die „Aktuelle Kamera“ war die Nachrichtensendung des DDR-Fernsehens.",
+              "falsch": [
+                "Die „Tagesthemen“",
+                "Das „heute journal“",
+                "Die „Aktuelle Kamera“"
+              ]
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Wer gab 1967 per Knopfdruck den Startschuss für das westdeutsche Farbfernsehen?",
+              "antwort": "Willy Brandt",
+              "erklaerung": "Der Knopf war eine Attrappe – ein Techniker schaltete etwas zu früh um.",
+              "falsch": [
+                "Konrad Adenauer",
+                "Ludwig Erhard",
+                "Kurt Georg Kiesinger"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche ARD-Krimireihe läuft seit 1970 mit wechselnden Teams aus verschiedenen Städten?",
+              "antwort": "„Tatort“",
+              "falsch": [
+                "„Derrick“",
+                "„Der Alte“",
+                "„SOKO München“"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Wer erfand „Wetten, dass..?“ und moderierte die Show 1981 als Erster?",
+              "antwort": "Frank Elstner",
+              "falsch": [
+                "Thomas Gottschalk",
+                "Hans-Joachim Kulenkampff",
+                "Rudi Carrell"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche Puppenfiguren von Jim Henson wurden durch die „Sesamstraße“ weltberühmt?",
+              "antwort": "Die Muppets",
+              "falsch": [
+                "Die Teletubbies",
+                "Die Schlümpfe",
+                "Die Wombles"
+              ]
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche WDR-Kindersendung erklärt seit 1971 die Welt in „Lach- und Sachgeschichten“?",
+              "antwort": "„Die Sendung mit der Maus“",
+              "erklaerung": "Der Elefant ist erst seit 2007 mit einer eigenen Sendung für die Kleinsten dabei.",
+              "falsch": [
+                "„Löwenzahn“",
+                "„Unser Sandmännchen“",
+                "„Die Sendung mit dem Elefanten“"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Welcher englischsprachige Sketch läuft in Deutschland traditionell an Silvester?",
+              "antwort": "„Dinner for One“",
+              "erklaerung": "„Der kleine Lord“ ist dagegen ein Weihnachtsklassiker.",
+              "falsch": [
+                "„Der kleine Lord“",
+                "„Der tote Papagei“",
+                "„Das Ministerium für alberne Gänge“"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Kultserien",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Sitcoms",
+                "text": "In „Friends“ treffen sich die sechs Freunde im Café Central Perk in New York. „Seinfeld“ wurde als „Show über nichts“ bekannt, weil sie vom Alltag ohne große Handlung erzählt. Die Zeichentrickserie „Die Simpsons“ von Matt Groening spielt in der fiktiven Kleinstadt Springfield."
+              },
+              {
+                "ueberschrift": "Science-Fiction und Mystery",
+                "text": "In „Raumschiff Enterprise“ (ab 1966) ist der spitzohrige Vulkanier Spock Erster Offizier unter Captain Kirk. David Lynchs „Twin Peaks“ (1990) hielt sein Publikum mit der Frage „Wer hat Laura Palmer getötet?“ in Atem."
+              },
+              {
+                "ueberschrift": "Das goldene Serienzeitalter",
+                "text": "In „Breaking Bad“ (ab 2008) wird der Chemielehrer Walter White zum Drogenproduzenten. „Game of Thrones“ (ab 2011) basiert auf der Fantasy-Buchreihe „Das Lied von Eis und Feuer“ von George R. R. Martin."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Stammcafé der Clique in „Friends“?",
+              "antwort": "Central Perk",
+              "erklaerung": "Monk’s Café gehört zu „Seinfeld“, Luke’s Diner zu „Gilmore Girls“.",
+              "falsch": [
+                "Monk’s Café",
+                "Luke’s Diner",
+                "MacLaren’s"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Sitcom wurde als „Show über nichts“ bekannt?",
+              "antwort": "„Seinfeld“",
+              "falsch": [
+                "„Frasier“",
+                "„Cheers“",
+                "„Die Nanny“"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "In welcher fiktiven Stadt leben die Simpsons?",
+              "antwort": "Springfield",
+              "erklaerung": "Shelbyville ist in der Serie Springfields verhasste Nachbarstadt.",
+              "falsch": [
+                "Shelbyville",
+                "Quahog",
+                "South Park"
+              ]
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Wer erfand „Die Simpsons“?",
+              "antwort": "Matt Groening",
+              "erklaerung": "Homer, Marge, Lisa und Maggie benannte er nach Mitgliedern seiner eigenen Familie.",
+              "falsch": [
+                "Seth MacFarlane",
+                "Trey Parker",
+                "Mike Judge"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer ist in „Raumschiff Enterprise“ der spitzohrige Erste Offizier unter Captain Kirk?",
+              "antwort": "Spock",
+              "falsch": [
+                "Data",
+                "Worf",
+                "Scotty"
+              ]
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Frage hielt 1990 das Publikum von „Twin Peaks“ in Atem?",
+              "antwort": "„Wer hat Laura Palmer getötet?“",
+              "erklaerung": "„Wer hat J. R. erschossen?“ war 1980 das große Rätsel der Serie „Dallas“.",
+              "falsch": [
+                "„Wer hat J. R. erschossen?“",
+                "„Wo ist Laura Palmer?“",
+                "„Wer ist Gossip Girl?“"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Welchen Beruf hat Walter White zu Beginn von „Breaking Bad“?",
+              "antwort": "Chemielehrer",
+              "falsch": [
+                "Apotheker",
+                "Biologielehrer",
+                "Laborant"
+              ]
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Auf welcher Buchreihe basiert „Game of Thrones“?",
+              "antwort": "„Das Lied von Eis und Feuer“",
+              "erklaerung": "Die Serie endete 2019 – noch bevor George R. R. Martin die Buchreihe abgeschlossen hatte.",
+              "falsch": [
+                "„Das Rad der Zeit“",
+                "„Die Nebel von Avalon“",
+                "„Der Hexer“"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Streaming & Serienbegriffe",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vom Versandhandel zum Streaming",
+                "text": "Netflix wurde 1997 gegründet und verlieh zunächst DVDs per Post. 2013 startete die Politserie „House of Cards“ um den skrupellosen Frank Underwood. 2017 folgte mit der Zeitreise-Serie „Dark“, die in der fiktiven Kleinstadt Winden spielt, die erste deutsche Eigenproduktion von Netflix. Die südkoreanische Serie „Squid Game“ wurde 2021 zum weltweiten Phänomen."
+              },
+              {
+                "ueberschrift": "Wie Serien funktionieren",
+                "text": "Ein Cliffhanger beendet eine Folge an der spannendsten Stelle. Wer viele Folgen am Stück schaut, betreibt Binge-Watching. Die kreative und organisatorische Gesamtleitung einer Serie hat der Showrunner."
+              },
+              {
+                "ueberschrift": "Ableger",
+                "text": "Ein Spin-off stellt Figuren oder Nebenfiguren einer bestehenden Serie in den Mittelpunkt einer neuen. Ein berühmtes Beispiel ist „Better Call Saul“ (ab 2015), das die Vorgeschichte des Anwalts Saul Goodman aus „Breaking Bad“ erzählt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Womit begann das 1997 gegründete Netflix sein Geschäft?",
+              "antwort": "Mit DVD-Verleih per Post",
+              "falsch": [
+                "Mit eigenen Videotheken",
+                "Mit einem Kabelsender",
+                "Mit Musik-Streaming"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche Netflix-Serie (ab 2013) handelt vom skrupellosen Politiker Frank Underwood?",
+              "antwort": "„House of Cards“",
+              "erklaerung": "Vorbild war eine gleichnamige britische Serie von 1990.",
+              "falsch": [
+                "„Designated Survivor“",
+                "„Borgen“",
+                "„The West Wing“"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die erste deutsche Netflix-Eigenproduktion (2017), die in der Kleinstadt Winden spielt?",
+              "antwort": "„Dark“",
+              "falsch": [
+                "„Babylon Berlin“",
+                "„How to Sell Drugs Online (Fast)“",
+                "„Stranger Things“"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Land stammt die Netflix-Serie „Squid Game“ (2021)?",
+              "antwort": "Südkorea",
+              "falsch": [
+                "Japan",
+                "China",
+                "Taiwan"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man ein Folgenende, das an der spannendsten Stelle abbricht?",
+              "antwort": "Cliffhanger",
+              "erklaerung": "Wörtlich: jemand, der an einer Klippe hängt.",
+              "falsch": [
+                "Plot-Twist",
+                "Teaser",
+                "Recap"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man es, viele Folgen einer Serie am Stück zu schauen?",
+              "antwort": "Binge-Watching",
+              "falsch": [
+                "Zapping",
+                "Second Screen",
+                "Time-Shifting"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Wer hat bei einer Serie die kreative und organisatorische Gesamtleitung?",
+              "antwort": "Der Showrunner",
+              "falsch": [
+                "Der Script Doctor",
+                "Der Line Producer",
+                "Der Casting Director"
+              ]
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Serie ist ein Spin-off von „Breaking Bad“?",
+              "antwort": "„Better Call Saul“",
+              "falsch": [
+                "„Ozark“",
+                "„Fargo“",
+                "„Narcos“"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Comics & Superhelden",
+      "haustyp": "cafe",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Woher kommt das Wort „Comic“?",
+          "antwort": "Vom englischen „comic“ (komisch) – die ersten Zeitungsstrips waren lustige Geschichten."
+        },
+        {
+          "frage": "Wie heißt Batman mit bürgerlichem Namen?",
+          "antwort": "Bruce Wayne – ein Milliardär aus Gotham City."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Comics aus Europa",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vorläufer und Belgien",
+                "text": "Als Vorläufer des Comics gilt Wilhelm Buschs Bildergeschichte „Max und Moritz“ von 1865. Ein Zentrum des europäischen Comics wurde Belgien: Hergé zeichnete ab 1929 „Tim und Struppi“; Tims bester Freund ist der fluchende Kapitän Haddock. Peyo erfand 1958 die Schlümpfe, und Morris schuf Lucky Luke, den Mann, der schneller schießt als sein Schatten."
+              },
+              {
+                "ueberschrift": "Asterix",
+                "text": "„Asterix“ erschien erstmals 1959 – geschrieben von René Goscinny, gezeichnet von Albert Uderzo. Ein kleines gallisches Dorf leistet den Römern Widerstand, weil der Druide Miraculix einen Zaubertrank braut, der übermenschliche Kräfte verleiht."
+              },
+              {
+                "ueberschrift": "Comics auf Deutsch",
+                "text": "Die Übersetzerin Erika Fuchs prägte ab 1951 die deutsche Sprache der Donald-Duck-Comics. Sie machte Wortformen wie „seufz“, „grübel“ oder „schluck“ populär – nach ihr nennt man sie scherzhaft „Erikativ“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche Bildergeschichte von Wilhelm Busch (1865) gilt als Vorläufer des Comics?",
+              "antwort": "„Max und Moritz“",
+              "erklaerung": "„Der Struwwelpeter“ stammt von Heinrich Hoffmann.",
+              "falsch": [
+                "„Der Struwwelpeter“",
+                "„Vater und Sohn“",
+                "„Fix und Foxi“"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer zeichnete „Tim und Struppi“?",
+              "antwort": "Hergé",
+              "erklaerung": "Der Künstlername ist die französische Aussprache seiner vertauschten Initialen: Georges Remi → R. G.",
+              "falsch": [
+                "André Franquin",
+                "Morris",
+                "Edgar P. Jacobs"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Tims fluchender bester Freund in „Tim und Struppi“?",
+              "antwort": "Kapitän Haddock",
+              "erklaerung": "Berühmt ist sein Fluch „Hunderttausend heulende Höllenhunde!“",
+              "falsch": [
+                "Kapitän Nemo",
+                "Kapitän Blaubär",
+                "Kapitän Ahab"
+              ]
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Wer erfand 1958 die Schlümpfe?",
+              "antwort": "Peyo",
+              "falsch": [
+                "André Franquin",
+                "Morris",
+                "Jean Roba"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche Comicfigur schießt schneller als ihr Schatten?",
+              "antwort": "Lucky Luke",
+              "erklaerung": "Billy the Kid taucht in den Geschichten als frecher Gegenspieler auf.",
+              "falsch": [
+                "Leutnant Blueberry",
+                "Billy the Kid",
+                "Buffalo Bill"
+              ]
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer schuf 1959 „Asterix“?",
+              "antwort": "René Goscinny und Albert Uderzo",
+              "falsch": [
+                "Hergé und Edgar P. Jacobs",
+                "Morris und André Franquin",
+                "Peyo und Jean Roba"
+              ]
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Druide, der in „Asterix“ den Zaubertrank braut?",
+              "antwort": "Miraculix",
+              "erklaerung": "Im französischen Original heißt er Panoramix.",
+              "falsch": [
+                "Methusalix",
+                "Majestix",
+                "Troubadix"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Übersetzerin prägte ab 1951 die Sprache der deutschen Donald-Duck-Comics?",
+              "antwort": "Erika Fuchs",
+              "erklaerung": "Nach ihr heißen Formen wie „seufz“ oder „grübel“ scherzhaft „Erikativ“.",
+              "falsch": [
+                "Gudrun Penndorf",
+                "Mirjam Pressler",
+                "Elke Heidenreich"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Superhelden",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "DC: Superman und Batman",
+                "text": "Superman erschien 1938 in „Action Comics“ #1, erfunden von Jerry Siegel und Joe Shuster. Als Clark Kent arbeitet er als Reporter beim „Daily Planet“; seine berühmteste Schwäche ist Kryptonit, ein Gestein seines Heimatplaneten Krypton. Batman folgte 1939 – sein Erzfeind ist der grinsende Joker."
+              },
+              {
+                "ueberschrift": "Marvel",
+                "text": "Auf dem Cover von „Captain America Comics“ #1, das im Dezember 1940 erschien, schlägt der Held Adolf Hitler – rund ein Jahr bevor die USA in den Zweiten Weltkrieg eintraten. 1962 erschufen Stan Lee und Steve Ditko Spider-Man. Sein Leitsatz lautet: „Aus großer Kraft folgt große Verantwortung.“"
+              },
+              {
+                "ueberschrift": "Die X-Men",
+                "text": "Die „X-Men“ (ab 1963) sind Mutanten: Menschen, die mit besonderen Kräften geboren werden und deshalb oft gefürchtet und ausgegrenzt werden. Die Comics wurden so zu einer Geschichte über Vorurteile und Minderheiten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Wer erfand 1938 Superman?",
+              "antwort": "Jerry Siegel und Joe Shuster",
+              "erklaerung": "Bob Kane und Bill Finger erfanden dagegen Batman.",
+              "falsch": [
+                "Stan Lee und Jack Kirby",
+                "Bob Kane und Bill Finger",
+                "Joe Simon und Jack Kirby"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Für welche Zeitung arbeitet Clark Kent?",
+              "antwort": "Für den „Daily Planet“",
+              "erklaerung": "Beim „Daily Bugle“ arbeitet Spider-Man alias Peter Parker.",
+              "falsch": [
+                "Für den „Daily Bugle“",
+                "Für die „Gotham Gazette“",
+                "Für die „New York Times“"
+              ]
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Material kann Superman schwächen?",
+              "antwort": "Kryptonit",
+              "falsch": [
+                "Vibranium",
+                "Adamantium",
+                "Mithril"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Wer ist Batmans grinsender Erzfeind?",
+              "antwort": "Der Joker",
+              "falsch": [
+                "Der Riddler",
+                "Der Pinguin",
+                "Two-Face"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Wen schlägt Captain America auf dem Cover seines allerersten Hefts?",
+              "antwort": "Adolf Hitler",
+              "falsch": [
+                "Benito Mussolini",
+                "Josef Stalin",
+                "Kaiser Hirohito"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Zeichner erschuf Stan Lee 1962 Spider-Man?",
+              "antwort": "Steve Ditko",
+              "falsch": [
+                "Don Heck",
+                "John Romita",
+                "Bob Kane"
+              ]
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Leitsatz prägt Spider-Man?",
+              "antwort": "„Aus großer Kraft folgt große Verantwortung.“",
+              "falsch": [
+                "„Aus großer Kraft folgt große Freiheit.“",
+                "„Aus großer Kraft folgt großer Ruhm.“",
+                "„Aus großer Macht folgt großes Recht.“"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Menschen mit angeborenen Kräften in den „X-Men“-Comics?",
+              "antwort": "Mutanten",
+              "erklaerung": "Inhumans und Metamenschen sind andere Gruppen aus dem Marvel- bzw. DC-Universum.",
+              "falsch": [
+                "Inhumans",
+                "Metamenschen",
+                "Kryptonier"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Manga, Graphic Novels & Kino",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Manga",
+                "text": "Japanische Comics heißen Manga und werden traditionell von rechts nach links gelesen. Als „Gott des Manga“ gilt Osamu Tezuka, der 1952 „Astro Boy“ erschuf. Eiichirō Odas „One Piece“ (ab 1997) erzählt vom Piraten Ruffy, der den legendären Schatz „One Piece“ sucht."
+              },
+              {
+                "ueberschrift": "Graphic Novels",
+                "text": "Art Spiegelmans „Maus“ erzählt vom Holocaust – Juden erscheinen darin als Mäuse, Nazis als Katzen. 1992 erhielt das Werk einen Pulitzer-Sonderpreis. Alan Moore schrieb die Klassiker „Watchmen“ und „V wie Vendetta“."
+              },
+              {
+                "ueberschrift": "Helden im Kino",
+                "text": "1978 spielte Christopher Reeve Superman im Kino. Heath Ledger erhielt für seine Rolle als Joker in „The Dark Knight“ (2008) postum den Oscar als bester Nebendarsteller. Mit „Iron Man“ begann 2008 das Marvel Cinematic Universe, eine lange Reihe miteinander verbundener Filme."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "In welche Richtung werden Mangas traditionell gelesen?",
+              "antwort": "Von rechts nach links",
+              "falsch": [
+                "Von links nach rechts",
+                "Von unten nach oben",
+                "Diagonal von links oben"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Zeichner gilt als „Gott des Manga“ und schuf „Astro Boy“?",
+              "antwort": "Osamu Tezuka",
+              "erklaerung": "Tezuka prägte den typischen Manga-Stil mit den großen Augen.",
+              "falsch": [
+                "Akira Toriyama",
+                "Eiichirō Oda",
+                "Hayao Miyazaki"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Manga von Eiichirō Oda handelt vom Piraten Ruffy?",
+              "antwort": "„One Piece“",
+              "falsch": [
+                "„Naruto“",
+                "„Dragon Ball“",
+                "„Bleach“"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Graphic Novel über den Holocaust erhielt 1992 einen Pulitzer-Sonderpreis?",
+              "antwort": "„Maus“",
+              "erklaerung": "Art Spiegelman verarbeitet darin die Geschichte seines Vaters, eines Auschwitz-Überlebenden.",
+              "falsch": [
+                "„Persepolis“",
+                "„Watchmen“",
+                "„Fun Home“"
+              ]
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb die Graphic Novels „Watchmen“ und „V wie Vendetta“?",
+              "antwort": "Alan Moore",
+              "erklaerung": "Die Guy-Fawkes-Maske aus „V wie Vendetta“ wurde später zum Protestsymbol.",
+              "falsch": [
+                "Frank Miller",
+                "Neil Gaiman",
+                "Grant Morrison"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Wer spielte 1978 Superman im Kino?",
+              "antwort": "Christopher Reeve",
+              "falsch": [
+                "Henry Cavill",
+                "Dean Cain",
+                "Brandon Routh"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Wer erhielt postum einen Oscar für die Rolle des Jokers in „The Dark Knight“?",
+              "antwort": "Heath Ledger",
+              "erklaerung": "Joaquin Phoenix gewann 2020 ebenfalls einen Oscar als Joker – als bester Hauptdarsteller in „Joker“.",
+              "falsch": [
+                "Joaquin Phoenix",
+                "Jack Nicholson",
+                "Jared Leto"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Film begann 2008 das Marvel Cinematic Universe?",
+              "antwort": "„Iron Man“",
+              "falsch": [
+                "„Der unglaubliche Hulk“",
+                "„Thor“",
+                "„Marvel’s The Avengers“"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Videospiele",
+      "haustyp": "werkstatt",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist ein „Easter Egg“ in einem Videospiel?",
+          "antwort": "Ein verstecktes Geheimnis – berühmt ist der versteckte Name des Entwicklers im Atari-Spiel „Adventure“."
+        },
+        {
+          "frage": "Was ist ein „Endgegner“?",
+          "antwort": "Ein besonders starker Gegner am Ende eines Levels – auf Englisch „Boss“."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Pioniere & Spielhallen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Anfänge",
+                "text": "Schon 1958 zeigte der Physiker William Higinbotham „Tennis for Two“ auf einem Oszilloskop – eines der ersten Videospiele überhaupt. 1972 kam mit der Magnavox Odyssey von Ralph Baer die erste Heimkonsole für den Fernseher auf den Markt. Im selben Jahr gründeten Nolan Bushnell und Ted Dabney die Firma Atari, deren Tischtennis-Automat „Pong“ zum ersten großen Arcade-Erfolg wurde."
+              },
+              {
+                "ueberschrift": "Das goldene Arcade-Zeitalter",
+                "text": "1978 ließ „Space Invaders“ Wellen von Außerirdischen auf die Spieler herabmarschieren. 1980 folgte „Pac-Man“: Sein Erfinder Toru Iwatani soll sich von einer Pizza mit einem fehlenden Stück inspiriert haben."
+              },
+              {
+                "ueberschrift": "Crash und Neuanfang",
+                "text": "1983 brach der US-Videospielmarkt ein. Symbol des Crashs wurde das hastig entwickelte Atari-Spiel „E.T. – Der Außerirdische“ (1982), von dem unverkaufte Module auf einer Mülldeponie in Alamogordo (New Mexico) vergraben wurden. 1984 programmierte Alexei Paschitnow in der Sowjetunion „Tetris“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Welches Spiel zeigte der Physiker William Higinbotham 1958 auf einem Oszilloskop?",
+              "antwort": "„Tennis for Two“",
+              "erklaerung": "Es lief zum Tag der offenen Tür eines US-Forschungslabors.",
+              "falsch": [
+                "„Spacewar!“",
+                "„OXO“",
+                "„Computer Space“"
+              ]
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die erste Heimkonsole für den Fernseher (1972)?",
+              "antwort": "Magnavox Odyssey",
+              "falsch": [
+                "Atari 2600",
+                "Fairchild Channel F",
+                "Mattel Intellivision"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Wer gründete 1972 zusammen mit Ted Dabney die Firma Atari?",
+              "antwort": "Nolan Bushnell",
+              "erklaerung": "Steve Jobs arbeitete später kurz als Techniker bei Atari.",
+              "falsch": [
+                "Steve Jobs",
+                "Ralph Baer",
+                "Allan Alcorn"
+              ]
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Tischtennis-Automat von Atari wurde 1972 zum ersten großen Arcade-Erfolg?",
+              "antwort": "„Pong“",
+              "falsch": [
+                "„Breakout“",
+                "„Asteroids“",
+                "„Night Driver“"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Arcade-Spiel von 1978 ließ Wellen von Außerirdischen herabmarschieren?",
+              "antwort": "„Space Invaders“",
+              "falsch": [
+                "„Asteroids“",
+                "„Defender“",
+                "„Missile Command“"
+              ]
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Wovon soll sich der Erfinder von Pac-Man für seine Figur inspiriert haben?",
+              "antwort": "Von einer Pizza mit fehlendem Stück",
+              "erklaerung": "Toru Iwatani wollte ein Spiel, das auch Frauen und Gelegenheitsspieler anspricht – deshalb ging es ums Essen.",
+              "falsch": [
+                "Von einer angebissenen Torte",
+                "Von einer Münze mit Kerbe",
+                "Von einem halben Pfannkuchen"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Atari-Spiel von 1982 gilt als Symbol des Videospiel-Crashs von 1983?",
+              "antwort": "„E.T. – Der Außerirdische“",
+              "erklaerung": "Bei einer Ausgrabung 2014 wurden tatsächlich vergrabene Module gefunden.",
+              "falsch": [
+                "„Pitfall!“",
+                "„River Raid“",
+                "„Frogger“"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Land stammt „Tetris“ (1984)?",
+              "antwort": "Aus der Sowjetunion",
+              "erklaerung": "Alexei Paschitnow programmierte es an der Akademie der Wissenschaften in Moskau.",
+              "falsch": [
+                "Aus Japan",
+                "Aus den USA",
+                "Aus Ungarn"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Nintendo, Sega & Sony",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Marios Welt",
+                "text": "Mario hatte seinen ersten Auftritt 1981 im Arcade-Spiel „Donkey Kong“, damals noch unter dem Namen Jumpman. Seit „Mario Bros.“ (1983) ist er Klempner. Erfunden hat ihn der Nintendo-Designer Shigeru Miyamoto, der auch „The Legend of Zelda“ schuf – dort spielt man übrigens nicht Zelda, sondern den Helden Link."
+              },
+              {
+                "ueberschrift": "Handhelds und Taschenmonster",
+                "text": "Der Game Boy kam 1989 auf den Markt; zum Start in Nordamerika und Europa lag ihm „Tetris“ bei. Auf dem Game Boy erschienen 1996 auch die ersten Pokémon-Spiele. Das Maskottchen der Reihe, Pikachu, gehört zum Typ Elektro."
+              },
+              {
+                "ueberschrift": "Die Konkurrenz",
+                "text": "Sega antwortete 1991 mit Sonic, einem blauen Igel, der durch die Level rast. Sony stieg mit der PlayStation (1994) ein – sie entstand, nachdem eine Zusammenarbeit mit Nintendo an einem CD-Laufwerk für dessen Konsole geplatzt war."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "In welchem Spiel hatte Mario 1981 seinen ersten Auftritt?",
+              "antwort": "„Donkey Kong“",
+              "falsch": [
+                "„Super Mario Bros.“",
+                "„Mario Bros.“",
+                "„Pac-Man“"
+              ]
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Welchen Beruf hat Mario seit „Mario Bros.“ (1983)?",
+              "antwort": "Klempner",
+              "falsch": [
+                "Elektriker",
+                "Schornsteinfeger",
+                "Hausmeister"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Nintendo-Designer erfand Mario und „The Legend of Zelda“?",
+              "antwort": "Shigeru Miyamoto",
+              "erklaerung": "Hideo Kojima ist der Schöpfer von „Metal Gear“.",
+              "falsch": [
+                "Satoru Iwata",
+                "Hideo Kojima",
+                "Yu Suzuki"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Held, den man in „The Legend of Zelda“ spielt?",
+              "antwort": "Link",
+              "erklaerung": "Zelda ist die Prinzessin, Ganon der Bösewicht und Epona Links Pferd.",
+              "falsch": [
+                "Zelda",
+                "Ganon",
+                "Epona"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Welches Spiel lag dem Game Boy zum Marktstart in Nordamerika und Europa bei?",
+              "antwort": "„Tetris“",
+              "falsch": [
+                "„Super Mario Land“",
+                "„Pokémon Rot“",
+                "„Kirby’s Dream Land“"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Zu welchem Typ gehört das Pokémon Pikachu?",
+              "antwort": "Elektro",
+              "falsch": [
+                "Feuer",
+                "Normal",
+                "Psycho"
+              ]
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Tier ist Segas Maskottchen Sonic?",
+              "antwort": "Ein Igel",
+              "erklaerung": "Sein Freund Tails ist ein Fuchs, sein Rivale Knuckles ein Ameisenigel.",
+              "falsch": [
+                "Ein Fuchs",
+                "Ein Ameisenigel",
+                "Ein Stachelschwein"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Aus welcher geplatzten Zusammenarbeit ging Sonys PlayStation hervor?",
+              "antwort": "Aus einem CD-Laufwerk-Projekt mit Nintendo",
+              "falsch": [
+                "Aus einem Konsolen-Projekt mit Microsoft",
+                "Aus einem Handheld-Projekt mit Atari",
+                "Aus einem Computer-Projekt mit Apple"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Moderne Spielewelt",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Große Namen",
+                "text": "Will Wright erfand „SimCity“ (1989) und „Die Sims“ (2000). „Minecraft“ wurde von dem Schweden Markus „Notch“ Persson entwickelt und erschien 2011 in der fertigen Version. „World of Warcraft“ (2004) ist ein MMORPG – ein Online-Rollenspiel, in dem sehr viele Menschen gleichzeitig in einer Welt spielen."
+              },
+              {
+                "ueberschrift": "Spielprinzipien",
+                "text": "Bei „Battle Royale“-Spielen wie „Fortnite“ oder „PUBG“ treten viele Spieler gegeneinander an, bis nur einer übrig ist. Wer ein Spiel so schnell wie möglich durchspielt, macht einen Speedrun."
+              },
+              {
+                "ueberschrift": "Games in Deutschland",
+                "text": "Das 1999 in Coburg gegründete und später nach Frankfurt am Main umgezogene Studio Crytek entwickelte die Shooter „Far Cry“ (2004) und „Crysis“ (2007). 2009 fand in Köln die erste Gamescom statt; ihr Vorgänger war die Games Convention in Leipzig. Die gesetzlich verbindlichen Alterskennzeichen für Computerspiele entstehen in Deutschland im Prüfverfahren der USK (Unterhaltungssoftware Selbstkontrolle) – formal erteilen sie die Obersten Landesjugendbehörden über ihre Vertreter bei der USK. Beim Film übernimmt die FSK diese Rolle."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Designer erfand „SimCity“ und „Die Sims“?",
+              "antwort": "Will Wright",
+              "falsch": [
+                "Sid Meier",
+                "Peter Molyneux",
+                "Richard Garriott"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Wer entwickelte ursprünglich „Minecraft“?",
+              "antwort": "Markus „Notch“ Persson",
+              "erklaerung": "2014 kaufte Microsoft das Studio Mojang samt „Minecraft“.",
+              "falsch": [
+                "John Carmack",
+                "Gabe Newell",
+                "Toby Fox"
+              ]
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Zu welchem Genre gehört „World of Warcraft“ (2004)?",
+              "antwort": "MMORPG",
+              "erklaerung": "Die früheren „Warcraft“-Teile waren dagegen Echtzeitstrategiespiele.",
+              "falsch": [
+                "Echtzeitstrategie",
+                "Ego-Shooter",
+                "MOBA"
+              ]
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Spielprinzip, bei dem viele Spieler kämpfen, bis nur einer übrig ist?",
+              "antwort": "Battle Royale",
+              "erklaerung": "Der Name stammt von dem japanischen Roman und Film „Battle Royale“.",
+              "falsch": [
+                "Tower Defense",
+                "Capture the Flag",
+                "Deathmatch"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man es, ein Spiel so schnell wie möglich durchzuspielen?",
+              "antwort": "Speedrun",
+              "falsch": [
+                "Let’s Play",
+                "Grinding",
+                "Walkthrough"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Welches deutsche Studio entwickelte „Far Cry“ (2004) und „Crysis“ (2007)?",
+              "antwort": "Crytek",
+              "erklaerung": "Blue Byte ist für „Die Siedler“ bekannt, Piranha Bytes für „Gothic“.",
+              "falsch": [
+                "Blue Byte",
+                "Piranha Bytes",
+                "Daedalic Entertainment"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt fand 2009 die erste Gamescom statt?",
+              "antwort": "Köln",
+              "erklaerung": "Bis 2008 war die Games Convention in Leipzig die große deutsche Spielemesse.",
+              "falsch": [
+                "Leipzig",
+                "Berlin",
+                "Hannover"
+              ]
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Stelle prüft in Deutschland Computerspiele für die verbindlichen Alterskennzeichen?",
+              "antwort": "Die USK",
+              "falsch": [
+                "Die FSK",
+                "Die PEGI",
+                "Die Bundesnetzagentur"
+              ],
+              "erklaerung": "Formal erteilen die Obersten Landesjugendbehörden die Kennzeichen – über ihre ständigen Vertreter bei der USK."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Bestseller & Fantasy-Welten",
+      "haustyp": "bibliothek",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Wer schrieb „Der Herr der Ringe“?",
+          "antwort": "J. R. R. Tolkien."
+        },
+        {
+          "frage": "Wie heißt die Zauberschule in den Harry-Potter-Romanen?",
+          "antwort": "Hogwarts."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Mittelerde & Narnia",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Weg nach Mittelerde",
+                "text": "J. R. R. Tolkien war Professor für Altenglisch an der Universität Oxford und ein leidenschaftlicher Sprachforscher. 1937 erschien „Der Hobbit“ (früher „Der kleine Hobbit“), mit dem die Leser zum ersten Mal nach Mittelerde reisten. 1954/55 folgte „Der Herr der Ringe“ in drei Bänden."
+              },
+              {
+                "ueberschrift": "Der Eine Ring",
+                "text": "Den Einen Ring schmiedete der dunkle Herrscher Sauron, um die übrigen Ringe der Macht zu beherrschen. Er entstand im Feuer des Schicksalsbergs in Mordor – und nur dort kann er auch wieder vernichtet werden. Diese Aufgabe übernimmt der Hobbit Frodo Beutlin."
+              },
+              {
+                "ueberschrift": "Sprachen und Freunde",
+                "text": "Für seine Elben erfand Tolkien ganze Sprachen mit Grammatik und Wortschatz, vor allem Quenya und Sindarin. In Oxford gehörte er zu den Inklings, einem Literaturkreis, der sich oft im Pub „The Eagle and Child“ traf. Dort las er Freunden wie C. S. Lewis aus seinen Manuskripten vor."
+              },
+              {
+                "ueberschrift": "Narnia",
+                "text": "C. S. Lewis schrieb die siebenbändigen „Chroniken von Narnia“. Im bekanntesten Band, „Der König von Narnia“ (1950), gelangen vier Geschwister durch einen Kleiderschrank in ein verzaubertes Land. Dort besiegt der Löwe Aslan, Schöpfer und Retter Narnias, die böse Weiße Hexe."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Buch führte J. R. R. Tolkien 1937 die Leser erstmals nach Mittelerde?",
+              "antwort": "„Der Hobbit“",
+              "falsch": [
+                "„Das Silmarillion“",
+                "„Die Kinder Húrins“",
+                "„Bauer Giles von Ham“"
+              ],
+              "erklaerung": "„Das Silmarillion“ erschien erst 1977, nach Tolkiens Tod."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "An welcher Universität lehrte Tolkien als Professor für Altenglisch?",
+              "antwort": "In Oxford",
+              "falsch": [
+                "In Cambridge",
+                "In Edinburgh",
+                "In St Andrews"
+              ]
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der dunkle Herrscher, der den Einen Ring schmiedete?",
+              "antwort": "Sauron",
+              "falsch": [
+                "Saruman",
+                "Morgoth",
+                "Der Hexenkönig von Angmar"
+              ],
+              "erklaerung": "Saruman ist ein abtrünniger Zauberer, Morgoth war Saurons früherer Herr."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Wo wurde der Eine Ring geschmiedet – und nur dort kann er zerstört werden?",
+              "antwort": "Im Feuer des Schicksalsbergs",
+              "falsch": [
+                "In den Minen von Moria",
+                "Im Turm von Isengard",
+                "In den Schmieden von Bruchtal"
+              ]
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die beiden wichtigsten Elbensprachen, die Tolkien erfand?",
+              "antwort": "Quenya und Sindarin",
+              "falsch": [
+                "Khuzdul und Westron",
+                "Adûnaisch und Rohirrisch",
+                "Entisch und die Schwarze Sprache"
+              ],
+              "erklaerung": "Tolkien sagte selbst, er habe die Geschichten erfunden, damit seine Sprachen eine Welt bekommen."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie hieß der Oxforder Literaturkreis, zu dem Tolkien und C. S. Lewis gehörten?",
+              "antwort": "Die Inklings",
+              "falsch": [
+                "Die Bloomsbury Group",
+                "Die Präraffaeliten",
+                "Die Lost Generation"
+              ]
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Wodurch gelangen die Kinder in „Der König von Narnia“ nach Narnia?",
+              "antwort": "Durch einen Kleiderschrank",
+              "falsch": [
+                "Durch einen Zauberspiegel",
+                "Durch eine Falltür im Keller",
+                "Durch einen Brunnen im Garten"
+              ]
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Gestalt hat Aslan, der Schöpfer und Retter Narnias?",
+              "antwort": "Die eines Löwen",
+              "falsch": [
+                "Die eines Hirsches",
+                "Die eines Adlers",
+                "Die eines Einhorns"
+              ],
+              "erklaerung": "Lewis verstand Aslan als christliche Erlöserfigur."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Zauberschüler & Drachen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Harry Potter",
+                "text": "J. K. Rowlings Reihe beginnt 1997 mit „Harry Potter und der Stein der Weisen“ und umfasst sieben Bände. Der Hogwarts-Express fährt vom Londoner Bahnhof King's Cross ab, und zwar von Gleis 9¾. In Hogwarts schickt der Sprechende Hut Harry ins Haus Gryffindor – nicht nach Slytherin, Ravenclaw oder Hufflepuff."
+              },
+              {
+                "ueberschrift": "Quidditch und Pseudonym",
+                "text": "Beim Zauberersport Quidditch gibt es drei Ballarten: Quaffel, Klatscher und den Goldenen Schnatz. Fängt ein Sucher den Schnatz, ist das Spiel sofort vorbei. Ab 2013 veröffentlichte Rowling unter dem Pseudonym Robert Galbraith zudem Kriminalromane."
+              },
+              {
+                "ueberschrift": "Westeros",
+                "text": "George R. R. Martin begann 1996 seine Reihe „Das Lied von Eis und Feuer“; der erste Band heißt im Original „A Game of Thrones“. Sie erzählt vom Kampf um den Eisernen Thron der Sieben Königslande auf dem Kontinent Westeros. Östlich davon, jenseits der Meerenge, liegt der Kontinent Essos."
+              },
+              {
+                "ueberschrift": "Die Scheibenwelt",
+                "text": "Terry Pratchett schrieb über 40 humorvolle Romane über die Scheibenwelt. Diese flache Welt ruht auf den Rücken von vier riesigen Elefanten. Die Elefanten wiederum stehen auf dem Panzer der gewaltigen Schildkröte Great A'Tuin, die durchs All schwimmt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der erste Harry-Potter-Band von 1997?",
+              "antwort": "„Harry Potter und der Stein der Weisen“",
+              "falsch": [
+                "„Harry Potter und die Kammer des Schreckens“",
+                "„Harry Potter und der Gefangene von Askaban“",
+                "„Harry Potter und der Feuerkelch“"
+              ]
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "Von welchem Londoner Bahnhof fährt der Hogwarts-Express ab?",
+              "antwort": "Von King's Cross",
+              "falsch": [
+                "Von Paddington",
+                "Von Victoria",
+                "Von Waterloo"
+              ],
+              "erklaerung": "Das Gleis 9¾ erreicht man nur durch die Absperrung zwischen Gleis 9 und 10."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "In welches Haus schickt der Sprechende Hut Harry Potter?",
+              "antwort": "Gryffindor",
+              "falsch": [
+                "Slytherin",
+                "Ravenclaw",
+                "Hufflepuff"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Ball beendet ein Quidditch-Spiel, sobald ihn ein Sucher fängt?",
+              "antwort": "Der Goldene Schnatz",
+              "falsch": [
+                "Der Quaffel",
+                "Der Klatscher",
+                "Der Goldene Greif"
+              ]
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Unter welchem Pseudonym veröffentlichte J. K. Rowling ab 2013 Kriminalromane?",
+              "antwort": "Robert Galbraith",
+              "falsch": [
+                "Richard Bachman",
+                "Mary Westmacott",
+                "Lemony Snicket"
+              ],
+              "erklaerung": "Richard Bachman war das Pseudonym von Stephen King, Mary Westmacott das von Agatha Christie."
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt George R. R. Martins Romanreihe um den Kampf um den Eisernen Thron?",
+              "antwort": "„Das Lied von Eis und Feuer“",
+              "falsch": [
+                "„Das Rad der Zeit“",
+                "„Das Spiel der Götter“",
+                "„Die Chronik des Eisernen Druiden“"
+              ],
+              "erklaerung": "Der erste Band „A Game of Thrones“ (1996) gab später der Fernsehserie ihren Namen."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Auf welchem Kontinent liegen die Sieben Königslande in Martins Romanen?",
+              "antwort": "Auf Westeros",
+              "falsch": [
+                "Auf Essos",
+                "Auf Erdsee",
+                "Auf Mittelerde"
+              ]
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Worauf ruht Terry Pratchetts Scheibenwelt?",
+              "antwort": "Auf vier Elefanten auf einer Riesenschildkröte",
+              "falsch": [
+                "Auf dem Rücken eines schlafenden Drachen",
+                "Auf den Schultern eines Riesen",
+                "Auf einem Ast eines Weltenbaums"
+              ],
+              "erklaerung": "Das Bild greift alte indische Mythen von Weltelefanten und Weltschildkröte auf."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Bestseller-Klassiker",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Meisterdetektive",
+                "text": "Arthur Conan Doyles Sherlock Holmes wohnt in der Londoner Baker Street 221B, zusammen mit Dr. Watson. Agatha Christie, die „Queen of Crime“, schuf den eitlen Detektiv Hercule Poirot, einen Belgier – und nicht etwa einen Franzosen. In Dan Browns „Sakrileg“ (2003, Original „The Da Vinci Code“) entschlüsselt der Harvard-Symbolforscher Robert Langdon geheime Zeichen."
+              },
+              {
+                "ueberschrift": "Weltbestseller",
+                "text": "Der Brasilianer Paulo Coelho landete 1988 mit „Der Alchimist“ einen Welterfolg über einen Hirtenjungen auf Schatzsuche. Viele Romane des Horrormeisters Stephen King spielen in seinem Heimatstaat Maine, etwa „Es“ in der fiktiven Stadt Derry. In Suzanne Collins' „Die Tribute von Panem“ (2008) kämpft Katniss Everdeen in einer tödlichen Fernsehshow ums Überleben."
+              },
+              {
+                "ueberschrift": "Fantasie aus Deutschland",
+                "text": "Michael Ende schrieb „Momo“ (1973), in dem die grauen Herren den Menschen die Zeit stehlen, und „Die unendliche Geschichte“ (1979). Darin reitet der Junge Atréju auf dem weißen Glücksdrachen Fuchur durch Phantásien. Cornelia Funkes „Tintenherz“ (2003) handelt von Mo, der beim Vorlesen Figuren aus Büchern herausliest."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Unter welcher Adresse wohnt Sherlock Holmes?",
+              "antwort": "Baker Street 221B",
+              "falsch": [
+                "Downing Street 10",
+                "Fleet Street 186",
+                "Abbey Road 3"
+              ],
+              "erklaerung": "Dort teilt er sich die Wohnung mit seinem Freund Dr. Watson."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Land stammt Agatha Christies Detektiv Hercule Poirot?",
+              "antwort": "Aus Belgien",
+              "falsch": [
+                "Aus Frankreich",
+                "Aus der Schweiz",
+                "Aus Luxemburg"
+              ],
+              "erklaerung": "Poirot ärgert sich ständig, wenn man ihn für einen Franzosen hält."
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Harvard-Symbolforscher in Dan Browns „Sakrileg“?",
+              "antwort": "Robert Langdon",
+              "falsch": [
+                "Jack Ryan",
+                "Jason Bourne",
+                "Robert Neville"
+              ]
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Land stammt Paulo Coelho, Autor von „Der Alchimist“?",
+              "antwort": "Aus Brasilien",
+              "falsch": [
+                "Aus Portugal",
+                "Aus Argentinien",
+                "Aus Kolumbien"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "In welchem US-Bundesstaat spielen viele Romane von Stephen King, etwa „Es“?",
+              "antwort": "In Maine",
+              "falsch": [
+                "In Vermont",
+                "In Oregon",
+                "In Massachusetts"
+              ],
+              "erklaerung": "King wurde in Maine geboren und hat dort den größten Teil seines Lebens verbracht."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Heldin von „Die Tribute von Panem“?",
+              "antwort": "Katniss Everdeen",
+              "falsch": [
+                "Tris Prior",
+                "Bella Swan",
+                "Clary Fray"
+              ]
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Wer stiehlt in Michael Endes „Momo“ den Menschen die Zeit?",
+              "antwort": "Die grauen Herren",
+              "falsch": [
+                "Die schwarzen Reiter",
+                "Die Nebelgeister",
+                "Die Uhrmacher von Nirgendwo"
+              ],
+              "erklaerung": "Mit Hilfe von Meister Hora gibt Momo den Menschen ihre Zeit zurück."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Glücksdrache in Michael Endes „Die unendliche Geschichte“?",
+              "antwort": "Fuchur",
+              "falsch": [
+                "Smaug",
+                "Glaurung",
+                "Tabaluga"
+              ],
+              "erklaerung": "Ein Glücksdrache bringt – anders als die meisten Drachen – Glück."
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "Welche Gabe hat Mo in Cornelia Funkes „Tintenherz“?",
+              "antwort": "Er liest Figuren aus Büchern heraus",
+              "falsch": [
+                "Er verwandelt Menschen in Buchstaben",
+                "Er schreibt die Zukunft in Bücher",
+                "Er spricht mit gedruckten Tieren"
+              ],
+              "erklaerung": "Deshalb nennt man ihn auch „Zauberzunge“."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Internet & soziale Medien",
+      "haustyp": "labor",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Wofür steht die Abkürzung „WWW“?",
+          "antwort": "Für World Wide Web."
+        },
+        {
+          "frage": "Was ist ein Meme?",
+          "antwort": "Ein Bild, Video oder Spruch, der sich im Netz schnell verbreitet und dabei abgewandelt wird."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Wie das Netz entstand",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vom ARPANET zum Internet",
+                "text": "Das Internet geht auf das ARPANET zurück, ein Computernetz, das 1969 im Auftrag des US-Verteidigungsministeriums startete. 1971 verschickte Ray Tomlinson die erste E-Mail zwischen zwei Rechnern und führte dafür das @-Zeichen ein. Die erste Internet-E-Mail in Deutschland kam am 3. August 1984 an der Universität Karlsruhe an."
+              },
+              {
+                "ueberschrift": "Das World Wide Web",
+                "text": "Das World Wide Web ist nicht dasselbe wie das Internet, sondern ein Dienst, der darüber läuft. Tim Berners-Lee erfand es 1989 am Forschungszentrum CERN bei Genf, damit Forschende Dokumente teilen konnten. Webseiten werden in HTML geschrieben, der „Hypertext Markup Language“."
+              },
+              {
+                "ueberschrift": "Suchen und Nachschlagen",
+                "text": "Larry Page und Sergey Brin, zwei Doktoranden der Universität Stanford, gründeten 1998 die Firma Google. Der Name spielt auf „Googol“ an, die Zahl 1 mit 100 Nullen. 2001 starteten Jimmy Wales und Larry Sanger die freie Online-Enzyklopädie Wikipedia, an der jeder mitschreiben kann."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie hieß das 1969 gestartete US-Computernetz, aus dem das Internet hervorging?",
+              "antwort": "ARPANET",
+              "falsch": [
+                "BITNET",
+                "Usenet",
+                "CompuServe"
+              ],
+              "erklaerung": "Die erste Nachricht sollte „LOGIN“ lauten – nach „LO“ stürzte das System ab."
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Zeichen führte Ray Tomlinson 1971 für E-Mail-Adressen ein?",
+              "antwort": "Das @-Zeichen",
+              "falsch": [
+                "Das #-Zeichen",
+                "Das &-Zeichen",
+                "Den Schrägstrich /"
+              ]
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "An welcher Universität kam 1984 die erste Internet-E-Mail in Deutschland an?",
+              "antwort": "An der Universität Karlsruhe",
+              "falsch": [
+                "An der TU München",
+                "An der RWTH Aachen",
+                "An der FU Berlin"
+              ],
+              "erklaerung": "Die Nachricht aus den USA trug den Betreff „Wilkomen in CSNET!“ – mit Tippfehler."
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "An welcher Forschungseinrichtung erfand Tim Berners-Lee das World Wide Web?",
+              "antwort": "Am CERN bei Genf",
+              "falsch": [
+                "Am MIT bei Boston",
+                "An der Universität Stanford",
+                "Am Xerox PARC in Kalifornien"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Was ist das World Wide Web im Verhältnis zum Internet?",
+              "antwort": "Ein Dienst, der über das Internet läuft",
+              "falsch": [
+                "Ein älterer Name für das Internet",
+                "Das Kabelnetz, das das Internet trägt",
+                "Ein Vorläufer, aus dem das Internet entstand"
+              ]
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Wofür steht die Abkürzung HTML?",
+              "antwort": "Hypertext Markup Language",
+              "falsch": [
+                "Hyperlink Transfer Mail Language",
+                "High-Level Text Machine Language",
+                "Hypertext Media Link"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Wer gründete 1998 die Firma Google?",
+              "antwort": "Larry Page und Sergey Brin",
+              "falsch": [
+                "Bill Gates und Paul Allen",
+                "Steve Jobs und Steve Wozniak",
+                "Jerry Yang und David Filo"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Auf welchen Begriff spielt der Name „Google“ an?",
+              "antwort": "Auf „Googol“, eine 1 mit 100 Nullen",
+              "falsch": [
+                "Auf „Gogol“, einen russischen Schriftsteller",
+                "Auf „Googly“, einen Wurf beim Cricket",
+                "Auf „Goggle“, das englische Wort für Schutzbrille"
+              ]
+            },
+            {
+              "id": "g7r1k9",
+              "typ": "karteikarte",
+              "frage": "Wer startete 2001 die Online-Enzyklopädie Wikipedia?",
+              "antwort": "Jimmy Wales und Larry Sanger",
+              "falsch": [
+                "Tim Berners-Lee und Robert Cailliau",
+                "Pierre Omidyar und Jeff Skoll",
+                "Chad Hurley und Steve Chen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Soziale Netzwerke",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die großen Gründungen",
+                "text": "Mark Zuckerberg startete Facebook 2004 als Studierendennetz an der Harvard University. Ein Jahr später ging YouTube online; das erste Video „Me at the zoo“ zeigt Mitgründer Jawed Karim vor den Elefanten im Zoo von San Diego. In Deutschland war ab 2005 StudiVZ, das „Studiverzeichnis“, ein beliebtes Netzwerk für Studierende."
+              },
+              {
+                "ueberschrift": "Twitter wird X",
+                "text": "Twitter erlaubte anfangs nur 140 Zeichen pro Nachricht, abgeleitet von der 160-Zeichen-Grenze der SMS. 2007 schlug der Nutzer Chris Messina vor, Themen mit dem Rautezeichen # zu bündeln – der Hashtag war geboren. 2023 wurde Twitter in X umbenannt."
+              },
+              {
+                "ueberschrift": "Konzerne und Käufe",
+                "text": "2012 kaufte Facebook die Foto-App Instagram für rund eine Milliarde Dollar. 2021 benannte sich der Facebook-Konzern in Meta um. Die Video-App TikTok wurde vom chinesischen Konzern ByteDance entwickelt und 2018 mit der Lip-Sync-App Musical.ly zusammengelegt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "An welcher Universität startete Mark Zuckerberg 2004 Facebook?",
+              "antwort": "An der Harvard University",
+              "falsch": [
+                "An der Yale University",
+                "An der Stanford University",
+                "An der Princeton University"
+              ]
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Tiere sind im ersten YouTube-Video „Me at the zoo“ (2005) zu sehen?",
+              "antwort": "Elefanten",
+              "falsch": [
+                "Giraffen",
+                "Pandabären",
+                "Pinguine"
+              ],
+              "erklaerung": "Das Video dauert nur 19 Sekunden."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie hieß das deutsche Netzwerk für Studierende, das 2005 startete?",
+              "antwort": "StudiVZ",
+              "falsch": [
+                "SchülerVZ",
+                "Wer-kennt-wen",
+                "StayFriends"
+              ]
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Woher stammte die ursprüngliche 140-Zeichen-Grenze bei Twitter?",
+              "antwort": "Von der 160-Zeichen-Grenze der SMS",
+              "falsch": [
+                "Von der Zeilenlänge alter Schreibmaschinen",
+                "Von der Breite früher Handydisplays",
+                "Von der Wortgrenze alter Telegramme"
+              ],
+              "erklaerung": "20 Zeichen blieben für den Nutzernamen; 2017 wurde die Grenze auf 280 verdoppelt."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer schlug 2007 vor, Themen auf Twitter mit dem Rautezeichen # zu bündeln?",
+              "antwort": "Chris Messina",
+              "falsch": [
+                "Jack Dorsey",
+                "Biz Stone",
+                "Evan Williams"
+              ],
+              "erklaerung": "Dorsey, Stone und Williams gehörten zu den Gründern von Twitter – den Hashtag erfand ein Nutzer."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "In welchen Namen wurde Twitter 2023 umbenannt?",
+              "antwort": "X",
+              "falsch": [
+                "Threads",
+                "Bluesky",
+                "Mastodon"
+              ]
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche App kaufte Facebook 2012 für rund eine Milliarde Dollar?",
+              "antwort": "Instagram",
+              "falsch": [
+                "Snapchat",
+                "Pinterest",
+                "Flickr"
+              ],
+              "erklaerung": "Snapchat lehnte 2013 ein Kaufangebot von Facebook ab."
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "In welchen Namen benannte sich der Facebook-Konzern 2021 um?",
+              "antwort": "Meta",
+              "falsch": [
+                "Alphabet",
+                "Oculus",
+                "Horizon"
+              ]
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Land stammt ByteDance, der Konzern, der TikTok entwickelte?",
+              "antwort": "Aus China",
+              "falsch": [
+                "Aus Südkorea",
+                "Aus Japan",
+                "Aus Taiwan"
+              ],
+              "erklaerung": "In China startete schon 2016 die Schwester-App Douyin."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Memes & Netzkultur",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wörter und Zeichen",
+                "text": "Den Begriff „Mem“ prägte der Biologe Richard Dawkins 1976 in seinem Buch „Das egoistische Gen“: eine Idee, die sich wie ein Gen von Kopf zu Kopf verbreitet. Das Smiley :-) schlug der Informatiker Scott Fahlman 1982 vor, um Witze in Online-Foren zu kennzeichnen. Die ersten Emojis entstanden Ende der 1990er-Jahre in Japan; „Emoji“ bedeutet dort „Bildschriftzeichen“."
+              },
+              {
+                "ueberschrift": "Berühmte Netzphänomene",
+                "text": "Beim „Rickrolling“ führt ein Link unerwartet zum Musikvideo „Never Gonna Give You Up“ von Rick Astley. Mit der „Ice Bucket Challenge“ schütteten sich 2014 Millionen Menschen Eiswasser über den Kopf, um Spenden für die Erforschung der Nervenkrankheit ALS zu sammeln. 2013 kürten die Oxford Dictionaries „Selfie“ zum Wort des Jahres."
+              },
+              {
+                "ueberschrift": "Gesetze des Netzes",
+                "text": "Der Streisand-Effekt beschreibt, dass der Versuch, eine Information zu unterdrücken, sie erst richtig bekannt macht. Namensgeberin ist Barbra Streisand, die 2003 gegen ein Luftbild ihres Hauses klagte – und es damit berühmt machte. Godwins Gesetz (1990) besagt: Je länger eine Online-Diskussion dauert, desto wahrscheinlicher wird ein Vergleich mit Hitler oder den Nazis."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer prägte 1976 den Begriff „Mem“?",
+              "antwort": "Richard Dawkins",
+              "falsch": [
+                "Marshall McLuhan",
+                "Douglas Adams",
+                "Noam Chomsky"
+              ],
+              "erklaerung": "Das Wort lehnt sich an das griechische „mimema“ (Nachgeahmtes) und an „Gen“ an."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Wer schlug 1982 das Smiley :-) vor, um Witze online zu kennzeichnen?",
+              "antwort": "Scott Fahlman",
+              "falsch": [
+                "Harvey Ball",
+                "Ray Tomlinson",
+                "Douglas Engelbart"
+              ],
+              "erklaerung": "Harvey Ball zeichnete 1963 das gelbe Smiley-Gesicht – nicht das Tastatur-Smiley."
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "In welchem Land entstanden Ende der 1990er-Jahre die ersten Emojis?",
+              "antwort": "In Japan",
+              "falsch": [
+                "In Südkorea",
+                "In den USA",
+                "In Finnland"
+              ],
+              "erklaerung": "„Emoji“ hat nichts mit „Emotion“ zu tun: e = Bild, moji = Schriftzeichen."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Was ist „Rickrolling“?",
+              "antwort": "Ein Link, der unerwartet zu Rick Astleys „Never Gonna Give You Up“ führt",
+              "falsch": [
+                "Ein Link, der unerwartet zu einem Katzenvideo führt",
+                "Ein Link, der unerwartet zum Video „Gangnam Style“ führt",
+                "Ein Link, der unerwartet einen Computervirus installiert"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Für die Erforschung welcher Krankheit sammelte die „Ice Bucket Challenge“ 2014 Spenden?",
+              "antwort": "ALS",
+              "falsch": [
+                "Multiple Sklerose",
+                "Parkinson",
+                "Mukoviszidose"
+              ],
+              "erklaerung": "ALS ist eine unheilbare Erkrankung der Nervenzellen, die Muskeln steuern."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Welches Wort kürten die Oxford Dictionaries 2013 zum Wort des Jahres?",
+              "antwort": "Selfie",
+              "falsch": [
+                "Hashtag",
+                "Podcast",
+                "Unfriend"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Phänomen, dass Unterdrücken eine Information erst richtig bekannt macht?",
+              "antwort": "Streisand-Effekt",
+              "falsch": [
+                "Dunning-Kruger-Effekt",
+                "Matthäus-Effekt",
+                "Schmetterlingseffekt"
+              ],
+              "erklaerung": "Vor der Klage war das Luftbild nur sechsmal heruntergeladen worden."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Was besagt Godwins Gesetz (1990)?",
+              "antwort": "Je länger eine Online-Diskussion, desto wahrscheinlicher ein Hitler-Vergleich",
+              "falsch": [
+                "Je länger eine Online-Diskussion, desto sachlicher wird sie",
+                "Je länger eine Online-Diskussion, desto wahrscheinlicher ein Katzenbild",
+                "Je länger eine Online-Diskussion, desto weniger Menschen lesen mit"
+              ],
+              "erklaerung": "Formuliert hat es der US-Anwalt Mike Godwin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Mode & Design-Ikonen",
+      "haustyp": "studiohaus",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Was bedeutet „Haute Couture“?",
+          "antwort": "Handgefertigte Maßmode der großen Pariser Modehäuser – wörtlich „gehobene Schneiderei“."
+        },
+        {
+          "frage": "Aus welchem Stoff werden Jeans meist gemacht?",
+          "antwort": "Aus Denim, einem robusten Baumwollstoff."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Große Modehäuser",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Coco Chanel",
+                "text": "Gabrielle „Coco“ Chanel half, die Frauen vom Korsett zu befreien, und setzte auf schlichte Eleganz. 1921 brachte sie das Parfüm Chanel N° 5 heraus. 1926 machte sie das „kleine Schwarze“ zum Klassiker – die Vogue verglich es mit Fords Auto für alle."
+              },
+              {
+                "ueberschrift": "Paris nach dem Krieg",
+                "text": "Christian Dior zeigte 1947 eine Kollektion mit schmaler Taille und weiten, langen Röcken, die als „New Look“ berühmt wurde. Yves Saint Laurent präsentierte 1966 „Le Smoking“, einen Smoking-Anzug für Frauen. Damit wurde der Hosenanzug abendtauglich."
+              },
+              {
+                "ueberschrift": "Deutsche Designer",
+                "text": "Karl Lagerfeld stammte aus Hamburg und war ab 1983 bis zu seinem Tod 2019 Chefdesigner von Chanel. Ebenfalls in Hamburg gründete Jil Sander ihr Label; wegen ihres reduzierten, schnörkellosen Stils nannte man sie die „Queen of Less“."
+              },
+              {
+                "ueberschrift": "Swinging London",
+                "text": "Die Londoner Designerin Mary Quant machte in den 1960er-Jahren den Minirock populär. In den 1970er-Jahren prägte Vivienne Westwood mit zerrissenen Stoffen, Sicherheitsnadeln und Nieten die Mode des Punk. Ihr Laden in der King's Road wurde zum Treffpunkt der Szene."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Welches Kleidungsstück machte Coco Chanel 1926 zum Klassiker?",
+              "antwort": "Das kleine Schwarze",
+              "falsch": [
+                "Den Trenchcoat",
+                "Den Minirock",
+                "Das Wickelkleid"
+              ],
+              "erklaerung": "Die Vogue nannte es „Chanels Ford“ – schlicht, für jede Frau, in einer Farbe."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Parfüm brachte Coco Chanel 1921 heraus?",
+              "antwort": "Chanel N° 5",
+              "falsch": [
+                "Shalimar",
+                "Miss Dior",
+                "Arpège"
+              ],
+              "erklaerung": "Angeblich wählte Chanel die fünfte von mehreren Duftproben – daher der Name."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Unter welchem Namen wurde Christian Diors Kollektion von 1947 berühmt?",
+              "antwort": "New Look",
+              "falsch": [
+                "Mod Look",
+                "Garçonne-Look",
+                "Space-Age-Look"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Was war „Le Smoking“ von Yves Saint Laurent (1966)?",
+              "antwort": "Ein Smoking-Anzug für Frauen",
+              "falsch": [
+                "Ein Herrenduft mit Tabaknote",
+                "Ein Rauchermantel für Herren",
+                "Ein Abendkleid aus Seidenkrepp"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Stadt stammte Karl Lagerfeld, jahrzehntelang Chefdesigner von Chanel?",
+              "antwort": "Aus Hamburg",
+              "falsch": [
+                "Aus Berlin",
+                "Aus Düsseldorf",
+                "Aus München"
+              ],
+              "erklaerung": "Sein Markenzeichen: weißer Zopf, dunkle Brille, hoher Kragen."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche deutsche Designerin wurde als „Queen of Less“ bekannt?",
+              "antwort": "Jil Sander",
+              "falsch": [
+                "Jette Joop",
+                "Gabriele Strehle",
+                "Anja Gockel"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Londoner Designerin machte in den 1960er-Jahren den Minirock populär?",
+              "antwort": "Mary Quant",
+              "falsch": [
+                "Vivienne Westwood",
+                "Stella McCartney",
+                "Zandra Rhodes"
+              ],
+              "erklaerung": "Den Namen soll sie von ihrem Lieblingsauto, dem Mini, abgeleitet haben."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Jugendbewegung ist Vivienne Westwoods Mode der 1970er eng verbunden?",
+              "antwort": "Mit dem Punk",
+              "falsch": [
+                "Mit den Hippies",
+                "Mit den Mods",
+                "Mit dem Grunge"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Kleidungs-Klassiker",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Jeans",
+                "text": "Der Jeansstoff Denim verdankt seinen Namen der südfranzösischen Stadt Nîmes: „serge de Nîmes“, Stoff aus Nîmes. Levi Strauss wurde 1829 im fränkischen Buttenheim geboren und wanderte nach Amerika aus. 1873 ließ er sich zusammen mit dem Schneider Jacob Davis Nieten zur Verstärkung von Arbeitshosen patentieren – die Geburtsstunde der Bluejeans."
+              },
+              {
+                "ueberschrift": "Namen mit Geschichte",
+                "text": "Louis Réard benannte 1946 seinen knappen Zweiteiler nach dem Bikini-Atoll im Pazifik, wo die USA kurz zuvor Atombomben getestet hatten. Der Trenchcoat heißt so, weil britische Offiziere ihn in den Schützengräben (englisch „trenches“) des Ersten Weltkriegs trugen. Das Krokodil auf René Lacostes Polohemd erinnert an seinen Spitznamen als Tennisspieler."
+              },
+              {
+                "ueberschrift": "Schuhe aus Deutschland",
+                "text": "Der deutsche Arzt Klaus Märtens entwickelte nach einem Skiunfall 1945 eine luftgepolsterte Schuhsohle. In England wurden daraus ab 1960 die Kultstiefel „Dr. Martens“. Die deutsche Firma Birkenstock ist berühmt für Sandalen mit einem Fußbett aus Kork und Latex, das sich dem Fuß anpasst."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Von welcher französischen Stadt leitet sich das Wort „Denim“ ab?",
+              "antwort": "Von Nîmes",
+              "falsch": [
+                "Von Lyon",
+                "Von Marseille",
+                "Von Toulouse"
+              ],
+              "erklaerung": "Das Wort „Jeans“ stammt dagegen von Genua, französisch „Gênes“."
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "In welchem fränkischen Ort wurde Jeans-Pionier Levi Strauss geboren?",
+              "antwort": "In Buttenheim",
+              "falsch": [
+                "In Herzogenaurach",
+                "In Bamberg",
+                "In Fürth"
+              ],
+              "erklaerung": "In seinem Geburtshaus befindet sich heute ein Museum."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Was ließen sich Levi Strauss und Jacob Davis 1873 patentieren?",
+              "antwort": "Nieten zur Verstärkung von Arbeitshosen",
+              "falsch": [
+                "Einen Reißverschluss für Arbeitshosen",
+                "Einen Indigofarbstoff für Arbeitshosen",
+                "Eine Ziernaht für die Gesäßtasche"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Wonach benannte Louis Réard 1946 seinen zweiteiligen Badeanzug?",
+              "antwort": "Nach einem Atoll, auf dem Atombomben getestet wurden",
+              "falsch": [
+                "Nach einer Tänzerin aus einem Pariser Varieté",
+                "Nach einer Insel vor der Côte d'Azur",
+                "Nach einem Strand in Rio de Janeiro"
+              ],
+              "erklaerung": "Réard soll gehofft haben, sein Entwurf werde ebenso „explosiv“ wirken."
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Woher hat der Trenchcoat seinen Namen?",
+              "antwort": "Von den Schützengräben des Ersten Weltkriegs",
+              "falsch": [
+                "Von den Regenmänteln der Londoner Polizei",
+                "Von einem englischen Schneider namens Trench",
+                "Von den Ölmänteln der Nordseefischer"
+              ]
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Warum trägt René Lacostes Polohemd ein Krokodil?",
+              "antwort": "Lacoste hatte als Tennisspieler den Spitznamen „Krokodil“",
+              "falsch": [
+                "Lacoste hatte als Kind ein Krokodil als Haustier",
+                "Das Krokodil war das Wappentier seines Tennisclubs",
+                "Lacostes Familie besaß eine Krokodilleder-Gerberei"
+              ],
+              "erklaerung": "Den Namen bekam er angeblich wegen einer Wette um einen Koffer aus Krokodilleder."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Was entwickelte der deutsche Arzt Klaus Märtens nach einem Skiunfall?",
+              "antwort": "Eine luftgepolsterte Schuhsohle",
+              "falsch": [
+                "Einen Skischuh mit Schnallen",
+                "Eine orthopädische Kniebandage",
+                "Einen Gummistiefel mit Profilsohle"
+              ],
+              "erklaerung": "Der englische Name „Dr. Martens“ ist eine Anpassung von „Dr. Märtens“."
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Wofür ist die deutsche Firma Birkenstock berühmt?",
+              "antwort": "Für Sandalen mit Kork-Fußbett",
+              "falsch": [
+                "Für Gummistiefel mit Fellfutter",
+                "Für Holzschuhe aus Lindenholz",
+                "Für Lederhosen mit Hosenträgern"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Design-Ikonen",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Käfer",
+                "text": "Den VW Käfer konstruierte Ferdinand Porsche mit seinem Büro in den 1930er-Jahren. Mit über 21 Millionen Exemplaren wurde er zu einem der meistgebauten Autos der Welt. Der letzte Käfer lief 2003 im mexikanischen Werk Puebla vom Band."
+              },
+              {
+                "ueberschrift": "Form und Funktion",
+                "text": "Dieter Rams prägte als Chefdesigner von Braun jahrzehntelang schlichte Elektrogeräte; sein Motto lautet „Weniger, aber besser“. Die geschwungene Coca-Cola-Flasche von 1915 sollte so unverwechselbar sein, dass man sie selbst im Dunkeln am bloßen Tasten erkennt. Der italienische Motorroller Vespa (1946) heißt übersetzt „Wespe“ – wegen seiner Form und seines Summens."
+              },
+              {
+                "ueberschrift": "Spielzeug-Klassiker",
+                "text": "Der Name LEGO kommt vom dänischen „leg godt“, „spiel gut“. Die Barbie-Puppe von 1959 hatte ein deutsches Vorbild: die Bild-Lilli, eine Puppe nach einer Comicfigur der Bild-Zeitung. Den Zauberwürfel erfand 1974 der ungarische Architekturprofessor Ernő Rubik."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer konstruierte den VW Käfer?",
+              "antwort": "Ferdinand Porsche",
+              "falsch": [
+                "Gottlieb Daimler",
+                "Carl Benz",
+                "Felix Wankel"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Wo lief 2003 der letzte VW Käfer vom Band?",
+              "antwort": "In Mexiko",
+              "falsch": [
+                "In Brasilien",
+                "In Wolfsburg",
+                "In Südafrika"
+              ],
+              "erklaerung": "In Mexiko war der Käfer als Taxi „Vocho“ besonders beliebt."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie lautet das Motto des Braun-Designers Dieter Rams?",
+              "antwort": "„Weniger, aber besser“",
+              "falsch": [
+                "„Weniger ist mehr“",
+                "„Form folgt Funktion“",
+                "„Schönheit durch Einfachheit“"
+              ],
+              "erklaerung": "„Weniger ist mehr“ stammt von Mies van der Rohe, „Form folgt Funktion“ von Louis Sullivan."
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Woran sollte man die Coca-Cola-Flasche von 1915 erkennen können?",
+              "antwort": "Am bloßen Tasten, sogar im Dunkeln",
+              "falsch": [
+                "An ihrer leuchtend roten Glasfarbe",
+                "Am Klang beim Öffnen",
+                "Am Namen ihres Erfinders im Glas"
+              ],
+              "erklaerung": "Die Designer ließen sich von einer Kakaoschote inspirieren."
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet der Name des Motorrollers „Vespa“?",
+              "antwort": "Wespe",
+              "falsch": [
+                "Biene",
+                "Hornisse",
+                "Libelle"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet der Name LEGO?",
+              "antwort": "„Spiel gut“",
+              "falsch": [
+                "„Bau frei“",
+                "„Stein auf Stein“",
+                "„Klein und stark“"
+              ],
+              "erklaerung": "Er kommt vom dänischen „leg godt“."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche deutsche Puppe diente als Vorbild für Barbie (1959)?",
+              "antwort": "Die Bild-Lilli",
+              "falsch": [
+                "Die Käthe-Kruse-Puppe",
+                "Die Schildkröt-Puppe",
+                "Die Steiff-Puppe"
+              ],
+              "erklaerung": "Barbie-Erfinderin Ruth Handler entdeckte Lilli auf einer Europareise."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Land stammt Ernő Rubik, der Erfinder des Zauberwürfels?",
+              "antwort": "Aus Ungarn",
+              "falsch": [
+                "Aus Tschechien",
+                "Aus Rumänien",
+                "Aus Polen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Sport-Momente & Großereignisse",
+      "haustyp": "werkstatt",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Wie oft finden die Olympischen Sommerspiele statt?",
+          "antwort": "Alle vier Jahre."
+        },
+        {
+          "frage": "Welche vier Turniere bilden im Tennis den Grand Slam?",
+          "antwort": "Australian Open, French Open, Wimbledon und US Open."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Olympische Momente",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Berlin 1936",
+                "text": "Bei den Spielen 1936 in Berlin wollten die Nationalsozialisten die Überlegenheit der „arischen Rasse“ zeigen. Ausgerechnet der schwarze US-Leichtathlet Jesse Owens wurde mit vier Goldmedaillen zum Star. Erstmals gab es einen Fackellauf, der das Feuer vom antiken Olympia bis ins Stadion brachte – eine Idee des Sportfunktionärs Carl Diem."
+              },
+              {
+                "ueberschrift": "Marathon und Rekordjagd",
+                "text": "Die heutige Marathonlänge von 42,195 km geht auf die Spiele in London 1908 zurück: Die Strecke führte von Schloss Windsor bis vor die königliche Loge im Stadion. 1968 in Mexiko-Stadt sprang Dick Fosbury rücklings, mit dem Kopf voran über die Hochsprunglatte – der „Fosbury-Flop“. 1976 in Montreal turnte die 14-jährige Rumänin Nadia Comăneci als Erste bei Olympia eine perfekte 10,0."
+              },
+              {
+                "ueberschrift": "München 1972",
+                "text": "Die heiteren Spiele von München 1972 hatten den bunten Dackel Waldi als erstes offizielles olympisches Maskottchen. Sie wurden überschattet vom Terroranschlag auf die israelische Mannschaft, bei dem elf ihrer Mitglieder getötet wurden. Schwimmer Mark Spitz gewann dort sieben Goldmedaillen – erst Michael Phelps übertraf das 2008 in Peking mit acht."
+              },
+              {
+                "ueberschrift": "Boykotte",
+                "text": "Die USA, die Bundesrepublik Deutschland und viele weitere Staaten boykottierten die Spiele 1980 in Moskau. Grund war der sowjetische Einmarsch in Afghanistan Ende 1979. Vier Jahre später blieben die Sowjetunion und die DDR im Gegenzug den Spielen in Los Angeles fern."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher US-Leichtathlet gewann 1936 in Berlin vier Goldmedaillen?",
+              "antwort": "Jesse Owens",
+              "falsch": [
+                "Carl Lewis",
+                "Jim Thorpe",
+                "Bob Beamon"
+              ],
+              "erklaerung": "Carl Lewis wiederholte das Kunststück 1984 in Los Angeles – mit denselben vier Disziplinen."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Bei welchen Spielen gab es den ersten olympischen Fackellauf?",
+              "antwort": "Bei den Spielen 1936 in Berlin",
+              "falsch": [
+                "Bei den Spielen 1896 in Athen",
+                "Bei den Spielen 1928 in Amsterdam",
+                "Bei den Spielen 1972 in München"
+              ],
+              "erklaerung": "Ein olympisches Feuer brannte schon 1928 in Amsterdam – aber ohne Fackellauf."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Auf welche Spiele geht die Marathonlänge von 42,195 km zurück?",
+              "antwort": "Auf London 1908",
+              "falsch": [
+                "Auf Athen 1896",
+                "Auf St. Louis 1904",
+                "Auf Stockholm 1912"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie überquerte Dick Fosbury 1968 die Hochsprunglatte?",
+              "antwort": "Rücklings, mit dem Kopf voran",
+              "falsch": [
+                "Bäuchlings, mit dem Bein voran",
+                "Seitlich, in Scherenhaltung",
+                "Vorwärts, mit einem Salto"
+              ],
+              "erklaerung": "Möglich wurde der „Flop“ durch weiche Schaumstoffmatten statt Sandgruben."
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Wer turnte 1976 in Montreal als Erste bei Olympia eine perfekte 10,0?",
+              "antwort": "Nadia Comăneci",
+              "falsch": [
+                "Olga Korbut",
+                "Věra Čáslavská",
+                "Larissa Latynina"
+              ],
+              "erklaerung": "Die Anzeigetafel konnte keine 10,00 darstellen und zeigte „1.00“."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches Tier war Waldi, das erste offizielle Olympia-Maskottchen (München 1972)?",
+              "antwort": "Ein Dackel",
+              "falsch": [
+                "Ein Schäferhund",
+                "Ein Bär",
+                "Ein Adler"
+              ]
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Mannschaft war 1972 in München Ziel eines Terroranschlags?",
+              "antwort": "Die israelische Mannschaft",
+              "falsch": [
+                "Die US-amerikanische Mannschaft",
+                "Die sowjetische Mannschaft",
+                "Die westdeutsche Mannschaft"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Wessen Rekord von sieben Goldmedaillen bei einer Austragung übertraf Michael Phelps 2008?",
+              "antwort": "Den von Mark Spitz",
+              "falsch": [
+                "Den von Carl Lewis",
+                "Den von Paavo Nurmi",
+                "Den von Ian Thorpe"
+              ]
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "Warum boykottierten die USA und die Bundesrepublik die Spiele 1980 in Moskau?",
+              "antwort": "Wegen des sowjetischen Einmarschs in Afghanistan",
+              "falsch": [
+                "Wegen der Niederschlagung des Prager Frühlings",
+                "Wegen der Kubakrise",
+                "Wegen des Baus der Berliner Mauer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Fußball-Legenden",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Wunder von Bern",
+                "text": "1954 gewann Deutschland in Bern sensationell das WM-Finale gegen die favorisierten Ungarn, nach 0:2-Rückstand mit 3:2. Das Siegtor schoss Helmut Rahn – Reporter Herbert Zimmermann rief: „Aus! Aus! Aus! Das Spiel ist aus!“ Für viele Deutsche war der Titel neun Jahre nach Kriegsende ein Moment neuen Selbstbewusstseins."
+              },
+              {
+                "ueberschrift": "Umstrittene Tore",
+                "text": "Im WM-Finale 1966 in Wembley prallte ein Schuss von Geoff Hurst von der Latte auf den Boden. Der Treffer zum 3:2 für England wurde gegeben, obwohl umstritten ist, ob der Ball hinter der Linie war – das „Wembley-Tor“. 1986 erzielte Diego Maradona im Viertelfinale gegen England ein Tor mit der Hand und sprach danach von der „Hand Gottes“."
+              },
+              {
+                "ueberschrift": "Große Spieler",
+                "text": "Der Brasilianer Pelé wurde 1958, 1962 und 1970 Weltmeister. Im WM-Finale 2006 in Berlin stieß der Franzose Zinédine Zidane den Italiener Marco Materazzi mit dem Kopf um und sah Rot. Die Heim-WM 2006 ging wegen der fröhlichen Stimmung im Land als „Sommermärchen“ in die Geschichte ein."
+              },
+              {
+                "ueberschrift": "Deutsche Titel",
+                "text": "2003 wurden die deutschen Frauen Weltmeisterinnen: Nia Künzer köpfte im Finale gegen Schweden das entscheidende Golden Goal. 2014 gewannen die Männer in Rio de Janeiro das Finale gegen Argentinien 1:0 nach Verlängerung. Das Siegtor erzielte der eingewechselte Mario Götze nach Vorlage von André Schürrle."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Gegen welches Team gewann Deutschland 1954 das WM-Finale in Bern?",
+              "antwort": "Gegen Ungarn",
+              "falsch": [
+                "Gegen Brasilien",
+                "Gegen Österreich",
+                "Gegen Uruguay"
+              ],
+              "erklaerung": "Ungarn war seit über vier Jahren ungeschlagen gewesen."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Wer schoss im WM-Finale 1954 das Siegtor zum 3:2?",
+              "antwort": "Helmut Rahn",
+              "falsch": [
+                "Fritz Walter",
+                "Max Morlock",
+                "Ottmar Walter"
+              ],
+              "erklaerung": "Max Morlock hatte das erste deutsche Tor erzielt, Fritz Walter war der Kapitän."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Was ist mit dem „Wembley-Tor“ gemeint?",
+              "antwort": "Englands umstrittenes 3:2 im WM-Finale 1966",
+              "falsch": [
+                "Englands umstrittenes 1:0 im EM-Finale 1996",
+                "Deutschlands umstrittenes 3:2 im WM-Finale 1974",
+                "Italiens umstrittenes 2:1 im WM-Finale 2006"
+              ],
+              "erklaerung": "Der sowjetische Linienrichter Tofiq Bahramov gab das Tor."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Gegen welches Team erzielte Maradona 1986 sein Tor mit der „Hand Gottes“?",
+              "antwort": "Gegen England",
+              "falsch": [
+                "Gegen Deutschland",
+                "Gegen Italien",
+                "Gegen Belgien"
+              ],
+              "erklaerung": "Nur vier Minuten später erzielte er im selben Spiel ein legendäres Solotor."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Spieler wurde 1958, 1962 und 1970 Weltmeister?",
+              "antwort": "Pelé",
+              "falsch": [
+                "Garrincha",
+                "Ronaldo",
+                "Romário"
+              ]
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Wen stieß Zinédine Zidane im WM-Finale 2006 mit dem Kopf um?",
+              "antwort": "Marco Materazzi",
+              "falsch": [
+                "Gianluigi Buffon",
+                "Fabio Cannavaro",
+                "Andrea Pirlo"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Unter welchem Spitznamen ist die Heim-WM 2006 in Deutschland bekannt?",
+              "antwort": "Das Sommermärchen",
+              "falsch": [
+                "Das Wintermärchen",
+                "Das Wunder von Berlin",
+                "Der Sommer der Freundschaft"
+              ],
+              "erklaerung": "Den Namen machte Sönke Wortmanns Dokumentarfilm „Deutschland. Ein Sommermärchen“ populär."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Spielerin köpfte 2003 im WM-Finale das Golden Goal für Deutschland?",
+              "antwort": "Nia Künzer",
+              "falsch": [
+                "Birgit Prinz",
+                "Renate Lingor",
+                "Steffi Jones"
+              ],
+              "erklaerung": "Es war das erste WM-Finale der Frauen, das durch ein Golden Goal entschieden wurde."
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Wer schoss Deutschland 2014 im WM-Finale gegen Argentinien zum Titel?",
+              "antwort": "Mario Götze",
+              "falsch": [
+                "Thomas Müller",
+                "Miroslav Klose",
+                "André Schürrle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Legendäre Duelle",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Boxen und Eishockey",
+                "text": "1974 besiegte Muhammad Ali George Foreman in Kinshasa, der Hauptstadt des damaligen Zaire, beim „Rumble in the Jungle“. Bei den Winterspielen 1980 in Lake Placid schlugen US-College-Spieler im Eishockey die übermächtige Sowjetunion. Das Spiel ging als „Wunder auf dem Eis“ in die Geschichte ein."
+              },
+              {
+                "ueberschrift": "Radsport und Leichtathletik",
+                "text": "Die Tour de France gibt es seit 1903; der Führende trägt seit 1919 das Gelbe Trikot. Die Farbe stammt vom gelben Papier der Sportzeitung „L'Auto“, die das Rennen gegründet hatte. 1954 lief Roger Bannister in Oxford als erster Mensch eine Meile unter vier Minuten."
+              },
+              {
+                "ueberschrift": "Tennis",
+                "text": "In Wimbledon gilt traditionell eine strenge Kleiderordnung: Die Spieler müssen fast ausschließlich Weiß tragen. 1985 gewann dort Boris Becker – mit erst 17 Jahren und ungesetzt. Steffi Graf gelang 1988 der „Golden Slam“: Sie gewann alle vier Grand-Slam-Turniere und dazu Olympiagold in Seoul."
+              },
+              {
+                "ueberschrift": "Formel 1",
+                "text": "Michael Schumacher wurde siebenmal Formel-1-Weltmeister. Seine ersten beiden Titel holte er 1994 und 1995 mit Benetton. Von 2000 bis 2004 gewann er dann fünf Titel in Folge mit Ferrari."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Wo fand 1974 der Boxkampf „Rumble in the Jungle“ zwischen Ali und Foreman statt?",
+              "antwort": "In Kinshasa",
+              "falsch": [
+                "In Manila",
+                "In Lagos",
+                "In Nairobi"
+              ],
+              "erklaerung": "In Manila boxte Ali 1975 gegen Joe Frazier – der „Thrilla in Manila“."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Team besiegten US-College-Spieler 1980 beim „Wunder auf dem Eis“?",
+              "antwort": "Die Sowjetunion",
+              "falsch": [
+                "Kanada",
+                "Schweden",
+                "Die Tschechoslowakei"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Warum ist das Trikot des Führenden der Tour de France gelb?",
+              "antwort": "Wegen des gelben Papiers der Gründerzeitung „L'Auto“",
+              "falsch": [
+                "Wegen der Vereinsfarbe des ersten Tour-Siegers",
+                "Wegen der Firmenfarbe des ersten Hauptsponsors",
+                "Wegen der gelben Sonnenblumenfelder Südfrankreichs"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Schallmauer durchbrach Roger Bannister 1954 in Oxford?",
+              "antwort": "Die Meile unter vier Minuten",
+              "falsch": [
+                "Die 100 Meter unter zehn Sekunden",
+                "Die 400 Meter unter 45 Sekunden",
+                "Die 10 000 Meter unter 30 Minuten"
+              ],
+              "erklaerung": "Bannister studierte damals Medizin und trainierte neben dem Studium."
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Welche Kleiderordnung gilt traditionell in Wimbledon?",
+              "antwort": "Fast ausschließlich weiße Kleidung",
+              "falsch": [
+                "Kleidung in den Clubfarben Grün und Lila",
+                "Lange Hosen für alle Herren",
+                "Kragenhemden in gedeckten Farben"
+              ]
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Was machte Boris Beckers Wimbledon-Sieg 1985 so sensationell?",
+              "antwort": "Er war erst 17 Jahre alt und ungesetzt",
+              "falsch": [
+                "Er gewann ohne einen einzigen Satzverlust",
+                "Er spielte noch mit einem Holzschläger",
+                "Er war der erste Linkshänder als Sieger"
+              ],
+              "erklaerung": "Becker war zudem der erste Deutsche, der das Herren-Einzel in Wimbledon gewann."
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Was ist der „Golden Slam“, den Steffi Graf 1988 schaffte?",
+              "antwort": "Alle vier Grand-Slam-Turniere plus Olympiagold in einem Jahr",
+              "falsch": [
+                "Alle vier Grand-Slam-Turniere ohne einen Satzverlust in einem Jahr",
+                "Alle vier Grand-Slam-Turniere im Einzel und im Doppel in einem Jahr",
+                "Alle vier Grand-Slam-Turniere plus den Fed Cup in einem Jahr"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Team gewann Michael Schumacher von 2000 bis 2004 fünf Titel in Folge?",
+              "antwort": "Mit Ferrari",
+              "falsch": [
+                "Mit Benetton",
+                "Mit McLaren",
+                "Mit Williams"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Deutsche Popkultur",
+      "haustyp": "cafe",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "In welcher Stadt findet das Oktoberfest statt?",
+          "antwort": "In München, auf der Theresienwiese."
+        },
+        {
+          "frage": "Welche Süßigkeit aus Bonn kennt fast jedes Kind?",
+          "antwort": "Die Gummibärchen von Haribo."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Feste & Traditionen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Oktoberfest",
+                "text": "Das erste Oktoberfest fand 1810 in München statt, anlässlich der Hochzeit von Kronprinz Ludwig von Bayern mit Prinzessin Therese von Sachsen-Hildburghausen. Die Festwiese heißt deshalb bis heute Theresienwiese. Seit 1950 sticht der Münchner Oberbürgermeister das erste Fass an und ruft: „O'zapft is!“"
+              },
+              {
+                "ueberschrift": "Karneval",
+                "text": "Im Rheinland beginnt die Karnevalssession am 11.11. um 11:11 Uhr. In Köln grüßen sich die Jecken mit „Kölle Alaaf!“, in Düsseldorf und Mainz dagegen mit „Helau!“. Höhepunkt sind die großen Umzüge am Rosenmontag; am Aschermittwoch ist alles vorbei."
+              },
+              {
+                "ueberschrift": "Advent und Weihnachtsmarkt",
+                "text": "Als Erfinder des Adventskranzes gilt der Hamburger Theologe Johann Hinrich Wichern: 1839 stellte er ihn für die Kinder seines Kinderheims „Rauhes Haus“ auf. Auf ein Wagenrad setzte er für jeden Tag bis Weihnachten eine Kerze. Der Dresdner Striezelmarkt, erstmals 1434 erwähnt, ist nach dem „Striezel“ benannt, einem alten Wort für den Christstollen."
+              },
+              {
+                "ueberschrift": "Der Schrebergarten",
+                "text": "Kleingärten heißen in Deutschland oft Schrebergärten. Benannt sind sie nach dem Leipziger Arzt Moritz Schreber, der sich für Spiel und Bewegung an der frischen Luft einsetzte. Nach seinem Tod gründeten Leipziger Bürger 1864 einen Verein in seinem Namen, aus dem die ersten Gärten hervorgingen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Anlass führte 1810 zum ersten Oktoberfest?",
+              "antwort": "Die Hochzeit von Kronprinz Ludwig und Therese",
+              "falsch": [
+                "Die Gründung des Königreichs Bayern",
+                "Der Sieg über Napoleon bei Leipzig",
+                "Die Krönung von König Ludwig II."
+              ],
+              "erklaerung": "Zur Hochzeit gab es ein großes Pferderennen auf der Wiese vor der Stadt."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Was ruft der Münchner Oberbürgermeister beim Anstich des ersten Wiesn-Fasses?",
+              "antwort": "„O'zapft is!“",
+              "falsch": [
+                "„Prost, Wiesn!“",
+                "„Oans, zwoa, g'suffa!“",
+                "„Auf geht's!“"
+              ],
+              "erklaerung": "Bairisch für „Es ist angezapft!“."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Wann beginnt im Rheinland traditionell die Karnevalssession?",
+              "antwort": "Am 11.11. um 11:11 Uhr",
+              "falsch": [
+                "Am 1.11. um 11:11 Uhr",
+                "Am 11.11. um 12:00 Uhr",
+                "Am 11.1. um 11:11 Uhr"
+              ],
+              "erklaerung": "Die Elf gilt als „närrische Zahl“."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Narrenruf grüßt man sich im Kölner Karneval?",
+              "antwort": "„Kölle Alaaf!“",
+              "falsch": [
+                "„Helau!“",
+                "„Narri, Narro!“",
+                "„Ahoi!“"
+              ],
+              "erklaerung": "„Helau!“ ruft man in Düsseldorf und Mainz, „Narri, Narro!“ in der schwäbisch-alemannischen Fastnacht."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "An welchem Tag ziehen die großen Karnevalsumzüge durch Köln, Düsseldorf und Mainz?",
+              "antwort": "Am Rosenmontag",
+              "falsch": [
+                "Am Aschermittwoch",
+                "Am Martinstag",
+                "Am Gründonnerstag"
+              ]
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer erfand 1839 in Hamburg den Adventskranz?",
+              "antwort": "Johann Hinrich Wichern",
+              "falsch": [
+                "Martin Luther",
+                "Friedrich Fröbel",
+                "Matthias Claudius"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Dresdner Weihnachtsmarkt trägt ein altes Wort für den Christstollen im Namen?",
+              "antwort": "Der Striezelmarkt",
+              "falsch": [
+                "Der Christkindlesmarkt",
+                "Der Lebkuchenmarkt",
+                "Der Plätzchenmarkt"
+              ],
+              "erklaerung": "Der Christkindlesmarkt ist der berühmte Weihnachtsmarkt in Nürnberg."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Nach wem sind die Schrebergärten benannt?",
+              "antwort": "Nach dem Leipziger Arzt Moritz Schreber",
+              "falsch": [
+                "Nach dem Botaniker Johann Christian von Schreber",
+                "Nach dem Berliner Gärtner Karl Schreber",
+                "Nach dem Dresdner Bürgermeister Paul Schreber"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Kultobjekte & Marken",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Süßes aus Bonn",
+                "text": "Hans Riegel gründete 1920 in Bonn eine Bonbonfirma; aus den Anfangsbuchstaben „Hans Riegel, Bonn“ entstand der Name Haribo. 1922 erfand er ein Fruchtgummi in Form eines Tanzbären, wie man sie damals auf Jahrmärkten sah. Daraus wurden später die weltberühmten Goldbären."
+              },
+              {
+                "ueberschrift": "Spielzeug und Plüsch",
+                "text": "Die Playmobil-Figuren kamen 1974 auf den Markt; entworfen hat sie Hans Beck für die Firma Geobra Brandstätter aus Zirndorf bei Nürnberg. Margarete Steiff gründete in Giengen an der Brenz eine Firma für Stofftiere; ihr Neffe Richard entwarf 1902 einen der ersten Teddybären. Echte Steiff-Tiere erkennt man am „Knopf im Ohr“."
+              },
+              {
+                "ueberschrift": "Kult aus der DDR",
+                "text": "Das Ampelmännchen mit Hut entwarf 1961 der Verkehrspsychologe Karl Peglau in der DDR. Nach der Wiedervereinigung retteten Proteste die beliebte Figur vor der Abschaffung. Das DDR-Auto Trabant aus Zwickau hatte eine Karosserie aus Duroplast, einem mit Baumwollfasern verstärkten Kunststoff – daher der Spottname „Rennpappe“."
+              },
+              {
+                "ueberschrift": "Gartenzwerg und Currywurst",
+                "text": "Als Heimat der Gartenzwerge aus Ton gilt der Ort Gräfenroda in Thüringen, wo sie im 19. Jahrhundert in Serie hergestellt wurden. Die Currywurst erfand der Überlieferung nach Herta Heuwer 1949 an ihrem Imbiss in Berlin-Charlottenburg. Ihre Soße ließ sie später als „Chillup“ schützen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Wofür steht der Firmenname „Haribo“?",
+              "antwort": "Für Hans Riegel, Bonn",
+              "falsch": [
+                "Für Harald Riedel, Bochum",
+                "Für Hans Ritter, Bocholt",
+                "Für Hartmut Ribbeck, Bonn"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Figur hatte Hans Riegels erstes Fruchtgummi von 1922?",
+              "antwort": "Die eines Tanzbären",
+              "falsch": [
+                "Die eines Seepferdchens",
+                "Die eines Frosches",
+                "Die eines Zirkuspferds"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Wer entwarf die Playmobil-Figuren, die 1974 auf den Markt kamen?",
+              "antwort": "Hans Beck",
+              "falsch": [
+                "Horst Brandstätter",
+                "Ole Kirk Christiansen",
+                "Käthe Kruse"
+              ],
+              "erklaerung": "Firmenchef Horst Brandstätter gab die Figuren in Auftrag – entworfen hat sie Beck."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Woran erkennt man ein echtes Steiff-Stofftier?",
+              "antwort": "Am „Knopf im Ohr“",
+              "falsch": [
+                "Am Stern auf der Pfote",
+                "Am Glöckchen um den Hals",
+                "Am Etikett am Schwanz"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Teil Deutschlands stammt das Ampelmännchen mit Hut?",
+              "antwort": "Aus der DDR",
+              "falsch": [
+                "Aus West-Berlin",
+                "Aus Bayern",
+                "Aus dem Saarland"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Material bestand die Karosserie des Trabant?",
+              "antwort": "Aus Duroplast, einem Kunststoff",
+              "falsch": [
+                "Aus Aluminiumblech",
+                "Aus gepresster Pappe",
+                "Aus Sperrholz"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Thüringer Ort gilt als Heimat der Gartenzwerge aus Ton?",
+              "antwort": "Gräfenroda",
+              "falsch": [
+                "Lauscha",
+                "Sonneberg",
+                "Ruhla"
+              ],
+              "erklaerung": "Lauscha ist für gläsernen Christbaumschmuck berühmt, Sonneberg für Spielzeug."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Wer gilt als Erfinderin der Currywurst (1949, Berlin)?",
+              "antwort": "Herta Heuwer",
+              "falsch": [
+                "Lena Brücker",
+                "Melitta Bentz",
+                "Margarete Steiff"
+              ],
+              "erklaerung": "Lena Brücker ist eine Romanfigur aus Uwe Timms „Die Entdeckung der Currywurst“ – dort in Hamburg."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Kultfiguren & Sprache",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Karl May",
+                "text": "Karl May schrieb im 19. Jahrhundert Abenteuerromane um den Apachen-Häuptling Winnetou und seinen Blutsbruder Old Shatterhand. Den Wilden Westen kannte er dabei nur aus Büchern – nach Amerika reiste er erst 1908. Seit 1952 werden seine Geschichten bei den Karl-May-Spielen im Freilichttheater von Bad Segeberg aufgeführt."
+              },
+              {
+                "ueberschrift": "Struwwelpeter und Loriot",
+                "text": "Der Frankfurter Arzt Heinrich Hoffmann schrieb und zeichnete den „Struwwelpeter“ 1844 als Weihnachtsgeschenk für seinen Sohn; 1845 erschien er als Buch. Der Humorist Loriot hieß mit bürgerlichem Namen Vicco von Bülow – „Loriot“ ist das französische Wort für den Pirol, das Wappentier seiner Familie. Von ihm stammt der Satz: „Ein Leben ohne Mops ist möglich, aber sinnlos.“"
+              },
+              {
+                "ueberschrift": "Deutsche Wörter in der Welt",
+                "text": "Das Wort „Kindergarten“ prägte der Pädagoge Friedrich Fröbel 1840; heute benutzt man es auch im Englischen. Ebenso wanderte „Schadenfreude“ – die Freude am Unglück anderer – ins Englische. Beim „Jugendwort des Jahres“ des Verlags Langenscheidt gewann 2021 „cringe“, also „zum Fremdschämen“; 2011 bis 2013 hatten „Swag“, „YOLO“ und „Babo“ gewonnen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt bei Karl May der Apachen-Häuptling, der Blutsbruder von Old Shatterhand wird?",
+              "antwort": "Winnetou",
+              "falsch": [
+                "Tecumseh",
+                "Geronimo",
+                "Sitting Bull"
+              ],
+              "erklaerung": "Intschu-tschuna ist bei Karl May Winnetous Vater."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Wo finden seit 1952 die Karl-May-Spiele unter freiem Himmel statt?",
+              "antwort": "In Bad Segeberg",
+              "falsch": [
+                "In Bad Hersfeld",
+                "In Oberammergau",
+                "In Bayreuth"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Frankfurter Arzt schuf 1844/45 den „Struwwelpeter“?",
+              "antwort": "Heinrich Hoffmann",
+              "falsch": [
+                "Wilhelm Busch",
+                "E. T. A. Hoffmann",
+                "Heinrich Heine"
+              ],
+              "erklaerung": "Wilhelm Busch schuf „Max und Moritz“; E. T. A. Hoffmann war ein Dichter der Romantik."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie hieß der Humorist Loriot mit bürgerlichem Namen?",
+              "antwort": "Vicco von Bülow",
+              "falsch": [
+                "Heinz Erhardt",
+                "Otto Waalkes",
+                "Hape Kerkeling"
+              ]
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Ohne welches Tier ist ein Leben laut Loriot „möglich, aber sinnlos“?",
+              "antwort": "Ohne Mops",
+              "falsch": [
+                "Ohne Dackel",
+                "Ohne Pudel",
+                "Ohne Katze"
+              ]
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Wer prägte 1840 das Wort „Kindergarten“, das auch im Englischen benutzt wird?",
+              "antwort": "Friedrich Fröbel",
+              "falsch": [
+                "Maria Montessori",
+                "Johann Heinrich Pestalozzi",
+                "Rudolf Steiner"
+              ],
+              "erklaerung": "Fröbel sah Kinder wie Pflanzen, die man liebevoll pflegen muss."
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches deutsche Wort für die Freude am Unglück anderer nutzt man auch im Englischen?",
+              "antwort": "Schadenfreude",
+              "falsch": [
+                "Weltschmerz",
+                "Zeitgeist",
+                "Gemütlichkeit"
+              ],
+              "erklaerung": "Auch Weltschmerz, Zeitgeist und Gemütlichkeit kennt das Englische – sie bedeuten aber etwas anderes."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Begriff wurde 2021 zum „Jugendwort des Jahres“ gewählt?",
+              "antwort": "„Cringe“",
+              "falsch": [
+                "„Swag“",
+                "„YOLO“",
+                "„Babo“"
+              ],
+              "erklaerung": "„Swag“, „YOLO“ und „Babo“ gewannen in den Jahren 2011 bis 2013."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
