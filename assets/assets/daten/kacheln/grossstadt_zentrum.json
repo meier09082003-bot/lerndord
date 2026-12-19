@@ -27,5 +27,11 @@
       "breite": 225,
       "art": "sonder"
     }
+  ],
+  "deko": [
+    {
+      "x": 997,
+      "unten": 283
+    }
   ]
 }

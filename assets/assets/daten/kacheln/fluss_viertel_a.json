@@ -1,31 +1,41 @@
 {
- "kachel": "fluss_viertel_a",
- "breite": 1200,
- "hoehe": 600,
- "plaetze": [
-  {
-   "x": 600,
-   "unten": 205,
-   "breite": 262,
-   "art": "thema"
-  },
-  {
-   "x": 278,
-   "unten": 370,
-   "breite": 265,
-   "art": "thema"
-  },
-  {
-   "x": 920,
-   "unten": 370,
-   "breite": 265,
-   "art": "thema"
-  },
-  {
-   "x": 600,
-   "unten": 532,
-   "breite": 262,
-   "art": "thema"
-  }
- ]
+  "kachel": "fluss_viertel_a",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 205,
+      "breite": 262,
+      "art": "thema"
+    },
+    {
+      "x": 278,
+      "unten": 370,
+      "breite": 265,
+      "art": "thema"
+    },
+    {
+      "x": 920,
+      "unten": 370,
+      "breite": 265,
+      "art": "thema"
+    },
+    {
+      "x": 600,
+      "unten": 532,
+      "breite": 262,
+      "art": "thema"
+    }
+  ],
+  "deko": [
+    {
+      "x": 600,
+      "unten": 248
+    },
+    {
+      "x": 755,
+      "unten": 438
+    }
+  ]
 }

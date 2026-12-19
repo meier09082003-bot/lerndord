@@ -1,31 +1,41 @@
 {
- "kachel": "fluss_zentrum",
- "breite": 1200,
- "hoehe": 600,
- "plaetze": [
-  {
-   "x": 600,
-   "unten": 362,
-   "breite": 215,
-   "art": "rathaus"
-  },
-  {
-   "x": 283,
-   "unten": 418,
-   "breite": 210,
-   "art": "sonder"
-  },
-  {
-   "x": 920,
-   "unten": 420,
-   "breite": 210,
-   "art": "sonder"
-  },
-  {
-   "x": 600,
-   "unten": 520,
-   "breite": 160,
-   "art": "sonder"
-  }
- ]
+  "kachel": "fluss_zentrum",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 362,
+      "breite": 215,
+      "art": "rathaus"
+    },
+    {
+      "x": 283,
+      "unten": 418,
+      "breite": 210,
+      "art": "sonder"
+    },
+    {
+      "x": 920,
+      "unten": 420,
+      "breite": 210,
+      "art": "sonder"
+    },
+    {
+      "x": 600,
+      "unten": 520,
+      "breite": 160,
+      "art": "sonder"
+    }
+  ],
+  "deko": [
+    {
+      "x": 519,
+      "unten": 112
+    },
+    {
+      "x": 630,
+      "unten": 87
+    }
+  ]
 }
