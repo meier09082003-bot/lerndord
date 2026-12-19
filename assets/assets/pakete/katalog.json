@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "pakete": [
+    {
+      "id": "grundwissen",
+      "bereich": "grundwissen",
+      "kategorie": "allgemein",
+      "titel": { "de": "Grundwissen", "en": "General Knowledge" },
+      "beschreibung": {
+        "de": "Geografie, Geschichte, Körper, Naturwissenschaft, Weltall, Mathe im Alltag, Sprache, Kunst, Sport und Politik – das Wichtigste zum Auffrischen.",
+        "en": "Geography, history, the human body, science, space, everyday maths, language, art, sports and politics – the essentials to refresh."
+      },
+      "gebaeude": 10,
+      "karten": 265,
+      "mitgeliefert": true,
+      "sprachen": ["de", "en"]
+    },
+    {
+      "id": "lerntechniken",
+      "bereich": "grundwissen",
+      "kategorie": "sozial",
+      "titel": { "de": "Lerntechniken", "en": "Study Techniques" },
+      "beschreibung": {
+        "de": "Verteiltes Wiederholen, Abfragen, Pomodoro, Feynman-Methode, Mindmaps und Prüfungsangst – so lernst du leichter.",
+        "en": "Spaced repetition, active recall, Pomodoro, the Feynman technique, mind maps and exam anxiety – learn more easily."
+      },
+      "gebaeude": 6,
+      "karten": 61,
+      "mitgeliefert": true,
+      "sprachen": ["de", "en"]
+    },
+    {
+      "id": "schulwissen",
+      "bereich": "schule",
+      "kategorie": "allgemein",
+      "titel": { "de": "Schulwissen", "en": "School Knowledge" },
+      "beschreibung": {
+        "de": "Mathe, Physik, Chemie, Biologie, Geschichte und Erdkunde auf Oberstufen-Niveau.",
+        "en": "Maths, physics, chemistry, biology, history and geography at upper-secondary level."
+      },
+      "bald": true
+    },
+    {
+      "id": "uni_grundlagen",
+      "bereich": "uni",
+      "kategorie": "allgemein",
+      "titel": { "de": "Uni-Grundlagen", "en": "University Basics" },
+      "beschreibung": {
+        "de": "Erste Semester: Mathe für Ingenieure, BWL, Recht, Statistik und Programmieren.",
+        "en": "First semesters: engineering maths, business, law, statistics and programming."
+      },
+      "bald": true
+    },
+    {
+      "id": "allgemeinbildung",
+      "bereich": "allgemeinbildung",
+      "kategorie": "kunst",
+      "titel": { "de": "Allgemeinbildung", "en": "General Education" },
+      "beschreibung": {
+        "de": "Welt, Kultur, Wissenschaft, Politik und Kunst – vertieft und zum Mitreden.",
+        "en": "World, culture, science, politics and art – in more depth."
+      },
+      "bald": true
+    }
+  ]
+}

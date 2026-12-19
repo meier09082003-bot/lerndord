@@ -1,0 +1,730 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Lerntechniken",
+    "fach": "Lerntechniken (Demo)",
+    "kategorie": "allgemein",
+    "beschreibung": "Die Demo-Stadt: sechs Lerntechniken, mit denen du jede Klausur besser vorbereitest.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Bruno",
+      "rolle": "Begrüßt alle Neuen in Lerndord",
+      "begruessung": "Willkommen in Lerntechniken! Hier lernst du, wie Lernen leichter wird.",
+      "sprueche": [
+        "Lieber jeden Tag ein bisschen als einmal alles.",
+        "Wer abfragt, gewinnt.",
+        "Eine gepflegte Stadt ist ein gepflegtes Gedächtnis."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "bibliothekarin",
+      "name": "Frau Abstand",
+      "rolle": "Hüterin der Wiederholungen",
+      "begruessung": "Schön, dass du wiederkommst – genau darum geht es hier!",
+      "sprueche": [
+        "Vergessen ist normal. Wiederholen auch.",
+        "Heute ein bisschen, morgen ein bisschen mehr."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "professorin",
+      "name": "Prof. Abruf",
+      "rolle": "Forscht zum Testeffekt",
+      "begruessung": "Nicht lesen – abrufen! Probier es aus.",
+      "sprueche": [
+        "Fehler sind Daten.",
+        "Lesen fühlt sich gut an, Abrufen wirkt."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "barista",
+      "name": "Toni Tomate",
+      "rolle": "Serviert Fokus in 25-Minuten-Portionen",
+      "begruessung": "Einmal Pomodoro to go? 25 Minuten, frisch gebrüht!",
+      "sprueche": [
+        "Erst arbeiten, dann Kaffee.",
+        "Vier Pomodoros, dann lange Pause."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "studentin",
+      "name": "Fee Feynman",
+      "rolle": "Erklärt alles so, dass es jeder versteht",
+      "begruessung": "Kannst du es einem Kind erklären? Dann hast du es verstanden!",
+      "sprueche": [
+        "Einfach ist nicht dumm – einfach ist klar.",
+        "Wo die Erklärung stockt, fehlt Wissen."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "erfinderin",
+      "name": "Mia Map",
+      "rolle": "Baut Mindmaps aus allem",
+      "begruessung": "Thema in die Mitte, und los geht’s!",
+      "sprueche": [
+        "Ein Ast, ein Wort.",
+        "Farben merkt man sich."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "gaertnerin",
+      "name": "Rosa Ruhe",
+      "rolle": "Pflegt den Gelassenheits-Garten",
+      "begruessung": "Atme aus. Du hast geübt – das zählt.",
+      "sprueche": [
+        "Länger aus- als einatmen.",
+        "Ein bisschen Aufregung macht wach."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Verteiltes Wiederholen",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Warum vergessen wir Gelerntes?",
+          "antwort": "Ohne Wiederholung sinkt die Erinnerung schnell ab – die Vergessenskurve."
+        },
+        {
+          "frage": "Was ist besser: einmal 3 Stunden oder 6 × 30 Minuten?",
+          "antwort": "Verteilt lernen: 6 × 30 Minuten über mehrere Tage."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Die Vergessenskurve",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vergessen ist normal",
+                "text": "Hermann Ebbinghaus zeigte 1885: Kurz nach dem Lernen vergessen wir am meisten. Ohne Wiederholung ist nach wenigen Tagen ein Großteil weg."
+              },
+              {
+                "ueberschrift": "Wiederholen flacht die Kurve ab",
+                "text": "Jede erfolgreiche Wiederholung macht eine Erinnerung stabiler. Danach hält sie länger, und der nächste Abstand darf größer werden."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer beschrieb als Erster die Vergessenskurve?",
+              "antwort": "Hermann Ebbinghaus (1885)."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Wann vergessen wir laut Vergessenskurve am meisten?",
+              "antwort": "Kurz nach dem Lernen."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Was bewirkt eine erfolgreiche Wiederholung?",
+              "antwort": "Die Erinnerung wird stabiler und hält länger."
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "lueckentext",
+              "frage": "Ohne Wiederholung ist nach wenigen ___ ein Großteil des Gelernten vergessen.",
+              "antwort": "Tagen"
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Warum dürfen die Abstände zwischen Wiederholungen wachsen?",
+              "antwort": "Weil jede Wiederholung die Erinnerung festigt, sodass sie länger hält."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Abstände klug planen",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Spaced Repetition",
+                "text": "Beim verteilten Wiederholen kommt Stoff in wachsenden Abständen wieder: z. B. nach 1, 3, 7 und 16 Tagen."
+              },
+              {
+                "ueberschrift": "So macht es Lerndord",
+                "text": "Die App plant mit dem Algorithmus FSRS. Was du sicher weißt, kommt später wieder; was unsicher war, bald."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet Spaced Repetition?",
+              "antwort": "Stoff in wachsenden Abständen wiederholen."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Nenne ein typisches Wiederholungsmuster.",
+              "antwort": "Zum Beispiel nach 1, 3, 7 und 16 Tagen."
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Welchen Algorithmus nutzt Lerndord für die Planung?",
+              "antwort": "FSRS."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Wann kommt eine Karte, die du „sicher“ wusstest, wieder?",
+              "antwort": "Erst später, der Abstand wächst."
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Warum ist Pauken am Vorabend schlechter als verteiltes Lernen?",
+              "antwort": "Das Wissen wird nicht gefestigt und ist nach der Prüfung schnell wieder weg."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "rechnung",
+              "frage": "Du wiederholst nach 1, 3 und 7 Tagen. Wie viele Tage nach dem ersten Lernen ist die dritte Wiederholung, wenn die Abstände aufeinander folgen?",
+              "antwort": "1 + 3 + 7 = 11 Tage.",
+              "ergebnis": 11,
+              "einheit": "Tage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Aktives Abrufen",
+      "haustyp": "labor",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Was bringt mehr: Text nochmal lesen oder sich selbst abfragen?",
+          "antwort": "Sich selbst abfragen – das stärkt die Erinnerung deutlich mehr."
+        },
+        {
+          "frage": "Warum fühlt sich Nochmal-Lesen trotzdem gut an?",
+          "antwort": "Der Text wirkt vertraut. Vertrautheit ist aber nicht dasselbe wie Abrufen-Können."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Testen statt Lesen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Testeffekt",
+                "text": "Wer Wissen aus dem Gedächtnis holt, behält es besser als wer nur liest. Das nennt man Testeffekt oder Active Recall."
+              },
+              {
+                "ueberschrift": "So geht es",
+                "text": "Frage lesen, Antwort im Kopf oder auf Papier formulieren, erst dann aufdecken. Fehler sind dabei wertvoll: Sie zeigen, was noch fehlt."
+              },
+              {
+                "ueberschrift": "Die Illusion des Wissens",
+                "text": "Mehrfaches Lesen erzeugt ein Gefühl von Vertrautheit. In der Prüfung muss man das Wissen aber selbst abrufen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Was ist Active Recall?",
+              "antwort": "Wissen aktiv aus dem Gedächtnis abrufen, statt es nur zu lesen."
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Effekt, dass Abfragen besser wirkt als Lesen?",
+              "antwort": "Testeffekt."
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Was solltest du tun, bevor du eine Karteikarte aufdeckst?",
+              "antwort": "Die Antwort selbst im Kopf oder auf Papier formulieren."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Warum sind Fehler beim Abfragen nützlich?",
+              "antwort": "Sie zeigen genau, was noch fehlt."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Was ist die „Illusion des Wissens“?",
+              "antwort": "Vertrautheit durch wiederholtes Lesen wird mit echtem Können verwechselt."
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "lueckentext",
+              "frage": "Wer Wissen aus dem Gedächtnis ___, behält es besser.",
+              "antwort": "abruft"
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Nenne zwei Arten, Active Recall zu üben.",
+              "antwort": "Z. B. Karteikarten, Probeklausuren, jemandem den Stoff erklären, leeres Blatt aufschreiben."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Was ist die „Leeres-Blatt-Methode“?",
+              "antwort": "Alles, was man zu einem Thema weiß, ohne Unterlagen aufschreiben und danach vergleichen."
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "Warum sind Probeklausuren eine gute Vorbereitung?",
+              "antwort": "Sie trainieren das Abrufen unter prüfungsähnlichen Bedingungen."
+            },
+            {
+              "id": "g2r1k10",
+              "typ": "karteikarte",
+              "frage": "Wann solltest du eine Karte als „sicher“ bewerten?",
+              "antwort": "Wenn du die Antwort vollständig und ohne Zögern wusstest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Pomodoro-Café",
+      "haustyp": "cafe",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Wie lange dauert ein klassischer Pomodoro?",
+          "antwort": "25 Minuten konzentriertes Arbeiten."
+        },
+        {
+          "frage": "Woher hat die Methode ihren Namen?",
+          "antwort": "Von einer Küchenuhr in Tomatenform (italienisch pomodoro)."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Fokus in Etappen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Methode",
+                "text": "Francesco Cirillo entwickelte die Pomodoro-Technik: 25 Minuten fokussiert arbeiten, dann 5 Minuten Pause."
+              },
+              {
+                "ueberschrift": "Lange Pause",
+                "text": "Nach vier Pomodoros folgt eine längere Pause von etwa 15–30 Minuten."
+              },
+              {
+                "ueberschrift": "Warum es wirkt",
+                "text": "Feste, kurze Etappen senken die Hürde anzufangen. Ablenkungen werden notiert und erst in der Pause erledigt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer entwickelte die Pomodoro-Technik?",
+              "antwort": "Francesco Cirillo."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie lang ist eine kurze Pause nach einem Pomodoro?",
+              "antwort": "Etwa 5 Minuten."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Nach wie vielen Pomodoros kommt eine lange Pause?",
+              "antwort": "Nach vier."
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie lang ist die lange Pause?",
+              "antwort": "Etwa 15–30 Minuten."
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Was tust du mit einer Ablenkung während eines Pomodoros?",
+              "antwort": "Kurz notieren und erst in der Pause erledigen."
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Warum hilft Pomodoro gegen Aufschieben?",
+              "antwort": "Kurze, feste Etappen senken die Hürde anzufangen."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "lueckentext",
+              "frage": "Ein Pomodoro dauert ___ Minuten.",
+              "antwort": "25"
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "rechnung",
+              "frage": "Vier Pomodoros à 25 Minuten mit drei kurzen Pausen à 5 Minuten dazwischen: Wie viele Minuten sind das?",
+              "antwort": "4 · 25 + 3 · 5 = 115 Minuten.",
+              "ergebnis": 115,
+              "einheit": "min"
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Was solltest du in der Pause eher nicht tun?",
+              "antwort": "Am Handy weiterscrollen – besser aufstehen, bewegen, trinken."
+            },
+            {
+              "id": "g3r1k10",
+              "typ": "karteikarte",
+              "frage": "Wofür eignet sich Pomodoro besonders?",
+              "antwort": "Für Aufgaben, bei denen man sich schwer konzentriert oder gern aufschiebt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Feynman-Studio",
+      "haustyp": "studiohaus",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Woran merkst du, dass du etwas wirklich verstanden hast?",
+          "antwort": "Wenn du es einfach erklären kannst – auch einem Kind."
+        },
+        {
+          "frage": "Wer war Richard Feynman?",
+          "antwort": "Ein Physik-Nobelpreisträger, berühmt für seine einfachen Erklärungen."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Einfach erklären",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die vier Schritte",
+                "text": "1. Thema wählen. 2. Es in einfachen Worten erklären, als würdest du es einem Kind beibringen. 3. Lücken finden und in den Unterlagen nachlesen. 4. Vereinfachen und Beispiele finden."
+              },
+              {
+                "ueberschrift": "Warum es wirkt",
+                "text": "Beim Erklären merkt man sofort, wo das eigene Verständnis aufhört. Fachbegriffe allein verdecken Lücken."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Nach wem ist die Feynman-Methode benannt?",
+              "antwort": "Nach dem Physiker Richard Feynman."
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Was ist der Kern der Feynman-Methode?",
+              "antwort": "Ein Thema so einfach erklären, dass es ein Kind verstehen würde."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Was tust du, wenn du beim Erklären hängen bleibst?",
+              "antwort": "In den Unterlagen nachlesen und die Lücke schließen."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Warum verdecken Fachbegriffe Wissenslücken?",
+              "antwort": "Man kann sie benutzen, ohne den Zusammenhang zu verstehen."
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Was ist der letzte Schritt der Methode?",
+              "antwort": "Die Erklärung vereinfachen und Beispiele oder Vergleiche finden."
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "lueckentext",
+              "frage": "Beim ___ merkt man sofort, wo das eigene Verständnis aufhört.",
+              "antwort": "Erklären"
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Wem kannst du den Stoff erklären, wenn niemand da ist?",
+              "antwort": "Einem gedachten Zuhörer, einem Haustier oder dir selbst laut."
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie hängen Feynman-Methode und Active Recall zusammen?",
+              "antwort": "Beim Erklären ruft man Wissen aktiv ab."
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "Woran erkennst du eine gute Erklärung?",
+              "antwort": "Sie kommt mit einfachen Worten aus und hat ein Beispiel."
+            },
+            {
+              "id": "g4r1k10",
+              "typ": "karteikarte",
+              "frage": "Welche Rolle spielen Vergleiche (Analogien)?",
+              "antwort": "Sie verbinden Neues mit Bekanntem und machen es verständlich."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Mindmap-Werkstatt",
+      "haustyp": "werkstatt",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Wo steht bei einer Mindmap das Hauptthema?",
+          "antwort": "In der Mitte."
+        },
+        {
+          "frage": "Wofür eignet sich eine Mindmap besonders?",
+          "antwort": "Um Zusammenhänge und die Struktur eines Themas zu sehen."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Wissen sichtbar machen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Aufbau",
+                "text": "In der Mitte steht das Thema. Davon gehen Hauptäste ab, die sich in Unteräste verzweigen. Pro Ast nur ein Stichwort."
+              },
+              {
+                "ueberschrift": "Tipps",
+                "text": "Farben und kleine Bilder helfen beim Erinnern. Querverbindungen zwischen Ästen zeigen Zusammenhänge."
+              },
+              {
+                "ueberschrift": "Grenzen",
+                "text": "Eine Mindmap ordnet Wissen, ersetzt aber nicht das Abfragen. Am besten danach aus dem Kopf neu zeichnen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Was steht in der Mitte einer Mindmap?",
+              "antwort": "Das Hauptthema."
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie viele Wörter gehören auf einen Ast?",
+              "antwort": "Möglichst nur ein Stichwort."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Was zeigen Querverbindungen in einer Mindmap?",
+              "antwort": "Zusammenhänge zwischen verschiedenen Ästen."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Warum helfen Farben und kleine Bilder?",
+              "antwort": "Sie machen Inhalte einprägsamer."
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Was kann eine Mindmap nicht ersetzen?",
+              "antwort": "Das aktive Abfragen des Wissens."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie kombinierst du Mindmap und Active Recall?",
+              "antwort": "Die Mindmap später ohne Vorlage aus dem Kopf neu zeichnen."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "lueckentext",
+              "frage": "Vom Thema gehen ___ ab, die sich weiter verzweigen.",
+              "antwort": "Hauptäste"
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Wann ist eine Mindmap besonders nützlich?",
+              "antwort": "Zum Überblick am Anfang und zum Zusammenfassen am Ende eines Themas."
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "Was ist ein Nachteil langer Sätze auf Ästen?",
+              "antwort": "Die Mindmap wird unübersichtlich und die Struktur geht verloren."
+            },
+            {
+              "id": "g5r1k10",
+              "typ": "karteikarte",
+              "frage": "Woraus besteht eine Mindmap?",
+              "antwort": "Aus Thema, Hauptästen und Unterästen mit Stichworten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Gelassenheits-Garten",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Ist Aufregung vor Prüfungen schlecht?",
+          "antwort": "Nicht unbedingt – etwas Anspannung macht wach. Zu viel blockiert."
+        },
+        {
+          "frage": "Was hilft sofort gegen akute Nervosität?",
+          "antwort": "Ruhig und langsam ausatmen, z. B. 4 Sekunden ein, 6 Sekunden aus."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Ruhig bleiben",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Anspannung verstehen",
+                "text": "Ein mittleres Maß an Aufregung steigert die Leistung, zu viel senkt sie. Ziel ist nicht null Nervosität, sondern ein gutes Maß."
+              },
+              {
+                "ueberschrift": "Vorbereitung beruhigt",
+                "text": "Probeklausuren unter echten Bedingungen machen die Prüfung vertraut. Wer weiß, was kommt, hat weniger Angst."
+              },
+              {
+                "ueberschrift": "Akut-Hilfen",
+                "text": "Langsames Ausatmen (länger aus als ein) beruhigt. Gedanken wie „Ich schaffe das nie“ durch realistische ersetzen: „Ich habe geübt.“"
+              },
+              {
+                "ueberschrift": "Gute Gewohnheiten",
+                "text": "Ausreichend Schlaf, Bewegung und Pausen. Kein Durchlernen in der Nacht vor der Prüfung."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Ist ein wenig Aufregung vor der Prüfung schädlich?",
+              "antwort": "Nein, ein mittleres Maß steigert die Leistung."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Atemtechnik beruhigt schnell?",
+              "antwort": "Länger aus- als einatmen, z. B. 4 Sekunden ein, 6 Sekunden aus."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie helfen Probeklausuren gegen Prüfungsangst?",
+              "antwort": "Sie machen die Prüfungssituation vertraut."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie gehst du mit dem Gedanken „Ich schaffe das nie“ um?",
+              "antwort": "Durch einen realistischen ersetzen, z. B. „Ich habe geübt.“"
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Warum ist Durchlernen in der letzten Nacht ungünstig?",
+              "antwort": "Schlaf festigt das Gelernte; Müdigkeit senkt die Leistung."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Nenne drei Gewohnheiten, die vor Prüfungen helfen.",
+              "antwort": "Ausreichend Schlaf, Bewegung und regelmäßige Pausen."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "lueckentext",
+              "frage": "Zu ___ Aufregung blockiert, ein mittleres Maß macht wach.",
+              "antwort": "viel"
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Was tust du, wenn du in der Prüfung bei einer Aufgabe hängst?",
+              "antwort": "Erst die anderen Aufgaben lösen und später zurückkommen."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "Wann solltest du dir Hilfe holen?",
+              "antwort": "Wenn die Angst dauerhaft den Alltag oder das Lernen blockiert, z. B. bei der psychologischen Beratung der Hochschule."
+            },
+            {
+              "id": "g6r1k10",
+              "typ": "karteikarte",
+              "frage": "Wie verhältst du dich direkt vor der Prüfung am besten?",
+              "antwort": "Ruhig ankommen, nicht mehr hektisch Neues lernen, ausatmen."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

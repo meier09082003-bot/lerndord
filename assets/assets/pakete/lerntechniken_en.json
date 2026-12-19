@@ -1,0 +1,730 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Study Techniques",
+    "fach": "Study Techniques (Demo)",
+    "kategorie": "allgemein",
+    "beschreibung": "The demo city: six study techniques that help you prepare better for any exam.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Brainsworth",
+      "rolle": "Welcomes every newcomer to Lerndord",
+      "begruessung": "Welcome to Study Techniques! Here you'll learn how to make learning easier.",
+      "sprueche": [
+        "A little every day beats everything at once.",
+        "Whoever quizzes themselves, wins.",
+        "A well-kept city is a well-kept memory."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "bibliothekarin",
+      "name": "Ida Interval",
+      "rolle": "Keeper of the reviews",
+      "begruessung": "Lovely to see you come back – that's exactly what this place is about!",
+      "sprueche": [
+        "Forgetting is normal. So is reviewing.",
+        "A little today, a little more tomorrow."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "professorin",
+      "name": "Prof. Recall",
+      "rolle": "Researches the testing effect",
+      "begruessung": "Don't reread – recall! Give it a try.",
+      "sprueche": [
+        "Mistakes are data.",
+        "Rereading feels good, recalling works."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "barista",
+      "name": "Tony Tomato",
+      "rolle": "Serves focus in 25-minute portions",
+      "begruessung": "One pomodoro to go? 25 minutes, freshly brewed!",
+      "sprueche": [
+        "Work first, then coffee.",
+        "Four pomodoros, then a long break."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "studentin",
+      "name": "Faye Feynman",
+      "rolle": "Explains everything so anyone can understand it",
+      "begruessung": "Can you explain it to a child? Then you've understood it!",
+      "sprueche": [
+        "Simple isn't dumb – simple is clear.",
+        "Where the explanation stalls, knowledge is missing."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "erfinderin",
+      "name": "Mia Map",
+      "rolle": "Builds mind maps out of everything",
+      "begruessung": "Topic in the middle, and off we go!",
+      "sprueche": [
+        "One branch, one word.",
+        "Colors stick in your mind."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "gaertnerin",
+      "name": "Rosa Calmwell",
+      "rolle": "Tends the Garden of Calm",
+      "begruessung": "Breathe out. You've practiced – that's what counts.",
+      "sprueche": [
+        "Breathe out longer than you breathe in.",
+        "A little excitement keeps you alert."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Spaced Repetition",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Why do we forget what we've learned?",
+          "antwort": "Without review, memory fades quickly – the forgetting curve."
+        },
+        {
+          "frage": "What's better: 3 hours at once or 6 × 30 minutes?",
+          "antwort": "Spread it out: 6 × 30 minutes over several days."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "The Forgetting Curve",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Forgetting is normal",
+                "text": "Hermann Ebbinghaus showed in 1885: we forget the most shortly after learning. Without review, most of it is gone after a few days."
+              },
+              {
+                "ueberschrift": "Reviewing flattens the curve",
+                "text": "Every successful review makes a memory more stable. Afterwards it lasts longer, and the next interval can be longer."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Who first described the forgetting curve?",
+              "antwort": "Hermann Ebbinghaus (1885)."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "According to the forgetting curve, when do we forget the most?",
+              "antwort": "Shortly after learning."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "What does a successful review do?",
+              "antwort": "The memory becomes more stable and lasts longer."
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "lueckentext",
+              "frage": "Without review, most of what you learned is forgotten within a few ___.",
+              "antwort": "days"
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Why can the intervals between reviews grow?",
+              "antwort": "Because each review strengthens the memory, so it lasts longer."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Planning Intervals Wisely",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Spaced Repetition",
+                "text": "With spaced repetition, material comes back at growing intervals: e.g. after 1, 3, 7 and 16 days."
+              },
+              {
+                "ueberschrift": "How Lerndord does it",
+                "text": "The app plans with the FSRS algorithm. What you know well comes back later; what you were unsure about, soon."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "What does spaced repetition mean?",
+              "antwort": "Reviewing material at growing intervals."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Name a typical review pattern.",
+              "antwort": "For example after 1, 3, 7 and 16 days."
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Which algorithm does Lerndord use for planning?",
+              "antwort": "FSRS."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "When does a card you rated “sure” come back?",
+              "antwort": "Only later, the interval grows."
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Why is cramming the night before worse than spaced learning?",
+              "antwort": "The knowledge isn't consolidated and is quickly gone after the exam."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "rechnung",
+              "frage": "You review after 1, 3 and 7 days. If the intervals follow one another, how many days after first learning is the third review?",
+              "antwort": "1 + 3 + 7 = 11 days.",
+              "ergebnis": 11,
+              "einheit": "Tage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Active Recall",
+      "haustyp": "labor",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "What helps more: rereading a text or quizzing yourself?",
+          "antwort": "Quizzing yourself – it strengthens memory much more."
+        },
+        {
+          "frage": "Why does rereading still feel good?",
+          "antwort": "The text seems familiar. But familiarity isn't the same as being able to recall."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Testing Instead of Reading",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The testing effect",
+                "text": "If you retrieve knowledge from memory, you retain it better than if you only read it. This is called the testing effect or active recall."
+              },
+              {
+                "ueberschrift": "How it works",
+                "text": "Read the question, form the answer in your head or on paper, and only then reveal it. Mistakes are valuable: they show what's still missing."
+              },
+              {
+                "ueberschrift": "The illusion of knowing",
+                "text": "Reading several times creates a feeling of familiarity. In the exam, though, you have to recall the knowledge yourself."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "What is active recall?",
+              "antwort": "Actively retrieving knowledge from memory instead of just reading it."
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the effect called that quizzing works better than reading?",
+              "antwort": "The testing effect."
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "What should you do before flipping a flashcard?",
+              "antwort": "Form the answer yourself, in your head or on paper."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Why are mistakes useful when quizzing yourself?",
+              "antwort": "They show exactly what's still missing."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the “illusion of knowing”?",
+              "antwort": "Mistaking familiarity from rereading for real ability."
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "lueckentext",
+              "frage": "If you ___ knowledge from memory, you retain it better.",
+              "antwort": "retrieve"
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Name two ways to practice active recall.",
+              "antwort": "E.g. flashcards, practice exams, explaining to someone, the blank page."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the “blank page method”?",
+              "antwort": "Writing down all you know about a topic without notes, then comparing."
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "Why are practice exams good preparation?",
+              "antwort": "They train recall under exam-like conditions."
+            },
+            {
+              "id": "g2r1k10",
+              "typ": "karteikarte",
+              "frage": "When should you rate a card as “sure”?",
+              "antwort": "When you knew the full answer without hesitating."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Pomodoro Café",
+      "haustyp": "cafe",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "How long is a classic pomodoro?",
+          "antwort": "25 minutes of focused work."
+        },
+        {
+          "frage": "Where does the method get its name?",
+          "antwort": "From a tomato-shaped kitchen timer (Italian pomodoro)."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Focus in Stages",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The method",
+                "text": "Francesco Cirillo developed the Pomodoro Technique: work with focus for 25 minutes, then take a 5-minute break."
+              },
+              {
+                "ueberschrift": "Long break",
+                "text": "After four pomodoros comes a longer break of about 15–30 minutes."
+              },
+              {
+                "ueberschrift": "Why it works",
+                "text": "Fixed, short stages make it easier to get started. Distractions are noted down and only dealt with during the break."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Who developed the Pomodoro Technique?",
+              "antwort": "Francesco Cirillo."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "How long is a short break after a pomodoro?",
+              "antwort": "About 5 minutes."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "After how many pomodoros comes a long break?",
+              "antwort": "After four."
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "How long is the long break?",
+              "antwort": "About 15–30 minutes."
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "What do you do with a distraction during a pomodoro?",
+              "antwort": "Jot it down and deal with it during the break."
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Why does Pomodoro help against procrastination?",
+              "antwort": "Short, fixed stages make it easier to get started."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "lueckentext",
+              "frage": "A pomodoro lasts ___ minutes.",
+              "antwort": "25"
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "rechnung",
+              "frage": "Four pomodoros of 25 minutes each with three short 5-minute breaks in between: how many minutes is that?",
+              "antwort": "4 · 25 + 3 · 5 = 115 minutes.",
+              "ergebnis": 115,
+              "einheit": "min"
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "What should you avoid doing during the break?",
+              "antwort": "Scrolling on your phone – better get up, move, drink."
+            },
+            {
+              "id": "g3r1k10",
+              "typ": "karteikarte",
+              "frage": "What is Pomodoro especially good for?",
+              "antwort": "Tasks that are hard to focus on or easy to put off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Feynman Studio",
+      "haustyp": "studiohaus",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "How can you tell you've really understood something?",
+          "antwort": "When you can explain it simply – even to a child."
+        },
+        {
+          "frage": "Who was Richard Feynman?",
+          "antwort": "A Nobel Prize-winning physicist, famous for his simple explanations."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Explain It Simply",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "The four steps",
+                "text": "1. Choose a topic. 2. Explain it in simple words, as if teaching it to a child. 3. Find gaps and look them up in your notes. 4. Simplify and find examples."
+              },
+              {
+                "ueberschrift": "Why it works",
+                "text": "When explaining, you notice right away where your own understanding ends. Technical terms alone hide gaps."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Who is the Feynman Technique named after?",
+              "antwort": "The physicist Richard Feynman."
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the core of the Feynman Technique?",
+              "antwort": "Explaining a topic so simply that a child would understand it."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "What do you do when you get stuck while explaining?",
+              "antwort": "Look it up in your notes and close the gap."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Why do technical terms hide knowledge gaps?",
+              "antwort": "You can use them without understanding the connections."
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the last step of the technique?",
+              "antwort": "Simplify the explanation and find examples or comparisons."
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "lueckentext",
+              "frage": "When ___, you notice right away where your own understanding ends.",
+              "antwort": "explaining"
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Who can you explain the material to if nobody is around?",
+              "antwort": "An imaginary listener, a pet, or yourself out loud."
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "How are the Feynman Technique and active recall connected?",
+              "antwort": "When explaining, you actively recall knowledge."
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "How do you recognize a good explanation?",
+              "antwort": "It uses simple words and includes an example."
+            },
+            {
+              "id": "g4r1k10",
+              "typ": "karteikarte",
+              "frage": "What role do comparisons (analogies) play?",
+              "antwort": "They link new ideas to familiar ones and make them clear."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Mind Map Workshop",
+      "haustyp": "werkstatt",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Where does the main topic go in a mind map?",
+          "antwort": "In the middle."
+        },
+        {
+          "frage": "What is a mind map especially good for?",
+          "antwort": "Seeing the connections and structure of a topic."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Making Knowledge Visible",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Structure",
+                "text": "The topic goes in the middle. Main branches grow out of it and split into sub-branches. Only one keyword per branch."
+              },
+              {
+                "ueberschrift": "Tips",
+                "text": "Colors and small pictures help you remember. Cross-links between branches show connections."
+              },
+              {
+                "ueberschrift": "Limits",
+                "text": "A mind map organizes knowledge but doesn't replace quizzing yourself. Best to redraw it from memory afterwards."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "What goes in the middle of a mind map?",
+              "antwort": "The main topic."
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "How many words belong on a branch?",
+              "antwort": "Ideally just one keyword."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "What do cross-links in a mind map show?",
+              "antwort": "Connections between different branches."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Why do colors and small pictures help?",
+              "antwort": "They make content more memorable."
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "What can a mind map not replace?",
+              "antwort": "Actively quizzing yourself on the knowledge."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "How do you combine a mind map with active recall?",
+              "antwort": "Later, redraw the mind map from memory without a template."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "lueckentext",
+              "frage": "From the topic, ___ grow out and split further.",
+              "antwort": "main branches"
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "When is a mind map especially useful?",
+              "antwort": "For an overview at the start and a summary at the end of a topic."
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "What is a downside of long sentences on branches?",
+              "antwort": "The mind map gets cluttered and the structure is lost."
+            },
+            {
+              "id": "g5r1k10",
+              "typ": "karteikarte",
+              "frage": "What does a mind map consist of?",
+              "antwort": "A topic, main branches and sub-branches with keywords."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Garden of Calm",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Is feeling nervous before exams bad?",
+          "antwort": "Not necessarily – some tension keeps you alert. Too much blocks you."
+        },
+        {
+          "frage": "What helps right away against acute nervousness?",
+          "antwort": "Breathe out calmly and slowly, e.g. 4 seconds in, 6 seconds out."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Staying Calm",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Understanding tension",
+                "text": "A moderate level of nervousness boosts performance, too much lowers it. The goal isn't zero nerves, but the right amount."
+              },
+              {
+                "ueberschrift": "Preparation calms",
+                "text": "Practice exams under real conditions make the exam feel familiar. If you know what's coming, you're less anxious."
+              },
+              {
+                "ueberschrift": "Quick fixes",
+                "text": "Breathing out slowly (out longer than in) calms you down. Replace thoughts like “I'll never manage” with realistic ones: “I've practiced.”"
+              },
+              {
+                "ueberschrift": "Good habits",
+                "text": "Enough sleep, exercise and breaks. No all-nighters before the exam."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Is a little nervousness before an exam harmful?",
+              "antwort": "No, a moderate level boosts performance."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Which breathing technique calms you quickly?",
+              "antwort": "Breathe out longer than in, e.g. 4 seconds in, 6 seconds out."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "How do practice exams help against exam anxiety?",
+              "antwort": "They make the exam situation feel familiar."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "How do you deal with the thought “I'll never manage”?",
+              "antwort": "Replace it with a realistic one, e.g. “I've practiced.”"
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Why is pulling an all-nighter before the exam a bad idea?",
+              "antwort": "Sleep consolidates what you learned; tiredness lowers performance."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Name three habits that help before exams.",
+              "antwort": "Enough sleep, exercise and regular breaks."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "lueckentext",
+              "frage": "Too ___ nervousness blocks you; a moderate amount keeps you alert.",
+              "antwort": "much"
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "What do you do if you get stuck on a task during the exam?",
+              "antwort": "Solve the other tasks first and come back to it later."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "When should you get help?",
+              "antwort": "When anxiety keeps blocking daily life or studying, e.g. at the university's counseling service."
+            },
+            {
+              "id": "g6r1k10",
+              "typ": "karteikarte",
+              "frage": "What's the best way to behave right before the exam?",
+              "antwort": "Arrive calmly, don't cram new material in a rush, breathe out."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2848 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Grundwissen",
+    "fach": "Allgemeinwissen zum Auffrischen",
+    "kategorie": "allgemein",
+    "beschreibung": "Das Wichtigste aus Geografie, Geschichte, Körper, Naturwissenschaft, Weltall, Mathe, Sprache, Kunst, Sport und Politik.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Weisgut",
+      "rolle": "Hüter des Grundwissens",
+      "begruessung": "Willkommen in Grundwissen! Hier frischst du auf, was man einfach wissen sollte.",
+      "sprueche": [
+        "Wissen ist das einzige Gut, das sich vermehrt, wenn man es teilt.",
+        "Jeden Tag ein paar Karten – und die Stadt wächst.",
+        "Neugier ist der beste Stadtplan."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "fahrradkurier",
+      "name": "Kurt Kompass",
+      "rolle": "Weltenbummler und Kartenkurier",
+      "begruessung": "Servus! Ich hatte schon jeden Kontinent auf dem Gepäckträger – steig auf, ich zeig dir die Welt!",
+      "sprueche": [
+        "Wer die Karte kennt, verfährt sich seltener.",
+        "Nächster Halt: Canberra – nicht Sydney!",
+        "Berge rauf, Flüsse runter – Hauptsache, die Kette hält."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "bibliothekarin",
+      "name": "Clio Chronika",
+      "rolle": "Hüterin der Jahrhunderte",
+      "begruessung": "Willkommen im Archiv der Zeit – hier hat jedes Jahrhundert sein eigenes Regal.",
+      "sprueche": [
+        "Wer die Vergangenheit kennt, versteht die Gegenwart.",
+        "Bitte leise – Karl der Große macht gerade ein Nickerchen.",
+        "Jahreszahlen sind nur Lesezeichen in einer großen Geschichte."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "studentin",
+      "name": "Vita Puls",
+      "rolle": "Medizinstudentin mit grünem Daumen",
+      "begruessung": "Hallo! Zwischen meinen Pflanzen lernen wir, wie dein eigener Körper wächst und funktioniert.",
+      "sprueche": [
+        "Dein Herz schlägt gerade für dich – ganz ohne Pause.",
+        "Gehirn gießen nicht vergessen: Wasser trinken!",
+        "Ein Organ nach dem anderen – wie Beete im Garten."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "erfinderin",
+      "name": "Ida Isotop",
+      "rolle": "Erfinderin mit Schutzbrille",
+      "begruessung": "Schutzbrille auf! Heute bringen wir Kräfte, Strom und Atome zum Funkeln.",
+      "sprueche": [
+        "Energie geht nie verloren – sie verkleidet sich nur.",
+        "Erst rechnen, dann knallen lassen.",
+        "Au ist Gold, Fe ist Eisen – und ich bin begeistert!"
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "professorin",
+      "name": "Prof. Stella Sternschnuppe",
+      "rolle": "Astronomin der Sternwarte",
+      "begruessung": "Willkommen in meiner Sternwarte – heute Nacht ist der Himmel klar!",
+      "sprueche": [
+        "Bleib neugierig – das Universum ist es auch.",
+        "Wir sind alle aus Sternenstaub gemacht.",
+        "Erst denken, dann durchs Teleskop schauen!"
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "handwerker",
+      "name": "Paule Prozent",
+      "rolle": "Meister der Rechenwerkstatt",
+      "begruessung": "Moin! Hier wird gemessen, gerechnet und nachgeprüft.",
+      "sprueche": [
+        "Zweimal messen, einmal sägen.",
+        "Erst auf eins runter, dann hochrechnen!",
+        "Prozent heißt einfach: von Hundert."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "barista",
+      "name": "Lotte Lyrik",
+      "rolle": "Barista und Bücherwurm",
+      "begruessung": "Setz dich – der Kaffee ist heiß und die Geschichten sind es auch.",
+      "sprueche": [
+        "Ein gutes Buch und ein Cappuccino – mehr braucht's nicht.",
+        "Worte sind wie Bohnen: frisch gemahlen am besten.",
+        "Komma oder Punkt? Erst mal Kaffeepause."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "studentin",
+      "name": "Lotte Pinselstrich",
+      "rolle": "Kunststudentin und Cellistin im Hausorchester",
+      "begruessung": "Komm rein, hier riecht es nach Ölfarbe und klingt nach Bach!",
+      "sprueche": [
+        "Erst skizzieren, dann staunen.",
+        "Jedes Meisterwerk hat mal mit einem Klecks angefangen.",
+        "Leise üben gilt nicht – Kunst darf man hören!"
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "handwerker",
+      "name": "Kalle Kondition",
+      "rolle": "Platzwart, Trainer und Werkstattchef",
+      "begruessung": "Moin! Erst aufwärmen, dann lernen – die Werkstatt ist offen.",
+      "sprueche": [
+        "Wiederholung ist das beste Training – auch fürs Gedächtnis.",
+        "Pause gehört zum Plan, nicht zum Aufgeben.",
+        "Kopf hoch, Knie locker!"
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "bibliothekarin",
+      "name": "Gerda Grundsatz",
+      "rolle": "Bibliothekarin mit dem Grundgesetz in der Handtasche",
+      "begruessung": "Willkommen! Hier wird nicht geflüstert, sondern debattiert – aber bitte mit Argumenten.",
+      "sprueche": [
+        "Demokratie ist Teamarbeit.",
+        "Wer die Regeln kennt, kann mitreden.",
+        "Artikel 1 kenne ich auswendig – du bald auch."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Geografie",
+      "haustyp": "observatorium",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Wie heißt die Hauptstadt Frankreichs?",
+          "antwort": "Paris"
+        },
+        {
+          "frage": "Auf welchem Kontinent liegt Ägypten?",
+          "antwort": "Afrika"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Kontinente & Ozeane",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Kontinente",
+                "text": "Nach der in Deutschland üblichen Einteilung hat die Erde sieben Kontinente: Asien, Afrika, Nordamerika, Südamerika, Antarktika, Europa und Australien. Asien ist der größte und bevölkerungsreichste Kontinent, Australien der kleinste. Europa und Asien bilden zusammen Eurasien; als Grenze gilt meist das Uralgebirge."
+              },
+              {
+                "ueberschrift": "Die Ozeane",
+                "text": "Der Pazifik ist der größte und tiefste Ozean. Der Atlantik ist der zweitgrößte und trennt Europa und Afrika von Amerika. Der Indische Ozean liegt zwischen Afrika, Asien und Australien. Hinzu kommen das Nordpolarmeer und der Südliche Ozean rund um die Antarktis."
+              },
+              {
+                "ueberschrift": "Orientierung auf dem Globus",
+                "text": "Der Äquator teilt die Erde in eine Nord- und eine Südhalbkugel. Der Nullmeridian, von dem aus die Längengrade gezählt werden, verläuft durch Greenwich in London. Die tiefste bekannte Stelle der Meere ist das Challengertief im Marianengraben im westlichen Pazifik."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher ist der größte Kontinent der Erde?",
+              "antwort": "Asien",
+              "erklaerung": "Asien ist zugleich der bevölkerungsreichste Kontinent."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher ist der kleinste Kontinent der Erde?",
+              "antwort": "Australien"
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher ist der größte Ozean der Erde?",
+              "antwort": "Der Pazifik",
+              "erklaerung": "Er ist auch der tiefste Ozean."
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Ozean trennt Europa und Afrika von Amerika?",
+              "antwort": "Der Atlantik"
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Ozean liegt zwischen Afrika, Asien und Australien?",
+              "antwort": "Der Indische Ozean"
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches Gebirge gilt meist als Grenze zwischen Europa und Asien?",
+              "antwort": "Das Uralgebirge",
+              "erklaerung": "Europa und Asien zusammen nennt man Eurasien."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Linie teilt die Erde in Nord- und Südhalbkugel?",
+              "antwort": "Der Äquator"
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Durch welchen Ort verläuft der Nullmeridian?",
+              "antwort": "Greenwich in London",
+              "erklaerung": "Von hier aus werden die Längengrade gezählt."
+            },
+            {
+              "id": "g1r1k9",
+              "typ": "karteikarte",
+              "frage": "In welchem Tiefseegraben liegt die tiefste bekannte Stelle der Meere?",
+              "antwort": "Der Marianengraben",
+              "erklaerung": "Die Stelle im westlichen Pazifik heißt Challengertief."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Länder & Hauptstädte",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Hauptstädte mit Haken",
+                "text": "Die Schweiz hat offiziell keine Hauptstadt, Bern ist aber die „Bundesstadt“ mit Regierung und Parlament. Die Hauptstadt der Niederlande ist Amsterdam, Regierung und Parlament sitzen jedoch in Den Haag. Australiens Hauptstadt ist nicht Sydney, sondern Canberra."
+              },
+              {
+                "ueberschrift": "Europäische Hauptstädte",
+                "text": "Portugals Hauptstadt ist Lissabon, die Ungarns Budapest. Finnlands Hauptstadt ist Helsinki. Die Hauptstadt der Türkei ist Ankara – nicht die größte Stadt Istanbul."
+              },
+              {
+                "ueberschrift": "Hauptstädte der Welt",
+                "text": "Kanadas Hauptstadt ist Ottawa, nicht Toronto oder Montreal. Brasilien hat mit Brasília eine eigens geplante Hauptstadt, die 1960 Rio de Janeiro ablöste."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt sitzen Regierung und Parlament der Schweiz?",
+              "antwort": "Bern",
+              "erklaerung": "Bern heißt offiziell „Bundesstadt“."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Hauptstadt der Niederlande?",
+              "antwort": "Amsterdam",
+              "erklaerung": "Regierung und Parlament sitzen in Den Haag."
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Hauptstadt Portugals?",
+              "antwort": "Lissabon"
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Hauptstadt Ungarns?",
+              "antwort": "Budapest"
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Hauptstadt Finnlands?",
+              "antwort": "Helsinki"
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Hauptstadt der Türkei?",
+              "antwort": "Ankara",
+              "erklaerung": "Istanbul ist größer, aber nicht Hauptstadt."
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Hauptstadt Australiens?",
+              "antwort": "Canberra",
+              "erklaerung": "Ein häufiger Irrtum ist Sydney."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Hauptstadt Kanadas?",
+              "antwort": "Ottawa"
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Hauptstadt Brasiliens?",
+              "antwort": "Brasília",
+              "erklaerung": "Die Planstadt löste 1960 Rio de Janeiro ab."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Flüsse, Berge & Landschaften",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Flüsse",
+                "text": "Der Rhein hat von allen Flüssen die längste Strecke innerhalb Deutschlands. Die Donau fließt unter anderem durch Wien, Budapest und Belgrad und mündet ins Schwarze Meer. Der Amazonas in Südamerika führt mehr Wasser als jeder andere Fluss der Erde."
+              },
+              {
+                "ueberschrift": "Berge",
+                "text": "Der höchste Berg der Erde ist der Mount Everest im Himalaya. Der höchste Berg Deutschlands ist die Zugspitze in den Bayerischen Alpen. Der höchste Berg der Alpen ist der Mont Blanc im französisch-italienischen Grenzgebiet, der höchste Afrikas der Kilimandscharo in Tansania."
+              },
+              {
+                "ueberschrift": "Wüsten und Seen",
+                "text": "Die Sahara in Nordafrika ist die größte Hitzewüste der Erde. Der Bodensee liegt im Dreiländereck von Deutschland, Österreich und der Schweiz."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Fluss hat die längste Strecke innerhalb Deutschlands?",
+              "antwort": "Der Rhein",
+              "erklaerung": "Die Donau ist insgesamt länger, fließt aber kürzer durch Deutschland."
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Fluss fließt durch Wien, Budapest und Belgrad ins Schwarze Meer?",
+              "antwort": "Die Donau"
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Fluss der Erde führt am meisten Wasser?",
+              "antwort": "Der Amazonas"
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der höchste Berg der Erde?",
+              "antwort": "Der Mount Everest",
+              "erklaerung": "Er liegt im Himalaya."
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der höchste Berg Deutschlands?",
+              "antwort": "Die Zugspitze"
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der höchste Berg der Alpen?",
+              "antwort": "Der Mont Blanc",
+              "erklaerung": "Mont Blanc heißt „weißer Berg“."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der höchste Berg Afrikas?",
+              "antwort": "Der Kilimandscharo"
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die größte Hitzewüste der Erde?",
+              "antwort": "Die Sahara"
+            },
+            {
+              "id": "g1r3k9",
+              "typ": "karteikarte",
+              "frage": "Welcher See grenzt an Deutschland, Österreich und die Schweiz?",
+              "antwort": "Der Bodensee",
+              "erklaerung": "Er wird auch „Schwäbisches Meer“ genannt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Geschichte",
+      "haustyp": "bibliothek",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "In welchem Jahr fiel die Berliner Mauer?",
+          "antwort": "1989"
+        },
+        {
+          "frage": "Wer war der erste Präsident der USA?",
+          "antwort": "George Washington"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Antike & Mittelalter",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ägypten und Griechenland",
+                "text": "Die Pyramiden von Gizeh wurden als Grabmäler für ägyptische Pharaonen gebaut. Im antiken Athen entstand um 500 v. Chr. eine frühe Form der Demokratie. Der Makedonier Alexander der Große eroberte im 4. Jahrhundert v. Chr. ein Reich, das bis nach Indien reichte."
+              },
+              {
+                "ueberschrift": "Das Römische Reich",
+                "text": "Der Feldherr Julius Caesar wurde 44 v. Chr. an den Iden des März ermordet. Sein Großneffe Augustus wurde der erste römische Kaiser. Das Weströmische Reich endete 476 n. Chr.; das Oströmische Reich mit der Hauptstadt Konstantinopel, dem heutigen Istanbul, bestand bis 1453."
+              },
+              {
+                "ueberschrift": "Das Mittelalter",
+                "text": "Karl der Große wurde im Jahr 800 in Rom zum Kaiser gekrönt. Mitte des 14. Jahrhunderts tötete die Pest, der „Schwarze Tod“, schätzungsweise ein Drittel oder mehr der Menschen in Europa. Um 1450 entwickelte Johannes Gutenberg in Mainz den Buchdruck mit beweglichen Metalllettern, der sich rasch in ganz Europa verbreitete."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche Bauwerke dienten ägyptischen Pharaonen als Grabmäler?",
+              "antwort": "Die Pyramiden",
+              "erklaerung": "Die bekanntesten stehen in Gizeh."
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "In welcher antiken Stadt entstand eine frühe Form der Demokratie?",
+              "antwort": "Athen",
+              "erklaerung": "„Demokratie“ heißt auf Griechisch „Herrschaft des Volkes“."
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Makedonier eroberte ein Reich bis nach Indien?",
+              "antwort": "Alexander der Große"
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher römische Feldherr wurde an den Iden des März ermordet?",
+              "antwort": "Julius Caesar",
+              "erklaerung": "Die Iden des März sind der 15. März."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Wer war der erste römische Kaiser?",
+              "antwort": "Augustus"
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die Hauptstadt des Oströmischen Reiches?",
+              "antwort": "Konstantinopel",
+              "erklaerung": "Heute heißt die Stadt Istanbul."
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Wer wurde im Jahr 800 in Rom zum Kaiser gekrönt?",
+              "antwort": "Karl der Große",
+              "erklaerung": "Er wird oft „Vater Europas“ genannt."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Seuche tötete Mitte des 14. Jahrhunderts schätzungsweise ein Drittel oder mehr der Europäer?",
+              "antwort": "Die Pest",
+              "erklaerung": "Sie wurde auch „Schwarzer Tod“ genannt."
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "Wer entwickelte um 1450 in Mainz den Buchdruck mit beweglichen Metalllettern?",
+              "antwort": "Johannes Gutenberg",
+              "erklaerung": "In China und Korea gab es bewegliche Lettern schon früher."
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Neuzeit",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Entdeckungen",
+                "text": "Christoph Kolumbus erreichte 1492 im Auftrag Spaniens Amerika, hielt es aber für Indien. Vasco da Gama fand 1498 den Seeweg nach Indien rund um Afrika. Die Expedition unter Ferdinand Magellan umsegelte als erste die ganze Welt (1519–1522); Magellan selbst starb unterwegs."
+              },
+              {
+                "ueberschrift": "Reformation und Glaubenskriege",
+                "text": "Martin Luther veröffentlichte 1517 seine 95 Thesen gegen den Ablasshandel – das gilt als Beginn der Reformation. Der Dreißigjährige Krieg (1618–1648) verwüstete Mitteleuropa und endete mit dem Westfälischen Frieden."
+              },
+              {
+                "ueberschrift": "Revolutionen",
+                "text": "Als Beginn der Französischen Revolution gilt der Sturm auf die Bastille am 14. Juli 1789; ihr Motto lautete „Freiheit, Gleichheit, Brüderlichkeit“. Napoleon Bonaparte krönte sich 1804 selbst zum Kaiser der Franzosen."
+              },
+              {
+                "ueberschrift": "Industrialisierung",
+                "text": "Die Industrialisierung begann im 18. Jahrhundert in Großbritannien, vor allem in Mittel- und Nordengland. Ihr wichtigster Antrieb war die Dampfmaschine, die James Watt entscheidend verbesserte. 1835 fuhr die erste deutsche Eisenbahn zwischen Nürnberg und Fürth."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Wer erreichte 1492 im Auftrag Spaniens Amerika?",
+              "antwort": "Christoph Kolumbus",
+              "erklaerung": "Er glaubte, in Indien gelandet zu sein."
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Wer fand 1498 den Seeweg nach Indien rund um Afrika?",
+              "antwort": "Vasco da Gama"
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Unter wessen Kommando begann 1519 die erste Weltumsegelung?",
+              "antwort": "Ferdinand Magellan",
+              "erklaerung": "Er starb unterwegs; Juan Sebastián Elcano brachte 1522 ein Schiff zurück."
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Wer veröffentlichte 1517 die 95 Thesen?",
+              "antwort": "Martin Luther"
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Friedensschluss beendete 1648 den Dreißigjährigen Krieg?",
+              "antwort": "Der Westfälische Frieden",
+              "erklaerung": "Er wurde in Münster und Osnabrück ausgehandelt."
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Ereignis gilt als Beginn der Französischen Revolution?",
+              "antwort": "Der Sturm auf die Bastille"
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Wer krönte sich 1804 zum Kaiser der Franzosen?",
+              "antwort": "Napoleon Bonaparte",
+              "erklaerung": "Er setzte sich die Krone selbst auf."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "In welchem Land begann die Industrialisierung?",
+              "antwort": "Großbritannien",
+              "erklaerung": "Zentren lagen vor allem in Mittel- und Nordengland, etwa Manchester und Birmingham."
+            },
+            {
+              "id": "g2r2k9",
+              "typ": "karteikarte",
+              "frage": "Wer verbesserte die Dampfmaschine entscheidend?",
+              "antwort": "James Watt",
+              "erklaerung": "Nach ihm ist die Einheit Watt benannt."
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "20. Jahrhundert",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Weltkriege",
+                "text": "Der Erste Weltkrieg (1914–1918) wurde durch das Attentat von Sarajevo auf den österreichischen Thronfolger ausgelöst. Danach entstand mit der Weimarer Republik die erste deutsche Demokratie. Der Zweite Weltkrieg begann am 1. September 1939 mit dem deutschen Überfall auf Polen und endete in Europa im Mai 1945; im Holocaust ermordeten die Nationalsozialisten etwa sechs Millionen Juden."
+              },
+              {
+                "ueberschrift": "Kalter Krieg und Teilung",
+                "text": "Nach 1945 standen sich die USA und die Sowjetunion im Kalten Krieg gegenüber. 1949 wurden die Bundesrepublik Deutschland und die DDR gegründet; erster Bundeskanzler war Konrad Adenauer. 1961 baute die DDR die Berliner Mauer."
+              },
+              {
+                "ueberschrift": "Einheit und Europa",
+                "text": "Am 9. November 1989 fiel die Mauer, am 3. Oktober 1990 wurde Deutschland wiedervereinigt – dieser Tag ist als Tag der Deutschen Einheit Nationalfeiertag. Die Römischen Verträge von 1957 gründeten die Europäische Wirtschaftsgemeinschaft (EWG). Der Vertrag von Maastricht gründete die Europäische Union, die 1993 entstand."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Welches Ereignis löste 1914 den Ersten Weltkrieg aus?",
+              "antwort": "Das Attentat von Sarajevo",
+              "erklaerung": "Getötet wurde der österreichische Thronfolger Franz Ferdinand."
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die erste deutsche Demokratie (1918/19–1933)?",
+              "antwort": "Die Weimarer Republik"
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Ereignis am 1. September 1939 gilt als Beginn des Zweiten Weltkriegs?",
+              "antwort": "Der Überfall auf Polen",
+              "erklaerung": "Deutsche Truppen marschierten ohne Kriegserklärung ein."
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Mächte standen sich im Kalten Krieg gegenüber?",
+              "antwort": "Die USA und die Sowjetunion"
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Wer war der erste Bundeskanzler der Bundesrepublik?",
+              "antwort": "Konrad Adenauer",
+              "erklaerung": "Er regierte von 1949 bis 1963."
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Welches Bauwerk errichtete die DDR 1961 in Berlin?",
+              "antwort": "Die Berliner Mauer",
+              "erklaerung": "Sie fiel am 9. November 1989."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Feiertag erinnert an die Wiedervereinigung 1990?",
+              "antwort": "Der Tag der Deutschen Einheit",
+              "erklaerung": "Er wird am 3. Oktober gefeiert."
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Verträge gründeten 1957 die Europäische Wirtschaftsgemeinschaft (EWG)?",
+              "antwort": "Die Römischen Verträge",
+              "erklaerung": "Sie traten 1958 in Kraft."
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Vertrag gründete die Europäische Union?",
+              "antwort": "Der Vertrag von Maastricht",
+              "erklaerung": "Die EU entstand 1993."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Mensch & Körper",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Welches Organ pumpt das Blut durch den Körper?",
+          "antwort": "Das Herz"
+        },
+        {
+          "frage": "Mit welchem Organ atmen wir?",
+          "antwort": "Mit der Lunge"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Organe & Organsysteme",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Herz und Lunge",
+                "text": "Das Herz hat zwei Hälften: Die rechte pumpt sauerstoffarmes Blut in die Lunge, die linke pumpt sauerstoffreiches Blut in den Körper. In der Lunge findet der Gasaustausch in den Lungenbläschen statt: Sauerstoff geht ins Blut, Kohlendioxid wird abgegeben. Der wichtigste Atemmuskel ist das Zwerchfell."
+              },
+              {
+                "ueberschrift": "Verdauung",
+                "text": "Die Verdauung beginnt im Mund und setzt sich im Magen fort. Im Dünndarm werden die meisten Nährstoffe ins Blut aufgenommen. Die Leber entgiftet das Blut und bildet Galle. Die Bauchspeicheldrüse bildet Verdauungssäfte und das Hormon Insulin, das den Blutzucker senkt."
+              },
+              {
+                "ueberschrift": "Nieren, Haut und Knochen",
+                "text": "Die beiden Nieren filtern das Blut und bilden Urin. Das größte Organ des Menschen ist die Haut. Ein Erwachsener hat etwa 206 Knochen; der längste ist der Oberschenkelknochen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche Herzhälfte pumpt sauerstoffreiches Blut in den Körper?",
+              "antwort": "Die linke Herzhälfte",
+              "erklaerung": "Die rechte Hälfte pumpt das Blut zur Lunge."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Strukturen der Lunge dienen dem Gasaustausch?",
+              "antwort": "Die Lungenbläschen"
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Muskel ist der wichtigste Atemmuskel?",
+              "antwort": "Das Zwerchfell",
+              "erklaerung": "Es trennt Brust- und Bauchraum."
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Welches Organ nimmt die meisten Nährstoffe ins Blut auf?",
+              "antwort": "Der Dünndarm"
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Organ entgiftet das Blut und bildet Galle?",
+              "antwort": "Die Leber"
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches Organ bildet das Hormon Insulin?",
+              "antwort": "Die Bauchspeicheldrüse",
+              "erklaerung": "Insulin senkt den Blutzucker."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Organe filtern das Blut und bilden Urin?",
+              "antwort": "Die Nieren"
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches ist das größte Organ des Menschen?",
+              "antwort": "Die Haut",
+              "erklaerung": "Sie schützt den Körper und regelt die Temperatur mit."
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher ist der längste Knochen des Menschen?",
+              "antwort": "Der Oberschenkelknochen"
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Sinne, Nerven & Gehirn",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Auge und Ohr",
+                "text": "Die Pupille ist die Öffnung im Auge; bei Helligkeit wird sie enger und lässt weniger Licht hinein. Auf der Netzhaut erkennen die Stäbchen hell und dunkel, die Zapfen ermöglichen das Farbensehen. Im Innenohr liegen die Hörschnecke und das Gleichgewichtsorgan. Im Mittelohr sitzt der Steigbügel, der kleinste Knochen des Menschen."
+              },
+              {
+                "ueberschrift": "Nerven",
+                "text": "Nervenzellen heißen Neuronen; sie leiten Signale elektrisch weiter. Gehirn und Rückenmark bilden zusammen das zentrale Nervensystem. Einfache Reflexe wie der Kniesehnenreflex laufen über das Rückenmark, ohne dass das Gehirn erst entscheiden muss."
+              },
+              {
+                "ueberschrift": "Das Gehirn",
+                "text": "Das Großhirn ist für Denken, Sprache und Bewusstsein zuständig. Das Kleinhirn koordiniert Bewegungen und hält das Gleichgewicht. Der Hippocampus ist besonders wichtig, um neue Erinnerungen zu speichern."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Öffnung im Auge wird bei Helligkeit enger?",
+              "antwort": "Die Pupille"
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Sinneszellen der Netzhaut ermöglichen das Farbensehen?",
+              "antwort": "Die Zapfen",
+              "erklaerung": "Die Stäbchen sehen nur hell und dunkel."
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Teil des Ohrs enthält das Gleichgewichtsorgan?",
+              "antwort": "Das Innenohr"
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der kleinste Knochen des Menschen?",
+              "antwort": "Der Steigbügel",
+              "erklaerung": "Er sitzt im Mittelohr."
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die Nervenzellen in der Fachsprache?",
+              "antwort": "Die Neuronen"
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Organe bilden das zentrale Nervensystem?",
+              "antwort": "Das Gehirn und das Rückenmark"
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Organ verarbeitet einfache Reflexe wie den Kniesehnenreflex ohne Umweg über das Gehirn?",
+              "antwort": "Das Rückenmark",
+              "erklaerung": "Darum reagieren wir schneller, als wir denken."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Hirnteil koordiniert Bewegung und Gleichgewicht?",
+              "antwort": "Das Kleinhirn"
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "Welche Hirnstruktur ist wichtig, um neue Erinnerungen zu speichern?",
+              "antwort": "Der Hippocampus",
+              "erklaerung": "Der Name bedeutet „Seepferdchen“ – so sieht er aus."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Ernährung, Blut & Abwehr",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Nährstoffe und Vitamine",
+                "text": "Kohlenhydrate sind der wichtigste schnelle Energielieferant. Eiweiße (Proteine) braucht der Körper vor allem zum Aufbau von Muskeln und Zellen. Vitamin D bildet die Haut mithilfe von Sonnenlicht. Ein lang anhaltender Mangel an Vitamin C führt zu Skorbut, einer früher bei Seeleuten gefürchteten Krankheit."
+              },
+              {
+                "ueberschrift": "Das Blut",
+                "text": "Rote Blutkörperchen transportieren Sauerstoff mithilfe des eisenhaltigen Farbstoffs Hämoglobin. Blutplättchen sorgen dafür, dass Blut bei Verletzungen gerinnt. Arterien führen das Blut vom Herzen weg, Venen führen es zum Herzen zurück."
+              },
+              {
+                "ueberschrift": "Das Immunsystem",
+                "text": "Weiße Blutkörperchen wehren Krankheitserreger ab; dabei helfen Antikörper, die bestimmte Erreger erkennen. Eine Impfung trainiert das Immunsystem, einen Erreger zu erkennen, ohne dass man die Krankheit durchmachen muss. Antibiotika wirken gegen Bakterien, aber nicht gegen Viren."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Welche Nährstoffe sind die wichtigsten schnellen Energielieferanten?",
+              "antwort": "Kohlenhydrate"
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Welchen Nährstoff braucht der Körper vor allem für Muskeln und Zellen?",
+              "antwort": "Eiweiß (Proteine)"
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Vitamin bildet die Haut mithilfe von Sonnenlicht?",
+              "antwort": "Vitamin D",
+              "erklaerung": "In unseren Breiten ist es im Winter deshalb oft knapp."
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Der Mangel an welchem Vitamin verursacht Skorbut?",
+              "antwort": "Vitamin C",
+              "erklaerung": "Seeleute aßen deshalb Sauerkraut und Zitrusfrüchte."
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Blutfarbstoff transportiert den Sauerstoff?",
+              "antwort": "Hämoglobin",
+              "erklaerung": "Es enthält Eisen und macht das Blut rot."
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche Blutbestandteile sorgen für die Blutgerinnung?",
+              "antwort": "Blutplättchen"
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche Blutgefäße führen das Blut vom Herzen weg?",
+              "antwort": "Arterien",
+              "erklaerung": "Merkhilfe: Arterie – „ab“ vom Herzen."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Blutzellen wehren Krankheitserreger ab?",
+              "antwort": "Weiße Blutkörperchen"
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "karteikarte",
+              "frage": "Gegen welche Erreger wirken Antibiotika?",
+              "antwort": "Bakterien",
+              "erklaerung": "Gegen Viren wie bei einer Erkältung helfen sie nicht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Physik & Chemie",
+      "haustyp": "labor",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Bei wie viel Grad Celsius kocht Wasser auf Meereshöhe?",
+          "antwort": "Bei 100 °C"
+        },
+        {
+          "frage": "Welcher Stoff hat die Formel H₂O?",
+          "antwort": "Wasser"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Kräfte, Energie & Bewegung",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Kräfte",
+                "text": "Kraft wird in Newton (N) gemessen, benannt nach Isaac Newton. Nach dem Trägheitsprinzip bleibt ein Körper in Ruhe oder bewegt sich gleichförmig geradeaus weiter, solange keine Kraft auf ihn wirkt. Für Kraft gilt: Kraft = Masse × Beschleunigung (F = m · a). Auf der Erde beträgt die Fallbeschleunigung g etwa 9,81 m/s², zum Rechnen oft gerundet auf 10 m/s²."
+              },
+              {
+                "ueberschrift": "Bewegung",
+                "text": "Die Geschwindigkeit ist Strecke geteilt durch Zeit (v = s : t). Um m/s in km/h umzurechnen, multipliziert man mit 3,6."
+              },
+              {
+                "ueberschrift": "Energie und Leistung",
+                "text": "Energie wird in Joule (J) gemessen, Leistung in Watt (W). Der Energieerhaltungssatz besagt: Energie kann weder erzeugt noch vernichtet, sondern nur umgewandelt werden. Hebt man einen Körper an, gewinnt er Lageenergie: E = m · g · h."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Einheit wird Kraft gemessen?",
+              "antwort": "In Newton (N)"
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Prinzip besagt, dass ein Körper ohne Krafteinwirkung in Ruhe oder in gleichförmiger Bewegung bleibt?",
+              "antwort": "Das Trägheitsprinzip",
+              "erklaerung": "Darum rutscht man beim Bremsen nach vorn."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Satz besagt, dass Energie nur umgewandelt, aber nie erzeugt oder vernichtet wird?",
+              "antwort": "Der Energieerhaltungssatz"
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Einheit wird Energie gemessen?",
+              "antwort": "In Joule (J)"
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "In welcher Einheit wird Leistung gemessen?",
+              "antwort": "In Watt (W)"
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "rechnung",
+              "frage": "Ein Radfahrer fährt 30 km in 2 Stunden. Wie hoch ist seine Durchschnittsgeschwindigkeit?",
+              "antwort": "v = s : t = 30 km : 2 h = 15 km/h",
+              "ergebnis": 15,
+              "einheit": "km/h"
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "rechnung",
+              "frage": "Wie viele km/h sind 10 m/s?",
+              "antwort": "10 m/s · 3,6 = 36 km/h",
+              "ergebnis": 36,
+              "einheit": "km/h",
+              "erklaerung": "In einer Stunde stecken 3600 s, in einem Kilometer 1000 m."
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "rechnung",
+              "frage": "Ein Auto mit 1000 kg Masse soll mit 2 m/s² beschleunigen. Welche Kraft ist nötig?",
+              "antwort": "F = m · a = 1000 kg · 2 m/s² = 2000 N",
+              "ergebnis": 2000,
+              "einheit": "N"
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "rechnung",
+              "frage": "Ein 2 kg schweres Buch wird 1,5 m hoch gehoben (g ≈ 10 m/s²). Wie viel Lageenergie gewinnt es?",
+              "antwort": "E = m · g · h = 2 kg · 10 m/s² · 1,5 m = 30 J",
+              "ergebnis": 30,
+              "einheit": "J"
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Strom, Licht & Schall",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Elektrischer Strom",
+                "text": "Die elektrische Spannung wird in Volt (V) gemessen, die Stromstärke in Ampere (A) und der Widerstand in Ohm (Ω). In Metallen fließt Strom, weil sich Elektronen bewegen. Stoffe wie Kupfer leiten Strom gut, Kunststoff und Gummi sind Isolatoren."
+              },
+              {
+                "ueberschrift": "Licht",
+                "text": "Licht ist mit etwa 300 000 km pro Sekunde im Vakuum das Schnellste, was es gibt. Tritt Licht schräg von einem Stoff in einen anderen über, etwa von Luft in Wasser, ändert es seine Richtung – das nennt man Lichtbrechung. Ein Prisma – ein dreieckiger Glasblock – zerlegt weißes Licht in die Regenbogenfarben."
+              },
+              {
+                "ueberschrift": "Schall",
+                "text": "Schall entsteht durch Schwingungen und breitet sich als Welle in einem Medium wie Luft oder Wasser aus. Im Vakuum – einem luftleeren Raum wie dem Weltall – gibt es deshalb keinen Schall. Die Tonhöhe hängt von der Frequenz ab, die in Hertz (Hz) gemessen wird. Menschen hören etwa 20 bis 20 000 Hz; Schall oberhalb dieser Grenze heißt Ultraschall."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Einheit wird die elektrische Spannung gemessen?",
+              "antwort": "In Volt (V)",
+              "erklaerung": "Benannt nach Alessandro Volta."
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Einheit wird die elektrische Stromstärke gemessen?",
+              "antwort": "In Ampere (A)"
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "In welcher Einheit wird der elektrische Widerstand gemessen?",
+              "antwort": "In Ohm (Ω)"
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Teilchen bewegen sich, wenn in Metallen Strom fließt?",
+              "antwort": "Elektronen"
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Richtungsänderung von Licht beim Übergang in einen anderen Stoff?",
+              "antwort": "Lichtbrechung",
+              "erklaerung": "Deshalb wirkt ein Strohhalm im Wasserglas geknickt."
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der dreieckige Glasblock, der weißes Licht in die Regenbogenfarben zerlegt?",
+              "antwort": "Prisma"
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man einen luftleeren Raum, in dem sich kein Schall ausbreiten kann?",
+              "antwort": "Vakuum",
+              "erklaerung": "Darum hört man im Weltall keinen Knall."
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "In welcher Einheit wird die Frequenz gemessen?",
+              "antwort": "In Hertz (Hz)"
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Schall oberhalb der menschlichen Hörgrenze?",
+              "antwort": "Ultraschall",
+              "erklaerung": "Fledermäuse orientieren sich damit."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Elemente, Atome & Alltag",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Aufbau der Atome",
+                "text": "Ein Atom besteht aus einem Kern und einer Hülle. Im Kern liegen positiv geladene Protonen und ungeladene Neutronen, die Hülle bilden negativ geladene Elektronen. Die Zahl der Protonen bestimmt, um welches Element es sich handelt."
+              },
+              {
+                "ueberschrift": "Elemente und Symbole",
+                "text": "Dmitri Mendelejew stellte 1869 das Periodensystem der Elemente auf. Wasserstoff (H) ist das leichteste Element. Manche Symbole stammen aus dem Lateinischen: Fe steht für Eisen (ferrum), Au für Gold (aurum)."
+              },
+              {
+                "ueberschrift": "Chemie im Alltag",
+                "text": "Kochsalz ist die Verbindung Natriumchlorid (NaCl). Der pH-Wert zeigt, wie sauer oder basisch eine Lösung ist: 7 ist neutral, darunter ist sie sauer, darüber basisch. Eisen rostet durch Oxidation, wenn es mit Sauerstoff und Wasser reagiert."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Welche Teilchen im Atomkern sind positiv geladen?",
+              "antwort": "Protonen",
+              "erklaerung": "Ihre Anzahl bestimmt das Element."
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche ungeladenen Teilchen liegen im Atomkern?",
+              "antwort": "Neutronen",
+              "erklaerung": "Die Hülle bilden die negativ geladenen Elektronen."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Wer stellte 1869 das Periodensystem der Elemente auf?",
+              "antwort": "Dmitri Mendelejew",
+              "erklaerung": "Fast zeitgleich entwickelte Lothar Meyer ein ähnliches System."
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Welches ist das leichteste chemische Element?",
+              "antwort": "Wasserstoff"
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Für welches Element steht das Symbol Au?",
+              "antwort": "Gold",
+              "erklaerung": "Von lateinisch „aurum“."
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Für welches Element steht das Symbol Fe?",
+              "antwort": "Eisen",
+              "erklaerung": "Von lateinisch „ferrum“."
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche chemische Verbindung ist Kochsalz?",
+              "antwort": "Natriumchlorid",
+              "erklaerung": "Die Formel lautet NaCl."
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Größe gibt an, wie sauer oder basisch eine Lösung ist?",
+              "antwort": "Der pH-Wert",
+              "erklaerung": "7 ist neutral, darunter sauer, darüber basisch."
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "Welche Art chemischer Reaktion ist das Rosten von Eisen?",
+              "antwort": "Oxidation",
+              "erklaerung": "Dafür braucht es Sauerstoff und Wasser."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Weltall & Erde",
+      "haustyp": "observatorium",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Was war zuerst da – die Sonne oder die Erde?",
+          "antwort": "Die Sonne – die Planeten entstanden aus der Gas- und Staubscheibe um sie herum."
+        },
+        {
+          "frage": "Warum funkeln die Sterne am Nachthimmel?",
+          "antwort": "Weil unruhige Luftschichten ihr Licht ständig leicht ablenken."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Sonnensystem & Planeten",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die acht Planeten",
+                "text": "Unser Sonnensystem besteht aus der Sonne und acht Planeten. Von innen nach außen: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus und Neptun – Merkspruch: „Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel.“ Pluto wurde 2006 von der Internationalen Astronomischen Union zum Zwergplaneten herabgestuft."
+              },
+              {
+                "ueberschrift": "Steckbriefe der Planeten",
+                "text": "Merkur ist der sonnennächste Planet, Jupiter der größte. Die Venus ist der heißeste Planet, weil ihre dichte CO₂-Atmosphäre einen extremen Treibhauseffekt erzeugt. Der Mars wirkt rot, weil seine Oberfläche viel Eisenoxid (Rost) enthält. Saturn ist für sein auffälliges Ringsystem aus Eis und Gestein bekannt, und Uranus ist so stark geneigt (etwa 98°), dass er quasi auf der Seite liegend um die Sonne rollt."
+              },
+              {
+                "ueberschrift": "Zwischen den Planeten",
+                "text": "Zwischen Mars und Jupiter liegt der Asteroiden-Hauptgürtel mit unzähligen Gesteinsbrocken. Der Mond ist der einzige dauerhafte natürliche Begleiter der Erde. Seine Anziehungskraft verursacht hauptsächlich Ebbe und Flut; die Sonne verstärkt oder schwächt den Effekt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet ist der Sonne am nächsten?",
+              "antwort": "Merkur"
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher ist der größte Planet unseres Sonnensystems?",
+              "antwort": "Jupiter",
+              "erklaerung": "Vom Volumen her passt die Erde etwa 1.300-mal in Jupiter."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet ist für sein auffälliges Ringsystem bekannt?",
+              "antwort": "Saturn"
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet ist der heißeste im Sonnensystem?",
+              "antwort": "Venus",
+              "erklaerung": "Ihre dichte CO₂-Atmosphäre hält die Wärme fest – sie ist heißer als der sonnennähere Merkur."
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Stoff färbt die Oberfläche des Mars rötlich?",
+              "antwort": "Eisenoxid (Rost)"
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Zu welcher Klasse von Himmelskörpern zählt Pluto seit 2006?",
+              "antwort": "Zwergplanet",
+              "erklaerung": "Er hat seine Umlaufbahn nicht von anderen Objekten „freigeräumt“."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Wo liegt der Asteroiden-Hauptgürtel?",
+              "antwort": "Zwischen Mars und Jupiter"
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Was verursacht hauptsächlich Ebbe und Flut?",
+              "antwort": "Die Anziehungskraft des Mondes",
+              "erklaerung": "Die Sonne wirkt mit: Stehen Sonne und Mond in einer Linie, gibt es Springtiden."
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Planet rollt wegen seiner extrem geneigten Achse fast auf der Seite um die Sonne?",
+              "antwort": "Uranus"
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Sterne, Galaxien & Raumfahrt",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wie Sterne leuchten",
+                "text": "Sterne sind riesige, heiße Gaskugeln. In ihrem Inneren verschmilzt Wasserstoff durch Kernfusion zu Helium – dabei wird enorm viel Energie frei. Die Sonne ist ein Stern mittlerer Größe, ein sogenannter Gelber Zwerg. Der nächste Stern nach der Sonne ist Proxima Centauri in etwa 4,2 Lichtjahren Entfernung."
+              },
+              {
+                "ueberschrift": "Lichtjahre, Galaxien und Schwarze Löcher",
+                "text": "Ein Lichtjahr ist keine Zeit, sondern eine Entfernung: die Strecke, die Licht in einem Jahr zurücklegt (etwa 9,5 Billionen Kilometer). Unser Sonnensystem liegt in der Milchstraße, einer Spiralgalaxie mit Hunderten Milliarden Sternen. Ein Schwarzes Loch ist so dicht, dass seiner Schwerkraft nicht einmal Licht entkommen kann."
+              },
+              {
+                "ueberschrift": "Meilensteine der Raumfahrt",
+                "text": "1957 startete die Sowjetunion mit Sputnik 1 den ersten künstlichen Satelliten. 1961 umrundete Juri Gagarin als erster Mensch im All einmal die Erde. 1969 betrat Neil Armstrong mit Apollo 11 als erster Mensch den Mond. Der erste Deutsche im All war 1978 Sigmund Jähn aus der DDR."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Durch welchen Vorgang erzeugen Sterne ihre Energie?",
+              "antwort": "Durch Kernfusion von Wasserstoff zu Helium"
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Was gibt die Einheit Lichtjahr an?",
+              "antwort": "Eine Entfernung – die Strecke des Lichts in einem Jahr",
+              "erklaerung": "Trotz des Wortes „Jahr“ misst ein Lichtjahr keine Zeit."
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Galaxie, in der unser Sonnensystem liegt?",
+              "antwort": "Milchstraße"
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Was ist ein Schwarzes Loch?",
+              "antwort": "Ein Objekt, dessen Schwerkraft nicht einmal Licht entkommen lässt",
+              "erklaerung": "Es entsteht zum Beispiel, wenn ein sehr massereicher Stern in sich zusammenstürzt."
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Stern ist der Sonne am nächsten?",
+              "antwort": "Proxima Centauri",
+              "erklaerung": "Sein Licht ist etwa 4,2 Jahre zu uns unterwegs."
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie hieß der erste künstliche Satellit, der 1957 ins All startete?",
+              "antwort": "Sputnik 1"
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Wer war 1961 der erste Mensch im Weltall?",
+              "antwort": "Juri Gagarin"
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Wer betrat 1969 als erster Mensch den Mond?",
+              "antwort": "Neil Armstrong",
+              "erklaerung": "„Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.“"
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "Wer flog 1978 als erster Deutscher ins All?",
+              "antwort": "Sigmund Jähn"
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Erde: Aufbau, Platten, Klima",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Schalenaufbau der Erde",
+                "text": "Die Erde ist wie eine Zwiebel aus drei Hauptschichten aufgebaut: Erdkruste, Erdmantel und Erdkern. Die Kruste ist die dünnste Schicht. Der Kern besteht hauptsächlich aus Eisen und Nickel; der äußere Kern ist flüssig, der innere fest."
+              },
+              {
+                "ueberschrift": "Wandernde Kontinente",
+                "text": "1912 stellte der deutsche Forscher Alfred Wegener die Theorie der Kontinentalverschiebung vor. Heute weiß man: Die äußere Gesteinshülle ist in Platten zerbrochen, die sich wenige Zentimeter pro Jahr bewegen. Vor rund 250 Millionen Jahren waren fast alle Landmassen im Superkontinent Pangaea vereint. Taucht eine Platte unter eine andere ab, nennt man das Subduktion – dort entstehen Tiefseegräben, Vulkane und Erdbeben."
+              },
+              {
+                "ueberschrift": "Luft, Wetter und Klima",
+                "text": "Wetter ist der Zustand der Atmosphäre an einem Ort zu einem Zeitpunkt; Klima ist der langjährige Durchschnitt des Wetters, meist über 30 Jahre. Die Luft besteht zu etwa 78 % aus Stickstoff und zu etwa 21 % aus Sauerstoff. Die Ozonschicht in der Stratosphäre schützt vor UV-Strahlung. Die Jahreszeiten entstehen durch die Neigung der Erdachse (etwa 23,4°), nicht durch den wechselnden Abstand zur Sonne."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Aus welchen drei Hauptschichten besteht die Erde?",
+              "antwort": "Erdkruste, Erdmantel und Erdkern"
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Aus welchen Metallen besteht der Erdkern hauptsächlich?",
+              "antwort": "Eisen und Nickel",
+              "erklaerung": "Die Bewegung des flüssigen Eisens im äußeren Kern erzeugt das Magnetfeld der Erde."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Wer stellte 1912 die Theorie der Kontinentalverschiebung vor?",
+              "antwort": "Alfred Wegener",
+              "erklaerung": "Ihm fiel auf, dass Südamerika und Afrika wie Puzzleteile zusammenpassen."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Superkontinent, in dem vor rund 250 Millionen Jahren fast alle Landmassen vereint waren?",
+              "antwort": "Pangaea"
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Was passiert bei der Subduktion?",
+              "antwort": "Eine Erdplatte taucht unter eine andere ab"
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Was unterscheidet Klima von Wetter?",
+              "antwort": "Klima ist der langjährige Durchschnitt des Wetters",
+              "erklaerung": "Merkhilfe: Wetter ist die Laune, Klima der Charakter."
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Gas macht den größten Anteil der Luft aus?",
+              "antwort": "Stickstoff (etwa 78 %)"
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Wodurch entstehen die Jahreszeiten?",
+              "antwort": "Durch die Neigung der Erdachse",
+              "erklaerung": "Deshalb ist auf der Südhalbkugel Sommer, wenn bei uns Winter ist."
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "In welcher Schicht der Atmosphäre liegt die Ozonschicht?",
+              "antwort": "In der Stratosphäre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Mathe im Alltag",
+      "haustyp": "werkstatt",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Wie viel Rabatt ergeben 50 % und danach noch 20 % Rabatt zusammen?",
+          "antwort": "60 %, nicht 70 %: 0,5 · 0,8 = 0,4 – du zahlst also noch 40 %."
+        },
+        {
+          "frage": "Wie viele Sekunden hat ein Tag?",
+          "antwort": "86.400 Sekunden (24 · 60 · 60)."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Prozente & Zinsen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Prozentwerte, Rabatt und Aufschlag",
+                "text": "Prozent heißt „von Hundert“: 15 % = 0,15. Den Prozentwert erhältst du mit Grundwert · Prozentsatz. Bei einem Rabatt rechnest du Preis · (1 − p), bei einem Aufschlag Preis · (1 + p). Die Mehrwertsteuer ist so ein Aufschlag: Bei einem Steuersatz von 19 % rechnest du Nettopreis · 1,19."
+              },
+              {
+                "ueberschrift": "Veränderung und Rückrechnung",
+                "text": "Die prozentuale Veränderung ist (neu − alt) : alt. Willst du vom reduzierten Preis zum Ursprungspreis zurück, teilst du durch den Faktor, z. B. durch 0,8 bei 20 % Rabatt – einfach 20 % wieder aufschlagen ist falsch. Aus demselben Grund heben sich +10 % und danach −10 % nicht auf: 1,1 · 0,9 = 0,99."
+              },
+              {
+                "ueberschrift": "Zinsen und Prozentpunkte",
+                "text": "Jahreszinsen = Kapital · Zinssatz. Beim Zinseszins werden die Zinsen mitverzinst: Endkapital = Kapital · (1 + p)ⁿ für n Jahre. Achtung bei Prozentpunkten: Steigt ein Zinssatz von 2 % auf 3 %, ist das ein Plus von 1 Prozentpunkt, relativ aber ein Anstieg um 50 %."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "rechnung",
+              "frage": "Wie viel sind 15 % von 80 €?",
+              "antwort": "80 € · 0,15 = 12 €",
+              "ergebnis": 12,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "rechnung",
+              "frage": "Ein Pullover kostet 60 € und wird um 25 % reduziert. Was kostet er jetzt?",
+              "antwort": "60 € · 0,75 = 45 €",
+              "ergebnis": 45,
+              "einheit": "€",
+              "erklaerung": "Bei 25 % Rabatt zahlst du noch 75 %."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "rechnung",
+              "frage": "Ein Fahrrad kostet netto 500 €. Wie viel kostet es, wenn 19 % Mehrwertsteuer aufgeschlagen werden?",
+              "antwort": "500 € · 1,19 = 595 €",
+              "ergebnis": 595,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "rechnung",
+              "frage": "Ein Preis steigt von 40 € auf 50 €. Um wie viel Prozent ist er gestiegen?",
+              "antwort": "(50 − 40) : 40 = 0,25 → 25 %",
+              "ergebnis": 25,
+              "einheit": "%",
+              "erklaerung": "Die Veränderung bezieht sich immer auf den alten Wert."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "rechnung",
+              "frage": "Nach 20 % Rabatt kostet eine Jacke noch 64 €. Wie hoch war der ursprüngliche Preis?",
+              "antwort": "64 € : 0,8 = 80 €",
+              "ergebnis": 80,
+              "einheit": "€",
+              "erklaerung": "Nicht 20 % auf 64 € aufschlagen – das ergäbe falsche 76,80 €."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "rechnung",
+              "frage": "Ein Preis von 100 € wird erst um 10 % erhöht und dann um 10 % gesenkt. Wie hoch ist er danach?",
+              "antwort": "100 € · 1,1 · 0,9 = 99 €",
+              "ergebnis": 99,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "rechnung",
+              "frage": "Du legst 2.000 € ein Jahr lang zu 3 % Zinsen an. Wie viele Zinsen bekommst du?",
+              "antwort": "2.000 € · 0,03 = 60 €",
+              "ergebnis": 60,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "rechnung",
+              "frage": "1.000 € werden zwei Jahre lang mit 5 % Zinseszins angelegt. Wie hoch ist das Guthaben danach?",
+              "antwort": "1.000 € · 1,05 · 1,05 = 1.102,50 €",
+              "ergebnis": 1102.5,
+              "einheit": "€",
+              "erklaerung": "Im zweiten Jahr gibt es auch Zinsen auf die 50 € Zinsen aus dem ersten Jahr."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "rechnung",
+              "frage": "Ein Sparzins steigt von 2 % auf 3 %. Um wie viel Prozent ist er gestiegen?",
+              "antwort": "Um 1 Prozentpunkt; relativ: 1 : 2 = 0,5 → 50 %",
+              "ergebnis": 50,
+              "einheit": "%"
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Dreisatz, Brüche & Mittelwerte",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Dreisatz",
+                "text": "Beim proportionalen Dreisatz rechnest du erst auf eine Einheit herunter und dann auf die gesuchte Menge hoch: doppelt so viel Ware kostet doppelt so viel. Beim antiproportionalen Dreisatz bleibt das Produkt beider Größen gleich: Doppelt so viel von der einen Größe ergibt halb so viel von der anderen. Bei Arbeitern und Tagen ist das die Gesamtarbeit (Arbeiter · Tage)."
+              },
+              {
+                "ueberschrift": "Brüche",
+                "text": "Der Zähler steht oben und sagt, wie viele Teile gemeint sind; der Nenner steht unten und sagt, in wie viele gleiche Teile das Ganze geteilt ist. „3/4 von 200“ heißt: durch 4 teilen, mal 3 nehmen. Durch einen Bruch teilst du, indem du mit dem Kehrwert multiplizierst, also Zähler und Nenner vertauschst."
+              },
+              {
+                "ueberschrift": "Mittelwerte",
+                "text": "Das arithmetische Mittel (der Durchschnitt) ist die Summe aller Werte geteilt durch ihre Anzahl. Der Median ist der mittlere Wert der sortierten Reihe; bei gerader Anzahl nimmt man den Durchschnitt der beiden mittleren Werte. Der Median ist robust gegen Ausreißer: Ein einzelner extremer Wert verschiebt ihn kaum, den Durchschnitt dagegen stark."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "rechnung",
+              "frage": "3 kg Äpfel kosten 4,50 €. Was kosten 5 kg?",
+              "antwort": "4,50 € : 3 = 1,50 € pro kg; 1,50 € · 5 = 7,50 €",
+              "ergebnis": 7.5,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "rechnung",
+              "frage": "4 Handwerker brauchen für einen Auftrag 6 Tage. Wie lange brauchen 3 Handwerker im gleichen Tempo?",
+              "antwort": "4 · 6 = 24 Arbeitstage; 24 : 3 = 8 Tage",
+              "ergebnis": 8,
+              "einheit": "Tage",
+              "erklaerung": "Weniger Leute brauchen länger – ein antiproportionaler Zusammenhang."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Was kennzeichnet einen antiproportionalen Zusammenhang?",
+              "antwort": "Das Produkt beider Größen bleibt gleich",
+              "erklaerung": "Doppelt so viele Arbeiter brauchen nur halb so viele Tage."
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Was gibt der Nenner eines Bruchs an?",
+              "antwort": "In wie viele gleiche Teile das Ganze geteilt ist",
+              "erklaerung": "Merkhilfe: Der Nenner „nennt“ die Art der Teile, z. B. Viertel."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "rechnung",
+              "frage": "Ein Rezept braucht 3/4 von 200 g Mehl. Wie viel Mehl ist das?",
+              "antwort": "200 g : 4 = 50 g; 50 g · 3 = 150 g",
+              "ergebnis": 150,
+              "einheit": "g"
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie teilt man durch einen Bruch?",
+              "antwort": "Man multipliziert mit dem Kehrwert",
+              "erklaerung": "Beispiel: 6 : 1/2 = 6 · 2 = 12."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "rechnung",
+              "frage": "In fünf Quizrunden erzielst du 7, 9, 6, 8 und 10 Punkte. Wie hoch ist dein Durchschnitt?",
+              "antwort": "7 + 9 + 6 + 8 + 10 = 40; 40 : 5 = 8 Punkte",
+              "ergebnis": 8,
+              "einheit": "Punkte"
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Was ist der Median einer Datenreihe?",
+              "antwort": "Der mittlere Wert der sortierten Reihe",
+              "erklaerung": "Bei gerader Anzahl nimmt man den Durchschnitt der beiden mittleren Werte."
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "rechnung",
+              "frage": "Die Wartezeiten an einer Kasse betragen 3, 8, 1, 30 und 5 Minuten. Wie groß ist der Median?",
+              "antwort": "Sortiert: 1, 3, 5, 8, 30 → mittlerer Wert = 5 min",
+              "ergebnis": 5,
+              "einheit": "min",
+              "erklaerung": "Der Durchschnitt wäre wegen des Ausreißers 30 deutlich höher: 9,4 min."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Einheiten umrechnen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Längen und Flächen",
+                "text": "1 km = 1.000 m, 1 m = 100 cm, 1 cm = 10 mm. Die Fläche eines Rechtecks ist Länge · Breite. Bei Flächeneinheiten wird die Umrechnungszahl quadriert: 1 m² = 100 cm · 100 cm = 10.000 cm²."
+              },
+              {
+                "ueberschrift": "Volumen",
+                "text": "Das Volumen eines Quaders ist Länge · Breite · Höhe. Bei Volumeneinheiten ist die Umrechnungszahl von einer Einheit zur nächsten 1.000 (z. B. 1 m³ = 1.000 dm³). Besonders praktisch: 1 dm³ = 1 Liter und 1 m³ = 1.000 Liter. Tipp: Rechne Zentimeter vorher in Dezimeter um, dann kommt das Ergebnis direkt in Litern heraus."
+              },
+              {
+                "ueberschrift": "Zeit und Geschwindigkeit",
+                "text": "1 Stunde hat 60 Minuten – bei Dezimalstunden rechnest du den Nachkommaanteil mal 60 (0,25 h = 15 min). Geschwindigkeit = Strecke : Zeit, und umgekehrt Zeit = Strecke : Geschwindigkeit. Von km/h in m/s kommst du, indem du durch 3,6 teilst, denn 1 km/h = 1.000 m pro 3.600 s."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "rechnung",
+              "frage": "Wie viele Zentimeter sind 2,5 Meter?",
+              "antwort": "2,5 · 100 = 250 cm",
+              "ergebnis": 250,
+              "einheit": "cm"
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "rechnung",
+              "frage": "Ein Zimmer ist 4 m lang und 3,5 m breit. Wie groß ist seine Fläche?",
+              "antwort": "4 m · 3,5 m = 14 m²",
+              "ergebnis": 14,
+              "einheit": "m²"
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "rechnung",
+              "frage": "Wie viele Quadratzentimeter sind 1 m²?",
+              "antwort": "100 cm · 100 cm = 10.000 cm²",
+              "ergebnis": 10000,
+              "einheit": "cm²",
+              "erklaerung": "Bei Flächen wird die Umrechnungszahl 100 quadriert – es sind also nicht nur 100 cm²."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "rechnung",
+              "frage": "Wie viele Liter passen in einen Würfel mit 1 m Kantenlänge?",
+              "antwort": "1 m³ = 10 dm · 10 dm · 10 dm = 1.000 dm³ = 1.000 l",
+              "ergebnis": 1000,
+              "einheit": "l"
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "rechnung",
+              "frage": "Ein Aquarium ist 50 cm lang, 30 cm breit und 40 cm hoch. Wie viele Liter fasst es?",
+              "antwort": "5 dm · 3 dm · 4 dm = 60 dm³ = 60 l",
+              "ergebnis": 60,
+              "einheit": "l",
+              "erklaerung": "1 dm³ entspricht genau 1 Liter."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "rechnung",
+              "frage": "Wie viele Minuten sind 2,25 Stunden?",
+              "antwort": "2 h = 120 min; 0,25 h = 15 min → 135 min",
+              "ergebnis": 135,
+              "einheit": "min",
+              "erklaerung": "Achtung: 2,25 h sind nicht 2 h 25 min."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "rechnung",
+              "frage": "Ein Auto fährt 150 km in 2 Stunden. Wie hoch ist seine Durchschnittsgeschwindigkeit?",
+              "antwort": "150 km : 2 h = 75 km/h",
+              "ergebnis": 75,
+              "einheit": "km/h"
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "rechnung",
+              "frage": "Wie viele Meter pro Sekunde sind 72 km/h?",
+              "antwort": "72 : 3,6 = 20 m/s",
+              "ergebnis": 20,
+              "einheit": "m/s"
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "rechnung",
+              "frage": "Eine Radfahrerin fährt mit 18 km/h. Wie viele Minuten braucht sie für 27 km?",
+              "antwort": "27 km : 18 km/h = 1,5 h = 90 min",
+              "ergebnis": 90,
+              "einheit": "min"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Sprache & Literatur",
+      "haustyp": "cafe",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Woher stammt das Wort „Café“?",
+          "antwort": "Aus dem Französischen – es geht letztlich über das Türkische auf das arabische „qahwa“ zurück."
+        },
+        {
+          "frage": "Welches Buch druckte Johannes Gutenberg um 1455 in Mainz?",
+          "antwort": "Die Bibel – die berühmte Gutenberg-Bibel."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Grammatik & Wortarten",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wortarten",
+                "text": "Nomen (Substantive) bezeichnen Lebewesen, Dinge und Begriffe; sie werden großgeschrieben und können einen Artikel bei sich haben. Verben drücken Tätigkeiten, Vorgänge oder Zustände aus und werden konjugiert. Adjektive beschreiben Eigenschaften wie „schnell“ oder „rot“ und lassen sich meist steigern."
+              },
+              {
+                "ueberschrift": "Die vier Fälle",
+                "text": "Das Deutsche hat vier Fälle: Nominativ (Wer oder was?), Genitiv (Wessen?), Dativ (Wem?) und Akkusativ (Wen oder was?). Das Subjekt (Satzgegenstand) erfragt man mit „Wer oder was?“; es steht im Nominativ. Präpositionen bestimmen den Fall: „wegen“, „trotz“ und „während“ verlangen standardsprachlich den Genitiv."
+              },
+              {
+                "ueberschrift": "Zeitformen",
+                "text": "Die sechs Zeitformen sind Präsens, Präteritum, Perfekt, Plusquamperfekt, Futur I und Futur II. Das Plusquamperfekt ist die Vorvergangenheit: „hatte“ oder „war“ plus Partizip II, etwa „ich war gegangen“. Es beschreibt, was vor einem anderen vergangenen Ereignis geschah."
+              },
+              {
+                "ueberschrift": "das oder dass?",
+                "text": "„das“ ist Artikel, Demonstrativ- oder Relativpronomen und lässt sich durch „dieses“, „jenes“ oder „welches“ ersetzen. „dass“ ist eine Konjunktion und leitet einen Nebensatz ein: „Ich hoffe, dass du kommst.“"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche Wortart bezeichnet Lebewesen, Dinge und Begriffe und wird großgeschrieben?",
+              "antwort": "Nomen (Substantiv)"
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die vier Fälle im Deutschen?",
+              "antwort": "Nominativ, Genitiv, Dativ und Akkusativ",
+              "erklaerung": "Merkhilfe für die Fragen: Wer – Wessen – Wem – Wen."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Nach welchem Fall fragt man mit „Wem?“?",
+              "antwort": "Dativ",
+              "erklaerung": "„Ich gebe dem Hund (wem?) einen Knochen.“"
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Wortart beschreibt Eigenschaften wie „schnell“ oder „rot“?",
+              "antwort": "Adjektiv"
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche Wortart drückt Tätigkeiten, Vorgänge oder Zustände aus?",
+              "antwort": "Verb"
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche Zeitform ist „ich war gegangen“?",
+              "antwort": "Plusquamperfekt",
+              "erklaerung": "Es heißt auch Vorvergangenheit – etwas geschah vor etwas anderem Vergangenen."
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Wortart ist „dass“ mit Doppel-s?",
+              "antwort": "Konjunktion",
+              "erklaerung": "„dass“ leitet einen Nebensatz ein. Test: Passt „dieses“ oder „welches“, schreibt man „das“."
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches Satzglied erfragt man mit „Wer oder was?“?",
+              "antwort": "Subjekt"
+            },
+            {
+              "id": "g7r1k9",
+              "typ": "karteikarte",
+              "frage": "Welchen Fall verlangt die Präposition „wegen“ in der Standardsprache?",
+              "antwort": "Genitiv",
+              "erklaerung": "„wegen des Regens“ – „wegen dem Regen“ ist umgangssprachlich."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Berühmte Autoren & Werke",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Deutsche Klassiker",
+                "text": "Johann Wolfgang von Goethe (1749–1832) schrieb „Faust“, die Tragödie eines Gelehrten, der einen Pakt mit dem Teufel Mephisto schließt. Sein Freund Friedrich Schiller (1759–1805) schrieb die Dramen „Die Räuber“ und „Wilhelm Tell“. Zusammen prägten beide die Weimarer Klassik."
+              },
+              {
+                "ueberschrift": "Moderne deutschsprachige Literatur",
+                "text": "Franz Kafka aus Prag schrieb die Erzählung „Die Verwandlung“, in der Gregor Samsa eines Morgens als riesiges Ungeziefer erwacht. Thomas Mann schrieb den Familienroman „Buddenbrooks“ (1901) und erhielt 1929 den Literaturnobelpreis."
+              },
+              {
+                "ueberschrift": "Weltliteratur",
+                "text": "Dante Alighieri verfasste im 14. Jahrhundert die „Göttliche Komödie“, eine Reise durch Hölle, Fegefeuer und Paradies. William Shakespeare schrieb Dramen wie „Hamlet“ und „Romeo und Julia“. Miguel de Cervantes’ „Don Quijote“ gilt als einer der ersten modernen Romane. Leo Tolstoi schrieb „Krieg und Frieden“; George Orwell veröffentlichte 1949 den Roman „1984“ über einen totalen Überwachungsstaat."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb „Faust“?",
+              "antwort": "Johann Wolfgang von Goethe",
+              "erklaerung": "Bekanntes Zitat: „Da steh ich nun, ich armer Tor, und bin so klug als wie zuvor.“"
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb die Dramen „Die Räuber“ und „Wilhelm Tell“?",
+              "antwort": "Friedrich Schiller"
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb „Romeo und Julia“ und „Hamlet“?",
+              "antwort": "William Shakespeare",
+              "erklaerung": "„Sein oder Nichtsein, das ist hier die Frage“ stammt aus „Hamlet“."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb „Die Verwandlung“, in der Gregor Samsa als Ungeziefer erwacht?",
+              "antwort": "Franz Kafka"
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb den Roman „Buddenbrooks“?",
+              "antwort": "Thomas Mann",
+              "erklaerung": "Vor allem dafür erhielt er 1929 den Literaturnobelpreis."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb „Don Quijote“?",
+              "antwort": "Miguel de Cervantes",
+              "erklaerung": "Der Ritter kämpft dort gegen Windmühlen, die er für Riesen hält."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb den Roman „Krieg und Frieden“?",
+              "antwort": "Leo Tolstoi"
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Wer schrieb den Roman „1984“ über einen Überwachungsstaat?",
+              "antwort": "George Orwell",
+              "erklaerung": "Aus dem Roman stammt der Satz „Big Brother is watching you“ („Der Große Bruder sieht dich“)."
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Wer verfasste die „Göttliche Komödie“?",
+              "antwort": "Dante Alighieri"
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Stilmittel & Redewendungen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Bildhafte Sprache",
+                "text": "Eine Metapher überträgt ein Bild direkt, ohne „wie“: „Er ist ein Fels in der Brandung.“ Ein Vergleich verbindet zwei Dinge mit „wie“: „stark wie ein Bär“. Bei der Personifikation bekommen Dinge oder Natur menschliche Eigenschaften: „Die Sonne lacht.“"
+              },
+              {
+                "ueberschrift": "Klang und Übertreibung",
+                "text": "Bei der Alliteration beginnen aufeinanderfolgende Wörter mit demselben Laut: „Milch macht müde Männer munter.“ Eine Hyperbel ist eine starke Übertreibung: „Ich habe es dir schon tausendmal gesagt.“"
+              },
+              {
+                "ueberschrift": "Redewendungen",
+                "text": "Wer „jemandem einen Bären aufbindet“, erzählt ihm eine erfundene Geschichte und will, dass er sie glaubt. Wer etwas „auf die lange Bank schiebt“, zögert es hinaus und erledigt es später."
+              },
+              {
+                "ueberschrift": "Woher Wörter kommen",
+                "text": "Das Wort „Roboter“ stammt aus dem Tschechischen: „robota“ bedeutet Fron- oder Zwangsarbeit, bekannt wurde es durch Karel Čapeks Theaterstück „R.U.R.“, das 1921 uraufgeführt wurde. Umgekehrt wanderte das deutsche Wort „Kindergarten“ in viele Sprachen, auch ins Englische – geprägt hat es der Pädagoge Friedrich Fröbel, der 1840 in Bad Blankenburg den ersten Kindergarten gründete."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Welches Stilmittel überträgt ein Bild ohne „wie“, z. B. „Er ist ein Fels in der Brandung“?",
+              "antwort": "Metapher",
+              "erklaerung": "Mit „wie“ wäre es ein Vergleich."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Stilmittel in „stark wie ein Bär“?",
+              "antwort": "Vergleich"
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Stilmittel, bei dem Dinge menschliche Eigenschaften bekommen, z. B. „Die Sonne lacht“?",
+              "antwort": "Personifikation"
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Wiederholung gleicher Anfangslaute, z. B. „Milch macht müde Männer munter“?",
+              "antwort": "Alliteration",
+              "erklaerung": "Beliebt in Werbung und Markennamen, weil es sich gut einprägt."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man eine starke Übertreibung wie „Ich habe es dir schon tausendmal gesagt“?",
+              "antwort": "Hyperbel"
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet „jemandem einen Bären aufbinden“?",
+              "antwort": "Jemandem etwas Unwahres weismachen"
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet „etwas auf die lange Bank schieben“?",
+              "antwort": "Etwas hinauszögern",
+              "erklaerung": "Das Gegenteil: etwas sofort anpacken."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Sprache stammt das Wort „Roboter“?",
+              "antwort": "Tschechisch",
+              "erklaerung": "„robota“ bedeutet Fron- oder Zwangsarbeit; bekannt wurde das Wort durch Karel Čapeks Theaterstück „R.U.R.“."
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "Welches deutsche Wort, geprägt von Friedrich Fröbel, wurde ins Englische übernommen?",
+              "antwort": "Kindergarten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Kunst & Musik",
+      "haustyp": "studiohaus",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Welche zwei Farben mischt man, um Grün zu erhalten?",
+          "antwort": "Blau und Gelb"
+        },
+        {
+          "frage": "Wie viele Tasten hat ein normales Klavier?",
+          "antwort": "88 Tasten"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Maler & Epochen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Renaissance",
+                "text": "In der Renaissance (etwa 15. und 16. Jahrhundert) rückte der Mensch in den Mittelpunkt der Kunst. Leonardo da Vinci malte die „Mona Lisa“, Michelangelo bemalte die Decke der Sixtinischen Kapelle im Vatikan. In Deutschland wurde Albrecht Dürer aus Nürnberg berühmt, etwa mit seinem Selbstbildnis von 1500 und dem Aquarell „Feldhase“."
+              },
+              {
+                "ueberschrift": "Barock",
+                "text": "Der Barock (etwa 1600–1750) liebte Pracht, Bewegung und starke Hell-Dunkel-Kontraste. Typische Maler sind Caravaggio in Italien und Rembrandt in den Niederlanden."
+              },
+              {
+                "ueberschrift": "Moderne",
+                "text": "Der Impressionismus ist nach Claude Monets Bild „Impression, soleil levant“ (1872) benannt und hält flüchtige Licht-Eindrücke fest. Vincent van Gogh malte 1889 „Die Sternennacht“ mit kräftigen, wirbelnden Pinselstrichen. Pablo Picasso begründete zusammen mit Georges Braque den Kubismus, der Gegenstände in geometrische Formen zerlegt. Salvador Dalí gehört zum Surrealismus, der traumhafte, unlogische Bildwelten zeigt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer malte die „Mona Lisa“?",
+              "antwort": "Leonardo da Vinci",
+              "erklaerung": "Das Bild hängt heute im Louvre in Paris."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer bemalte die Decke der Sixtinischen Kapelle im Vatikan?",
+              "antwort": "Michelangelo",
+              "erklaerung": "Michelangelo verstand sich vor allem als Bildhauer – und schuf trotzdem eines der berühmtesten Fresken der Welt."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Nürnberger Künstler malte den „Feldhasen“?",
+              "antwort": "Albrecht Dürer"
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Epoche ist für Pracht und starke Hell-Dunkel-Kontraste wie bei Rembrandt bekannt?",
+              "antwort": "Der Barock"
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche Kunstrichtung ist nach einem Bild von Claude Monet benannt?",
+              "antwort": "Der Impressionismus",
+              "erklaerung": "Das Bild heißt „Impression, soleil levant“ – ein Sonnenaufgang im Hafen von Le Havre."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer malte „Die Sternennacht“?",
+              "antwort": "Vincent van Gogh"
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler begründete mit Georges Braque den Kubismus?",
+              "antwort": "Pablo Picasso",
+              "erklaerung": "Kubismus: Gegenstände werden in geometrische Formen zerlegt und von mehreren Seiten zugleich gezeigt."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Kunstrichtung verbindet man vor allem mit Salvador Dalí?",
+              "antwort": "Der Surrealismus",
+              "erklaerung": "Bekannt sind seine zerfließenden Uhren im Bild „Die Beständigkeit der Erinnerung“."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Werke & Bauwerke",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Berühmte Gemälde",
+                "text": "Der Niederländer Johannes Vermeer malte im 17. Jahrhundert „Das Mädchen mit dem Perlenohrring“. Sandro Botticelli malte in Florenz „Die Geburt der Venus“, Edvard Munch malte „Der Schrei“ mit einer Figur, die sich die Hände an den Kopf hält. In der Pop-Art wurde Andy Warhol mit Bildern von Suppendosen und Siebdrucken von Marilyn Monroe berühmt."
+              },
+              {
+                "ueberschrift": "Skulptur",
+                "text": "Auguste Rodin schuf die Bronzefigur „Der Denker“, einen nachdenklich sitzenden Mann. Sie war ursprünglich Teil seines großen Werks „Das Höllentor“."
+              },
+              {
+                "ueberschrift": "Architektur",
+                "text": "Der Kölner Dom ist ein Hauptwerk der Gotik mit Spitzbögen und hohen Türmen; er wurde erst 1880 vollendet. In Barcelona entwarf Antoni Gaudí die Kirche Sagrada Família; ihre Vollendung erlebte er nicht mehr. Walter Gropius gründete 1919 in Weimar das Bauhaus, eine Schule, die Kunst, Handwerk und klare, funktionale Formen verband."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Wer malte „Das Mädchen mit dem Perlenohrring“?",
+              "antwort": "Johannes Vermeer",
+              "erklaerung": "Vermeer lebte und arbeitete in der niederländischen Stadt Delft."
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Wer malte „Die Geburt der Venus“?",
+              "antwort": "Sandro Botticelli"
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Wer malte „Der Schrei“, ein Bild einer Figur, die sich die Hände an den Kopf hält?",
+              "antwort": "Edvard Munch",
+              "erklaerung": "Munch war Norweger; vom „Schrei“ gibt es mehrere Fassungen."
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Pop-Art-Künstler wurde mit Bildern von Suppendosen berühmt?",
+              "antwort": "Andy Warhol",
+              "erklaerung": "Er druckte seine Motive im Siebdruck oft vielfach nebeneinander – wie Massenware."
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer schuf die Skulptur „Der Denker“?",
+              "antwort": "Auguste Rodin"
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Baustil prägt den Kölner Dom?",
+              "antwort": "Die Gotik",
+              "erklaerung": "Merkhilfe: Spitzbögen und hohe, lichte Räume sind typisch gotisch."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Architekt entwarf die Sagrada Família in Barcelona?",
+              "antwort": "Antoni Gaudí"
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Kunstschule gründete Walter Gropius 1919 in Weimar?",
+              "antwort": "Das Bauhaus",
+              "erklaerung": "Das Bauhaus zog später nach Dessau und schließlich nach Berlin um."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Musik & Instrumente",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Barock und Klassik",
+                "text": "Johann Sebastian Bach ist ein Meister des Barock; zu seinen Werken gehören die „Brandenburgischen Konzerte“. Der Italiener Antonio Vivaldi komponierte „Die vier Jahreszeiten“. Wolfgang Amadeus Mozart schrieb 1791 die Oper „Die Zauberflöte“. Ludwig van Beethoven vertonte im Schlusssatz seiner 9. Sinfonie Schillers „Ode an die Freude“."
+              },
+              {
+                "ueberschrift": "Romantik und Jazz",
+                "text": "Richard Wagner schuf den gewaltigen Opernzyklus „Der Ring des Nibelungen“; für seine Aufführung ließ er in Bayreuth eigens ein Festspielhaus bauen. Der Jazz entstand um 1900 in New Orleans und lebt von Improvisation und Swing."
+              },
+              {
+                "ueberschrift": "Instrumente",
+                "text": "Instrumente werden nach der Art der Tonerzeugung eingeteilt, nicht nach dem Material. Deshalb zählt die Querflöte zu den Holzblasinstrumenten, obwohl sie meist aus Metall ist: Der Ton entsteht nicht durch schwingende Lippen wie bei den Blechbläsern, sondern durch einen Luftstrom an einer Kante. Das tiefste Streichinstrument im Orchester ist der Kontrabass."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer komponierte die „Brandenburgischen Konzerte“?",
+              "antwort": "Johann Sebastian Bach"
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Wer komponierte „Die vier Jahreszeiten“?",
+              "antwort": "Antonio Vivaldi",
+              "erklaerung": "Jede Jahreszeit ist ein eigenes Violinkonzert."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Wer komponierte die Oper „Die Zauberflöte“?",
+              "antwort": "Wolfgang Amadeus Mozart"
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Komponist vertonte in seiner 9. Sinfonie die „Ode an die Freude“?",
+              "antwort": "Ludwig van Beethoven",
+              "erklaerung": "Die Melodie ist heute die Hymne der Europäischen Union."
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Wer komponierte den Opernzyklus „Der Ring des Nibelungen“?",
+              "antwort": "Richard Wagner"
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche Musikrichtung entstand um 1900 in New Orleans?",
+              "antwort": "Der Jazz"
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Instrumentengruppe, zu der die Querflöte gehört?",
+              "antwort": "Die Holzbläser",
+              "erklaerung": "Entscheidend ist die Tonerzeugung, nicht das Material."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches ist das tiefste Streichinstrument im Orchester?",
+              "antwort": "Der Kontrabass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Sport",
+      "haustyp": "werkstatt",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Wie viele Spieler einer Fußballmannschaft stehen gleichzeitig auf dem Feld?",
+          "antwort": "Elf"
+        },
+        {
+          "frage": "Wie lang ist ein Marathon ungefähr?",
+          "antwort": "Etwa 42 Kilometer"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Olympische Spiele",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Antike",
+                "text": "Die antiken Olympischen Spiele fanden in Olympia in Griechenland zu Ehren des Gottes Zeus statt. Dort wird heute vor allen Olympischen Spielen das olympische Feuer mit einem Hohlspiegel durch Sonnenlicht entzündet und dann per Fackellauf zum Austragungsort gebracht."
+              },
+              {
+                "ueberschrift": "Neuzeit",
+                "text": "Der Franzose Pierre de Coubertin gilt als Begründer der modernen Spiele; die ersten fanden 1896 in Athen statt. Die Spiele vergibt das Internationale Olympische Komitee (IOC) mit Sitz in Lausanne. Die fünf verschlungenen Ringe stehen für die fünf Erdteile, die durch den Sport verbunden sind."
+              },
+              {
+                "ueberschrift": "Besondere Momente",
+                "text": "Der Marathonlauf erinnert an die Legende eines Boten, der von Marathon nach Athen lief, um einen Sieg zu verkünden. Die Sommerspiele 1972 in München wurden von einem Terroranschlag auf die israelische Mannschaft überschattet. Für Sportlerinnen und Sportler mit Behinderung gibt es die Paralympics, die kurz nach den Olympischen Spielen am selben Ort stattfinden."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Zu Ehren welches Gottes fanden die antiken Olympischen Spiele statt?",
+              "antwort": "Zeus"
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Wo wird das olympische Feuer entzündet?",
+              "antwort": "Im antiken Olympia",
+              "erklaerung": "Es wird mit einem Hohlspiegel und Sonnenlicht entfacht."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Wer gilt als Begründer der modernen Olympischen Spiele?",
+              "antwort": "Pierre de Coubertin"
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt fanden 1896 die ersten modernen Olympischen Spiele statt?",
+              "antwort": "In Athen"
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Was symbolisieren die fünf olympischen Ringe?",
+              "antwort": "Die fünf Erdteile",
+              "erklaerung": "Die Ringe greifen ineinander – Symbol für die Verbindung der Kontinente."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche Organisation vergibt die Olympischen Spiele?",
+              "antwort": "Das IOC",
+              "erklaerung": "IOC = Internationales Olympisches Komitee, Sitz in Lausanne."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher legendäre Lauf gilt als Vorbild für den Marathon?",
+              "antwort": "Ein Botenlauf nach Athen",
+              "erklaerung": "Die heutige Distanz beträgt 42,195 Kilometer."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt fanden die von einem Anschlag überschatteten Sommerspiele 1972 statt?",
+              "antwort": "In München"
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die Spiele für Sportlerinnen und Sportler mit Behinderung, die kurz nach Olympia am selben Ort stattfinden?",
+              "antwort": "Die Paralympics"
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Regeln & Begriffe",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Fußball",
+                "text": "Die Rote Karte bedeutet einen Platzverweis: Der Spieler muss das Feld verlassen und darf nicht ersetzt werden. Vereinfacht steht ein Spieler im Abseits, wenn er beim Abspiel eines Mitspielers in der gegnerischen Hälfte näher an der gegnerischen Torlinie ist als der Ball und der vorletzte Gegner. Foult ein Verteidiger im eigenen Strafraum, gibt es einen Strafstoß, den Elfmeter."
+              },
+              {
+                "ueberschrift": "Tennis und Basketball",
+                "text": "Steht es im Tennis 40:40, heißt das Einstand; nun braucht ein Spieler zwei Punkte in Folge. Bei 6:6 in einem Satz entscheidet meist der Tiebreak. Im Basketball begeht einen Schrittfehler, wer mit dem Ball in der Hand zu viele Schritte macht, ohne zu dribbeln."
+              },
+              {
+                "ueberschrift": "Golf und Leichtathletik",
+                "text": "Im Golf ist „Par“ die vorgesehene Schlagzahl für ein Loch; ein Schlag weniger heißt Birdie. Bei Olympischen Spielen bestreiten in der Leichtathletik die Frauen den Siebenkampf, die Männer den Zehnkampf."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet im Fußball die Rote Karte?",
+              "antwort": "Einen Platzverweis",
+              "erklaerung": "Die Mannschaft spielt danach mit einem Spieler weniger."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt es, wenn ein Spieler beim Abspiel in der gegnerischen Hälfte näher am Tor ist als Ball und vorletzter Gegner?",
+              "antwort": "Abseits",
+              "erklaerung": "Entscheidend ist der Moment, in dem der Mitspieler den Ball spielt."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Welche Spielfortsetzung gibt es, wenn ein Verteidiger im eigenen Strafraum foult?",
+              "antwort": "Einen Elfmeter"
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt im Tennis der Spielstand 40:40?",
+              "antwort": "Einstand",
+              "erklaerung": "Danach braucht man zwei Punkte in Folge zum Spielgewinn."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Was entscheidet im Tennis meist einen Satz beim Stand von 6:6?",
+              "antwort": "Der Tiebreak"
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt im Basketball der Fehler, zu viele Schritte ohne Dribbeln zu machen?",
+              "antwort": "Schrittfehler"
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt im Golf ein Loch, das mit einem Schlag unter Par gespielt wird?",
+              "antwort": "Birdie",
+              "erklaerung": "Zwei unter Par heißt Eagle – die Vögel werden größer."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Welchen Mehrkampf bestreiten die Frauen bei Olympischen Spielen in der Leichtathletik?",
+              "antwort": "Siebenkampf"
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Fitness & Trainingslehre",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Energie im Muskel",
+                "text": "Bei langen, ruhigen Belastungen gewinnt der Körper Energie vor allem mit Sauerstoff – man nennt das aerob. Bei sehr intensiver Belastung reicht der Weg über den Sauerstoff nicht mehr aus; der Körper gewinnt zusätzlich Energie ohne Sauerstoff (anaerob), und es entsteht vermehrt Laktat. Für Ausdauer sind besonders die langsamen, roten Typ-I-Muskelfasern zuständig."
+              },
+              {
+                "ueberschrift": "Trainingsprinzipien",
+                "text": "Nach dem Modell der Superkompensation erholt sich der Körper nach einer Belastung nicht nur, sondern baut etwas mehr Leistungsfähigkeit auf als vorher. Dehnübungen verbessern die Beweglichkeit, eine der motorischen Grundfähigkeiten neben Kraft, Ausdauer, Schnelligkeit und Koordination. Muskeln arbeiten paarweise: Der Trizeps ist der Gegenspieler des Bizeps."
+              },
+              {
+                "ueberschrift": "Faustformeln",
+                "text": "Eine grobe Faustformel für die maximale Herzfrequenz lautet: 220 minus Lebensalter (Schläge pro Minute). Der Body-Mass-Index (BMI) ist das Körpergewicht in Kilogramm geteilt durch die Körpergröße in Metern zum Quadrat."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Energiegewinnung mit Sauerstoff bei langen, ruhigen Belastungen?",
+              "antwort": "Aerob",
+              "erklaerung": "Energiegewinnung ohne Sauerstoff nennt man anaerob."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Stoff entsteht bei sehr intensiver Belastung vermehrt im Muskel?",
+              "antwort": "Laktat",
+              "erklaerung": "Muskelkater entsteht nach heutigem Wissen nicht durch Laktat, sondern durch winzige Verletzungen der Muskelfasern."
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Welche Muskelfasern sind vor allem für Ausdauer zuständig?",
+              "antwort": "Langsame Typ-I-Fasern"
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Effekt, dass der Körper sich nach Training über das Ausgangsniveau hinaus erholt?",
+              "antwort": "Superkompensation",
+              "erklaerung": "Deshalb sind Pausen genauso wichtig wie das Training selbst."
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Welche motorische Grundfähigkeit verbessert man vor allem durch Dehnen?",
+              "antwort": "Beweglichkeit"
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Muskel ist der Gegenspieler des Bizeps?",
+              "antwort": "Der Trizeps",
+              "erklaerung": "Der Bizeps beugt den Arm, der Trizeps streckt ihn."
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "rechnung",
+              "frage": "Faustformel: maximale Herzfrequenz = 220 minus Alter. Wie hoch ist sie bei einer 40-jährigen Person?",
+              "antwort": "220 − 40 = 180 Schläge pro Minute",
+              "erklaerung": "Die Formel ist nur ein grober Richtwert.",
+              "ergebnis": 180,
+              "einheit": "Schläge/min"
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "rechnung",
+              "frage": "Berechne den BMI einer Person mit 81 kg und 1,80 m Körpergröße.",
+              "antwort": "81 : (1,80 × 1,80) = 81 : 3,24 = 25",
+              "ergebnis": 25,
+              "einheit": "kg/m²"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Politik & Gesellschaft",
+      "haustyp": "bibliothek",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "In welchem Gebäude in Berlin tagt der Bundestag?",
+          "antwort": "Im Reichstagsgebäude"
+        },
+        {
+          "frage": "Aus wie vielen Bundesländern besteht Deutschland?",
+          "antwort": "16 Bundesländer"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Staatsaufbau Deutschland",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Grundgesetz und Föderalismus",
+                "text": "Die Verfassung der Bundesrepublik ist das Grundgesetz, in Kraft seit 1949. Deutschland ist ein Bundesstaat: Bund und 16 Länder haben eigene Zuständigkeiten – dieses Prinzip heißt Föderalismus. Über die Einhaltung des Grundgesetzes wacht das Bundesverfassungsgericht in Karlsruhe."
+              },
+              {
+                "ueberschrift": "Verfassungsorgane",
+                "text": "Der Bundestag ist das direkt gewählte Parlament; er beschließt Gesetze und wählt den Bundeskanzler oder die Bundeskanzlerin. Über den Bundesrat wirken die Länder an der Gesetzgebung des Bundes mit. Das Staatsoberhaupt, der Bundespräsident oder die Bundespräsidentin, wird von der Bundesversammlung gewählt."
+              },
+              {
+                "ueberschrift": "Wahlen und Misstrauensvotum",
+                "text": "Bei der Bundestagswahl hat man zwei Stimmen: Die Erststimme gilt einer Person im Wahlkreis, die Zweitstimme einer Partei; sie entscheidet über die Sitzverteilung. Eine Partei braucht in der Regel mindestens fünf Prozent der Zweitstimmen (Fünf-Prozent-Hürde). Der Bundestag kann den Kanzler nur abwählen, indem er zugleich einen neuen wählt – das konstruktive Misstrauensvotum."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Verfassung der Bundesrepublik Deutschland?",
+              "antwort": "Das Grundgesetz",
+              "erklaerung": "Es wurde am 23. Mai 1949 verkündet."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Prinzip, dass Bund und Länder eigene Zuständigkeiten haben?",
+              "antwort": "Föderalismus",
+              "erklaerung": "Schule und Polizei sind zum Beispiel vor allem Ländersache."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Welches Gericht wacht über die Einhaltung des Grundgesetzes?",
+              "antwort": "Das Bundesverfassungsgericht",
+              "erklaerung": "Sein Sitz ist Karlsruhe."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Wer wählt den Bundeskanzler oder die Bundeskanzlerin?",
+              "antwort": "Der Bundestag"
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Über welches Organ wirken die Länder an der Gesetzgebung des Bundes mit?",
+              "antwort": "Der Bundesrat"
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer wählt den Bundespräsidenten oder die Bundespräsidentin?",
+              "antwort": "Die Bundesversammlung",
+              "erklaerung": "Sie besteht aus allen Bundestagsabgeordneten und ebenso vielen Vertretern der Länder."
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Stimme entscheidet bei der Bundestagswahl über die Sitzverteilung der Parteien?",
+              "antwort": "Die Zweitstimme"
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Hürde muss eine Partei in der Regel für den Einzug in den Bundestag nehmen?",
+              "antwort": "Die Fünf-Prozent-Hürde"
+            },
+            {
+              "id": "g10r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Abwahl des Kanzlers oder der Kanzlerin durch gleichzeitige Wahl eines Nachfolgers?",
+              "antwort": "Konstruktives Misstrauensvotum",
+              "erklaerung": "Es soll Phasen ohne handlungsfähige Regierung verhindern."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "EU & Weltorganisationen",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Entstehung der EU",
+                "text": "Mit den Römischen Verträgen von 1957 gründeten sechs Staaten, darunter Deutschland, die Europäische Wirtschaftsgemeinschaft. Der 1992 unterzeichnete Vertrag von Maastricht schuf die Europäische Union; er trat 1993 in Kraft. Das Schengener Abkommen schaffte die Kontrollen an den Binnengrenzen vieler europäischer Staaten ab."
+              },
+              {
+                "ueberschrift": "Organe der EU",
+                "text": "Das Europäische Parlament wird direkt von den Bürgerinnen und Bürgern gewählt. Die Europäische Kommission schlägt neue Gesetze vor und gilt als „Hüterin der Verträge“. Die Europäische Zentralbank (EZB), zuständig für den Euro, hat ihren Sitz in Frankfurt am Main."
+              },
+              {
+                "ueberschrift": "UNO und NATO",
+                "text": "Die Vereinten Nationen (UNO) wurden 1945 gegründet und haben ihren Hauptsitz in New York. Verbindliche Beschlüsse zu Frieden und Sicherheit fasst der UN-Sicherheitsrat, in dem fünf ständige Mitglieder ein Vetorecht haben. Die NATO ist ein 1949 gegründetes Militärbündnis, dessen Mitglieder sich gegenseitigen Beistand zusichern."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Verträge von 1957 gelten als Grundstein der heutigen EU?",
+              "antwort": "Die Römischen Verträge",
+              "erklaerung": "Gründungsmitglieder: Deutschland, Frankreich, Italien und die drei Benelux-Staaten."
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher 1992 unterzeichnete Vertrag schuf die Europäische Union?",
+              "antwort": "Der Vertrag von Maastricht"
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Abkommen schaffte Kontrollen an vielen innereuropäischen Grenzen ab?",
+              "antwort": "Das Schengener Abkommen",
+              "erklaerung": "Schengen ist ein kleiner Ort in Luxemburg."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Welches EU-Organ wird direkt von den Bürgerinnen und Bürgern gewählt?",
+              "antwort": "Das Europäische Parlament"
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Welches EU-Organ schlägt Gesetze vor und gilt als „Hüterin der Verträge“?",
+              "antwort": "Die Europäische Kommission"
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt hat die Europäische Zentralbank ihren Sitz?",
+              "antwort": "In Frankfurt am Main"
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Wo hat die UNO ihren Hauptsitz?",
+              "antwort": "In New York",
+              "erklaerung": "Gegründet wurde die UNO 1945, nach dem Zweiten Weltkrieg."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Welches UN-Gremium fasst verbindliche Beschlüsse zu Frieden und Sicherheit?",
+              "antwort": "Der UN-Sicherheitsrat",
+              "erklaerung": "Jedes der fünf ständigen Mitglieder kann Beschlüsse mit seinem Veto blockieren."
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Welches 1949 gegründete Bündnis verpflichtet seine Mitglieder zu gegenseitigem Beistand?",
+              "antwort": "Die NATO",
+              "erklaerung": "Merkhilfe: Artikel 5 – ein Angriff auf einen ist ein Angriff auf alle."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Grundrechte & Wirtschaft",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Grundrechte",
+                "text": "Das Grundgesetz beginnt mit den Grundrechten. Artikel 1 lautet: „Die Würde des Menschen ist unantastbar.“ Artikel 5 schützt unter anderem die Meinungsfreiheit, also das Recht, seine Meinung in Wort, Schrift und Bild frei zu äußern."
+              },
+              {
+                "ueberschrift": "Wirtschaft",
+                "text": "Deutschlands Wirtschaftsordnung ist die Soziale Marktwirtschaft: freier Markt mit sozialem Ausgleich, geprägt von Ludwig Erhard. Preise bilden sich am Markt durch Angebot und Nachfrage. Steigt das allgemeine Preisniveau dauerhaft, spricht man von Inflation; das Geld verliert an Kaufkraft. Der Wert aller in einem Jahr im Land hergestellten Waren und Dienstleistungen heißt Bruttoinlandsprodukt (BIP)."
+              },
+              {
+                "ueberschrift": "Sozialversicherung",
+                "text": "Die ersten staatlichen Sozialversicherungen führte Reichskanzler Otto von Bismarck in den 1880er-Jahren ein, zuerst die Krankenversicherung. Heute gibt es fünf Säulen: Kranken-, Unfall-, Renten-, Arbeitslosen- und Pflegeversicherung; die jüngste ist die Pflegeversicherung von 1995. Die Rente wird im Umlageverfahren finanziert: Die Beiträge der heute Arbeitenden zahlen die Renten der heutigen Rentner."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Was ist laut Artikel 1 des Grundgesetzes unantastbar?",
+              "antwort": "Die Würde des Menschen",
+              "erklaerung": "Der Satz eröffnet das Grundgesetz; alle staatliche Gewalt muss die Menschenwürde achten und schützen."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Grundrecht erlaubt, die eigene Ansicht in Wort, Schrift und Bild zu äußern?",
+              "antwort": "Die Meinungsfreiheit",
+              "erklaerung": "Sie steht in Artikel 5 des Grundgesetzes."
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Wirtschaftsordnung Deutschlands?",
+              "antwort": "Soziale Marktwirtschaft",
+              "erklaerung": "Sie ist eng mit Wirtschaftsminister Ludwig Erhard verbunden."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche zwei Größen bestimmen in einer Marktwirtschaft die Preise?",
+              "antwort": "Angebot und Nachfrage"
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man einen dauerhaften Anstieg des allgemeinen Preisniveaus?",
+              "antwort": "Inflation",
+              "erklaerung": "Bei Inflation kann man sich für dasselbe Geld weniger kaufen."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Wert aller in einem Jahr im Land hergestellten Waren und Dienstleistungen?",
+              "antwort": "Bruttoinlandsprodukt (BIP)"
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Reichskanzler führte in den 1880er-Jahren die ersten Sozialversicherungen ein?",
+              "antwort": "Otto von Bismarck",
+              "erklaerung": "Den Anfang machte 1883 die Krankenversicherung."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Säule der Sozialversicherung kam 1995 als jüngste hinzu?",
+              "antwort": "Die Pflegeversicherung"
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Verfahren, bei dem heutige Beiträge die heutigen Renten bezahlen?",
+              "antwort": "Umlageverfahren",
+              "erklaerung": "Man spricht auch vom Generationenvertrag."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

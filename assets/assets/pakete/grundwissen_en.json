@@ -1,0 +1,2848 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "General Knowledge",
+    "fach": "Everyday knowledge refresher",
+    "kategorie": "allgemein",
+    "beschreibung": "The essentials of geography, history, the human body, science, space, maths, language, art, sports and politics.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Wiseman",
+      "rolle": "Keeper of general knowledge",
+      "begruessung": "Welcome to General Knowledge! This is where you refresh what everyone should know.",
+      "sprueche": [
+        "Knowledge is the only treasure that grows when you share it.",
+        "A few cards a day – and the city grows.",
+        "Curiosity is the best city map."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "fahrradkurier",
+      "name": "Miles Compass",
+      "rolle": "Globetrotter and map courier",
+      "begruessung": "Hey there! I've had every continent on my luggage rack – hop on and I'll show you the world!",
+      "sprueche": [
+        "Know the map, and you'll rarely take a wrong turn.",
+        "Next stop: Canberra – not Sydney!",
+        "Up the mountains, down the rivers – as long as the chain holds."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "bibliothekarin",
+      "name": "Clio Chronicle",
+      "rolle": "Keeper of the Centuries",
+      "begruessung": "Welcome to the archive of time – every century has its own shelf here.",
+      "sprueche": [
+        "Know the past, understand the present.",
+        "Quiet, please – Charlemagne is taking a nap.",
+        "Dates are just bookmarks in one big story."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "studentin",
+      "name": "Vita Pulse",
+      "rolle": "Medical student with a green thumb",
+      "begruessung": "Hi! Among my plants we'll learn how your own body grows and works.",
+      "sprueche": [
+        "Your heart is beating for you right now – no breaks.",
+        "Don't forget to water your brain: drink some water!",
+        "One organ at a time – like beds in a garden."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "erfinderin",
+      "name": "Ida Isotope",
+      "rolle": "Inventor in safety goggles",
+      "begruessung": "Goggles on! Today we make forces, electricity and atoms sparkle.",
+      "sprueche": [
+        "Energy is never lost – it just changes costume.",
+        "Calculate first, then let it go bang.",
+        "Au is gold, Fe is iron – and I'm thrilled!"
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "professorin",
+      "name": "Prof. Stella Stardust",
+      "rolle": "Astronomer of the observatory",
+      "begruessung": "Welcome to my observatory – the sky is clear tonight!",
+      "sprueche": [
+        "Stay curious – the universe certainly is.",
+        "We are all made of stardust.",
+        "Think first, then look through the telescope!"
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "handwerker",
+      "name": "Percy Percent",
+      "rolle": "Master of the maths workshop",
+      "begruessung": "Hi there! In here we measure, calculate and double-check.",
+      "sprueche": [
+        "Measure twice, cut once.",
+        "Work out one unit first, then scale up!",
+        "Per cent simply means: out of a hundred."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "barista",
+      "name": "Lexi Latte",
+      "rolle": "Barista and bookworm",
+      "begruessung": "Take a seat – the coffee is hot and so are the stories.",
+      "sprueche": [
+        "A good book and a cappuccino – that's all you need.",
+        "Words are like beans: best freshly ground.",
+        "Comma or full stop? Coffee break first."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "studentin",
+      "name": "Penny Brushwell",
+      "rolle": "Art student and cellist in the house orchestra",
+      "begruessung": "Come on in – it smells of oil paint and sounds like Bach in here!",
+      "sprueche": [
+        "Sketch first, marvel later.",
+        "Every masterpiece started as a splodge.",
+        "Practising quietly doesn’t count – art is meant to be heard!"
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "handwerker",
+      "name": "Coach Hank Hustle",
+      "rolle": "Groundskeeper, coach and workshop boss",
+      "begruessung": "Hey there! Warm up first, then we learn – the workshop is open.",
+      "sprueche": [
+        "Repetition is the best training – for your memory too.",
+        "Rest is part of the plan, not giving up.",
+        "Chin up, knees loose!"
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "bibliothekarin",
+      "name": "Constance Checks",
+      "rolle": "Librarian with the Basic Law in her handbag",
+      "begruessung": "Welcome! Nobody whispers here – we debate, but with good arguments, please.",
+      "sprueche": [
+        "Democracy is a team sport.",
+        "Know the rules and you can join the conversation.",
+        "I know Article 1 by heart – soon you will too."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Geography",
+      "haustyp": "observatorium",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "What is the capital of France?",
+          "antwort": "Paris"
+        },
+        {
+          "frage": "On which continent is Egypt?",
+          "antwort": "Africa"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Continents & Oceans",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The continents",
+                "text": "In the most common model, Earth has seven continents: Asia, Africa, North America, South America, Antarctica, Europe and Australia. Asia is the largest and most populous continent; Australia is the smallest. Together, Europe and Asia form Eurasia; the Ural Mountains are usually taken as the border between them."
+              },
+              {
+                "ueberschrift": "The oceans",
+                "text": "The Pacific is the largest and deepest ocean. The Atlantic is the second largest and separates Europe and Africa from the Americas. The Indian Ocean lies between Africa, Asia and Australia. Then there are the Arctic Ocean and the Southern Ocean around Antarctica."
+              },
+              {
+                "ueberschrift": "Finding your way on the globe",
+                "text": "The equator divides Earth into a Northern and a Southern Hemisphere. The prime meridian, from which longitude is counted, runs through Greenwich in London. The deepest known point of the oceans is the Challenger Deep in the Mariana Trench in the western Pacific."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Which is the largest continent on Earth?",
+              "antwort": "Asia",
+              "erklaerung": "Asia is also the most populous continent."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Which is the smallest continent on Earth?",
+              "antwort": "Australia"
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Which is the largest ocean on Earth?",
+              "antwort": "The Pacific",
+              "erklaerung": "It is also the deepest ocean."
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Which ocean separates Europe and Africa from the Americas?",
+              "antwort": "The Atlantic"
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Which ocean lies between Africa, Asia and Australia?",
+              "antwort": "The Indian Ocean"
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Which mountain range is usually taken as the border between Europe and Asia?",
+              "antwort": "The Ural Mountains",
+              "erklaerung": "Europe and Asia together are called Eurasia."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Which line divides Earth into the Northern and Southern Hemispheres?",
+              "antwort": "The equator"
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Which place does the prime meridian run through?",
+              "antwort": "Greenwich in London",
+              "erklaerung": "Longitude is counted from here."
+            },
+            {
+              "id": "g1r1k9",
+              "typ": "karteikarte",
+              "frage": "Which ocean trench contains the deepest known point of the oceans?",
+              "antwort": "The Mariana Trench",
+              "erklaerung": "The spot in the western Pacific is called the Challenger Deep."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Countries & Capitals",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Capitals with a catch",
+                "text": "Officially, Switzerland has no capital, but Bern is the “federal city” where the government and parliament sit. The capital of the Netherlands is Amsterdam, although the government and parliament are in The Hague. Australia's capital is not Sydney but Canberra."
+              },
+              {
+                "ueberschrift": "European capitals",
+                "text": "Portugal's capital is Lisbon and Hungary's is Budapest. Finland's capital is Helsinki. The capital of Turkey is Ankara – not its largest city, Istanbul."
+              },
+              {
+                "ueberschrift": "Capitals around the world",
+                "text": "Canada's capital is Ottawa, not Toronto or Montreal. Brazil has a purpose-built capital, Brasília, which replaced Rio de Janeiro in 1960."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "In which city do Switzerland's government and parliament sit?",
+              "antwort": "Bern",
+              "erklaerung": "Officially, Bern is called the “federal city”."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "What is the capital of the Netherlands?",
+              "antwort": "Amsterdam",
+              "erklaerung": "The government and parliament sit in The Hague."
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "What is the capital of Portugal?",
+              "antwort": "Lisbon"
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "What is the capital of Hungary?",
+              "antwort": "Budapest"
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "What is the capital of Finland?",
+              "antwort": "Helsinki"
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the capital of Turkey?",
+              "antwort": "Ankara",
+              "erklaerung": "Istanbul is larger, but it is not the capital."
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "What is the capital of Australia?",
+              "antwort": "Canberra",
+              "erklaerung": "A common mistake is to say Sydney."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "What is the capital of Canada?",
+              "antwort": "Ottawa"
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "What is the capital of Brazil?",
+              "antwort": "Brasília",
+              "erklaerung": "This planned city replaced Rio de Janeiro in 1960."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Rivers, Mountains & Landscapes",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Rivers",
+                "text": "Of all rivers, the Rhine has the longest stretch inside Germany. The Danube flows through cities such as Vienna, Budapest and Belgrade and empties into the Black Sea. The Amazon in South America carries more water than any other river on Earth."
+              },
+              {
+                "ueberschrift": "Mountains",
+                "text": "The highest mountain on Earth is Mount Everest in the Himalayas. Germany's highest mountain is the Zugspitze in the Bavarian Alps. The highest mountain in the Alps is Mont Blanc, in the border region of France and Italy; Africa's highest is Kilimanjaro in Tanzania."
+              },
+              {
+                "ueberschrift": "Deserts and lakes",
+                "text": "The Sahara in North Africa is the largest hot desert on Earth. Lake Constance lies where Germany, Austria and Switzerland meet."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Which river has the longest stretch inside Germany?",
+              "antwort": "The Rhine",
+              "erklaerung": "The Danube is longer overall but runs a shorter distance through Germany."
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Which river flows through Vienna, Budapest and Belgrade into the Black Sea?",
+              "antwort": "The Danube"
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Which river carries the most water on Earth?",
+              "antwort": "The Amazon"
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the highest mountain on Earth?",
+              "antwort": "Mount Everest",
+              "erklaerung": "It is in the Himalayas."
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "What is Germany's highest mountain?",
+              "antwort": "The Zugspitze"
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the highest mountain in the Alps?",
+              "antwort": "Mont Blanc",
+              "erklaerung": "Mont Blanc means “white mountain”."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "What is the highest mountain in Africa?",
+              "antwort": "Kilimanjaro"
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "What is the largest hot desert on Earth?",
+              "antwort": "The Sahara"
+            },
+            {
+              "id": "g1r3k9",
+              "typ": "karteikarte",
+              "frage": "Which lake borders Germany, Austria and Switzerland?",
+              "antwort": "Lake Constance",
+              "erklaerung": "In German it is called the Bodensee, nicknamed the “Swabian Sea”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "History",
+      "haustyp": "bibliothek",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "In which year did the Berlin Wall fall?",
+          "antwort": "1989"
+        },
+        {
+          "frage": "Who was the first President of the United States?",
+          "antwort": "George Washington"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Antiquity & Middle Ages",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Egypt and Greece",
+                "text": "The pyramids of Giza were built as tombs for Egyptian pharaohs. In ancient Athens, an early form of democracy emerged around 500 BC. In the 4th century BC, the Macedonian Alexander the Great conquered an empire that stretched as far as India."
+              },
+              {
+                "ueberschrift": "The Roman Empire",
+                "text": "The general Julius Caesar was assassinated on the Ides of March in 44 BC. His great-nephew Augustus became the first Roman emperor. The Western Roman Empire ended in AD 476; the Eastern Roman Empire, with its capital Constantinople – today's Istanbul – lasted until 1453."
+              },
+              {
+                "ueberschrift": "The Middle Ages",
+                "text": "Charlemagne was crowned emperor in Rome in the year 800. In the mid-14th century, the plague – the “Black Death” – killed an estimated third or more of Europe's population. Around 1450, Johannes Gutenberg in Mainz developed printing with movable metal type, which quickly spread across Europe."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Which structures served as tombs for Egyptian pharaohs?",
+              "antwort": "The pyramids",
+              "erklaerung": "The most famous ones stand at Giza."
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "In which ancient city did an early form of democracy emerge?",
+              "antwort": "Athens",
+              "erklaerung": "“Democracy” is Greek for “rule by the people”."
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Which Macedonian conquered an empire reaching as far as India?",
+              "antwort": "Alexander the Great"
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Which Roman general was assassinated on the Ides of March?",
+              "antwort": "Julius Caesar",
+              "erklaerung": "The Ides of March fall on 15 March."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Who was the first Roman emperor?",
+              "antwort": "Augustus"
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "What was the capital of the Eastern Roman Empire?",
+              "antwort": "Constantinople",
+              "erklaerung": "Today the city is called Istanbul."
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Who was crowned emperor in Rome in the year 800?",
+              "antwort": "Charlemagne",
+              "erklaerung": "He is often called the “Father of Europe”."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Which disease killed an estimated third or more of Europeans in the mid-14th century?",
+              "antwort": "The plague",
+              "erklaerung": "It was also called the “Black Death”."
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "Who developed printing with movable metal type in Mainz around 1450?",
+              "antwort": "Johannes Gutenberg",
+              "erklaerung": "Movable type had already been used earlier in China and Korea."
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "The Modern Era",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Voyages of discovery",
+                "text": "In 1492, sailing for Spain, Christopher Columbus reached America but believed it was India. In 1498, Vasco da Gama found the sea route to India around Africa. The expedition led by Ferdinand Magellan was the first to sail around the whole world (1519–1522); Magellan himself died on the way."
+              },
+              {
+                "ueberschrift": "Reformation and wars of religion",
+                "text": "In 1517, Martin Luther published his 95 Theses against the sale of indulgences – seen as the start of the Reformation. The Thirty Years' War (1618–1648) devastated Central Europe and ended with the Peace of Westphalia."
+              },
+              {
+                "ueberschrift": "Revolutions",
+                "text": "The storming of the Bastille on 14 July 1789 is regarded as the start of the French Revolution; its motto was “Liberty, Equality, Fraternity”. In 1804, Napoleon Bonaparte crowned himself Emperor of the French."
+              },
+              {
+                "ueberschrift": "Industrialisation",
+                "text": "Industrialisation began in Great Britain in the 18th century, above all in the Midlands and northern England. Its main driving force was the steam engine, which James Watt decisively improved. In 1835, Germany's first railway ran between Nuremberg and Fürth."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Who reached America in 1492, sailing for Spain?",
+              "antwort": "Christopher Columbus",
+              "erklaerung": "He believed he had landed in India."
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Who found the sea route to India around Africa in 1498?",
+              "antwort": "Vasco da Gama"
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Who commanded the first voyage around the world, which set out in 1519?",
+              "antwort": "Ferdinand Magellan",
+              "erklaerung": "He died on the way; Juan Sebastián Elcano brought one ship home in 1522."
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Who published the 95 Theses in 1517?",
+              "antwort": "Martin Luther"
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Which peace treaty ended the Thirty Years' War in 1648?",
+              "antwort": "The Peace of Westphalia",
+              "erklaerung": "It was negotiated in Münster and Osnabrück."
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Which event is regarded as the start of the French Revolution?",
+              "antwort": "The storming of the Bastille"
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Who crowned himself Emperor of the French in 1804?",
+              "antwort": "Napoleon Bonaparte",
+              "erklaerung": "He placed the crown on his own head."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "In which country did industrialisation begin?",
+              "antwort": "Great Britain",
+              "erklaerung": "Its main centres were in the Midlands and northern England, such as Manchester and Birmingham."
+            },
+            {
+              "id": "g2r2k9",
+              "typ": "karteikarte",
+              "frage": "Who decisively improved the steam engine?",
+              "antwort": "James Watt",
+              "erklaerung": "The unit of power, the watt, is named after him."
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "The 20th Century",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The world wars",
+                "text": "The First World War (1914–1918) was triggered by the assassination of the Austrian heir to the throne in Sarajevo. Afterwards came the Weimar Republic, Germany's first democracy. The Second World War began on 1 September 1939 with Germany's invasion of Poland and ended in Europe in May 1945; in the Holocaust, the Nazis murdered about six million Jews."
+              },
+              {
+                "ueberschrift": "Cold War and division",
+                "text": "After 1945, the USA and the Soviet Union faced each other in the Cold War. In 1949, the Federal Republic of Germany (West Germany) and the GDR (East Germany) were founded; the first West German chancellor was Konrad Adenauer. In 1961, East Germany built the Berlin Wall."
+              },
+              {
+                "ueberschrift": "Unity and Europe",
+                "text": "The Wall fell on 9 November 1989, and Germany was reunified on 3 October 1990 – a national holiday known as German Unity Day. The Treaties of Rome of 1957 founded the European Economic Community (EEC). The Maastricht Treaty founded the European Union, which came into being in 1993."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Which event triggered the First World War in 1914?",
+              "antwort": "The assassination in Sarajevo",
+              "erklaerung": "The victim was the Austrian heir, Archduke Franz Ferdinand."
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "What was Germany's first democracy (1918/19–1933) called?",
+              "antwort": "The Weimar Republic"
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Which event on 1 September 1939 marks the start of the Second World War?",
+              "antwort": "The invasion of Poland",
+              "erklaerung": "German troops invaded without a declaration of war."
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Which powers faced each other in the Cold War?",
+              "antwort": "The USA and the Soviet Union"
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Who was the first chancellor of West Germany?",
+              "antwort": "Konrad Adenauer",
+              "erklaerung": "He governed from 1949 to 1963."
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "What did East Germany build in Berlin in 1961?",
+              "antwort": "The Berlin Wall",
+              "erklaerung": "It fell on 9 November 1989."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Which holiday marks German reunification in 1990?",
+              "antwort": "German Unity Day",
+              "erklaerung": "It is celebrated on 3 October."
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Which treaties founded the European Economic Community (EEC) in 1957?",
+              "antwort": "The Treaties of Rome",
+              "erklaerung": "They came into force in 1958."
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Which treaty founded the European Union?",
+              "antwort": "The Maastricht Treaty",
+              "erklaerung": "The EU came into being in 1993."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Human Body",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Which organ pumps blood around the body?",
+          "antwort": "The heart"
+        },
+        {
+          "frage": "Which organ do we breathe with?",
+          "antwort": "The lungs"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Organs & Organ Systems",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Heart and lungs",
+                "text": "The heart has two halves: the right side pumps oxygen-poor blood to the lungs, the left side pumps oxygen-rich blood to the body. In the lungs, gas exchange takes place in the air sacs (alveoli): oxygen enters the blood and carbon dioxide is released. The most important breathing muscle is the diaphragm."
+              },
+              {
+                "ueberschrift": "Digestion",
+                "text": "Digestion begins in the mouth and continues in the stomach. Most nutrients are absorbed into the blood in the small intestine. The liver detoxifies the blood and produces bile. The pancreas produces digestive juices and the hormone insulin, which lowers blood sugar."
+              },
+              {
+                "ueberschrift": "Kidneys, skin and bones",
+                "text": "The two kidneys filter the blood and produce urine. The largest organ of the human body is the skin. An adult has about 206 bones; the longest is the thigh bone (femur)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Which side of the heart pumps oxygen-rich blood to the body?",
+              "antwort": "The left side",
+              "erklaerung": "The right side pumps blood to the lungs."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Which structures in the lungs carry out gas exchange?",
+              "antwort": "The air sacs (alveoli)"
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Which muscle is the most important for breathing?",
+              "antwort": "The diaphragm",
+              "erklaerung": "It separates the chest from the abdomen."
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Which organ absorbs most nutrients into the blood?",
+              "antwort": "The small intestine"
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Which organ detoxifies the blood and produces bile?",
+              "antwort": "The liver"
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Which organ produces the hormone insulin?",
+              "antwort": "The pancreas",
+              "erklaerung": "Insulin lowers blood sugar."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Which organs filter the blood and produce urine?",
+              "antwort": "The kidneys"
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the largest organ of the human body?",
+              "antwort": "The skin",
+              "erklaerung": "It protects the body and helps regulate temperature."
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "What is the longest bone in the human body?",
+              "antwort": "The thigh bone (femur)"
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Senses, Nerves & Brain",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Eye and ear",
+                "text": "The pupil is the opening in the eye; in bright light it gets smaller and lets in less light. On the retina, rods detect light and dark, while cones make colour vision possible. The inner ear contains the cochlea and the organ of balance. The stirrup (stapes), the smallest bone in the body, sits in the middle ear."
+              },
+              {
+                "ueberschrift": "Nerves",
+                "text": "Nerve cells are called neurons; they pass on signals electrically. Together, the brain and the spinal cord form the central nervous system. Simple reflexes such as the knee-jerk reflex run through the spinal cord without the brain having to decide first."
+              },
+              {
+                "ueberschrift": "The brain",
+                "text": "The cerebrum is responsible for thinking, language and consciousness. The cerebellum coordinates movement and keeps us balanced. The hippocampus is especially important for storing new memories."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Which opening in the eye gets smaller in bright light?",
+              "antwort": "The pupil"
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Which cells in the retina make colour vision possible?",
+              "antwort": "The cones",
+              "erklaerung": "Rods only detect light and dark."
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Which part of the ear contains the organ of balance?",
+              "antwort": "The inner ear"
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "What is the smallest bone in the human body?",
+              "antwort": "The stirrup (stapes)",
+              "erklaerung": "It sits in the middle ear."
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "What is the scientific name for nerve cells?",
+              "antwort": "Neurons"
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Which organs make up the central nervous system?",
+              "antwort": "The brain and spinal cord"
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Which organ handles simple reflexes like the knee-jerk reflex without going through the brain?",
+              "antwort": "The spinal cord",
+              "erklaerung": "That's why we react faster than we can think."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Which part of the brain coordinates movement and balance?",
+              "antwort": "The cerebellum"
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "Which brain structure is important for storing new memories?",
+              "antwort": "The hippocampus",
+              "erklaerung": "The name means “seahorse” – which is what it looks like."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Nutrition, Blood & Immunity",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Nutrients and vitamins",
+                "text": "Carbohydrates are the most important source of quick energy. The body needs protein mainly to build muscles and cells. The skin makes vitamin D with the help of sunlight. A long-lasting lack of vitamin C causes scurvy, a disease once feared by sailors."
+              },
+              {
+                "ueberschrift": "The blood",
+                "text": "Red blood cells carry oxygen using the iron-containing pigment haemoglobin. Platelets make blood clot when we are injured. Arteries carry blood away from the heart; veins carry it back to the heart."
+              },
+              {
+                "ueberschrift": "The immune system",
+                "text": "White blood cells fight off pathogens, helped by antibodies that recognise specific germs. A vaccination trains the immune system to recognise a pathogen without you having to go through the disease. Antibiotics work against bacteria, but not against viruses."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Which nutrients are the main source of quick energy?",
+              "antwort": "Carbohydrates"
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Which nutrient does the body need mainly for muscles and cells?",
+              "antwort": "Protein"
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Which vitamin does the skin make with the help of sunlight?",
+              "antwort": "Vitamin D",
+              "erklaerung": "That's why it is often in short supply in winter at northern latitudes."
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "A lack of which vitamin causes scurvy?",
+              "antwort": "Vitamin C",
+              "erklaerung": "That's why sailors took citrus fruit or sauerkraut on board."
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Which blood pigment carries oxygen?",
+              "antwort": "Haemoglobin",
+              "erklaerung": "It contains iron and makes blood red."
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Which parts of the blood make it clot?",
+              "antwort": "Platelets"
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Which blood vessels carry blood away from the heart?",
+              "antwort": "Arteries",
+              "erklaerung": "Memory hook: Arteries – Away from the heart."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Which blood cells fight off pathogens?",
+              "antwort": "White blood cells"
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "karteikarte",
+              "frage": "Which pathogens do antibiotics work against?",
+              "antwort": "Bacteria",
+              "erklaerung": "They don't help against viruses, such as those causing a cold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Physics & Chemistry",
+      "haustyp": "labor",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "At what temperature in degrees Celsius does water boil at sea level?",
+          "antwort": "100 °C"
+        },
+        {
+          "frage": "Which substance has the formula H₂O?",
+          "antwort": "Water"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Forces, Energy & Motion",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Forces",
+                "text": "Force is measured in newtons (N), named after Isaac Newton. According to the principle of inertia, a body stays at rest or keeps moving in a straight line at constant speed as long as no force acts on it. For force: force = mass × acceleration (F = m · a). On Earth, the acceleration due to gravity g is about 9.81 m/s², often rounded to 10 m/s² for calculations."
+              },
+              {
+                "ueberschrift": "Motion",
+                "text": "Speed is distance divided by time (v = s ÷ t). To convert m/s into km/h, multiply by 3.6."
+              },
+              {
+                "ueberschrift": "Energy and power",
+                "text": "Energy is measured in joules (J), power in watts (W). The law of conservation of energy states that energy can be neither created nor destroyed, only converted. Lifting a body gives it potential energy: E = m · g · h."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "What unit is force measured in?",
+              "antwort": "Newtons (N)"
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Which principle says a body stays at rest or in uniform motion unless a force acts on it?",
+              "antwort": "The principle of inertia",
+              "erklaerung": "That's why you lurch forward when a vehicle brakes."
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Which law says energy is only converted, never created or destroyed?",
+              "antwort": "The law of conservation of energy"
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "What unit is energy measured in?",
+              "antwort": "Joules (J)"
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "What unit is power measured in?",
+              "antwort": "Watts (W)"
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "rechnung",
+              "frage": "A cyclist rides 30 km in 2 hours. What is the average speed?",
+              "antwort": "v = s ÷ t = 30 km ÷ 2 h = 15 km/h",
+              "ergebnis": 15,
+              "einheit": "km/h"
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "rechnung",
+              "frage": "How many km/h is 10 m/s?",
+              "antwort": "10 m/s × 3.6 = 36 km/h",
+              "ergebnis": 36,
+              "einheit": "km/h",
+              "erklaerung": "An hour has 3,600 seconds and a kilometre has 1,000 metres."
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "rechnung",
+              "frage": "A car with a mass of 1,000 kg is to accelerate at 2 m/s². What force is needed?",
+              "antwort": "F = m × a = 1,000 kg × 2 m/s² = 2,000 N",
+              "ergebnis": 2000,
+              "einheit": "N"
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "rechnung",
+              "frage": "A 2 kg book is lifted 1.5 m (g ≈ 10 m/s²). How much potential energy does it gain?",
+              "antwort": "E = m × g × h = 2 kg × 10 m/s² × 1.5 m = 30 J",
+              "ergebnis": 30,
+              "einheit": "J"
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Electricity, Light & Sound",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Electric current",
+                "text": "Voltage is measured in volts (V), current in amperes (A) and resistance in ohms (Ω). In metals, current flows because electrons move. Materials such as copper conduct electricity well; plastic and rubber are insulators."
+              },
+              {
+                "ueberschrift": "Light",
+                "text": "At about 300,000 km per second in a vacuum, light is the fastest thing there is. When light passes at an angle from one material into another, for example from air into water, it changes direction – this is called refraction. A prism – a triangular block of glass – splits white light into the colours of the rainbow."
+              },
+              {
+                "ueberschrift": "Sound",
+                "text": "Sound is produced by vibrations and travels as a wave through a medium such as air or water. So in a vacuum – a space with no air, such as outer space – there is no sound. The pitch of a sound depends on its frequency, measured in hertz (Hz). Humans hear roughly 20 to 20,000 Hz; sound above this limit is called ultrasound."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "What unit is voltage measured in?",
+              "antwort": "Volts (V)",
+              "erklaerung": "Named after Alessandro Volta."
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "What unit is electric current measured in?",
+              "antwort": "Amperes (A)"
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "What unit is electrical resistance measured in?",
+              "antwort": "Ohms (Ω)"
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Which particles move when current flows in metals?",
+              "antwort": "Electrons"
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "What is the change of direction of light entering another material called?",
+              "antwort": "Refraction",
+              "erklaerung": "That's why a straw in a glass of water looks bent."
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "What do you call the triangular glass block that splits white light into the colours of the rainbow?",
+              "antwort": "A prism"
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "What do you call a space with no air, in which sound cannot travel?",
+              "antwort": "A vacuum",
+              "erklaerung": "That's why explosions in space make no sound."
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "What unit is frequency measured in?",
+              "antwort": "Hertz (Hz)"
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "karteikarte",
+              "frage": "What is sound above the limit of human hearing called?",
+              "antwort": "Ultrasound",
+              "erklaerung": "Bats use it to find their way."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Elements, Atoms & Everyday",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "How atoms are built",
+                "text": "An atom consists of a nucleus and a shell. The nucleus holds positively charged protons and uncharged neutrons; the shell is made of negatively charged electrons. The number of protons determines which element it is."
+              },
+              {
+                "ueberschrift": "Elements and symbols",
+                "text": "Dmitri Mendeleev created the periodic table of the elements in 1869. Hydrogen (H) is the lightest element. Some symbols come from Latin: Fe stands for iron (ferrum), Au for gold (aurum)."
+              },
+              {
+                "ueberschrift": "Everyday chemistry",
+                "text": "Table salt is the compound sodium chloride (NaCl). The pH value shows how acidic or alkaline a solution is: 7 is neutral, below 7 is acidic and above 7 is alkaline. Iron rusts through oxidation when it reacts with oxygen and water."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Which particles in the nucleus are positively charged?",
+              "antwort": "Protons",
+              "erklaerung": "Their number determines the element."
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Which uncharged particles are found in the nucleus?",
+              "antwort": "Neutrons",
+              "erklaerung": "The shell is made of negatively charged electrons."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Who created the periodic table of the elements in 1869?",
+              "antwort": "Dmitri Mendeleev",
+              "erklaerung": "Lothar Meyer developed a similar system at almost the same time."
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the lightest chemical element?",
+              "antwort": "Hydrogen"
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Which element has the symbol Au?",
+              "antwort": "Gold",
+              "erklaerung": "From the Latin “aurum”."
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Which element has the symbol Fe?",
+              "antwort": "Iron",
+              "erklaerung": "From the Latin “ferrum”."
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "What chemical compound is table salt?",
+              "antwort": "Sodium chloride",
+              "erklaerung": "Its formula is NaCl."
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Which value shows how acidic or alkaline a solution is?",
+              "antwort": "The pH value",
+              "erklaerung": "7 is neutral, below is acidic, above is alkaline."
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "What type of chemical reaction is the rusting of iron?",
+              "antwort": "Oxidation",
+              "erklaerung": "It needs oxygen and water."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Space & Earth",
+      "haustyp": "observatorium",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Which came first – the Sun or the Earth?",
+          "antwort": "The Sun – the planets formed from the disc of gas and dust around it."
+        },
+        {
+          "frage": "Why do stars twinkle in the night sky?",
+          "antwort": "Because moving layers of air keep slightly bending their light."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Solar System & Planets",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "The eight planets",
+                "text": "Our solar system consists of the Sun and eight planets. From the inside out: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune – memory aid: “My Very Educated Mother Just Served Us Nachos.” In 2006 the International Astronomical Union reclassified Pluto as a dwarf planet."
+              },
+              {
+                "ueberschrift": "Planet profiles",
+                "text": "Mercury is the planet closest to the Sun, Jupiter the largest. Venus is the hottest planet because its thick CO₂ atmosphere creates an extreme greenhouse effect. Mars looks red because its surface contains a lot of iron oxide (rust). Saturn is famous for its striking ring system of ice and rock, and Uranus is tilted so far (about 98°) that it rolls around the Sun almost on its side."
+              },
+              {
+                "ueberschrift": "Between the planets",
+                "text": "The main asteroid belt, with countless chunks of rock, lies between Mars and Jupiter. The Moon is Earth's only permanent natural satellite. Its gravitational pull is the main cause of the tides; the Sun strengthens or weakens the effect."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Which planet is closest to the Sun?",
+              "antwort": "Mercury"
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the largest planet in our solar system?",
+              "antwort": "Jupiter",
+              "erklaerung": "By volume, Earth would fit into Jupiter about 1,300 times."
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Which planet is famous for its striking ring system?",
+              "antwort": "Saturn"
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Which planet is the hottest in the solar system?",
+              "antwort": "Venus",
+              "erklaerung": "Its thick CO₂ atmosphere traps heat – it is hotter than Mercury, which is closer to the Sun."
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Which substance gives the surface of Mars its reddish colour?",
+              "antwort": "Iron oxide (rust)"
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Which class of celestial body has Pluto belonged to since 2006?",
+              "antwort": "Dwarf planet",
+              "erklaerung": "It has not “cleared” its orbit of other objects."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Where is the main asteroid belt?",
+              "antwort": "Between Mars and Jupiter"
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the main cause of the tides?",
+              "antwort": "The Moon's gravitational pull",
+              "erklaerung": "The Sun helps: when Sun and Moon line up, we get spring tides."
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "Which planet rolls around the Sun almost on its side because of its extremely tilted axis?",
+              "antwort": "Uranus"
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Stars, Galaxies & Spaceflight",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "How stars shine",
+                "text": "Stars are huge, hot balls of gas. In their cores, hydrogen is fused into helium by nuclear fusion – releasing enormous amounts of energy. The Sun is a medium-sized star, a so-called yellow dwarf. The nearest star after the Sun is Proxima Centauri, about 4.2 light years away."
+              },
+              {
+                "ueberschrift": "Light years, galaxies and black holes",
+                "text": "A light year is not a time but a distance: how far light travels in one year (about 9.5 trillion kilometres). Our solar system lies in the Milky Way, a spiral galaxy with hundreds of billions of stars. A black hole is so dense that not even light can escape its gravity."
+              },
+              {
+                "ueberschrift": "Milestones of spaceflight",
+                "text": "In 1957 the Soviet Union launched Sputnik 1, the first artificial satellite. In 1961 Yuri Gagarin became the first human in space, orbiting the Earth once. In 1969 Neil Armstrong, on Apollo 11, became the first person to walk on the Moon. The first German in space was Sigmund Jähn from East Germany in 1978."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "How do stars produce their energy?",
+              "antwort": "By nuclear fusion of hydrogen into helium"
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "What does the unit light year measure?",
+              "antwort": "A distance – how far light travels in a year",
+              "erklaerung": "Despite the word “year”, a light year does not measure time."
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "What is the name of the galaxy our solar system is in?",
+              "antwort": "The Milky Way"
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "What is a black hole?",
+              "antwort": "An object whose gravity not even light can escape",
+              "erklaerung": "One can form, for example, when a very massive star collapses."
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Which star is closest to the Sun?",
+              "antwort": "Proxima Centauri",
+              "erklaerung": "Its light takes about 4.2 years to reach us."
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "What was the name of the first artificial satellite, launched in 1957?",
+              "antwort": "Sputnik 1"
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Who was the first human in space in 1961?",
+              "antwort": "Yuri Gagarin"
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Who was the first person to walk on the Moon in 1969?",
+              "antwort": "Neil Armstrong",
+              "erklaerung": "“That's one small step for man, one giant leap for mankind.”"
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "Who became the first German in space in 1978?",
+              "antwort": "Sigmund Jähn"
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Earth: Plates, Weather, Climate",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The layers of the Earth",
+                "text": "Like an onion, the Earth is made of three main layers: crust, mantle and core. The crust is the thinnest layer. The core consists mainly of iron and nickel; the outer core is liquid, the inner core solid."
+              },
+              {
+                "ueberschrift": "Drifting continents",
+                "text": "In 1912 the German scientist Alfred Wegener presented the theory of continental drift. Today we know that the Earth's rocky outer shell is broken into plates that move a few centimetres per year. About 250 million years ago almost all land masses were joined in the supercontinent Pangaea. When one plate sinks beneath another, this is called subduction – it creates deep-sea trenches, volcanoes and earthquakes."
+              },
+              {
+                "ueberschrift": "Air, weather and climate",
+                "text": "Weather is the state of the atmosphere at one place and time; climate is the long-term average of the weather, usually over 30 years. Air is about 78% nitrogen and about 21% oxygen. The ozone layer in the stratosphere protects us from UV radiation. The seasons are caused by the tilt of the Earth's axis (about 23.4°), not by the changing distance to the Sun."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "What are the three main layers of the Earth?",
+              "antwort": "Crust, mantle and core"
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Which metals is the Earth's core mainly made of?",
+              "antwort": "Iron and nickel",
+              "erklaerung": "Moving liquid iron in the outer core generates the Earth's magnetic field."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Who presented the theory of continental drift in 1912?",
+              "antwort": "Alfred Wegener",
+              "erklaerung": "He noticed that South America and Africa fit together like puzzle pieces."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the name of the supercontinent that joined almost all land masses about 250 million years ago?",
+              "antwort": "Pangaea"
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "What happens during subduction?",
+              "antwort": "One tectonic plate sinks beneath another"
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the difference between climate and weather?",
+              "antwort": "Climate is the long-term average of the weather",
+              "erklaerung": "Memory hook: weather is your mood, climate is your personality."
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Which gas makes up the largest share of air?",
+              "antwort": "Nitrogen (about 78%)"
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "What causes the seasons?",
+              "antwort": "The tilt of the Earth's axis",
+              "erklaerung": "That is why it is summer in the southern hemisphere when it is winter in the northern hemisphere."
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "In which layer of the atmosphere is the ozone layer?",
+              "antwort": "In the stratosphere"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Everyday Maths",
+      "haustyp": "werkstatt",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "How much do you save in total with 50% off followed by another 20% off?",
+          "antwort": "60%, not 70%: 0.5 × 0.8 = 0.4 – so you still pay 40%."
+        },
+        {
+          "frage": "How many seconds are there in a day?",
+          "antwort": "86,400 seconds (24 × 60 × 60)."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Percentages & Interest",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Percentages, discounts and mark-ups",
+                "text": "Per cent means “out of a hundred”: 15% = 0.15. You get the percentage amount with base value × rate. For a discount you calculate price × (1 − p), for a mark-up price × (1 + p). VAT works like a mark-up: at a rate of 19%, you calculate net price × 1.19."
+              },
+              {
+                "ueberschrift": "Change and working backwards",
+                "text": "Percentage change is (new − old) ÷ old. To get from a reduced price back to the original price, divide by the factor, e.g. by 0.8 after 20% off – simply adding 20% back on is wrong. For the same reason +10% followed by −10% does not cancel out: 1.1 × 0.9 = 0.99."
+              },
+              {
+                "ueberschrift": "Interest and percentage points",
+                "text": "Annual interest = capital × interest rate. With compound interest, the interest earns interest too: final amount = capital × (1 + p)ⁿ for n years. Watch out for percentage points: if a rate rises from 2% to 3%, that is 1 percentage point more, but in relative terms an increase of 50%."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "rechnung",
+              "frage": "What is 15% of €80?",
+              "antwort": "€80 × 0.15 = €12",
+              "ergebnis": 12,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "rechnung",
+              "frage": "A jumper costs €60 and is reduced by 25%. What does it cost now?",
+              "antwort": "€60 × 0.75 = €45",
+              "ergebnis": 45,
+              "einheit": "€",
+              "erklaerung": "With 25% off you still pay 75%."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "rechnung",
+              "frage": "A bike costs €500 before VAT. What does it cost once 19% VAT is added?",
+              "antwort": "€500 × 1.19 = €595",
+              "ergebnis": 595,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "rechnung",
+              "frage": "A price rises from €40 to €50. By what percentage has it risen?",
+              "antwort": "(50 − 40) ÷ 40 = 0.25 → 25%",
+              "ergebnis": 25,
+              "einheit": "%",
+              "erklaerung": "The change always refers to the old value."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "rechnung",
+              "frage": "After 20% off, a jacket costs €64. What was the original price?",
+              "antwort": "€64 ÷ 0.8 = €80",
+              "ergebnis": 80,
+              "einheit": "€",
+              "erklaerung": "Don't add 20% to €64 – that would give the wrong answer of €76.80."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "rechnung",
+              "frage": "A price of €100 is first raised by 10% and then cut by 10%. What is it afterwards?",
+              "antwort": "€100 × 1.1 × 0.9 = €99",
+              "ergebnis": 99,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "rechnung",
+              "frage": "You invest €2,000 for one year at 3% interest. How much interest do you get?",
+              "antwort": "€2,000 × 0.03 = €60",
+              "ergebnis": 60,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "rechnung",
+              "frage": "€1,000 is invested for two years at 5% compound interest. What is the balance afterwards?",
+              "antwort": "€1,000 × 1.05 × 1.05 = €1,102.50",
+              "ergebnis": 1102.5,
+              "einheit": "€",
+              "erklaerung": "In year two you also earn interest on the €50 interest from year one."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "rechnung",
+              "frage": "A savings rate rises from 2% to 3%. By what percentage has it risen?",
+              "antwort": "By 1 percentage point; relative: 1 ÷ 2 = 0.5 → 50%",
+              "ergebnis": 50,
+              "einheit": "%"
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Ratios, Fractions & Averages",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Rule of three",
+                "text": "With a direct proportion, you first work out the value for one unit, then scale up to the amount you need: twice as many goods cost twice as much. With an inverse proportion, the product of the two quantities stays the same: twice as much of one gives half as much of the other. With workers and days, this is the total work (workers × days)."
+              },
+              {
+                "ueberschrift": "Fractions",
+                "text": "The numerator is on top and says how many parts are meant; the denominator is at the bottom and says into how many equal parts the whole is divided. “3/4 of 200” means: divide by 4, multiply by 3. To divide by a fraction, multiply by its reciprocal, i.e. swap numerator and denominator."
+              },
+              {
+                "ueberschrift": "Averages",
+                "text": "The arithmetic mean (the average) is the sum of all values divided by how many there are. The median is the middle value of the sorted data; with an even number of values, you take the mean of the two middle values. The median is robust against outliers: a single extreme value hardly moves it, whereas it can shift the mean a lot."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "rechnung",
+              "frage": "3 kg of apples cost €4.50. How much do 5 kg cost?",
+              "antwort": "€4.50 ÷ 3 = €1.50 per kg; €1.50 × 5 = €7.50",
+              "ergebnis": 7.5,
+              "einheit": "€"
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "rechnung",
+              "frage": "4 workers need 6 days for a job. How long do 3 workers need at the same pace?",
+              "antwort": "4 × 6 = 24 working days; 24 ÷ 3 = 8 days",
+              "ergebnis": 8,
+              "einheit": "days",
+              "erklaerung": "Fewer people take longer – an inverse proportion."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "What characterises an inverse proportion?",
+              "antwort": "The product of both quantities stays the same",
+              "erklaerung": "Twice as many workers need only half as many days."
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "What does the denominator of a fraction tell you?",
+              "antwort": "How many equal parts the whole is divided into",
+              "erklaerung": "Memory hook: the denominator is “down” at the bottom."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "rechnung",
+              "frage": "A recipe needs 3/4 of 200 g of flour. How much flour is that?",
+              "antwort": "200 g ÷ 4 = 50 g; 50 g × 3 = 150 g",
+              "ergebnis": 150,
+              "einheit": "g"
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "How do you divide by a fraction?",
+              "antwort": "Multiply by its reciprocal",
+              "erklaerung": "Example: 6 ÷ 1/2 = 6 × 2 = 12."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "rechnung",
+              "frage": "In five quiz rounds you score 7, 9, 6, 8 and 10 points. What is your average?",
+              "antwort": "7 + 9 + 6 + 8 + 10 = 40; 40 ÷ 5 = 8 points",
+              "ergebnis": 8,
+              "einheit": "points"
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "What is the median of a set of data?",
+              "antwort": "The middle value of the sorted data",
+              "erklaerung": "With an even number of values, take the mean of the two middle values."
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "rechnung",
+              "frage": "The waiting times at a checkout are 3, 8, 1, 30 and 5 minutes. What is the median?",
+              "antwort": "Sorted: 1, 3, 5, 8, 30 → middle value = 5 min",
+              "ergebnis": 5,
+              "einheit": "min",
+              "erklaerung": "Because of the outlier 30, the mean would be much higher: 9.4 min."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Units & Conversions",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Lengths and areas",
+                "text": "1 km = 1,000 m, 1 m = 100 cm, 1 cm = 10 mm. The area of a rectangle is length × width. For units of area the conversion factor is squared: 1 m² = 100 cm × 100 cm = 10,000 cm²."
+              },
+              {
+                "ueberschrift": "Volume",
+                "text": "The volume of a cuboid is length × width × height. For units of volume the conversion factor from one unit to the next is 1,000 (e.g. 1 m³ = 1,000 dm³). Especially handy: 1 dm³ = 1 litre and 1 m³ = 1,000 litres. Tip: convert centimetres to decimetres first, then the result comes out directly in litres."
+              },
+              {
+                "ueberschrift": "Time and speed",
+                "text": "An hour has 60 minutes; for decimal hours, multiply the decimal part by 60 (0.25 h = 15 min). Speed = distance ÷ time, and conversely time = distance ÷ speed. To convert km/h to m/s, divide by 3.6, because 1 km/h = 1,000 m per 3,600 s."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "rechnung",
+              "frage": "How many centimetres are there in 2.5 metres?",
+              "antwort": "2.5 × 100 = 250 cm",
+              "ergebnis": 250,
+              "einheit": "cm"
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "rechnung",
+              "frage": "A room is 4 m long and 3.5 m wide. What is its area?",
+              "antwort": "4 m × 3.5 m = 14 m²",
+              "ergebnis": 14,
+              "einheit": "m²"
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "rechnung",
+              "frage": "How many square centimetres are in 1 m²?",
+              "antwort": "100 cm × 100 cm = 10,000 cm²",
+              "ergebnis": 10000,
+              "einheit": "cm²",
+              "erklaerung": "For areas the factor 100 is squared – so it is not just 100 cm²."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "rechnung",
+              "frage": "How many litres fit in a cube with 1 m edges?",
+              "antwort": "1 m³ = 10 dm × 10 dm × 10 dm = 1,000 dm³ = 1,000 l",
+              "ergebnis": 1000,
+              "einheit": "l"
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "rechnung",
+              "frage": "A fish tank is 50 cm long, 30 cm wide and 40 cm high. How many litres does it hold?",
+              "antwort": "5 dm × 3 dm × 4 dm = 60 dm³ = 60 l",
+              "ergebnis": 60,
+              "einheit": "l",
+              "erklaerung": "1 dm³ is exactly 1 litre."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "rechnung",
+              "frage": "How many minutes are there in 2.25 hours?",
+              "antwort": "2 h = 120 min; 0.25 h = 15 min → 135 min",
+              "ergebnis": 135,
+              "einheit": "min",
+              "erklaerung": "Careful: 2.25 h is not 2 h 25 min."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "rechnung",
+              "frage": "A car travels 150 km in 2 hours. What is its average speed?",
+              "antwort": "150 km ÷ 2 h = 75 km/h",
+              "ergebnis": 75,
+              "einheit": "km/h"
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "rechnung",
+              "frage": "How many metres per second is 72 km/h?",
+              "antwort": "72 ÷ 3.6 = 20 m/s",
+              "ergebnis": 20,
+              "einheit": "m/s"
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "rechnung",
+              "frage": "A cyclist rides at 18 km/h. How many minutes does she need for 27 km?",
+              "antwort": "27 km ÷ 18 km/h = 1.5 h = 90 min",
+              "ergebnis": 90,
+              "einheit": "min"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Language & Literature",
+      "haustyp": "cafe",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Where does the word “café” come from?",
+          "antwort": "From French – it ultimately goes back via Turkish to the Arabic word “qahwa”."
+        },
+        {
+          "frage": "Which book did Johannes Gutenberg print in Mainz around 1455?",
+          "antwort": "The Bible – the famous Gutenberg Bible."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Grammar & Parts of Speech",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Parts of speech",
+                "text": "Nouns name people, places, things or ideas. Verbs express actions, processes or states. Adjectives describe qualities such as “tall” or “red”, while adverbs often describe verbs (as well as adjectives or other adverbs); many end in “-ly”, as in “quickly”."
+              },
+              {
+                "ueberschrift": "Articles and sentence parts",
+                "text": "English has the definite article “the” and the indefinite article “a”, which becomes “an” before a vowel sound (“an hour”). In an active sentence, the subject is the part that performs the action of the verb. The direct object receives the action – in “She kicked the ball”, “the ball” is the direct object."
+              },
+              {
+                "ueberschrift": "Tenses",
+                "text": "The past perfect is formed with “had” plus the past participle, as in “I had gone”. It describes something that happened before another event in the past: “When we arrived, the film had started.”"
+              },
+              {
+                "ueberschrift": "its or it's?",
+                "text": "“its” without an apostrophe shows possession: “The cat licked its paw.” “it's” is short for “it is” or “it has”: “It's raining.”"
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Which part of speech names people, places, things or ideas?",
+              "antwort": "Noun"
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "What kind of article is “the”?",
+              "antwort": "The definite article",
+              "erklaerung": "“a” and “an” are indefinite articles; “an” comes before a vowel sound."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Which part of the sentence is “the ball” in “She kicked the ball”?",
+              "antwort": "The direct object",
+              "erklaerung": "Ask “kicked what?” – the answer is the direct object."
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Which part of speech describes qualities such as “tall” or “red”?",
+              "antwort": "Adjective"
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Which part of speech expresses actions, processes or states?",
+              "antwort": "Verb"
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Which tense is “I had gone”?",
+              "antwort": "Past perfect",
+              "erklaerung": "It describes something that happened before another past event."
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "What does “its” without an apostrophe show?",
+              "antwort": "Possession",
+              "erklaerung": "Test: if you can say “it is” or “it has”, write “it's”."
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "In an active sentence, which part performs the action of the verb?",
+              "antwort": "Subject"
+            },
+            {
+              "id": "g7r1k9",
+              "typ": "karteikarte",
+              "frage": "Which part of speech often describes a verb, as in “she sings beautifully”?",
+              "antwort": "Adverb",
+              "erklaerung": "Many adverbs end in “-ly”, such as “quickly”."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Famous Authors & Works",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "German classics",
+                "text": "Johann Wolfgang von Goethe (1749–1832) wrote “Faust”, the tragedy of a scholar who makes a pact with the devil Mephistopheles. His friend Friedrich Schiller (1759–1805) wrote the plays “The Robbers” and “William Tell”. Together they shaped Weimar Classicism."
+              },
+              {
+                "ueberschrift": "Modern German-language literature",
+                "text": "Franz Kafka from Prague wrote the novella “The Metamorphosis”, in which Gregor Samsa wakes up one morning as a giant insect. Thomas Mann wrote the family novel “Buddenbrooks” (1901) and won the Nobel Prize in Literature in 1929."
+              },
+              {
+                "ueberschrift": "World literature",
+                "text": "In the 14th century Dante Alighieri wrote the “Divine Comedy”, a journey through Hell, Purgatory and Paradise. William Shakespeare wrote plays such as “Hamlet” and “Romeo and Juliet”. Miguel de Cervantes’ “Don Quixote” is considered one of the first modern novels. Leo Tolstoy wrote “War and Peace”, and in 1949 George Orwell published “1984”, a novel about a total surveillance state."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Who wrote “Faust”?",
+              "antwort": "Johann Wolfgang von Goethe",
+              "erklaerung": "Faust makes a pact with the devil Mephistopheles in his hunger for knowledge and experience."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Who wrote the plays “The Robbers” and “William Tell”?",
+              "antwort": "Friedrich Schiller"
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Who wrote “Romeo and Juliet” and “Hamlet”?",
+              "antwort": "William Shakespeare",
+              "erklaerung": "“To be, or not to be, that is the question” comes from “Hamlet”."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Who wrote “The Metamorphosis”, in which Gregor Samsa wakes up as an insect?",
+              "antwort": "Franz Kafka"
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Who wrote the novel “Buddenbrooks”?",
+              "antwort": "Thomas Mann",
+              "erklaerung": "He won the 1929 Nobel Prize in Literature, chiefly for this novel."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Who wrote “Don Quixote”?",
+              "antwort": "Miguel de Cervantes",
+              "erklaerung": "In it the knight fights windmills he believes are giants."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Who wrote the novel “War and Peace”?",
+              "antwort": "Leo Tolstoy"
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Who wrote the novel “1984” about a surveillance state?",
+              "antwort": "George Orwell",
+              "erklaerung": "The phrase “Big Brother is watching you” comes from it."
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Who wrote the “Divine Comedy”?",
+              "antwort": "Dante Alighieri"
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Figures of Speech & Idioms",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Imagery",
+                "text": "A metaphor describes something as if it were something else, without “like” or “as”: “Life is a rollercoaster.” A simile compares two things using “like” or “as”: “as strong as an ox”. Personification gives human qualities to things or nature: “The wind whispered.”"
+              },
+              {
+                "ueberschrift": "Sound and exaggeration",
+                "text": "In alliteration, neighbouring words begin with the same sound: “Peter Piper picked a peck of pickled peppers.” Hyperbole is a strong exaggeration: “I've told you a million times.”"
+              },
+              {
+                "ueberschrift": "Idioms",
+                "text": "If you “pull someone's leg”, you jokingly try to make them believe something untrue. If you “put something on the back burner”, you postpone it and deal with it later."
+              },
+              {
+                "ueberschrift": "Where words come from",
+                "text": "The word “robot” comes from Czech: “robota” means forced labour, and it became known through Karel Čapek's play “R.U.R.”, first performed in 1921. In the other direction, the German word “kindergarten” travelled into many languages, including English – it was coined by the educator Friedrich Fröbel, who founded the first kindergarten in Bad Blankenburg in 1840."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Which figure of speech describes something as if it were something else, e.g. “Life is a rollercoaster”?",
+              "antwort": "Metaphor",
+              "erklaerung": "With “like” or “as” it would be a simile."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "What is the figure of speech in “as strong as an ox”?",
+              "antwort": "Simile"
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Which figure of speech gives human qualities to things, as in “The wind whispered”?",
+              "antwort": "Personification"
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the repetition of the same initial sound called, e.g. “Peter Piper picked a peck”?",
+              "antwort": "Alliteration",
+              "erklaerung": "Popular in advertising and brand names because it sticks in the mind."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "What do you call a strong exaggeration like “I've told you a million times”?",
+              "antwort": "Hyperbole"
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "What does it mean to “pull someone's leg”?",
+              "antwort": "To jokingly make them believe something untrue"
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "What does it mean to “put something on the back burner”?",
+              "antwort": "To postpone it",
+              "erklaerung": "The opposite: to tackle something straight away."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Which language does the word “robot” come from?",
+              "antwort": "Czech",
+              "erklaerung": "“robota” means forced labour; the word became known through Karel Čapek's play “R.U.R.”."
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "Which German word, coined by Friedrich Fröbel, was borrowed into English?",
+              "antwort": "Kindergarten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Art & Music",
+      "haustyp": "studiohaus",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Which two colours do you mix to get green?",
+          "antwort": "Blue and yellow"
+        },
+        {
+          "frage": "How many keys does a standard piano have?",
+          "antwort": "88 keys"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Painters & Movements",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Renaissance",
+                "text": "In the Renaissance (roughly the 15th and 16th centuries) the human being became the focus of art. Leonardo da Vinci painted the “Mona Lisa”, and Michelangelo painted the ceiling of the Sistine Chapel in the Vatican. In Germany, Albrecht Dürer of Nuremberg became famous, for example for his 1500 self-portrait and the watercolour “Young Hare”."
+              },
+              {
+                "ueberschrift": "Baroque",
+                "text": "The Baroque (about 1600–1750) loved splendour, movement and strong contrasts of light and dark. Typical painters are Caravaggio in Italy and Rembrandt in the Netherlands."
+              },
+              {
+                "ueberschrift": "Modern art",
+                "text": "Impressionism is named after Claude Monet’s painting “Impression, Sunrise” (1872) and captures fleeting impressions of light. In 1889 Vincent van Gogh painted “The Starry Night” with bold, swirling brushstrokes. Pablo Picasso founded Cubism together with Georges Braque; it breaks objects down into geometric shapes. Salvador Dalí belongs to Surrealism, which shows dreamlike, illogical worlds."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Who painted the “Mona Lisa”?",
+              "antwort": "Leonardo da Vinci",
+              "erklaerung": "Today it hangs in the Louvre in Paris."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Who painted the ceiling of the Sistine Chapel in the Vatican?",
+              "antwort": "Michelangelo",
+              "erklaerung": "Michelangelo saw himself mainly as a sculptor – yet created one of the world’s most famous frescoes."
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Which Nuremberg artist painted the “Young Hare”?",
+              "antwort": "Albrecht Dürer"
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Which period is known for splendour and strong light-dark contrasts, as in Rembrandt’s work?",
+              "antwort": "The Baroque"
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Which art movement is named after a painting by Claude Monet?",
+              "antwort": "Impressionism",
+              "erklaerung": "The painting is “Impression, Sunrise” – a sunrise over the harbour of Le Havre."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Who painted “The Starry Night”?",
+              "antwort": "Vincent van Gogh"
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Which painter founded Cubism together with Georges Braque?",
+              "antwort": "Pablo Picasso",
+              "erklaerung": "Cubism breaks objects into geometric shapes and shows them from several sides at once."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Which art movement is Salvador Dalí mainly associated with?",
+              "antwort": "Surrealism",
+              "erklaerung": "He is known for the melting clocks in “The Persistence of Memory”."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Works & Buildings",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Famous paintings",
+                "text": "The Dutch painter Johannes Vermeer painted “Girl with a Pearl Earring” in the 17th century. Sandro Botticelli painted “The Birth of Venus” in Florence, and Edvard Munch painted “The Scream”, showing a figure holding its hands to its head. In Pop Art, Andy Warhol became famous for pictures of soup cans and screen prints of Marilyn Monroe."
+              },
+              {
+                "ueberschrift": "Sculpture",
+                "text": "Auguste Rodin created the bronze figure “The Thinker”, a seated man lost in thought. It was originally part of his large work “The Gates of Hell”."
+              },
+              {
+                "ueberschrift": "Architecture",
+                "text": "Cologne Cathedral is a masterpiece of Gothic architecture with pointed arches and tall towers; it was only completed in 1880. In Barcelona, Antoni Gaudí designed the Sagrada Família church, but did not live to see it completed. Walter Gropius founded the Bauhaus in Weimar in 1919, a school that combined art, craft and clear, functional design."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Who painted “Girl with a Pearl Earring”?",
+              "antwort": "Johannes Vermeer",
+              "erklaerung": "Vermeer lived and worked in the Dutch city of Delft."
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Who painted “The Birth of Venus”?",
+              "antwort": "Sandro Botticelli"
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Who painted “The Scream”, showing a figure holding its hands to its head?",
+              "antwort": "Edvard Munch",
+              "erklaerung": "Munch was Norwegian; there are several versions of “The Scream”."
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Which Pop Art artist became famous for pictures of soup cans?",
+              "antwort": "Andy Warhol",
+              "erklaerung": "He often screen-printed his motifs many times side by side – like mass-produced goods."
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Who created the sculpture “The Thinker”?",
+              "antwort": "Auguste Rodin"
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Which architectural style defines Cologne Cathedral?",
+              "antwort": "Gothic",
+              "erklaerung": "Memory hook: pointed arches and tall, light-filled spaces are typically Gothic."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Which architect designed the Sagrada Família in Barcelona?",
+              "antwort": "Antoni Gaudí"
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Which art school did Walter Gropius found in Weimar in 1919?",
+              "antwort": "The Bauhaus",
+              "erklaerung": "The Bauhaus later moved to Dessau and finally to Berlin."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Music & Instruments",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Baroque and Classical",
+                "text": "Johann Sebastian Bach is a master of the Baroque; his works include the “Brandenburg Concertos”. The Italian Antonio Vivaldi composed “The Four Seasons”. Wolfgang Amadeus Mozart wrote the opera “The Magic Flute” in 1791. Ludwig van Beethoven set Schiller’s “Ode to Joy” to music in the final movement of his Ninth Symphony."
+              },
+              {
+                "ueberschrift": "Romanticism and jazz",
+                "text": "Richard Wagner created the huge opera cycle “The Ring of the Nibelung”; he had a festival theatre built in Bayreuth especially to stage it. Jazz emerged around 1900 in New Orleans and thrives on improvisation and swing."
+              },
+              {
+                "ueberschrift": "Instruments",
+                "text": "Instruments are grouped by how they produce sound, not by what they are made of. That is why the flute counts as a woodwind instrument even though it is usually made of metal: the sound is made by blowing air across an edge, not by buzzing lips as with brass instruments. The lowest string instrument in the orchestra is the double bass."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Who composed the “Brandenburg Concertos”?",
+              "antwort": "Johann Sebastian Bach"
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Who composed “The Four Seasons”?",
+              "antwort": "Antonio Vivaldi",
+              "erklaerung": "Each season is a separate violin concerto."
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Who composed the opera “The Magic Flute”?",
+              "antwort": "Wolfgang Amadeus Mozart"
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Which composer set the “Ode to Joy” to music in his Ninth Symphony?",
+              "antwort": "Ludwig van Beethoven",
+              "erklaerung": "The melody is now the anthem of the European Union."
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Who composed the opera cycle “The Ring of the Nibelung”?",
+              "antwort": "Richard Wagner"
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Which style of music emerged around 1900 in New Orleans?",
+              "antwort": "Jazz"
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Which group of instruments does the flute belong to?",
+              "antwort": "The woodwinds",
+              "erklaerung": "What counts is how the sound is made, not the material."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "What is the lowest string instrument in the orchestra?",
+              "antwort": "The double bass"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Sports",
+      "haustyp": "werkstatt",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "How many players of a football team are on the pitch at once?",
+          "antwort": "Eleven"
+        },
+        {
+          "frage": "Roughly how long is a marathon?",
+          "antwort": "About 42 kilometres"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Olympic Games",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ancient times",
+                "text": "The ancient Olympic Games were held at Olympia in Greece in honour of the god Zeus. Today the Olympic flame is lit there before every Games, using a curved mirror and sunlight, and then carried to the host city in a torch relay."
+              },
+              {
+                "ueberschrift": "Modern era",
+                "text": "The Frenchman Pierre de Coubertin is regarded as the founder of the modern Games; the first were held in Athens in 1896. The Games are awarded by the International Olympic Committee (IOC), based in Lausanne. The five interlocking rings stand for the five continents united by sport."
+              },
+              {
+                "ueberschrift": "Special moments",
+                "text": "The marathon recalls the legend of a messenger who ran from Marathon to Athens to announce a victory. The 1972 Summer Games in Munich were overshadowed by a terrorist attack on the Israeli team. Athletes with disabilities compete in the Paralympics, held shortly after the Olympic Games in the same city."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "In honour of which god were the ancient Olympic Games held?",
+              "antwort": "Zeus"
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Where is the Olympic flame lit?",
+              "antwort": "Ancient Olympia",
+              "erklaerung": "It is lit with a curved mirror and sunlight."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Who is regarded as the founder of the modern Olympic Games?",
+              "antwort": "Pierre de Coubertin"
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "In which city were the first modern Olympic Games held in 1896?",
+              "antwort": "Athens"
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "What do the five Olympic rings symbolise?",
+              "antwort": "The five continents",
+              "erklaerung": "The rings interlock – a symbol of the continents coming together."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Which organisation awards the Olympic Games?",
+              "antwort": "The IOC",
+              "erklaerung": "IOC = International Olympic Committee, based in Lausanne."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Which legendary run inspired the marathon?",
+              "antwort": "A messenger’s run to Athens",
+              "erklaerung": "Today’s distance is 42.195 kilometres (26.2 miles)."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "In which city were the 1972 Summer Games, overshadowed by an attack, held?",
+              "antwort": "Munich"
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "What are the Games for athletes with disabilities, held shortly after the Olympics in the same city, called?",
+              "antwort": "The Paralympics"
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Rules & Terms",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Football",
+                "text": "A red card means a sending-off: the player must leave the pitch and cannot be replaced. Put simply, a player is offside if, when a teammate passes, he is in the opponents’ half and nearer the goal line than both the ball and the second-to-last opponent. If a defender commits a foul in his own penalty area, a penalty kick is awarded."
+              },
+              {
+                "ueberschrift": "Tennis and basketball",
+                "text": "In tennis, 40–40 is called deuce; a player now needs two points in a row. At 6–6 in a set, a tie-break usually decides. In basketball, a player who takes too many steps holding the ball without dribbling commits travelling."
+              },
+              {
+                "ueberschrift": "Golf and athletics",
+                "text": "In golf, “par” is the expected number of strokes for a hole; one stroke fewer is a birdie. In Olympic athletics, women compete in the heptathlon (seven events) and men in the decathlon (ten events)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "What does a red card mean in football?",
+              "antwort": "A sending-off",
+              "erklaerung": "The team then plays with one player fewer."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "What is it called when, as the ball is played, a player in the opponents’ half is nearer the goal than the ball and the second-last opponent?",
+              "antwort": "Offside",
+              "erklaerung": "What matters is the moment the teammate plays the ball."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Which kick is awarded when a defender fouls in his own penalty area?",
+              "antwort": "A penalty kick"
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "What is the score 40–40 called in tennis?",
+              "antwort": "Deuce",
+              "erklaerung": "From there you need two points in a row to win the game."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "What usually decides a tennis set at 6–6?",
+              "antwort": "A tie-break"
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the basketball violation of taking too many steps without dribbling called?",
+              "antwort": "Travelling"
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "What is a golf hole played in one stroke under par called?",
+              "antwort": "A birdie",
+              "erklaerung": "Two under par is an eagle – the birds get bigger."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Which combined event do women contest in Olympic athletics?",
+              "antwort": "Heptathlon"
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Fitness & Sports Science",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Energy in the muscles",
+                "text": "During long, steady exercise the body produces energy mainly with oxygen – this is called aerobic. During very intense exercise the oxygen pathway can no longer keep up; the body also produces energy without oxygen (anaerobic), and more lactate is produced. Endurance relies mainly on the slow, red type I muscle fibres."
+              },
+              {
+                "ueberschrift": "Training principles",
+                "text": "According to the model of supercompensation, after a workout the body does not just recover but builds up slightly more capacity than before. Stretching improves flexibility, one of the basic motor abilities alongside strength, endurance, speed and coordination. Muscles work in pairs: the triceps is the opposing muscle of the biceps."
+              },
+              {
+                "ueberschrift": "Rules of thumb",
+                "text": "A rough rule of thumb for maximum heart rate is 220 minus your age (beats per minute). The body mass index (BMI) is body weight in kilograms divided by the square of height in metres."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "What is energy production with oxygen during long, steady exercise called?",
+              "antwort": "Aerobic",
+              "erklaerung": "Energy production without oxygen is called anaerobic."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Which substance builds up in the muscle during very intense exercise?",
+              "antwort": "Lactate",
+              "erklaerung": "According to current knowledge, muscle soreness is caused by tiny injuries to the muscle fibres, not by lactate."
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Which muscle fibres are mainly responsible for endurance?",
+              "antwort": "Slow type I fibres"
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the effect called when the body recovers beyond its previous level after training?",
+              "antwort": "Supercompensation",
+              "erklaerung": "That is why rest is just as important as training itself."
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Which basic motor ability is improved mainly by stretching?",
+              "antwort": "Flexibility"
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Which muscle is the opposing muscle of the biceps?",
+              "antwort": "The triceps",
+              "erklaerung": "The biceps bends the arm, the triceps straightens it."
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "rechnung",
+              "frage": "Rule of thumb: maximum heart rate = 220 minus age. What is it for a 40-year-old?",
+              "antwort": "220 − 40 = 180 beats per minute",
+              "erklaerung": "The formula is only a rough guide.",
+              "ergebnis": 180,
+              "einheit": "beats/min"
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "rechnung",
+              "frage": "Calculate the BMI of a person weighing 81 kg who is 1.80 m tall.",
+              "antwort": "81 ÷ (1.80 × 1.80) = 81 ÷ 3.24 = 25",
+              "ergebnis": 25,
+              "einheit": "kg/m²"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Politics & Society",
+      "haustyp": "bibliothek",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "In which Berlin building does the Bundestag meet?",
+          "antwort": "The Reichstag building"
+        },
+        {
+          "frage": "How many federal states does Germany have?",
+          "antwort": "16 states"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Germany’s Political System",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Basic Law and federalism",
+                "text": "Germany’s constitution is the Basic Law (Grundgesetz), in force since 1949. Germany is a federal state: the federation and the 16 states each have their own powers – a principle called federalism. The Federal Constitutional Court in Karlsruhe ensures that the Basic Law is upheld."
+              },
+              {
+                "ueberschrift": "Constitutional bodies",
+                "text": "The Bundestag is the directly elected parliament; it passes laws and elects the federal chancellor. Through the Bundesrat, the states take part in federal law-making. The head of state, the federal president, is elected by the Federal Convention."
+              },
+              {
+                "ueberschrift": "Elections and votes of no confidence",
+                "text": "In a Bundestag election you have two votes: the first vote is for a candidate in your constituency, the second for a party, and it decides how the seats are shared out. As a rule, a party needs at least five per cent of the second votes to get in (the five per cent threshold). The Bundestag can only remove the chancellor by electing a new one at the same time – the constructive vote of no confidence."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the constitution of the Federal Republic of Germany called?",
+              "antwort": "The Basic Law",
+              "erklaerung": "It was proclaimed on 23 May 1949."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the principle called under which the federation and the states have their own powers?",
+              "antwort": "Federalism",
+              "erklaerung": "Schools and policing, for example, are mainly matters for the states."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Which court ensures that the Basic Law is upheld?",
+              "antwort": "The Federal Constitutional Court",
+              "erklaerung": "It sits in Karlsruhe."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Who elects the German federal chancellor?",
+              "antwort": "The Bundestag"
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Through which body do the states take part in federal law-making?",
+              "antwort": "The Bundesrat"
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Who elects the German federal president?",
+              "antwort": "The Federal Convention",
+              "erklaerung": "It consists of all members of the Bundestag and an equal number of delegates from the states."
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Which vote decides how the seats are shared among the parties in a Bundestag election?",
+              "antwort": "The second vote"
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "What threshold must a party normally clear to enter the Bundestag?",
+              "antwort": "The five per cent threshold"
+            },
+            {
+              "id": "g10r1k9",
+              "typ": "karteikarte",
+              "frage": "What is it called when the Bundestag removes the chancellor by electing a successor at the same time?",
+              "antwort": "Constructive vote of no confidence",
+              "erklaerung": "It is meant to prevent periods without a working government."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "EU & Global Organisations",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "How the EU began",
+                "text": "With the Treaties of Rome in 1957, six countries including Germany founded the European Economic Community. The Maastricht Treaty, signed in 1992, created the European Union; it came into force in 1993. The Schengen Agreement abolished checks at the internal borders of many European countries."
+              },
+              {
+                "ueberschrift": "EU institutions",
+                "text": "The European Parliament is elected directly by the citizens. The European Commission proposes new laws and is known as the “guardian of the treaties”. The European Central Bank (ECB), responsible for the euro, is based in Frankfurt am Main."
+              },
+              {
+                "ueberschrift": "UN and NATO",
+                "text": "The United Nations (UN) was founded in 1945 and has its headquarters in New York. Binding decisions on peace and security are made by the UN Security Council, where five permanent members have a veto. NATO is a military alliance founded in 1949 whose members promise to defend one another."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Which treaties of 1957 are seen as the foundation of today’s EU?",
+              "antwort": "The Treaties of Rome",
+              "erklaerung": "Founding members: Germany, France, Italy and the three Benelux countries."
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Which treaty, signed in 1992, created the European Union?",
+              "antwort": "The Maastricht Treaty"
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Which agreement abolished checks at many internal European borders?",
+              "antwort": "The Schengen Agreement",
+              "erklaerung": "Schengen is a small village in Luxembourg."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Which EU institution is elected directly by the citizens?",
+              "antwort": "The European Parliament"
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Which EU institution proposes laws and is called the “guardian of the treaties”?",
+              "antwort": "The European Commission"
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "In which city is the European Central Bank based?",
+              "antwort": "Frankfurt am Main"
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Where are the headquarters of the United Nations?",
+              "antwort": "New York",
+              "erklaerung": "The UN was founded in 1945, after the Second World War."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Which UN body makes binding decisions on peace and security?",
+              "antwort": "The UN Security Council",
+              "erklaerung": "Each of the five permanent members can block decisions with its veto."
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Which alliance founded in 1949 commits its members to defend one another?",
+              "antwort": "NATO",
+              "erklaerung": "Memory hook: Article 5 – an attack on one is an attack on all."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Rights & Economy",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Basic rights",
+                "text": "The Basic Law begins with the basic rights. Article 1 states: “Human dignity shall be inviolable.” Article 5 protects, among other things, freedom of expression – the right to state your opinion freely in speech, writing and pictures."
+              },
+              {
+                "ueberschrift": "Economy",
+                "text": "Germany’s economic system is the social market economy: a free market combined with social balance, shaped by Ludwig Erhard. Prices are set on the market by supply and demand. A lasting rise in the general price level is called inflation; money loses purchasing power. The value of all goods and services produced in a country in a year is the gross domestic product (GDP)."
+              },
+              {
+                "ueberschrift": "Social insurance",
+                "text": "The first state social insurance schemes were introduced by Imperial Chancellor Otto von Bismarck in the 1880s, starting with health insurance. Today there are five pillars: health, accident, pension, unemployment and long-term care insurance; the newest is long-term care insurance, from 1995. Pensions are financed on a pay-as-you-go basis: the contributions of today’s workers pay today’s pensions."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "According to Article 1 of the German Basic Law, what shall be inviolable?",
+              "antwort": "Human dignity",
+              "erklaerung": "This opening sentence obliges all state authority to respect and protect human dignity."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Which basic right allows you to state your views in speech, writing and pictures?",
+              "antwort": "Freedom of expression",
+              "erklaerung": "It is set out in Article 5 of the Basic Law."
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "What is Germany’s economic system called?",
+              "antwort": "Social market economy",
+              "erklaerung": "It is closely linked to economics minister Ludwig Erhard."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Which two forces determine prices in a market economy?",
+              "antwort": "Supply and demand"
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "What is a lasting rise in the general price level called?",
+              "antwort": "Inflation",
+              "erklaerung": "With inflation, the same money buys less."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the value of all goods and services produced in a country in a year called?",
+              "antwort": "Gross domestic product (GDP)"
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Which imperial chancellor introduced the first social insurance schemes in the 1880s?",
+              "antwort": "Otto von Bismarck",
+              "erklaerung": "Health insurance came first, in 1883."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Which pillar of social insurance was added most recently, in 1995?",
+              "antwort": "Long-term care insurance"
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "What is the system called in which today’s contributions pay today’s pensions?",
+              "antwort": "Pay-as-you-go system",
+              "erklaerung": "It is also called the contract between generations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
