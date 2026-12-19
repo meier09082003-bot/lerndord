@@ -126,31 +126,56 @@
               "id": "g1r1k1",
               "typ": "karteikarte",
               "frage": "Wer beschrieb als Erster die Vergessenskurve?",
-              "antwort": "Hermann Ebbinghaus (1885)."
+              "antwort": "Hermann Ebbinghaus (1885).",
+              "falsch": [
+                "Sigmund Freud (1900).",
+                "Iwan Pawlow (1897).",
+                "Wilhelm Wundt (1879)."
+              ]
             },
             {
               "id": "g1r1k2",
               "typ": "karteikarte",
               "frage": "Wann vergessen wir laut Vergessenskurve am meisten?",
-              "antwort": "Kurz nach dem Lernen."
+              "antwort": "Kurz nach dem Lernen.",
+              "falsch": [
+                "Erst nach einigen Wochen.",
+                "Gleichmäßig über die ganze Zeit.",
+                "Kurz vor der Prüfung."
+              ]
             },
             {
               "id": "g1r1k3",
               "typ": "karteikarte",
               "frage": "Was bewirkt eine erfolgreiche Wiederholung?",
-              "antwort": "Die Erinnerung wird stabiler und hält länger."
+              "antwort": "Die Erinnerung wird stabiler und hält länger.",
+              "falsch": [
+                "Die Erinnerung wird schwächer und verblasst schneller.",
+                "Die Erinnerung bleibt genauso stabil wie vorher.",
+                "Die Erinnerung wird kurz stärker, verfällt dann aber schneller."
+              ]
             },
             {
               "id": "g1r1k4",
               "typ": "lueckentext",
               "frage": "Ohne Wiederholung ist nach wenigen ___ ein Großteil des Gelernten vergessen.",
-              "antwort": "Tagen"
+              "antwort": "Tagen",
+              "falsch": [
+                "Sekunden",
+                "Minuten",
+                "Augenblicken"
+              ]
             },
             {
               "id": "g1r1k5",
               "typ": "karteikarte",
               "frage": "Warum dürfen die Abstände zwischen Wiederholungen wachsen?",
-              "antwort": "Weil jede Wiederholung die Erinnerung festigt, sodass sie länger hält."
+              "antwort": "Weil jede Wiederholung die Erinnerung festigt, sodass sie länger hält.",
+              "falsch": [
+                "Weil die Vergessenskurve mit jeder Wiederholung steiler wird.",
+                "Weil man den Stoff nach der ersten Wiederholung ohnehin dauerhaft behält.",
+                "Weil längere Abstände nur Zeit sparen, das Gedächtnis aber nicht beeinflussen."
+              ]
             }
           ]
         },
@@ -176,31 +201,56 @@
               "id": "g1r2k1",
               "typ": "karteikarte",
               "frage": "Was bedeutet Spaced Repetition?",
-              "antwort": "Stoff in wachsenden Abständen wiederholen."
+              "antwort": "Stoff in wachsenden Abständen wiederholen.",
+              "falsch": [
+                "Stoff in immer kürzeren Abständen wiederholen.",
+                "Stoff mehrmals direkt hintereinander wiederholen.",
+                "Stoff nur einmal, dafür sehr gründlich lernen."
+              ]
             },
             {
               "id": "g1r2k2",
               "typ": "karteikarte",
               "frage": "Nenne ein typisches Wiederholungsmuster.",
-              "antwort": "Zum Beispiel nach 1, 3, 7 und 16 Tagen."
+              "antwort": "Zum Beispiel nach 1, 3, 7 und 16 Tagen.",
+              "falsch": [
+                "Zum Beispiel nach 16, 7, 3 und 1 Tag.",
+                "Zum Beispiel fünfmal am selben Abend.",
+                "Zum Beispiel nur einmal, am Tag vor der Prüfung."
+              ]
             },
             {
               "id": "g1r2k3",
               "typ": "karteikarte",
               "frage": "Welchen Algorithmus nutzt Lerndord für die Planung?",
-              "antwort": "FSRS."
+              "antwort": "FSRS.",
+              "falsch": [
+                "SM-2.",
+                "Leitner-System.",
+                "HLR."
+              ]
             },
             {
               "id": "g1r2k4",
               "typ": "karteikarte",
               "frage": "Wann kommt eine Karte, die du „sicher“ wusstest, wieder?",
-              "antwort": "Erst später, der Abstand wächst."
+              "antwort": "Erst später, der Abstand wächst.",
+              "falsch": [
+                "Sofort wieder, der Abstand bleibt gleich.",
+                "Früher als vorher, der Abstand schrumpft.",
+                "Nie wieder, die Karte wird gelöscht."
+              ]
             },
             {
               "id": "g1r2k5",
               "typ": "karteikarte",
               "frage": "Warum ist Pauken am Vorabend schlechter als verteiltes Lernen?",
-              "antwort": "Das Wissen wird nicht gefestigt und ist nach der Prüfung schnell wieder weg."
+              "antwort": "Das Wissen wird nicht gefestigt und ist nach der Prüfung schnell wieder weg.",
+              "falsch": [
+                "Das Wissen wird zu stark gefestigt und lässt sich nicht mehr verändern.",
+                "Das Gehirn kann abends grundsätzlich keine neuen Informationen speichern.",
+                "Man lernt dabei zu wenig Stoff auf einmal, um ihn zu behalten."
+              ]
             },
             {
               "id": "g1r2k6",
@@ -256,61 +306,111 @@
               "id": "g2r1k1",
               "typ": "karteikarte",
               "frage": "Was ist Active Recall?",
-              "antwort": "Wissen aktiv aus dem Gedächtnis abrufen, statt es nur zu lesen."
+              "antwort": "Wissen aktiv aus dem Gedächtnis abrufen, statt es nur zu lesen.",
+              "falsch": [
+                "Wissen mehrmals aufmerksam lesen und dabei markieren.",
+                "Wissen passiv anhören, statt es selbst zu lesen.",
+                "Wissen möglichst schnell überfliegen, statt es abzufragen."
+              ]
             },
             {
               "id": "g2r1k2",
               "typ": "karteikarte",
               "frage": "Wie heißt der Effekt, dass Abfragen besser wirkt als Lesen?",
-              "antwort": "Testeffekt."
+              "antwort": "Testeffekt.",
+              "falsch": [
+                "Primacy-Effekt.",
+                "Zeigarnik-Effekt.",
+                "Placebo-Effekt."
+              ]
             },
             {
               "id": "g2r1k3",
               "typ": "karteikarte",
               "frage": "Was solltest du tun, bevor du eine Karteikarte aufdeckst?",
-              "antwort": "Die Antwort selbst im Kopf oder auf Papier formulieren."
+              "antwort": "Die Antwort selbst im Kopf oder auf Papier formulieren.",
+              "falsch": [
+                "Die Antwort sofort aufdecken, um keine Zeit zu verlieren.",
+                "Die Frage mehrmals laut vorlesen und dann aufdecken.",
+                "Die Karten mischen und die nächste ziehen."
+              ]
             },
             {
               "id": "g2r1k4",
               "typ": "karteikarte",
               "frage": "Warum sind Fehler beim Abfragen nützlich?",
-              "antwort": "Sie zeigen genau, was noch fehlt."
+              "antwort": "Sie zeigen genau, was noch fehlt.",
+              "falsch": [
+                "Sie zeigen, dass man den Stoff schon beherrscht.",
+                "Sie machen weitere Wiederholungen überflüssig.",
+                "Sie senken die Erwartungen für die Prüfung."
+              ]
             },
             {
               "id": "g2r1k5",
               "typ": "karteikarte",
               "frage": "Was ist die „Illusion des Wissens“?",
-              "antwort": "Vertrautheit durch wiederholtes Lesen wird mit echtem Können verwechselt."
+              "antwort": "Vertrautheit durch wiederholtes Lesen wird mit echtem Können verwechselt.",
+              "falsch": [
+                "Man glaubt, etwas vergessen zu haben, obwohl man es noch sicher weiß.",
+                "Abfragen fühlt sich schwerer an, bringt aber weniger als Lesen.",
+                "Wer viel weiß, hält sich automatisch für unwissend."
+              ]
             },
             {
               "id": "g2r1k6",
               "typ": "lueckentext",
               "frage": "Wer Wissen aus dem Gedächtnis ___, behält es besser.",
-              "antwort": "abruft"
+              "antwort": "abruft",
+              "falsch": [
+                "löscht",
+                "entfernt",
+                "streicht"
+              ]
             },
             {
               "id": "g2r1k7",
               "typ": "karteikarte",
               "frage": "Nenne zwei Arten, Active Recall zu üben.",
-              "antwort": "Z. B. Karteikarten, Probeklausuren, jemandem den Stoff erklären, leeres Blatt aufschreiben."
+              "antwort": "Z. B. Karteikarten, Probeklausuren, jemandem den Stoff erklären, leeres Blatt aufschreiben.",
+              "falsch": [
+                "Z. B. Text markieren, Zusammenfassung abschreiben, Skript mehrmals lesen.",
+                "Z. B. Lernvideos ansehen, Podcasts hören, Lösungen nachlesen.",
+                "Z. B. Mitschriften abtippen, Notizen farbig gestalten, Musterlösungen abschreiben."
+              ]
             },
             {
               "id": "g2r1k8",
               "typ": "karteikarte",
               "frage": "Was ist die „Leeres-Blatt-Methode“?",
-              "antwort": "Alles, was man zu einem Thema weiß, ohne Unterlagen aufschreiben und danach vergleichen."
+              "antwort": "Alles, was man zu einem Thema weiß, ohne Unterlagen aufschreiben und danach vergleichen.",
+              "falsch": [
+                "Wichtige Sätze aus dem Buch auf ein leeres Blatt abschreiben und markieren.",
+                "Vor dem Lernen eine Pause machen, um den Kopf frei zu bekommen.",
+                "Alle Notizen wegwerfen und das Thema neu aus dem Buch lernen."
+              ]
             },
             {
               "id": "g2r1k9",
               "typ": "karteikarte",
               "frage": "Warum sind Probeklausuren eine gute Vorbereitung?",
-              "antwort": "Sie trainieren das Abrufen unter prüfungsähnlichen Bedingungen."
+              "antwort": "Sie trainieren das Abrufen unter prüfungsähnlichen Bedingungen.",
+              "falsch": [
+                "Sie ersetzen das Wiederholen in den Wochen davor.",
+                "Sie zeigen die genauen Aufgaben der echten Prüfung.",
+                "Sie trainieren das schnelle Lesen von Lehrbuchtexten."
+              ]
             },
             {
               "id": "g2r1k10",
               "typ": "karteikarte",
               "frage": "Wann solltest du eine Karte als „sicher“ bewerten?",
-              "antwort": "Wenn du die Antwort vollständig und ohne Zögern wusstest."
+              "antwort": "Wenn du die Antwort vollständig und ohne Zögern wusstest.",
+              "falsch": [
+                "Wenn du die Antwort nach langem Überlegen teilweise wusstest.",
+                "Wenn dir die Antwort beim Aufdecken bekannt vorkam.",
+                "Wenn du die Karte schon einmal gesehen hast."
+              ]
             }
           ]
         }
@@ -358,43 +458,78 @@
               "id": "g3r1k1",
               "typ": "karteikarte",
               "frage": "Wer entwickelte die Pomodoro-Technik?",
-              "antwort": "Francesco Cirillo."
+              "antwort": "Francesco Cirillo.",
+              "falsch": [
+                "David Allen.",
+                "Cal Newport.",
+                "Stephen Covey."
+              ]
             },
             {
               "id": "g3r1k2",
               "typ": "karteikarte",
               "frage": "Wie lang ist eine kurze Pause nach einem Pomodoro?",
-              "antwort": "Etwa 5 Minuten."
+              "antwort": "Etwa 5 Minuten.",
+              "falsch": [
+                "Etwa 1 Minute.",
+                "Etwa 20 Minuten.",
+                "Etwa 45 Minuten."
+              ]
             },
             {
               "id": "g3r1k3",
               "typ": "karteikarte",
               "frage": "Nach wie vielen Pomodoros kommt eine lange Pause?",
-              "antwort": "Nach vier."
+              "antwort": "Nach vier.",
+              "falsch": [
+                "Nach zwei.",
+                "Nach sechs.",
+                "Nach zehn."
+              ]
             },
             {
               "id": "g3r1k4",
               "typ": "karteikarte",
               "frage": "Wie lang ist die lange Pause?",
-              "antwort": "Etwa 15–30 Minuten."
+              "antwort": "Etwa 15–30 Minuten.",
+              "falsch": [
+                "Etwa 1–2 Minuten.",
+                "Etwa 60–90 Minuten.",
+                "Etwa 2–3 Stunden."
+              ]
             },
             {
               "id": "g3r1k5",
               "typ": "karteikarte",
               "frage": "Was tust du mit einer Ablenkung während eines Pomodoros?",
-              "antwort": "Kurz notieren und erst in der Pause erledigen."
+              "antwort": "Kurz notieren und erst in der Pause erledigen.",
+              "falsch": [
+                "Sofort erledigen, damit sie aus dem Kopf ist.",
+                "Die Pause vorziehen und sie gleich erledigen.",
+                "Den Timer anhalten und sie zuerst erledigen."
+              ]
             },
             {
               "id": "g3r1k6",
               "typ": "karteikarte",
               "frage": "Warum hilft Pomodoro gegen Aufschieben?",
-              "antwort": "Kurze, feste Etappen senken die Hürde anzufangen."
+              "antwort": "Kurze, feste Etappen senken die Hürde anzufangen.",
+              "falsch": [
+                "Lange Etappen ohne Pausen bauen mehr Druck auf.",
+                "Man kann Aufgaben dadurch beliebig verschieben.",
+                "Kurze Etappen machen Pausen überflüssig."
+              ]
             },
             {
               "id": "g3r1k7",
               "typ": "lueckentext",
               "frage": "Ein Pomodoro dauert ___ Minuten.",
-              "antwort": "25"
+              "antwort": "25",
+              "falsch": [
+                "15",
+                "45",
+                "60"
+              ]
             },
             {
               "id": "g3r1k8",
@@ -408,13 +543,23 @@
               "id": "g3r1k9",
               "typ": "karteikarte",
               "frage": "Was solltest du in der Pause eher nicht tun?",
-              "antwort": "Am Handy weiterscrollen – besser aufstehen, bewegen, trinken."
+              "antwort": "Am Handy weiterscrollen – besser aufstehen, bewegen, trinken.",
+              "falsch": [
+                "Aufstehen und sich bewegen – besser am Handy scrollen.",
+                "Ein Glas Wasser trinken – besser gleich weiterarbeiten.",
+                "Kurz aus dem Fenster schauen – besser E-Mails beantworten."
+              ]
             },
             {
               "id": "g3r1k10",
               "typ": "karteikarte",
               "frage": "Wofür eignet sich Pomodoro besonders?",
-              "antwort": "Für Aufgaben, bei denen man sich schwer konzentriert oder gern aufschiebt."
+              "antwort": "Für Aufgaben, bei denen man sich schwer konzentriert oder gern aufschiebt.",
+              "falsch": [
+                "Für Aufgaben, die man ohnehin gern und mühelos erledigt.",
+                "Für lange Gruppendiskussionen ohne feste Struktur.",
+                "Für Tätigkeiten, die stundenlang ohne Unterbrechung laufen müssen."
+              ]
             }
           ]
         }
@@ -458,61 +603,111 @@
               "id": "g4r1k1",
               "typ": "karteikarte",
               "frage": "Nach wem ist die Feynman-Methode benannt?",
-              "antwort": "Nach dem Physiker Richard Feynman."
+              "antwort": "Nach dem Physiker Richard Feynman.",
+              "falsch": [
+                "Nach dem Physiker Albert Einstein.",
+                "Nach dem Physiker Stephen Hawking.",
+                "Nach dem Chemiker Linus Pauling."
+              ]
             },
             {
               "id": "g4r1k2",
               "typ": "karteikarte",
               "frage": "Was ist der Kern der Feynman-Methode?",
-              "antwort": "Ein Thema so einfach erklären, dass es ein Kind verstehen würde."
+              "antwort": "Ein Thema so einfach erklären, dass es ein Kind verstehen würde.",
+              "falsch": [
+                "Ein Thema so ausführlich erklären, dass es einen Experten beeindruckt.",
+                "Ein Thema möglichst oft lesen, bis man es auswendig kann.",
+                "Ein Thema mit vielen Fachbegriffen exakt definieren."
+              ]
             },
             {
               "id": "g4r1k3",
               "typ": "karteikarte",
               "frage": "Was tust du, wenn du beim Erklären hängen bleibst?",
-              "antwort": "In den Unterlagen nachlesen und die Lücke schließen."
+              "antwort": "In den Unterlagen nachlesen und die Lücke schließen.",
+              "falsch": [
+                "Die Stelle überspringen und einfach weitererklären.",
+                "Die Lücke mit Fachbegriffen überdecken.",
+                "Die Erklärung abbrechen, weil das Thema zu schwer ist."
+              ]
             },
             {
               "id": "g4r1k4",
               "typ": "karteikarte",
               "frage": "Warum verdecken Fachbegriffe Wissenslücken?",
-              "antwort": "Man kann sie benutzen, ohne den Zusammenhang zu verstehen."
+              "antwort": "Man kann sie benutzen, ohne den Zusammenhang zu verstehen.",
+              "falsch": [
+                "Man vergisst sie sofort, sodass Lücken entstehen.",
+                "Sie werden in Lehrbüchern nie erklärt.",
+                "Sie machen jede Aussage automatisch richtig."
+              ]
             },
             {
               "id": "g4r1k5",
               "typ": "karteikarte",
               "frage": "Was ist der letzte Schritt der Methode?",
-              "antwort": "Die Erklärung vereinfachen und Beispiele oder Vergleiche finden."
+              "antwort": "Die Erklärung vereinfachen und Beispiele oder Vergleiche finden.",
+              "falsch": [
+                "Die Erklärung mit möglichst vielen Fachbegriffen ergänzen.",
+                "Das Thema auswählen und aufschreiben.",
+                "Die Unterlagen auswendig lernen und abschreiben."
+              ]
             },
             {
               "id": "g4r1k6",
               "typ": "lueckentext",
               "frage": "Beim ___ merkt man sofort, wo das eigene Verständnis aufhört.",
-              "antwort": "Erklären"
+              "antwort": "Erklären",
+              "falsch": [
+                "Lesen",
+                "Markieren",
+                "Abschreiben"
+              ]
             },
             {
               "id": "g4r1k7",
               "typ": "karteikarte",
               "frage": "Wem kannst du den Stoff erklären, wenn niemand da ist?",
-              "antwort": "Einem gedachten Zuhörer, einem Haustier oder dir selbst laut."
+              "antwort": "Einem gedachten Zuhörer, einem Haustier oder dir selbst laut.",
+              "falsch": [
+                "Niemandem – ohne Zuhörer funktioniert die Methode nicht.",
+                "Nur einer Lehrkraft, die den Stoff schon kennt.",
+                "Nur einem Experten, der Fehler sofort korrigiert."
+              ]
             },
             {
               "id": "g4r1k8",
               "typ": "karteikarte",
               "frage": "Wie hängen Feynman-Methode und Active Recall zusammen?",
-              "antwort": "Beim Erklären ruft man Wissen aktiv ab."
+              "antwort": "Beim Erklären ruft man Wissen aktiv ab.",
+              "falsch": [
+                "Gar nicht, sie schließen sich gegenseitig aus.",
+                "Active Recall ersetzt das Erklären vollständig.",
+                "Beim Erklären liest man Wissen nur passiv vor."
+              ]
             },
             {
               "id": "g4r1k9",
               "typ": "karteikarte",
               "frage": "Woran erkennst du eine gute Erklärung?",
-              "antwort": "Sie kommt mit einfachen Worten aus und hat ein Beispiel."
+              "antwort": "Sie kommt mit einfachen Worten aus und hat ein Beispiel.",
+              "falsch": [
+                "Sie enthält möglichst viele Fachbegriffe und keine Beispiele.",
+                "Sie ist möglichst lang und deckt jedes Detail ab.",
+                "Sie klingt kompliziert und beeindruckt die Zuhörer."
+              ]
             },
             {
               "id": "g4r1k10",
               "typ": "karteikarte",
               "frage": "Welche Rolle spielen Vergleiche (Analogien)?",
-              "antwort": "Sie verbinden Neues mit Bekanntem und machen es verständlich."
+              "antwort": "Sie verbinden Neues mit Bekanntem und machen es verständlich.",
+              "falsch": [
+                "Sie ersetzen das eigentliche Verstehen des Themas.",
+                "Sie lenken vom Thema ab und sollten vermieden werden.",
+                "Sie dienen nur der Unterhaltung, nicht dem Verständnis."
+              ]
             }
           ]
         }
@@ -560,61 +755,111 @@
               "id": "g5r1k1",
               "typ": "karteikarte",
               "frage": "Was steht in der Mitte einer Mindmap?",
-              "antwort": "Das Hauptthema."
+              "antwort": "Das Hauptthema.",
+              "falsch": [
+                "Ein Unterpunkt.",
+                "Die Zusammenfassung.",
+                "Das Quellenverzeichnis."
+              ]
             },
             {
               "id": "g5r1k2",
               "typ": "karteikarte",
               "frage": "Wie viele Wörter gehören auf einen Ast?",
-              "antwort": "Möglichst nur ein Stichwort."
+              "antwort": "Möglichst nur ein Stichwort.",
+              "falsch": [
+                "Möglichst ein ganzer Satz.",
+                "Möglichst ein ganzer Absatz.",
+                "Mindestens zehn Wörter."
+              ]
             },
             {
               "id": "g5r1k3",
               "typ": "karteikarte",
               "frage": "Was zeigen Querverbindungen in einer Mindmap?",
-              "antwort": "Zusammenhänge zwischen verschiedenen Ästen."
+              "antwort": "Zusammenhänge zwischen verschiedenen Ästen.",
+              "falsch": [
+                "Die Reihenfolge, in der man lernen muss.",
+                "Die Wichtigkeit jedes einzelnen Asts.",
+                "Unterschiede innerhalb eines einzelnen Asts."
+              ]
             },
             {
               "id": "g5r1k4",
               "typ": "karteikarte",
               "frage": "Warum helfen Farben und kleine Bilder?",
-              "antwort": "Sie machen Inhalte einprägsamer."
+              "antwort": "Sie machen Inhalte einprägsamer.",
+              "falsch": [
+                "Sie ersetzen das spätere Wiederholen.",
+                "Sie machen Inhalte nur hübscher, nicht einprägsamer.",
+                "Sie verkürzen die Zeit, die man zum Zeichnen braucht."
+              ]
             },
             {
               "id": "g5r1k5",
               "typ": "karteikarte",
               "frage": "Was kann eine Mindmap nicht ersetzen?",
-              "antwort": "Das aktive Abfragen des Wissens."
+              "antwort": "Das aktive Abfragen des Wissens.",
+              "falsch": [
+                "Das Sammeln von Stichworten.",
+                "Den Überblick über ein Thema.",
+                "Das Ordnen von Ideen."
+              ]
             },
             {
               "id": "g5r1k6",
               "typ": "karteikarte",
               "frage": "Wie kombinierst du Mindmap und Active Recall?",
-              "antwort": "Die Mindmap später ohne Vorlage aus dem Kopf neu zeichnen."
+              "antwort": "Die Mindmap später ohne Vorlage aus dem Kopf neu zeichnen.",
+              "falsch": [
+                "Die Mindmap mehrmals abzeichnen, mit der Vorlage daneben.",
+                "Die Mindmap nur anschauen und Farben ergänzen.",
+                "Die Mindmap laut vorlesen, während man sie ansieht."
+              ]
             },
             {
               "id": "g5r1k7",
               "typ": "lueckentext",
               "frage": "Vom Thema gehen ___ ab, die sich weiter verzweigen.",
-              "antwort": "Hauptäste"
+              "antwort": "Hauptäste",
+              "falsch": [
+                "Querverbindungen",
+                "Absätze",
+                "Fußnoten"
+              ]
             },
             {
               "id": "g5r1k8",
               "typ": "karteikarte",
               "frage": "Wann ist eine Mindmap besonders nützlich?",
-              "antwort": "Zum Überblick am Anfang und zum Zusammenfassen am Ende eines Themas."
+              "antwort": "Zum Überblick am Anfang und zum Zusammenfassen am Ende eines Themas.",
+              "falsch": [
+                "Zum wortgenauen Auswendiglernen langer Texte.",
+                "Zum Abfragen einzelner Fakten unter Zeitdruck.",
+                "Zum Ersetzen aller anderen Lernmethoden."
+              ]
             },
             {
               "id": "g5r1k9",
               "typ": "karteikarte",
               "frage": "Was ist ein Nachteil langer Sätze auf Ästen?",
-              "antwort": "Die Mindmap wird unübersichtlich und die Struktur geht verloren."
+              "antwort": "Die Mindmap wird unübersichtlich und die Struktur geht verloren.",
+              "falsch": [
+                "Die Mindmap enthält dann zu wenig Informationen.",
+                "Die Mindmap wird zu bunt und lenkt ab.",
+                "Man darf dann keine Bilder mehr verwenden."
+              ]
             },
             {
               "id": "g5r1k10",
               "typ": "karteikarte",
               "frage": "Woraus besteht eine Mindmap?",
-              "antwort": "Aus Thema, Hauptästen und Unterästen mit Stichworten."
+              "antwort": "Aus Thema, Hauptästen und Unterästen mit Stichworten.",
+              "falsch": [
+                "Aus einer Tabelle mit Zeilen und Spalten.",
+                "Aus einem Fließtext mit Überschriften.",
+                "Aus einer Zeitleiste mit Daten."
+              ]
             }
           ]
         }
@@ -666,61 +911,111 @@
               "id": "g6r1k1",
               "typ": "karteikarte",
               "frage": "Ist ein wenig Aufregung vor der Prüfung schädlich?",
-              "antwort": "Nein, ein mittleres Maß steigert die Leistung."
+              "antwort": "Nein, ein mittleres Maß steigert die Leistung.",
+              "falsch": [
+                "Ja, jede Aufregung senkt die Leistung.",
+                "Nein, je aufgeregter, desto besser die Leistung.",
+                "Ja, man sollte völlig ohne Anspannung hineingehen."
+              ]
             },
             {
               "id": "g6r1k2",
               "typ": "karteikarte",
               "frage": "Welche Atemtechnik beruhigt schnell?",
-              "antwort": "Länger aus- als einatmen, z. B. 4 Sekunden ein, 6 Sekunden aus."
+              "antwort": "Länger aus- als einatmen, z. B. 4 Sekunden ein, 6 Sekunden aus.",
+              "falsch": [
+                "Länger ein- als ausatmen, z. B. 6 Sekunden ein, 4 Sekunden aus.",
+                "Schnell und flach atmen, z. B. 1 Sekunde ein, 1 Sekunde aus.",
+                "Lange die Luft anhalten, z. B. 30 Sekunden am Stück."
+              ]
             },
             {
               "id": "g6r1k3",
               "typ": "karteikarte",
               "frage": "Wie helfen Probeklausuren gegen Prüfungsangst?",
-              "antwort": "Sie machen die Prüfungssituation vertraut."
+              "antwort": "Sie machen die Prüfungssituation vertraut.",
+              "falsch": [
+                "Sie ersetzen die echte Prüfung.",
+                "Sie zeigen, dass man nicht mehr lernen muss.",
+                "Sie lenken von der Prüfung ab."
+              ]
             },
             {
               "id": "g6r1k4",
               "typ": "karteikarte",
               "frage": "Wie gehst du mit dem Gedanken „Ich schaffe das nie“ um?",
-              "antwort": "Durch einen realistischen ersetzen, z. B. „Ich habe geübt.“"
+              "antwort": "Durch einen realistischen ersetzen, z. B. „Ich habe geübt.“",
+              "falsch": [
+                "Durch einen strengeren ersetzen, z. B. „Ich muss perfekt sein.“",
+                "Ihn laut wiederholen, bis er sich normal anfühlt.",
+                "Ihn als Beweis nehmen und das Lernen abbrechen."
+              ]
             },
             {
               "id": "g6r1k5",
               "typ": "karteikarte",
               "frage": "Warum ist Durchlernen in der letzten Nacht ungünstig?",
-              "antwort": "Schlaf festigt das Gelernte; Müdigkeit senkt die Leistung."
+              "antwort": "Schlaf festigt das Gelernte; Müdigkeit senkt die Leistung.",
+              "falsch": [
+                "Nachts speichert das Gehirn gar nichts; nur der Morgen zählt.",
+                "Wachbleiben festigt das Gelernte; Schlaf löscht es wieder.",
+                "Man lernt zu wenig Neues; Müdigkeit steigert sogar die Leistung."
+              ]
             },
             {
               "id": "g6r1k6",
               "typ": "karteikarte",
               "frage": "Nenne drei Gewohnheiten, die vor Prüfungen helfen.",
-              "antwort": "Ausreichend Schlaf, Bewegung und regelmäßige Pausen."
+              "antwort": "Ausreichend Schlaf, Bewegung und regelmäßige Pausen.",
+              "falsch": [
+                "Viel Kaffee, Durchlernen und keine Pausen.",
+                "Wenig Schlaf, Energydrinks und Lernen bis zuletzt.",
+                "Lange Nächte, Fast Food und ständig das Handy."
+              ]
             },
             {
               "id": "g6r1k7",
               "typ": "lueckentext",
               "frage": "Zu ___ Aufregung blockiert, ein mittleres Maß macht wach.",
-              "antwort": "viel"
+              "antwort": "viel",
+              "falsch": [
+                "wenig",
+                "seltene",
+                "späte"
+              ]
             },
             {
               "id": "g6r1k8",
               "typ": "karteikarte",
               "frage": "Was tust du, wenn du in der Prüfung bei einer Aufgabe hängst?",
-              "antwort": "Erst die anderen Aufgaben lösen und später zurückkommen."
+              "antwort": "Erst die anderen Aufgaben lösen und später zurückkommen.",
+              "falsch": [
+                "Bei dieser Aufgabe bleiben, bis sie gelöst ist.",
+                "Die Prüfung abbrechen und abgeben.",
+                "Den Nachbarn um Hilfe fragen."
+              ]
             },
             {
               "id": "g6r1k9",
               "typ": "karteikarte",
               "frage": "Wann solltest du dir Hilfe holen?",
-              "antwort": "Wenn die Angst dauerhaft den Alltag oder das Lernen blockiert, z. B. bei der psychologischen Beratung der Hochschule."
+              "antwort": "Wenn die Angst dauerhaft den Alltag oder das Lernen blockiert, z. B. bei der psychologischen Beratung der Hochschule.",
+              "falsch": [
+                "Erst wenn man die Prüfung schon nicht bestanden hat.",
+                "Nie, Prüfungsangst verschwindet immer von selbst.",
+                "Schon bei jeder leichten Aufregung vor einer Prüfung."
+              ]
             },
             {
               "id": "g6r1k10",
               "typ": "karteikarte",
               "frage": "Wie verhältst du dich direkt vor der Prüfung am besten?",
-              "antwort": "Ruhig ankommen, nicht mehr hektisch Neues lernen, ausatmen."
+              "antwort": "Ruhig ankommen, nicht mehr hektisch Neues lernen, ausatmen.",
+              "falsch": [
+                "Möglichst knapp ankommen und noch schnell Neues lernen.",
+                "Mit anderen über schwierige Themen diskutieren, die man nicht kann.",
+                "Viel Kaffee trinken und sich gegenseitig Ungelerntes abfragen."
+              ]
             }
           ]
         }

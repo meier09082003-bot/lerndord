@@ -185,51 +185,91 @@
               "typ": "karteikarte",
               "frage": "Welcher ist der größte Kontinent der Erde?",
               "antwort": "Asien",
+              "falsch": [
+                "Afrika",
+                "Nordamerika",
+                "Europa"
+              ],
               "erklaerung": "Asien ist zugleich der bevölkerungsreichste Kontinent."
             },
             {
               "id": "g1r1k2",
               "typ": "karteikarte",
               "frage": "Welcher ist der kleinste Kontinent der Erde?",
-              "antwort": "Australien"
+              "antwort": "Australien",
+              "falsch": [
+                "Europa",
+                "Antarktika",
+                "Südamerika"
+              ]
             },
             {
               "id": "g1r1k3",
               "typ": "karteikarte",
               "frage": "Welcher ist der größte Ozean der Erde?",
               "antwort": "Der Pazifik",
+              "falsch": [
+                "Der Arktische Ozean",
+                "Der Südliche Ozean",
+                "Das Mittelmeer"
+              ],
               "erklaerung": "Er ist auch der tiefste Ozean."
             },
             {
               "id": "g1r1k4",
               "typ": "karteikarte",
               "frage": "Welcher Ozean trennt Europa und Afrika von Amerika?",
-              "antwort": "Der Atlantik"
+              "antwort": "Der Atlantik",
+              "falsch": [
+                "Der Arktische Ozean",
+                "Der Südliche Ozean",
+                "Die Nordsee"
+              ]
             },
             {
               "id": "g1r1k5",
               "typ": "karteikarte",
               "frage": "Welcher Ozean liegt zwischen Afrika, Asien und Australien?",
-              "antwort": "Der Indische Ozean"
+              "antwort": "Der Indische Ozean",
+              "falsch": [
+                "Der Arktische Ozean",
+                "Der Südliche Ozean",
+                "Die Ostsee"
+              ]
             },
             {
               "id": "g1r1k6",
               "typ": "karteikarte",
               "frage": "Welches Gebirge gilt meist als Grenze zwischen Europa und Asien?",
               "antwort": "Das Uralgebirge",
+              "falsch": [
+                "Die Alpen",
+                "Die Karpaten",
+                "Der Himalaya"
+              ],
               "erklaerung": "Europa und Asien zusammen nennt man Eurasien."
             },
             {
               "id": "g1r1k7",
               "typ": "karteikarte",
               "frage": "Welche Linie teilt die Erde in Nord- und Südhalbkugel?",
-              "antwort": "Der Äquator"
+              "antwort": "Der Äquator",
+              "falsch": [
+                "Der Nullmeridian",
+                "Der nördliche Wendekreis",
+                "Die Datumsgrenze"
+              ]
             },
             {
               "id": "g1r1k8",
               "typ": "karteikarte",
               "frage": "Durch welchen Ort verläuft der Nullmeridian?",
               "antwort": "Greenwich in London",
+              "falsch": [
+                "Montmartre in Paris",
+                "Potsdam bei Berlin",
+                "Edinburgh in Schottland"
+              ],
               "erklaerung": "Von hier aus werden die Längengrade gezählt."
             },
             {
@@ -237,6 +277,11 @@
               "typ": "karteikarte",
               "frage": "In welchem Tiefseegraben liegt die tiefste bekannte Stelle der Meere?",
               "antwort": "Der Marianengraben",
+              "falsch": [
+                "Der Atacamagraben",
+                "Der Puerto-Rico-Graben",
+                "Der Kermadecgraben"
+              ],
               "erklaerung": "Die Stelle im westlichen Pazifik heißt Challengertief."
             }
           ]
@@ -268,6 +313,11 @@
               "typ": "karteikarte",
               "frage": "In welcher Stadt sitzen Regierung und Parlament der Schweiz?",
               "antwort": "Bern",
+              "falsch": [
+                "Zürich",
+                "Genf",
+                "Basel"
+              ],
               "erklaerung": "Bern heißt offiziell „Bundesstadt“."
             },
             {
@@ -275,31 +325,56 @@
               "typ": "karteikarte",
               "frage": "Wie heißt die Hauptstadt der Niederlande?",
               "antwort": "Amsterdam",
+              "falsch": [
+                "Rotterdam",
+                "Utrecht",
+                "Eindhoven"
+              ],
               "erklaerung": "Regierung und Parlament sitzen in Den Haag."
             },
             {
               "id": "g1r2k3",
               "typ": "karteikarte",
               "frage": "Wie heißt die Hauptstadt Portugals?",
-              "antwort": "Lissabon"
+              "antwort": "Lissabon",
+              "falsch": [
+                "Porto",
+                "Coimbra",
+                "Faro"
+              ]
             },
             {
               "id": "g1r2k4",
               "typ": "karteikarte",
               "frage": "Wie heißt die Hauptstadt Ungarns?",
-              "antwort": "Budapest"
+              "antwort": "Budapest",
+              "falsch": [
+                "Debrecen",
+                "Szeged",
+                "Pécs"
+              ]
             },
             {
               "id": "g1r2k5",
               "typ": "karteikarte",
               "frage": "Wie heißt die Hauptstadt Finnlands?",
-              "antwort": "Helsinki"
+              "antwort": "Helsinki",
+              "falsch": [
+                "Tampere",
+                "Turku",
+                "Oulu"
+              ]
             },
             {
               "id": "g1r2k6",
               "typ": "karteikarte",
               "frage": "Wie heißt die Hauptstadt der Türkei?",
               "antwort": "Ankara",
+              "falsch": [
+                "Istanbul",
+                "Izmir",
+                "Antalya"
+              ],
               "erklaerung": "Istanbul ist größer, aber nicht Hauptstadt."
             },
             {
@@ -307,19 +382,34 @@
               "typ": "karteikarte",
               "frage": "Wie heißt die Hauptstadt Australiens?",
               "antwort": "Canberra",
+              "falsch": [
+                "Sydney",
+                "Melbourne",
+                "Perth"
+              ],
               "erklaerung": "Ein häufiger Irrtum ist Sydney."
             },
             {
               "id": "g1r2k8",
               "typ": "karteikarte",
               "frage": "Wie heißt die Hauptstadt Kanadas?",
-              "antwort": "Ottawa"
+              "antwort": "Ottawa",
+              "falsch": [
+                "Toronto",
+                "Montreal",
+                "Vancouver"
+              ]
             },
             {
               "id": "g1r2k9",
               "typ": "karteikarte",
               "frage": "Wie heißt die Hauptstadt Brasiliens?",
               "antwort": "Brasília",
+              "falsch": [
+                "Rio de Janeiro",
+                "São Paulo",
+                "Salvador"
+              ],
               "erklaerung": "Die Planstadt löste 1960 Rio de Janeiro ab."
             }
           ]
@@ -351,57 +441,102 @@
               "typ": "karteikarte",
               "frage": "Welcher Fluss hat die längste Strecke innerhalb Deutschlands?",
               "antwort": "Der Rhein",
+              "falsch": [
+                "Die Elbe",
+                "Die Weser",
+                "Der Main"
+              ],
               "erklaerung": "Die Donau ist insgesamt länger, fließt aber kürzer durch Deutschland."
             },
             {
               "id": "g1r3k2",
               "typ": "karteikarte",
               "frage": "Welcher Fluss fließt durch Wien, Budapest und Belgrad ins Schwarze Meer?",
-              "antwort": "Die Donau"
+              "antwort": "Die Donau",
+              "falsch": [
+                "Der Dnjepr",
+                "Die Weichsel",
+                "Die Elbe"
+              ]
             },
             {
               "id": "g1r3k3",
               "typ": "karteikarte",
               "frage": "Welcher Fluss der Erde führt am meisten Wasser?",
-              "antwort": "Der Amazonas"
+              "antwort": "Der Amazonas",
+              "falsch": [
+                "Der Nil",
+                "Der Kongo",
+                "Der Jangtsekiang"
+              ]
             },
             {
               "id": "g1r3k4",
               "typ": "karteikarte",
               "frage": "Wie heißt der höchste Berg der Erde?",
               "antwort": "Der Mount Everest",
+              "falsch": [
+                "Der K2",
+                "Der Kangchendzönga",
+                "Der Aconcagua"
+              ],
               "erklaerung": "Er liegt im Himalaya."
             },
             {
               "id": "g1r3k5",
               "typ": "karteikarte",
               "frage": "Wie heißt der höchste Berg Deutschlands?",
-              "antwort": "Die Zugspitze"
+              "antwort": "Die Zugspitze",
+              "falsch": [
+                "Der Watzmann",
+                "Der Feldberg",
+                "Der Brocken"
+              ]
             },
             {
               "id": "g1r3k6",
               "typ": "karteikarte",
               "frage": "Wie heißt der höchste Berg der Alpen?",
               "antwort": "Der Mont Blanc",
+              "falsch": [
+                "Das Matterhorn",
+                "Der Großglockner",
+                "Der Monte Rosa"
+              ],
               "erklaerung": "Mont Blanc heißt „weißer Berg“."
             },
             {
               "id": "g1r3k7",
               "typ": "karteikarte",
               "frage": "Wie heißt der höchste Berg Afrikas?",
-              "antwort": "Der Kilimandscharo"
+              "antwort": "Der Kilimandscharo",
+              "falsch": [
+                "Der Mount Kenia",
+                "Der Ras Daschen",
+                "Der Toubkal"
+              ]
             },
             {
               "id": "g1r3k8",
               "typ": "karteikarte",
               "frage": "Wie heißt die größte Hitzewüste der Erde?",
-              "antwort": "Die Sahara"
+              "antwort": "Die Sahara",
+              "falsch": [
+                "Die Gobi",
+                "Die Kalahari",
+                "Die Arabische Wüste"
+              ]
             },
             {
               "id": "g1r3k9",
               "typ": "karteikarte",
               "frage": "Welcher See grenzt an Deutschland, Österreich und die Schweiz?",
               "antwort": "Der Bodensee",
+              "falsch": [
+                "Der Chiemsee",
+                "Der Genfersee",
+                "Der Gardasee"
+              ],
               "erklaerung": "Er wird auch „Schwäbisches Meer“ genannt."
             }
           ]
@@ -451,6 +586,11 @@
               "typ": "karteikarte",
               "frage": "Welche Bauwerke dienten ägyptischen Pharaonen als Grabmäler?",
               "antwort": "Die Pyramiden",
+              "falsch": [
+                "Die Obelisken",
+                "Die Zikkurate",
+                "Die Sphingen"
+              ],
               "erklaerung": "Die bekanntesten stehen in Gizeh."
             },
             {
@@ -458,32 +598,57 @@
               "typ": "karteikarte",
               "frage": "In welcher antiken Stadt entstand eine frühe Form der Demokratie?",
               "antwort": "Athen",
+              "falsch": [
+                "Sparta",
+                "Korinth",
+                "Theben"
+              ],
               "erklaerung": "„Demokratie“ heißt auf Griechisch „Herrschaft des Volkes“."
             },
             {
               "id": "g2r1k3",
               "typ": "karteikarte",
               "frage": "Welcher Makedonier eroberte ein Reich bis nach Indien?",
-              "antwort": "Alexander der Große"
+              "antwort": "Alexander der Große",
+              "falsch": [
+                "Philipp II.",
+                "Pyrrhus",
+                "Hannibal"
+              ]
             },
             {
               "id": "g2r1k4",
               "typ": "karteikarte",
               "frage": "Welcher römische Feldherr wurde an den Iden des März ermordet?",
               "antwort": "Julius Caesar",
+              "falsch": [
+                "Gnaeus Pompeius",
+                "Marcus Antonius",
+                "Marcus Crassus"
+              ],
               "erklaerung": "Die Iden des März sind der 15. März."
             },
             {
               "id": "g2r1k5",
               "typ": "karteikarte",
               "frage": "Wer war der erste römische Kaiser?",
-              "antwort": "Augustus"
+              "antwort": "Augustus",
+              "falsch": [
+                "Nero",
+                "Tiberius",
+                "Caligula"
+              ]
             },
             {
               "id": "g2r1k6",
               "typ": "karteikarte",
               "frage": "Wie hieß die Hauptstadt des Oströmischen Reiches?",
               "antwort": "Konstantinopel",
+              "falsch": [
+                "Rom",
+                "Alexandria",
+                "Antiochia"
+              ],
               "erklaerung": "Heute heißt die Stadt Istanbul."
             },
             {
@@ -491,6 +656,11 @@
               "typ": "karteikarte",
               "frage": "Wer wurde im Jahr 800 in Rom zum Kaiser gekrönt?",
               "antwort": "Karl der Große",
+              "falsch": [
+                "Otto der Große",
+                "Friedrich Barbarossa",
+                "Chlodwig I."
+              ],
               "erklaerung": "Er wird oft „Vater Europas“ genannt."
             },
             {
@@ -498,6 +668,11 @@
               "typ": "karteikarte",
               "frage": "Welche Seuche tötete Mitte des 14. Jahrhunderts schätzungsweise ein Drittel oder mehr der Europäer?",
               "antwort": "Die Pest",
+              "falsch": [
+                "Die Pocken",
+                "Die Cholera",
+                "Die Lepra"
+              ],
               "erklaerung": "Sie wurde auch „Schwarzer Tod“ genannt."
             },
             {
@@ -505,6 +680,11 @@
               "typ": "karteikarte",
               "frage": "Wer entwickelte um 1450 in Mainz den Buchdruck mit beweglichen Metalllettern?",
               "antwort": "Johannes Gutenberg",
+              "falsch": [
+                "Albrecht Dürer",
+                "Nikolaus Kopernikus",
+                "Johannes Kepler"
+              ],
               "erklaerung": "In China und Korea gab es bewegliche Lettern schon früher."
             }
           ]
@@ -540,45 +720,80 @@
               "typ": "karteikarte",
               "frage": "Wer erreichte 1492 im Auftrag Spaniens Amerika?",
               "antwort": "Christoph Kolumbus",
+              "falsch": [
+                "Amerigo Vespucci",
+                "Hernán Cortés",
+                "Francisco Pizarro"
+              ],
               "erklaerung": "Er glaubte, in Indien gelandet zu sein."
             },
             {
               "id": "g2r2k2",
               "typ": "karteikarte",
               "frage": "Wer fand 1498 den Seeweg nach Indien rund um Afrika?",
-              "antwort": "Vasco da Gama"
+              "antwort": "Vasco da Gama",
+              "falsch": [
+                "Bartolomeu Dias",
+                "Pedro Álvares Cabral",
+                "Heinrich der Seefahrer"
+              ]
             },
             {
               "id": "g2r2k3",
               "typ": "karteikarte",
               "frage": "Unter wessen Kommando begann 1519 die erste Weltumsegelung?",
               "antwort": "Ferdinand Magellan",
+              "falsch": [
+                "James Cook",
+                "Francis Drake",
+                "Abel Tasman"
+              ],
               "erklaerung": "Er starb unterwegs; Juan Sebastián Elcano brachte 1522 ein Schiff zurück."
             },
             {
               "id": "g2r2k4",
               "typ": "karteikarte",
               "frage": "Wer veröffentlichte 1517 die 95 Thesen?",
-              "antwort": "Martin Luther"
+              "antwort": "Martin Luther",
+              "falsch": [
+                "Johannes Calvin",
+                "Huldrych Zwingli",
+                "Philipp Melanchthon"
+              ]
             },
             {
               "id": "g2r2k5",
               "typ": "karteikarte",
               "frage": "Welcher Friedensschluss beendete 1648 den Dreißigjährigen Krieg?",
               "antwort": "Der Westfälische Frieden",
+              "falsch": [
+                "Der Augsburger Religionsfrieden",
+                "Der Frieden von Utrecht",
+                "Der Prager Frieden"
+              ],
               "erklaerung": "Er wurde in Münster und Osnabrück ausgehandelt."
             },
             {
               "id": "g2r2k6",
               "typ": "karteikarte",
               "frage": "Welches Ereignis gilt als Beginn der Französischen Revolution?",
-              "antwort": "Der Sturm auf die Bastille"
+              "antwort": "Der Sturm auf die Bastille",
+              "falsch": [
+                "Die Hinrichtung Ludwigs XVI.",
+                "Der Sturm auf die Tuilerien",
+                "Der Marsch nach Versailles"
+              ]
             },
             {
               "id": "g2r2k7",
               "typ": "karteikarte",
               "frage": "Wer krönte sich 1804 zum Kaiser der Franzosen?",
               "antwort": "Napoleon Bonaparte",
+              "falsch": [
+                "Ludwig XVIII.",
+                "Napoleon III.",
+                "Joseph Bonaparte"
+              ],
               "erklaerung": "Er setzte sich die Krone selbst auf."
             },
             {
@@ -586,6 +801,11 @@
               "typ": "karteikarte",
               "frage": "In welchem Land begann die Industrialisierung?",
               "antwort": "Großbritannien",
+              "falsch": [
+                "Frankreich",
+                "Deutschland",
+                "Die Vereinigten Staaten"
+              ],
               "erklaerung": "Zentren lagen vor allem in Mittel- und Nordengland, etwa Manchester und Birmingham."
             },
             {
@@ -593,6 +813,11 @@
               "typ": "karteikarte",
               "frage": "Wer verbesserte die Dampfmaschine entscheidend?",
               "antwort": "James Watt",
+              "falsch": [
+                "George Stephenson",
+                "Thomas Edison",
+                "Michael Faraday"
+              ],
               "erklaerung": "Nach ihm ist die Einheit Watt benannt."
             }
           ]
@@ -624,32 +849,57 @@
               "typ": "karteikarte",
               "frage": "Welches Ereignis löste 1914 den Ersten Weltkrieg aus?",
               "antwort": "Das Attentat von Sarajevo",
+              "falsch": [
+                "Die Versenkung der Lusitania",
+                "Die Zweite Marokkokrise",
+                "Der Untergang der Titanic"
+              ],
               "erklaerung": "Getötet wurde der österreichische Thronfolger Franz Ferdinand."
             },
             {
               "id": "g2r3k2",
               "typ": "karteikarte",
               "frage": "Wie nennt man die erste deutsche Demokratie (1918/19–1933)?",
-              "antwort": "Die Weimarer Republik"
+              "antwort": "Die Weimarer Republik",
+              "falsch": [
+                "Das Deutsche Kaiserreich",
+                "Die Bonner Republik",
+                "Der Norddeutsche Bund"
+              ]
             },
             {
               "id": "g2r3k3",
               "typ": "karteikarte",
               "frage": "Welches Ereignis am 1. September 1939 gilt als Beginn des Zweiten Weltkriegs?",
               "antwort": "Der Überfall auf Polen",
+              "falsch": [
+                "Der Angriff auf Pearl Harbor",
+                "Der Überfall auf die Sowjetunion",
+                "Der Anschluss Österreichs"
+              ],
               "erklaerung": "Deutsche Truppen marschierten ohne Kriegserklärung ein."
             },
             {
               "id": "g2r3k4",
               "typ": "karteikarte",
               "frage": "Welche Mächte standen sich im Kalten Krieg gegenüber?",
-              "antwort": "Die USA und die Sowjetunion"
+              "antwort": "Die USA und die Sowjetunion",
+              "falsch": [
+                "Die USA und Japan",
+                "Großbritannien und Deutschland",
+                "Frankreich und Italien"
+              ]
             },
             {
               "id": "g2r3k5",
               "typ": "karteikarte",
               "frage": "Wer war der erste Bundeskanzler der Bundesrepublik?",
               "antwort": "Konrad Adenauer",
+              "falsch": [
+                "Ludwig Erhard",
+                "Willy Brandt",
+                "Theodor Heuss"
+              ],
               "erklaerung": "Er regierte von 1949 bis 1963."
             },
             {
@@ -657,6 +907,11 @@
               "typ": "karteikarte",
               "frage": "Welches Bauwerk errichtete die DDR 1961 in Berlin?",
               "antwort": "Die Berliner Mauer",
+              "falsch": [
+                "Den Fernsehturm",
+                "Das Brandenburger Tor",
+                "Den Palast der Republik"
+              ],
               "erklaerung": "Sie fiel am 9. November 1989."
             },
             {
@@ -664,6 +919,11 @@
               "typ": "karteikarte",
               "frage": "Welcher Feiertag erinnert an die Wiedervereinigung 1990?",
               "antwort": "Der Tag der Deutschen Einheit",
+              "falsch": [
+                "Der Tag der Arbeit",
+                "Der Volkstrauertag",
+                "Der Reformationstag"
+              ],
               "erklaerung": "Er wird am 3. Oktober gefeiert."
             },
             {
@@ -671,6 +931,11 @@
               "typ": "karteikarte",
               "frage": "Welche Verträge gründeten 1957 die Europäische Wirtschaftsgemeinschaft (EWG)?",
               "antwort": "Die Römischen Verträge",
+              "falsch": [
+                "Die Pariser Verträge",
+                "Die Brüsseler Verträge",
+                "Die Verträge von Locarno"
+              ],
               "erklaerung": "Sie traten 1958 in Kraft."
             },
             {
@@ -678,6 +943,11 @@
               "typ": "karteikarte",
               "frage": "Welcher Vertrag gründete die Europäische Union?",
               "antwort": "Der Vertrag von Maastricht",
+              "falsch": [
+                "Der Vertrag von Nizza",
+                "Der Vertrag von Amsterdam",
+                "Der Vertrag von Versailles"
+              ],
               "erklaerung": "Die EU entstand 1993."
             }
           ]
@@ -727,58 +997,103 @@
               "typ": "karteikarte",
               "frage": "Welche Herzhälfte pumpt sauerstoffreiches Blut in den Körper?",
               "antwort": "Die linke Herzhälfte",
+              "falsch": [
+                "Die rechte Herzhälfte",
+                "Die beiden Vorhöfe",
+                "Die Herzscheidewand"
+              ],
               "erklaerung": "Die rechte Hälfte pumpt das Blut zur Lunge."
             },
             {
               "id": "g3r1k2",
               "typ": "karteikarte",
               "frage": "Welche Strukturen der Lunge dienen dem Gasaustausch?",
-              "antwort": "Die Lungenbläschen"
+              "antwort": "Die Lungenbläschen",
+              "falsch": [
+                "Die Bronchien",
+                "Die Luftröhre",
+                "Das Lungenfell"
+              ]
             },
             {
               "id": "g3r1k3",
               "typ": "karteikarte",
               "frage": "Welcher Muskel ist der wichtigste Atemmuskel?",
               "antwort": "Das Zwerchfell",
+              "falsch": [
+                "Der große Brustmuskel",
+                "Der Herzmuskel",
+                "Der gerade Bauchmuskel"
+              ],
               "erklaerung": "Es trennt Brust- und Bauchraum."
             },
             {
               "id": "g3r1k4",
               "typ": "karteikarte",
               "frage": "Welches Organ nimmt die meisten Nährstoffe ins Blut auf?",
-              "antwort": "Der Dünndarm"
+              "antwort": "Der Dünndarm",
+              "falsch": [
+                "Der Magen",
+                "Der Dickdarm",
+                "Die Speiseröhre"
+              ]
             },
             {
               "id": "g3r1k5",
               "typ": "karteikarte",
               "frage": "Welches Organ entgiftet das Blut und bildet Galle?",
-              "antwort": "Die Leber"
+              "antwort": "Die Leber",
+              "falsch": [
+                "Die Milz",
+                "Die Gallenblase",
+                "Der Magen"
+              ]
             },
             {
               "id": "g3r1k6",
               "typ": "karteikarte",
               "frage": "Welches Organ bildet das Hormon Insulin?",
               "antwort": "Die Bauchspeicheldrüse",
+              "falsch": [
+                "Die Schilddrüse",
+                "Die Nebenniere",
+                "Die Hirnanhangdrüse"
+              ],
               "erklaerung": "Insulin senkt den Blutzucker."
             },
             {
               "id": "g3r1k7",
               "typ": "karteikarte",
               "frage": "Welche Organe filtern das Blut und bilden Urin?",
-              "antwort": "Die Nieren"
+              "antwort": "Die Nieren",
+              "falsch": [
+                "Die Nebennieren",
+                "Die Lymphknoten",
+                "Die Harnleiter"
+              ]
             },
             {
               "id": "g3r1k8",
               "typ": "karteikarte",
               "frage": "Welches ist das größte Organ des Menschen?",
               "antwort": "Die Haut",
+              "falsch": [
+                "Das Gehirn",
+                "Das Herz",
+                "Der Magen"
+              ],
               "erklaerung": "Sie schützt den Körper und regelt die Temperatur mit."
             },
             {
               "id": "g3r1k9",
               "typ": "karteikarte",
               "frage": "Welcher ist der längste Knochen des Menschen?",
-              "antwort": "Der Oberschenkelknochen"
+              "antwort": "Der Oberschenkelknochen",
+              "falsch": [
+                "Das Schienbein",
+                "Der Oberarmknochen",
+                "Das Wadenbein"
+              ]
             }
           ]
         },
@@ -808,58 +1123,103 @@
               "id": "g3r2k1",
               "typ": "karteikarte",
               "frage": "Welche Öffnung im Auge wird bei Helligkeit enger?",
-              "antwort": "Die Pupille"
+              "antwort": "Die Pupille",
+              "falsch": [
+                "Die Linse",
+                "Die Hornhaut",
+                "Der blinde Fleck"
+              ]
             },
             {
               "id": "g3r2k2",
               "typ": "karteikarte",
               "frage": "Welche Sinneszellen der Netzhaut ermöglichen das Farbensehen?",
               "antwort": "Die Zapfen",
+              "falsch": [
+                "Die Stäbchen",
+                "Die Haarzellen",
+                "Die Riechzellen"
+              ],
               "erklaerung": "Die Stäbchen sehen nur hell und dunkel."
             },
             {
               "id": "g3r2k3",
               "typ": "karteikarte",
               "frage": "Welcher Teil des Ohrs enthält das Gleichgewichtsorgan?",
-              "antwort": "Das Innenohr"
+              "antwort": "Das Innenohr",
+              "falsch": [
+                "Das Mittelohr",
+                "Das Außenohr",
+                "Das Trommelfell"
+              ]
             },
             {
               "id": "g3r2k4",
               "typ": "karteikarte",
               "frage": "Wie heißt der kleinste Knochen des Menschen?",
               "antwort": "Der Steigbügel",
+              "falsch": [
+                "Der Hammer",
+                "Der Amboss",
+                "Das Nasenbein"
+              ],
               "erklaerung": "Er sitzt im Mittelohr."
             },
             {
               "id": "g3r2k5",
               "typ": "karteikarte",
               "frage": "Wie heißen die Nervenzellen in der Fachsprache?",
-              "antwort": "Die Neuronen"
+              "antwort": "Die Neuronen",
+              "falsch": [
+                "Die Gliazellen",
+                "Die Synapsen",
+                "Die Nephrone"
+              ]
             },
             {
               "id": "g3r2k6",
               "typ": "karteikarte",
               "frage": "Welche Organe bilden das zentrale Nervensystem?",
-              "antwort": "Das Gehirn und das Rückenmark"
+              "antwort": "Das Gehirn und das Rückenmark",
+              "falsch": [
+                "Die Hirnnerven und die Spinalnerven",
+                "Die Sinnesorgane und die Nerven",
+                "Das Herz und die Blutgefäße"
+              ]
             },
             {
               "id": "g3r2k7",
               "typ": "karteikarte",
               "frage": "Welches Organ verarbeitet einfache Reflexe wie den Kniesehnenreflex ohne Umweg über das Gehirn?",
               "antwort": "Das Rückenmark",
+              "falsch": [
+                "Das Großhirn",
+                "Der Hirnstamm",
+                "Der Thalamus"
+              ],
               "erklaerung": "Darum reagieren wir schneller, als wir denken."
             },
             {
               "id": "g3r2k8",
               "typ": "karteikarte",
               "frage": "Welcher Hirnteil koordiniert Bewegung und Gleichgewicht?",
-              "antwort": "Das Kleinhirn"
+              "antwort": "Das Kleinhirn",
+              "falsch": [
+                "Der Balken",
+                "Das verlängerte Mark",
+                "Der Hypothalamus"
+              ]
             },
             {
               "id": "g3r2k9",
               "typ": "karteikarte",
               "frage": "Welche Hirnstruktur ist wichtig, um neue Erinnerungen zu speichern?",
               "antwort": "Der Hippocampus",
+              "falsch": [
+                "Der Hypothalamus",
+                "Die Hirnanhangdrüse",
+                "Der Hirnstamm"
+              ],
               "erklaerung": "Der Name bedeutet „Seepferdchen“ – so sieht er aus."
             }
           ]
@@ -890,19 +1250,34 @@
               "id": "g3r3k1",
               "typ": "karteikarte",
               "frage": "Welche Nährstoffe sind die wichtigsten schnellen Energielieferanten?",
-              "antwort": "Kohlenhydrate"
+              "antwort": "Kohlenhydrate",
+              "falsch": [
+                "Ballaststoffe",
+                "Mineralstoffe",
+                "Vitamine"
+              ]
             },
             {
               "id": "g3r3k2",
               "typ": "karteikarte",
               "frage": "Welchen Nährstoff braucht der Körper vor allem für Muskeln und Zellen?",
-              "antwort": "Eiweiß (Proteine)"
+              "antwort": "Eiweiß (Proteine)",
+              "falsch": [
+                "Ballaststoffe",
+                "Stärke",
+                "Traubenzucker"
+              ]
             },
             {
               "id": "g3r3k3",
               "typ": "karteikarte",
               "frage": "Welches Vitamin bildet die Haut mithilfe von Sonnenlicht?",
               "antwort": "Vitamin D",
+              "falsch": [
+                "Vitamin A",
+                "Vitamin K",
+                "Vitamin B12"
+              ],
               "erklaerung": "In unseren Breiten ist es im Winter deshalb oft knapp."
             },
             {
@@ -910,6 +1285,11 @@
               "typ": "karteikarte",
               "frage": "Der Mangel an welchem Vitamin verursacht Skorbut?",
               "antwort": "Vitamin C",
+              "falsch": [
+                "Vitamin A",
+                "Vitamin B1",
+                "Vitamin K"
+              ],
               "erklaerung": "Seeleute aßen deshalb Sauerkraut und Zitrusfrüchte."
             },
             {
@@ -917,32 +1297,57 @@
               "typ": "karteikarte",
               "frage": "Welcher Blutfarbstoff transportiert den Sauerstoff?",
               "antwort": "Hämoglobin",
+              "falsch": [
+                "Melanin",
+                "Bilirubin",
+                "Keratin"
+              ],
               "erklaerung": "Es enthält Eisen und macht das Blut rot."
             },
             {
               "id": "g3r3k6",
               "typ": "karteikarte",
               "frage": "Welche Blutbestandteile sorgen für die Blutgerinnung?",
-              "antwort": "Blutplättchen"
+              "antwort": "Blutplättchen",
+              "falsch": [
+                "Rote Blutkörperchen",
+                "Lymphozyten",
+                "Antikörper"
+              ]
             },
             {
               "id": "g3r3k7",
               "typ": "karteikarte",
               "frage": "Welche Blutgefäße führen das Blut vom Herzen weg?",
               "antwort": "Arterien",
+              "falsch": [
+                "Venen",
+                "Lymphgefäße",
+                "Hohlvenen"
+              ],
               "erklaerung": "Merkhilfe: Arterie – „ab“ vom Herzen."
             },
             {
               "id": "g3r3k8",
               "typ": "karteikarte",
               "frage": "Welche Blutzellen wehren Krankheitserreger ab?",
-              "antwort": "Weiße Blutkörperchen"
+              "antwort": "Weiße Blutkörperchen",
+              "falsch": [
+                "Rote Blutkörperchen",
+                "Fettzellen",
+                "Nervenzellen"
+              ]
             },
             {
               "id": "g3r3k9",
               "typ": "karteikarte",
               "frage": "Gegen welche Erreger wirken Antibiotika?",
               "antwort": "Bakterien",
+              "falsch": [
+                "Viren",
+                "Prionen",
+                "Bandwürmer"
+              ],
               "erklaerung": "Gegen Viren wie bei einer Erkältung helfen sie nicht."
             }
           ]
@@ -991,32 +1396,57 @@
               "id": "g4r1k1",
               "typ": "karteikarte",
               "frage": "In welcher Einheit wird Kraft gemessen?",
-              "antwort": "In Newton (N)"
+              "antwort": "In Newton (N)",
+              "falsch": [
+                "In Pascal (Pa)",
+                "In Kilogramm (kg)",
+                "In Coulomb (C)"
+              ]
             },
             {
               "id": "g4r1k2",
               "typ": "karteikarte",
               "frage": "Welches Prinzip besagt, dass ein Körper ohne Krafteinwirkung in Ruhe oder in gleichförmiger Bewegung bleibt?",
               "antwort": "Das Trägheitsprinzip",
+              "falsch": [
+                "Das Wechselwirkungsprinzip",
+                "Das Aktionsprinzip",
+                "Das Hebelgesetz"
+              ],
               "erklaerung": "Darum rutscht man beim Bremsen nach vorn."
             },
             {
               "id": "g4r1k3",
               "typ": "karteikarte",
               "frage": "Welcher Satz besagt, dass Energie nur umgewandelt, aber nie erzeugt oder vernichtet wird?",
-              "antwort": "Der Energieerhaltungssatz"
+              "antwort": "Der Energieerhaltungssatz",
+              "falsch": [
+                "Der Impulserhaltungssatz",
+                "Das Hebelgesetz",
+                "Das Gravitationsgesetz"
+              ]
             },
             {
               "id": "g4r1k4",
               "typ": "karteikarte",
               "frage": "In welcher Einheit wird Energie gemessen?",
-              "antwort": "In Joule (J)"
+              "antwort": "In Joule (J)",
+              "falsch": [
+                "In Pascal (Pa)",
+                "In Kelvin (K)",
+                "In Tesla (T)"
+              ]
             },
             {
               "id": "g4r1k5",
               "typ": "karteikarte",
               "frage": "In welcher Einheit wird Leistung gemessen?",
-              "antwort": "In Watt (W)"
+              "antwort": "In Watt (W)",
+              "falsch": [
+                "In Pascal (Pa)",
+                "In Coulomb (C)",
+                "In Kelvin (K)"
+              ]
             },
             {
               "id": "g4r1k6",
@@ -1080,57 +1510,102 @@
               "typ": "karteikarte",
               "frage": "In welcher Einheit wird die elektrische Spannung gemessen?",
               "antwort": "In Volt (V)",
+              "falsch": [
+                "In Watt (W)",
+                "In Coulomb (C)",
+                "In Tesla (T)"
+              ],
               "erklaerung": "Benannt nach Alessandro Volta."
             },
             {
               "id": "g4r2k2",
               "typ": "karteikarte",
               "frage": "In welcher Einheit wird die elektrische Stromstärke gemessen?",
-              "antwort": "In Ampere (A)"
+              "antwort": "In Ampere (A)",
+              "falsch": [
+                "In Watt (W)",
+                "In Coulomb (C)",
+                "In Farad (F)"
+              ]
             },
             {
               "id": "g4r2k3",
               "typ": "karteikarte",
               "frage": "In welcher Einheit wird der elektrische Widerstand gemessen?",
-              "antwort": "In Ohm (Ω)"
+              "antwort": "In Ohm (Ω)",
+              "falsch": [
+                "In Watt (W)",
+                "In Farad (F)",
+                "In Henry (H)"
+              ]
             },
             {
               "id": "g4r2k4",
               "typ": "karteikarte",
               "frage": "Welche Teilchen bewegen sich, wenn in Metallen Strom fließt?",
-              "antwort": "Elektronen"
+              "antwort": "Elektronen",
+              "falsch": [
+                "Protonen",
+                "Neutronen",
+                "Ionen"
+              ]
             },
             {
               "id": "g4r2k5",
               "typ": "karteikarte",
               "frage": "Wie nennt man die Richtungsänderung von Licht beim Übergang in einen anderen Stoff?",
               "antwort": "Lichtbrechung",
+              "falsch": [
+                "Lichtreflexion",
+                "Lichtbeugung",
+                "Lichtstreuung"
+              ],
               "erklaerung": "Deshalb wirkt ein Strohhalm im Wasserglas geknickt."
             },
             {
               "id": "g4r2k6",
               "typ": "karteikarte",
               "frage": "Wie heißt der dreieckige Glasblock, der weißes Licht in die Regenbogenfarben zerlegt?",
-              "antwort": "Prisma"
+              "antwort": "Prisma",
+              "falsch": [
+                "Linse",
+                "Spiegel",
+                "Lupe"
+              ]
             },
             {
               "id": "g4r2k7",
               "typ": "karteikarte",
               "frage": "Wie nennt man einen luftleeren Raum, in dem sich kein Schall ausbreiten kann?",
               "antwort": "Vakuum",
+              "falsch": [
+                "Druckkammer",
+                "Resonanzraum",
+                "Windkanal"
+              ],
               "erklaerung": "Darum hört man im Weltall keinen Knall."
             },
             {
               "id": "g4r2k8",
               "typ": "karteikarte",
               "frage": "In welcher Einheit wird die Frequenz gemessen?",
-              "antwort": "In Hertz (Hz)"
+              "antwort": "In Hertz (Hz)",
+              "falsch": [
+                "In Dezibel (dB)",
+                "In Watt (W)",
+                "In Newton (N)"
+              ]
             },
             {
               "id": "g4r2k9",
               "typ": "karteikarte",
               "frage": "Wie heißt Schall oberhalb der menschlichen Hörgrenze?",
               "antwort": "Ultraschall",
+              "falsch": [
+                "Infraschall",
+                "Körperschall",
+                "Trittschall"
+              ],
               "erklaerung": "Fledermäuse orientieren sich damit."
             }
           ]
@@ -1162,6 +1637,11 @@
               "typ": "karteikarte",
               "frage": "Welche Teilchen im Atomkern sind positiv geladen?",
               "antwort": "Protonen",
+              "falsch": [
+                "Elektronen",
+                "Positronen",
+                "Photonen"
+              ],
               "erklaerung": "Ihre Anzahl bestimmt das Element."
             },
             {
@@ -1169,6 +1649,11 @@
               "typ": "karteikarte",
               "frage": "Welche ungeladenen Teilchen liegen im Atomkern?",
               "antwort": "Neutronen",
+              "falsch": [
+                "Elektronen",
+                "Neutrinos",
+                "Positronen"
+              ],
               "erklaerung": "Die Hülle bilden die negativ geladenen Elektronen."
             },
             {
@@ -1176,19 +1661,34 @@
               "typ": "karteikarte",
               "frage": "Wer stellte 1869 das Periodensystem der Elemente auf?",
               "antwort": "Dmitri Mendelejew",
+              "falsch": [
+                "Antoine Lavoisier",
+                "John Dalton",
+                "Robert Bunsen"
+              ],
               "erklaerung": "Fast zeitgleich entwickelte Lothar Meyer ein ähnliches System."
             },
             {
               "id": "g4r3k4",
               "typ": "karteikarte",
               "frage": "Welches ist das leichteste chemische Element?",
-              "antwort": "Wasserstoff"
+              "antwort": "Wasserstoff",
+              "falsch": [
+                "Helium",
+                "Lithium",
+                "Sauerstoff"
+              ]
             },
             {
               "id": "g4r3k5",
               "typ": "karteikarte",
               "frage": "Für welches Element steht das Symbol Au?",
               "antwort": "Gold",
+              "falsch": [
+                "Silber",
+                "Aluminium",
+                "Kupfer"
+              ],
               "erklaerung": "Von lateinisch „aurum“."
             },
             {
@@ -1196,6 +1696,11 @@
               "typ": "karteikarte",
               "frage": "Für welches Element steht das Symbol Fe?",
               "antwort": "Eisen",
+              "falsch": [
+                "Fluor",
+                "Fermium",
+                "Blei"
+              ],
               "erklaerung": "Von lateinisch „ferrum“."
             },
             {
@@ -1203,6 +1708,11 @@
               "typ": "karteikarte",
               "frage": "Welche chemische Verbindung ist Kochsalz?",
               "antwort": "Natriumchlorid",
+              "falsch": [
+                "Natriumcarbonat",
+                "Kaliumchlorid",
+                "Calciumcarbonat"
+              ],
               "erklaerung": "Die Formel lautet NaCl."
             },
             {
@@ -1210,6 +1720,11 @@
               "typ": "karteikarte",
               "frage": "Welche Größe gibt an, wie sauer oder basisch eine Lösung ist?",
               "antwort": "Der pH-Wert",
+              "falsch": [
+                "Der Brennwert",
+                "Der Siedepunkt",
+                "Der Härtegrad"
+              ],
               "erklaerung": "7 ist neutral, darunter sauer, darüber basisch."
             },
             {
@@ -1217,6 +1732,11 @@
               "typ": "karteikarte",
               "frage": "Welche Art chemischer Reaktion ist das Rosten von Eisen?",
               "antwort": "Oxidation",
+              "falsch": [
+                "Reduktion",
+                "Neutralisation",
+                "Elektrolyse"
+              ],
               "erklaerung": "Dafür braucht es Sauerstoff und Wasser."
             }
           ]
@@ -1265,59 +1785,104 @@
               "id": "g5r1k1",
               "typ": "karteikarte",
               "frage": "Welcher Planet ist der Sonne am nächsten?",
-              "antwort": "Merkur"
+              "antwort": "Merkur",
+              "falsch": [
+                "Mars",
+                "Erde",
+                "Neptun"
+              ]
             },
             {
               "id": "g5r1k2",
               "typ": "karteikarte",
               "frage": "Welcher ist der größte Planet unseres Sonnensystems?",
               "antwort": "Jupiter",
+              "falsch": [
+                "Neptun",
+                "Erde",
+                "Mars"
+              ],
               "erklaerung": "Vom Volumen her passt die Erde etwa 1.300-mal in Jupiter."
             },
             {
               "id": "g5r1k3",
               "typ": "karteikarte",
               "frage": "Welcher Planet ist für sein auffälliges Ringsystem bekannt?",
-              "antwort": "Saturn"
+              "antwort": "Saturn",
+              "falsch": [
+                "Mars",
+                "Erde",
+                "Pluto"
+              ]
             },
             {
               "id": "g5r1k4",
               "typ": "karteikarte",
               "frage": "Welcher Planet ist der heißeste im Sonnensystem?",
               "antwort": "Venus",
+              "falsch": [
+                "Mars",
+                "Erde",
+                "Neptun"
+              ],
               "erklaerung": "Ihre dichte CO₂-Atmosphäre hält die Wärme fest – sie ist heißer als der sonnennähere Merkur."
             },
             {
               "id": "g5r1k5",
               "typ": "karteikarte",
               "frage": "Welcher Stoff färbt die Oberfläche des Mars rötlich?",
-              "antwort": "Eisenoxid (Rost)"
+              "antwort": "Eisenoxid (Rost)",
+              "falsch": [
+                "Schwefel",
+                "Kupfersulfat",
+                "Siliziumdioxid (Quarz)"
+              ]
             },
             {
               "id": "g5r1k6",
               "typ": "karteikarte",
               "frage": "Zu welcher Klasse von Himmelskörpern zählt Pluto seit 2006?",
               "antwort": "Zwergplanet",
+              "falsch": [
+                "Planet",
+                "Komet",
+                "Mond"
+              ],
               "erklaerung": "Er hat seine Umlaufbahn nicht von anderen Objekten „freigeräumt“."
             },
             {
               "id": "g5r1k7",
               "typ": "karteikarte",
               "frage": "Wo liegt der Asteroiden-Hauptgürtel?",
-              "antwort": "Zwischen Mars und Jupiter"
+              "antwort": "Zwischen Mars und Jupiter",
+              "falsch": [
+                "Zwischen Erde und Mars",
+                "Zwischen Jupiter und Saturn",
+                "Zwischen Uranus und Neptun"
+              ]
             },
             {
               "id": "g5r1k8",
               "typ": "karteikarte",
               "frage": "Was verursacht hauptsächlich Ebbe und Flut?",
               "antwort": "Die Anziehungskraft des Mondes",
+              "falsch": [
+                "Die Anziehungskraft des Jupiters",
+                "Der Wind über den Ozeanen",
+                "Die Wärme der Sonne"
+              ],
               "erklaerung": "Die Sonne wirkt mit: Stehen Sonne und Mond in einer Linie, gibt es Springtiden."
             },
             {
               "id": "g5r1k9",
               "typ": "karteikarte",
               "frage": "Welcher Planet rollt wegen seiner extrem geneigten Achse fast auf der Seite um die Sonne?",
-              "antwort": "Uranus"
+              "antwort": "Uranus",
+              "falsch": [
+                "Neptun",
+                "Mars",
+                "Erde"
+              ]
             }
           ]
         },
@@ -1347,26 +1912,46 @@
               "id": "g5r2k1",
               "typ": "karteikarte",
               "frage": "Durch welchen Vorgang erzeugen Sterne ihre Energie?",
-              "antwort": "Durch Kernfusion von Wasserstoff zu Helium"
+              "antwort": "Durch Kernfusion von Wasserstoff zu Helium",
+              "falsch": [
+                "Durch Kernspaltung von Uran",
+                "Durch Verbrennung von Wasserstoff mit Sauerstoff",
+                "Durch Kernfusion von Helium zu Wasserstoff"
+              ]
             },
             {
               "id": "g5r2k2",
               "typ": "karteikarte",
               "frage": "Was gibt die Einheit Lichtjahr an?",
               "antwort": "Eine Entfernung – die Strecke des Lichts in einem Jahr",
+              "falsch": [
+                "Eine Zeitspanne – die Dauer eines Erdjahres",
+                "Eine Geschwindigkeit – das Tempo des Lichts pro Jahr",
+                "Eine Helligkeit – das Licht, das ein Stern in einem Jahr abgibt"
+              ],
               "erklaerung": "Trotz des Wortes „Jahr“ misst ein Lichtjahr keine Zeit."
             },
             {
               "id": "g5r2k3",
               "typ": "karteikarte",
               "frage": "Wie heißt die Galaxie, in der unser Sonnensystem liegt?",
-              "antwort": "Milchstraße"
+              "antwort": "Milchstraße",
+              "falsch": [
+                "Andromedagalaxie",
+                "Dreiecksgalaxie",
+                "Große Magellansche Wolke"
+              ]
             },
             {
               "id": "g5r2k4",
               "typ": "karteikarte",
               "frage": "Was ist ein Schwarzes Loch?",
               "antwort": "Ein Objekt, dessen Schwerkraft nicht einmal Licht entkommen lässt",
+              "falsch": [
+                "Ein Loch in der Raumzeit, durch das man in ein anderes Universum reist",
+                "Eine dunkle Gaswolke, die das Licht dahinterliegender Sterne verdeckt",
+                "Ein Gebiet im All, in dem es weder Materie noch Schwerkraft gibt"
+              ],
               "erklaerung": "Es entsteht zum Beispiel, wenn ein sehr massereicher Stern in sich zusammenstürzt."
             },
             {
@@ -1374,32 +1959,57 @@
               "typ": "karteikarte",
               "frage": "Welcher Stern ist der Sonne am nächsten?",
               "antwort": "Proxima Centauri",
+              "falsch": [
+                "Sirius",
+                "Barnards Pfeilstern",
+                "Wolf 359"
+              ],
               "erklaerung": "Sein Licht ist etwa 4,2 Jahre zu uns unterwegs."
             },
             {
               "id": "g5r2k6",
               "typ": "karteikarte",
               "frage": "Wie hieß der erste künstliche Satellit, der 1957 ins All startete?",
-              "antwort": "Sputnik 1"
+              "antwort": "Sputnik 1",
+              "falsch": [
+                "Explorer 1",
+                "Vanguard 1",
+                "Wostok 1"
+              ]
             },
             {
               "id": "g5r2k7",
               "typ": "karteikarte",
               "frage": "Wer war 1961 der erste Mensch im Weltall?",
-              "antwort": "Juri Gagarin"
+              "antwort": "Juri Gagarin",
+              "falsch": [
+                "Alan Shepard",
+                "German Titow",
+                "Walentina Tereschkowa"
+              ]
             },
             {
               "id": "g5r2k8",
               "typ": "karteikarte",
               "frage": "Wer betrat 1969 als erster Mensch den Mond?",
               "antwort": "Neil Armstrong",
+              "falsch": [
+                "Buzz Aldrin",
+                "Michael Collins",
+                "John Glenn"
+              ],
               "erklaerung": "„Ein kleiner Schritt für einen Menschen, ein riesiger Sprung für die Menschheit.“"
             },
             {
               "id": "g5r2k9",
               "typ": "karteikarte",
               "frage": "Wer flog 1978 als erster Deutscher ins All?",
-              "antwort": "Sigmund Jähn"
+              "antwort": "Sigmund Jähn",
+              "falsch": [
+                "Ulf Merbold",
+                "Alexander Gerst",
+                "Thomas Reiter"
+              ]
             }
           ]
         },
@@ -1429,13 +2039,23 @@
               "id": "g5r3k1",
               "typ": "karteikarte",
               "frage": "Aus welchen drei Hauptschichten besteht die Erde?",
-              "antwort": "Erdkruste, Erdmantel und Erdkern"
+              "antwort": "Erdkruste, Erdmantel und Erdkern",
+              "falsch": [
+                "Troposphäre, Stratosphäre und Mesosphäre",
+                "Hydrosphäre, Biosphäre und Atmosphäre",
+                "Sedimentgestein, Granit und Basalt"
+              ]
             },
             {
               "id": "g5r3k2",
               "typ": "karteikarte",
               "frage": "Aus welchen Metallen besteht der Erdkern hauptsächlich?",
               "antwort": "Eisen und Nickel",
+              "falsch": [
+                "Kupfer und Zink",
+                "Blei und Zinn",
+                "Aluminium und Magnesium"
+              ],
               "erklaerung": "Die Bewegung des flüssigen Eisens im äußeren Kern erzeugt das Magnetfeld der Erde."
             },
             {
@@ -1443,45 +2063,80 @@
               "typ": "karteikarte",
               "frage": "Wer stellte 1912 die Theorie der Kontinentalverschiebung vor?",
               "antwort": "Alfred Wegener",
+              "falsch": [
+                "Alexander von Humboldt",
+                "Charles Darwin",
+                "Charles Lyell"
+              ],
               "erklaerung": "Ihm fiel auf, dass Südamerika und Afrika wie Puzzleteile zusammenpassen."
             },
             {
               "id": "g5r3k4",
               "typ": "karteikarte",
               "frage": "Wie heißt der Superkontinent, in dem vor rund 250 Millionen Jahren fast alle Landmassen vereint waren?",
-              "antwort": "Pangaea"
+              "antwort": "Pangaea",
+              "falsch": [
+                "Gondwana",
+                "Rodinia",
+                "Laurasia"
+              ]
             },
             {
               "id": "g5r3k5",
               "typ": "karteikarte",
               "frage": "Was passiert bei der Subduktion?",
-              "antwort": "Eine Erdplatte taucht unter eine andere ab"
+              "antwort": "Eine Erdplatte taucht unter eine andere ab",
+              "falsch": [
+                "Zwei Erdplatten driften auseinander",
+                "Zwei Erdplatten gleiten seitlich aneinander vorbei",
+                "Eine Erdplatte hebt sich und bildet ein Hochplateau"
+              ]
             },
             {
               "id": "g5r3k6",
               "typ": "karteikarte",
               "frage": "Was unterscheidet Klima von Wetter?",
               "antwort": "Klima ist der langjährige Durchschnitt des Wetters",
+              "falsch": [
+                "Klima ist das Wetter an einem einzelnen Tag",
+                "Klima ist die kurzfristige Vorhersage des Wetters",
+                "Klima ist das Wetter in den oberen Luftschichten"
+              ],
               "erklaerung": "Merkhilfe: Wetter ist die Laune, Klima der Charakter."
             },
             {
               "id": "g5r3k7",
               "typ": "karteikarte",
               "frage": "Welches Gas macht den größten Anteil der Luft aus?",
-              "antwort": "Stickstoff (etwa 78 %)"
+              "antwort": "Stickstoff (etwa 78 %)",
+              "falsch": [
+                "Sauerstoff (etwa 78 %)",
+                "Kohlendioxid (etwa 60 %)",
+                "Argon (etwa 55 %)"
+              ]
             },
             {
               "id": "g5r3k8",
               "typ": "karteikarte",
               "frage": "Wodurch entstehen die Jahreszeiten?",
               "antwort": "Durch die Neigung der Erdachse",
+              "falsch": [
+                "Durch den wechselnden Abstand der Erde zur Sonne",
+                "Durch die Drehung der Erde um sich selbst",
+                "Durch Schwankungen der Sonnenaktivität"
+              ],
               "erklaerung": "Deshalb ist auf der Südhalbkugel Sommer, wenn bei uns Winter ist."
             },
             {
               "id": "g5r3k9",
               "typ": "karteikarte",
               "frage": "In welcher Schicht der Atmosphäre liegt die Ozonschicht?",
-              "antwort": "In der Stratosphäre"
+              "antwort": "In der Stratosphäre",
+              "falsch": [
+                "In der Troposphäre",
+                "In der Mesosphäre",
+                "In der Thermosphäre"
+              ]
             }
           ]
         }
@@ -1647,6 +2302,11 @@
               "typ": "karteikarte",
               "frage": "Was kennzeichnet einen antiproportionalen Zusammenhang?",
               "antwort": "Das Produkt beider Größen bleibt gleich",
+              "falsch": [
+                "Der Quotient beider Größen bleibt gleich",
+                "Die Summe beider Größen bleibt gleich",
+                "Die Differenz beider Größen bleibt gleich"
+              ],
               "erklaerung": "Doppelt so viele Arbeiter brauchen nur halb so viele Tage."
             },
             {
@@ -1654,6 +2314,11 @@
               "typ": "karteikarte",
               "frage": "Was gibt der Nenner eines Bruchs an?",
               "antwort": "In wie viele gleiche Teile das Ganze geteilt ist",
+              "falsch": [
+                "Wie viele der gleichen Teile genommen werden",
+                "Wie oft der Bruch gekürzt werden kann",
+                "Wie viele Ganze im Bruch enthalten sind"
+              ],
               "erklaerung": "Merkhilfe: Der Nenner „nennt“ die Art der Teile, z. B. Viertel."
             },
             {
@@ -1669,6 +2334,11 @@
               "typ": "karteikarte",
               "frage": "Wie teilt man durch einen Bruch?",
               "antwort": "Man multipliziert mit dem Kehrwert",
+              "falsch": [
+                "Man multipliziert mit dem Bruch selbst",
+                "Man dividiert durch den Kehrwert",
+                "Man addiert den Kehrwert"
+              ],
               "erklaerung": "Beispiel: 6 : 1/2 = 6 · 2 = 12."
             },
             {
@@ -1684,6 +2354,11 @@
               "typ": "karteikarte",
               "frage": "Was ist der Median einer Datenreihe?",
               "antwort": "Der mittlere Wert der sortierten Reihe",
+              "falsch": [
+                "Der häufigste Wert der Reihe",
+                "Der Durchschnitt aller Werte",
+                "Die Differenz aus größtem und kleinstem Wert"
+              ],
               "erklaerung": "Bei gerader Anzahl nimmt man den Durchschnitt der beiden mittleren Werte."
             },
             {
@@ -1844,13 +2519,23 @@
               "id": "g7r1k1",
               "typ": "karteikarte",
               "frage": "Welche Wortart bezeichnet Lebewesen, Dinge und Begriffe und wird großgeschrieben?",
-              "antwort": "Nomen (Substantiv)"
+              "antwort": "Nomen (Substantiv)",
+              "falsch": [
+                "Artikel (Begleiter)",
+                "Präposition (Verhältniswort)",
+                "Pronomen (Fürwort)"
+              ]
             },
             {
               "id": "g7r1k2",
               "typ": "karteikarte",
               "frage": "Wie heißen die vier Fälle im Deutschen?",
               "antwort": "Nominativ, Genitiv, Dativ und Akkusativ",
+              "falsch": [
+                "Indikativ, Konjunktiv, Imperativ und Infinitiv",
+                "Subjekt, Prädikat, Objekt und Attribut",
+                "Positiv, Komparativ, Superlativ und Elativ"
+              ],
               "erklaerung": "Merkhilfe für die Fragen: Wer – Wessen – Wem – Wen."
             },
             {
@@ -1858,25 +2543,45 @@
               "typ": "karteikarte",
               "frage": "Nach welchem Fall fragt man mit „Wem?“?",
               "antwort": "Dativ",
+              "falsch": [
+                "Akkusativ",
+                "Nominativ",
+                "Vokativ"
+              ],
               "erklaerung": "„Ich gebe dem Hund (wem?) einen Knochen.“"
             },
             {
               "id": "g7r1k4",
               "typ": "karteikarte",
               "frage": "Welche Wortart beschreibt Eigenschaften wie „schnell“ oder „rot“?",
-              "antwort": "Adjektiv"
+              "antwort": "Adjektiv",
+              "falsch": [
+                "Pronomen",
+                "Präposition",
+                "Artikel"
+              ]
             },
             {
               "id": "g7r1k5",
               "typ": "karteikarte",
               "frage": "Welche Wortart drückt Tätigkeiten, Vorgänge oder Zustände aus?",
-              "antwort": "Verb"
+              "antwort": "Verb",
+              "falsch": [
+                "Pronomen",
+                "Artikel",
+                "Interjektion"
+              ]
             },
             {
               "id": "g7r1k6",
               "typ": "karteikarte",
               "frage": "Welche Zeitform ist „ich war gegangen“?",
               "antwort": "Plusquamperfekt",
+              "falsch": [
+                "Perfekt",
+                "Präteritum",
+                "Futur II"
+              ],
               "erklaerung": "Es heißt auch Vorvergangenheit – etwas geschah vor etwas anderem Vergangenen."
             },
             {
@@ -1884,19 +2589,34 @@
               "typ": "karteikarte",
               "frage": "Welche Wortart ist „dass“ mit Doppel-s?",
               "antwort": "Konjunktion",
+              "falsch": [
+                "Relativpronomen",
+                "Artikel",
+                "Präposition"
+              ],
               "erklaerung": "„dass“ leitet einen Nebensatz ein. Test: Passt „dieses“ oder „welches“, schreibt man „das“."
             },
             {
               "id": "g7r1k8",
               "typ": "karteikarte",
               "frage": "Welches Satzglied erfragt man mit „Wer oder was?“?",
-              "antwort": "Subjekt"
+              "antwort": "Subjekt",
+              "falsch": [
+                "Prädikat",
+                "Akkusativobjekt",
+                "Dativobjekt"
+              ]
             },
             {
               "id": "g7r1k9",
               "typ": "karteikarte",
               "frage": "Welchen Fall verlangt die Präposition „wegen“ in der Standardsprache?",
               "antwort": "Genitiv",
+              "falsch": [
+                "Akkusativ",
+                "Nominativ",
+                "Vokativ"
+              ],
               "erklaerung": "„wegen des Regens“ – „wegen dem Regen“ ist umgangssprachlich."
             }
           ]
@@ -1928,32 +2648,57 @@
               "typ": "karteikarte",
               "frage": "Wer schrieb „Faust“?",
               "antwort": "Johann Wolfgang von Goethe",
+              "falsch": [
+                "Theodor Fontane",
+                "Heinrich von Kleist",
+                "E. T. A. Hoffmann"
+              ],
               "erklaerung": "Bekanntes Zitat: „Da steh ich nun, ich armer Tor, und bin so klug als wie zuvor.“"
             },
             {
               "id": "g7r2k2",
               "typ": "karteikarte",
               "frage": "Wer schrieb die Dramen „Die Räuber“ und „Wilhelm Tell“?",
-              "antwort": "Friedrich Schiller"
+              "antwort": "Friedrich Schiller",
+              "falsch": [
+                "Gotthold Ephraim Lessing",
+                "Heinrich von Kleist",
+                "Georg Büchner"
+              ]
             },
             {
               "id": "g7r2k3",
               "typ": "karteikarte",
               "frage": "Wer schrieb „Romeo und Julia“ und „Hamlet“?",
               "antwort": "William Shakespeare",
+              "falsch": [
+                "Christopher Marlowe",
+                "Ben Jonson",
+                "Charles Dickens"
+              ],
               "erklaerung": "„Sein oder Nichtsein, das ist hier die Frage“ stammt aus „Hamlet“."
             },
             {
               "id": "g7r2k4",
               "typ": "karteikarte",
               "frage": "Wer schrieb „Die Verwandlung“, in der Gregor Samsa als Ungeziefer erwacht?",
-              "antwort": "Franz Kafka"
+              "antwort": "Franz Kafka",
+              "falsch": [
+                "Hermann Hesse",
+                "Stefan Zweig",
+                "Robert Musil"
+              ]
             },
             {
               "id": "g7r2k5",
               "typ": "karteikarte",
               "frage": "Wer schrieb den Roman „Buddenbrooks“?",
               "antwort": "Thomas Mann",
+              "falsch": [
+                "Heinrich Mann",
+                "Günter Grass",
+                "Theodor Fontane"
+              ],
               "erklaerung": "Vor allem dafür erhielt er 1929 den Literaturnobelpreis."
             },
             {
@@ -1961,26 +2706,46 @@
               "typ": "karteikarte",
               "frage": "Wer schrieb „Don Quijote“?",
               "antwort": "Miguel de Cervantes",
+              "falsch": [
+                "Lope de Vega",
+                "Federico García Lorca",
+                "Gabriel García Márquez"
+              ],
               "erklaerung": "Der Ritter kämpft dort gegen Windmühlen, die er für Riesen hält."
             },
             {
               "id": "g7r2k7",
               "typ": "karteikarte",
               "frage": "Wer schrieb den Roman „Krieg und Frieden“?",
-              "antwort": "Leo Tolstoi"
+              "antwort": "Leo Tolstoi",
+              "falsch": [
+                "Fjodor Dostojewski",
+                "Anton Tschechow",
+                "Alexander Puschkin"
+              ]
             },
             {
               "id": "g7r2k8",
               "typ": "karteikarte",
               "frage": "Wer schrieb den Roman „1984“ über einen Überwachungsstaat?",
               "antwort": "George Orwell",
+              "falsch": [
+                "Aldous Huxley",
+                "Ray Bradbury",
+                "H. G. Wells"
+              ],
               "erklaerung": "Aus dem Roman stammt der Satz „Big Brother is watching you“ („Der Große Bruder sieht dich“)."
             },
             {
               "id": "g7r2k9",
               "typ": "karteikarte",
               "frage": "Wer verfasste die „Göttliche Komödie“?",
-              "antwort": "Dante Alighieri"
+              "antwort": "Dante Alighieri",
+              "falsch": [
+                "Giovanni Boccaccio",
+                "Francesco Petrarca",
+                "Niccolò Machiavelli"
+              ]
             }
           ]
         },
@@ -2015,44 +2780,79 @@
               "typ": "karteikarte",
               "frage": "Welches Stilmittel überträgt ein Bild ohne „wie“, z. B. „Er ist ein Fels in der Brandung“?",
               "antwort": "Metapher",
+              "falsch": [
+                "Ironie",
+                "Euphemismus",
+                "Oxymoron"
+              ],
               "erklaerung": "Mit „wie“ wäre es ein Vergleich."
             },
             {
               "id": "g7r3k2",
               "typ": "karteikarte",
               "frage": "Wie heißt das Stilmittel in „stark wie ein Bär“?",
-              "antwort": "Vergleich"
+              "antwort": "Vergleich",
+              "falsch": [
+                "Anapher",
+                "Oxymoron",
+                "Euphemismus"
+              ]
             },
             {
               "id": "g7r3k3",
               "typ": "karteikarte",
               "frage": "Wie heißt das Stilmittel, bei dem Dinge menschliche Eigenschaften bekommen, z. B. „Die Sonne lacht“?",
-              "antwort": "Personifikation"
+              "antwort": "Personifikation",
+              "falsch": [
+                "Lautmalerei",
+                "Ellipse",
+                "Anapher"
+              ]
             },
             {
               "id": "g7r3k4",
               "typ": "karteikarte",
               "frage": "Wie heißt die Wiederholung gleicher Anfangslaute, z. B. „Milch macht müde Männer munter“?",
               "antwort": "Alliteration",
+              "falsch": [
+                "Anapher",
+                "Assonanz",
+                "Lautmalerei"
+              ],
               "erklaerung": "Beliebt in Werbung und Markennamen, weil es sich gut einprägt."
             },
             {
               "id": "g7r3k5",
               "typ": "karteikarte",
               "frage": "Wie nennt man eine starke Übertreibung wie „Ich habe es dir schon tausendmal gesagt“?",
-              "antwort": "Hyperbel"
+              "antwort": "Hyperbel",
+              "falsch": [
+                "Litotes",
+                "Euphemismus",
+                "Ironie"
+              ]
             },
             {
               "id": "g7r3k6",
               "typ": "karteikarte",
               "frage": "Was bedeutet „jemandem einen Bären aufbinden“?",
-              "antwort": "Jemandem etwas Unwahres weismachen"
+              "antwort": "Jemandem etwas Unwahres weismachen",
+              "falsch": [
+                "Jemandem eine schwere Aufgabe aufbürden",
+                "Jemandem Angst einjagen",
+                "Jemandem ein teures Geschenk machen"
+              ]
             },
             {
               "id": "g7r3k7",
               "typ": "karteikarte",
               "frage": "Was bedeutet „etwas auf die lange Bank schieben“?",
               "antwort": "Etwas hinauszögern",
+              "falsch": [
+                "Etwas sofort erledigen",
+                "Etwas jemand anderem überlassen",
+                "Etwas endgültig aufgeben"
+              ],
               "erklaerung": "Das Gegenteil: etwas sofort anpacken."
             },
             {
@@ -2060,13 +2860,23 @@
               "typ": "karteikarte",
               "frage": "Aus welcher Sprache stammt das Wort „Roboter“?",
               "antwort": "Tschechisch",
+              "falsch": [
+                "Russisch",
+                "Polnisch",
+                "Griechisch"
+              ],
               "erklaerung": "„robota“ bedeutet Fron- oder Zwangsarbeit; bekannt wurde das Wort durch Karel Čapeks Theaterstück „R.U.R.“."
             },
             {
               "id": "g7r3k9",
               "typ": "karteikarte",
               "frage": "Welches deutsche Wort, geprägt von Friedrich Fröbel, wurde ins Englische übernommen?",
-              "antwort": "Kindergarten"
+              "antwort": "Kindergarten",
+              "falsch": [
+                "Rucksack",
+                "Zeitgeist",
+                "Wanderlust"
+              ]
             }
           ]
         }
@@ -2115,6 +2925,11 @@
               "typ": "karteikarte",
               "frage": "Wer malte die „Mona Lisa“?",
               "antwort": "Leonardo da Vinci",
+              "falsch": [
+                "Raffael",
+                "Tizian",
+                "Sandro Botticelli"
+              ],
               "erklaerung": "Das Bild hängt heute im Louvre in Paris."
             },
             {
@@ -2122,38 +2937,68 @@
               "typ": "karteikarte",
               "frage": "Wer bemalte die Decke der Sixtinischen Kapelle im Vatikan?",
               "antwort": "Michelangelo",
+              "falsch": [
+                "Raffael",
+                "Tizian",
+                "Caravaggio"
+              ],
               "erklaerung": "Michelangelo verstand sich vor allem als Bildhauer – und schuf trotzdem eines der berühmtesten Fresken der Welt."
             },
             {
               "id": "g8r1k3",
               "typ": "karteikarte",
               "frage": "Welcher Nürnberger Künstler malte den „Feldhasen“?",
-              "antwort": "Albrecht Dürer"
+              "antwort": "Albrecht Dürer",
+              "falsch": [
+                "Lucas Cranach der Ältere",
+                "Hans Holbein der Jüngere",
+                "Albrecht Altdorfer"
+              ]
             },
             {
               "id": "g8r1k4",
               "typ": "karteikarte",
               "frage": "Welche Epoche ist für Pracht und starke Hell-Dunkel-Kontraste wie bei Rembrandt bekannt?",
-              "antwort": "Der Barock"
+              "antwort": "Der Barock",
+              "falsch": [
+                "Die Renaissance",
+                "Die Romantik",
+                "Der Klassizismus"
+              ]
             },
             {
               "id": "g8r1k5",
               "typ": "karteikarte",
               "frage": "Welche Kunstrichtung ist nach einem Bild von Claude Monet benannt?",
               "antwort": "Der Impressionismus",
+              "falsch": [
+                "Der Expressionismus",
+                "Der Pointillismus",
+                "Der Fauvismus"
+              ],
               "erklaerung": "Das Bild heißt „Impression, soleil levant“ – ein Sonnenaufgang im Hafen von Le Havre."
             },
             {
               "id": "g8r1k6",
               "typ": "karteikarte",
               "frage": "Wer malte „Die Sternennacht“?",
-              "antwort": "Vincent van Gogh"
+              "antwort": "Vincent van Gogh",
+              "falsch": [
+                "Paul Gauguin",
+                "Claude Monet",
+                "Paul Cézanne"
+              ]
             },
             {
               "id": "g8r1k7",
               "typ": "karteikarte",
               "frage": "Welcher Maler begründete mit Georges Braque den Kubismus?",
               "antwort": "Pablo Picasso",
+              "falsch": [
+                "Henri Matisse",
+                "Marc Chagall",
+                "Joan Miró"
+              ],
               "erklaerung": "Kubismus: Gegenstände werden in geometrische Formen zerlegt und von mehreren Seiten zugleich gezeigt."
             },
             {
@@ -2161,6 +3006,11 @@
               "typ": "karteikarte",
               "frage": "Welche Kunstrichtung verbindet man vor allem mit Salvador Dalí?",
               "antwort": "Der Surrealismus",
+              "falsch": [
+                "Der Dadaismus",
+                "Der Expressionismus",
+                "Die Pop-Art"
+              ],
               "erklaerung": "Bekannt sind seine zerfließenden Uhren im Bild „Die Beständigkeit der Erinnerung“."
             }
           ]
@@ -2192,19 +3042,34 @@
               "typ": "karteikarte",
               "frage": "Wer malte „Das Mädchen mit dem Perlenohrring“?",
               "antwort": "Johannes Vermeer",
+              "falsch": [
+                "Rembrandt van Rijn",
+                "Frans Hals",
+                "Jan van Eyck"
+              ],
               "erklaerung": "Vermeer lebte und arbeitete in der niederländischen Stadt Delft."
             },
             {
               "id": "g8r2k2",
               "typ": "karteikarte",
               "frage": "Wer malte „Die Geburt der Venus“?",
-              "antwort": "Sandro Botticelli"
+              "antwort": "Sandro Botticelli",
+              "falsch": [
+                "Raffael",
+                "Tizian",
+                "Fra Angelico"
+              ]
             },
             {
               "id": "g8r2k3",
               "typ": "karteikarte",
               "frage": "Wer malte „Der Schrei“, ein Bild einer Figur, die sich die Hände an den Kopf hält?",
               "antwort": "Edvard Munch",
+              "falsch": [
+                "Vincent van Gogh",
+                "Egon Schiele",
+                "Ernst Ludwig Kirchner"
+              ],
               "erklaerung": "Munch war Norweger; vom „Schrei“ gibt es mehrere Fassungen."
             },
             {
@@ -2212,32 +3077,57 @@
               "typ": "karteikarte",
               "frage": "Welcher Pop-Art-Künstler wurde mit Bildern von Suppendosen berühmt?",
               "antwort": "Andy Warhol",
+              "falsch": [
+                "Roy Lichtenstein",
+                "Keith Haring",
+                "Jackson Pollock"
+              ],
               "erklaerung": "Er druckte seine Motive im Siebdruck oft vielfach nebeneinander – wie Massenware."
             },
             {
               "id": "g8r2k5",
               "typ": "karteikarte",
               "frage": "Wer schuf die Skulptur „Der Denker“?",
-              "antwort": "Auguste Rodin"
+              "antwort": "Auguste Rodin",
+              "falsch": [
+                "Camille Claudel",
+                "Aristide Maillol",
+                "Edgar Degas"
+              ]
             },
             {
               "id": "g8r2k6",
               "typ": "karteikarte",
               "frage": "Welcher Baustil prägt den Kölner Dom?",
               "antwort": "Die Gotik",
+              "falsch": [
+                "Die Romanik",
+                "Der Barock",
+                "Die Renaissance"
+              ],
               "erklaerung": "Merkhilfe: Spitzbögen und hohe, lichte Räume sind typisch gotisch."
             },
             {
               "id": "g8r2k7",
               "typ": "karteikarte",
               "frage": "Welcher Architekt entwarf die Sagrada Família in Barcelona?",
-              "antwort": "Antoni Gaudí"
+              "antwort": "Antoni Gaudí",
+              "falsch": [
+                "Le Corbusier",
+                "Oscar Niemeyer",
+                "Santiago Calatrava"
+              ]
             },
             {
               "id": "g8r2k8",
               "typ": "karteikarte",
               "frage": "Welche Kunstschule gründete Walter Gropius 1919 in Weimar?",
               "antwort": "Das Bauhaus",
+              "falsch": [
+                "Der Deutsche Werkbund",
+                "Die Wiener Werkstätte",
+                "Die Ulmer Hochschule für Gestaltung"
+              ],
               "erklaerung": "Das Bauhaus zog später nach Dessau und schließlich nach Berlin um."
             }
           ]
@@ -2268,52 +3158,92 @@
               "id": "g8r3k1",
               "typ": "karteikarte",
               "frage": "Wer komponierte die „Brandenburgischen Konzerte“?",
-              "antwort": "Johann Sebastian Bach"
+              "antwort": "Johann Sebastian Bach",
+              "falsch": [
+                "Georg Friedrich Händel",
+                "Georg Philipp Telemann",
+                "Joseph Haydn"
+              ]
             },
             {
               "id": "g8r3k2",
               "typ": "karteikarte",
               "frage": "Wer komponierte „Die vier Jahreszeiten“?",
               "antwort": "Antonio Vivaldi",
+              "falsch": [
+                "Arcangelo Corelli",
+                "Tomaso Albinoni",
+                "Giuseppe Verdi"
+              ],
               "erklaerung": "Jede Jahreszeit ist ein eigenes Violinkonzert."
             },
             {
               "id": "g8r3k3",
               "typ": "karteikarte",
               "frage": "Wer komponierte die Oper „Die Zauberflöte“?",
-              "antwort": "Wolfgang Amadeus Mozart"
+              "antwort": "Wolfgang Amadeus Mozart",
+              "falsch": [
+                "Joseph Haydn",
+                "Antonio Salieri",
+                "Carl Maria von Weber"
+              ]
             },
             {
               "id": "g8r3k4",
               "typ": "karteikarte",
               "frage": "Welcher Komponist vertonte in seiner 9. Sinfonie die „Ode an die Freude“?",
               "antwort": "Ludwig van Beethoven",
+              "falsch": [
+                "Franz Schubert",
+                "Johannes Brahms",
+                "Anton Bruckner"
+              ],
               "erklaerung": "Die Melodie ist heute die Hymne der Europäischen Union."
             },
             {
               "id": "g8r3k5",
               "typ": "karteikarte",
               "frage": "Wer komponierte den Opernzyklus „Der Ring des Nibelungen“?",
-              "antwort": "Richard Wagner"
+              "antwort": "Richard Wagner",
+              "falsch": [
+                "Giuseppe Verdi",
+                "Richard Strauss",
+                "Carl Maria von Weber"
+              ]
             },
             {
               "id": "g8r3k6",
               "typ": "karteikarte",
               "frage": "Welche Musikrichtung entstand um 1900 in New Orleans?",
-              "antwort": "Der Jazz"
+              "antwort": "Der Jazz",
+              "falsch": [
+                "Der Tango",
+                "Der Reggae",
+                "Der Rock ’n’ Roll"
+              ]
             },
             {
               "id": "g8r3k7",
               "typ": "karteikarte",
               "frage": "Wie heißt die Instrumentengruppe, zu der die Querflöte gehört?",
               "antwort": "Die Holzbläser",
+              "falsch": [
+                "Die Blechbläser",
+                "Die Streicher",
+                "Die Tasteninstrumente"
+              ],
               "erklaerung": "Entscheidend ist die Tonerzeugung, nicht das Material."
             },
             {
               "id": "g8r3k8",
               "typ": "karteikarte",
               "frage": "Welches ist das tiefste Streichinstrument im Orchester?",
-              "antwort": "Der Kontrabass"
+              "antwort": "Der Kontrabass",
+              "falsch": [
+                "Das Violoncello",
+                "Die Bratsche",
+                "Die Violine"
+              ]
             }
           ]
         }
@@ -2361,32 +3291,57 @@
               "id": "g9r1k1",
               "typ": "karteikarte",
               "frage": "Zu Ehren welches Gottes fanden die antiken Olympischen Spiele statt?",
-              "antwort": "Zeus"
+              "antwort": "Zeus",
+              "falsch": [
+                "Apollon",
+                "Poseidon",
+                "Ares"
+              ]
             },
             {
               "id": "g9r1k2",
               "typ": "karteikarte",
               "frage": "Wo wird das olympische Feuer entzündet?",
               "antwort": "Im antiken Olympia",
+              "falsch": [
+                "Auf dem Olymp",
+                "In Delphi",
+                "In Korinth"
+              ],
               "erklaerung": "Es wird mit einem Hohlspiegel und Sonnenlicht entfacht."
             },
             {
               "id": "g9r1k3",
               "typ": "karteikarte",
               "frage": "Wer gilt als Begründer der modernen Olympischen Spiele?",
-              "antwort": "Pierre de Coubertin"
+              "antwort": "Pierre de Coubertin",
+              "falsch": [
+                "Avery Brundage",
+                "Juan Antonio Samaranch",
+                "Carl Diem"
+              ]
             },
             {
               "id": "g9r1k4",
               "typ": "karteikarte",
               "frage": "In welcher Stadt fanden 1896 die ersten modernen Olympischen Spiele statt?",
-              "antwort": "In Athen"
+              "antwort": "In Athen",
+              "falsch": [
+                "In Paris",
+                "In London",
+                "In St. Louis"
+              ]
             },
             {
               "id": "g9r1k5",
               "typ": "karteikarte",
               "frage": "Was symbolisieren die fünf olympischen Ringe?",
               "antwort": "Die fünf Erdteile",
+              "falsch": [
+                "Die fünf Weltmeere",
+                "Die fünf Gründungsnationen",
+                "Die fünf olympischen Werte"
+              ],
               "erklaerung": "Die Ringe greifen ineinander – Symbol für die Verbindung der Kontinente."
             },
             {
@@ -2394,6 +3349,11 @@
               "typ": "karteikarte",
               "frage": "Welche Organisation vergibt die Olympischen Spiele?",
               "antwort": "Das IOC",
+              "falsch": [
+                "Die FIFA",
+                "Die UNESCO",
+                "Der Leichtathletik-Weltverband"
+              ],
               "erklaerung": "IOC = Internationales Olympisches Komitee, Sitz in Lausanne."
             },
             {
@@ -2401,19 +3361,34 @@
               "typ": "karteikarte",
               "frage": "Welcher legendäre Lauf gilt als Vorbild für den Marathon?",
               "antwort": "Ein Botenlauf nach Athen",
+              "falsch": [
+                "Ein Fackellauf nach Olympia",
+                "Ein Wettlauf auf den Olymp",
+                "Eine Verfolgungsjagd nach Troja"
+              ],
               "erklaerung": "Die heutige Distanz beträgt 42,195 Kilometer."
             },
             {
               "id": "g9r1k8",
               "typ": "karteikarte",
               "frage": "In welcher Stadt fanden die von einem Anschlag überschatteten Sommerspiele 1972 statt?",
-              "antwort": "In München"
+              "antwort": "In München",
+              "falsch": [
+                "In Berlin",
+                "In Mexiko-Stadt",
+                "In Montreal"
+              ]
             },
             {
               "id": "g9r1k9",
               "typ": "karteikarte",
               "frage": "Wie heißen die Spiele für Sportlerinnen und Sportler mit Behinderung, die kurz nach Olympia am selben Ort stattfinden?",
-              "antwort": "Die Paralympics"
+              "antwort": "Die Paralympics",
+              "falsch": [
+                "Die Special Olympics",
+                "Die Invictus Games",
+                "Die Deaflympics"
+              ]
             }
           ]
         },
@@ -2444,6 +3419,11 @@
               "typ": "karteikarte",
               "frage": "Was bedeutet im Fußball die Rote Karte?",
               "antwort": "Einen Platzverweis",
+              "falsch": [
+                "Eine Verwarnung",
+                "Eine Zeitstrafe",
+                "Einen Spielabbruch"
+              ],
               "erklaerung": "Die Mannschaft spielt danach mit einem Spieler weniger."
             },
             {
@@ -2451,45 +3431,80 @@
               "typ": "karteikarte",
               "frage": "Wie heißt es, wenn ein Spieler beim Abspiel in der gegnerischen Hälfte näher am Tor ist als Ball und vorletzter Gegner?",
               "antwort": "Abseits",
+              "falsch": [
+                "Vorteil",
+                "Handspiel",
+                "Sperren"
+              ],
               "erklaerung": "Entscheidend ist der Moment, in dem der Mitspieler den Ball spielt."
             },
             {
               "id": "g9r2k3",
               "typ": "karteikarte",
               "frage": "Welche Spielfortsetzung gibt es, wenn ein Verteidiger im eigenen Strafraum foult?",
-              "antwort": "Einen Elfmeter"
+              "antwort": "Einen Elfmeter",
+              "falsch": [
+                "Einen Eckstoß",
+                "Einen Einwurf",
+                "Einen Abstoß"
+              ]
             },
             {
               "id": "g9r2k4",
               "typ": "karteikarte",
               "frage": "Wie heißt im Tennis der Spielstand 40:40?",
               "antwort": "Einstand",
+              "falsch": [
+                "Vorteil",
+                "Satzball",
+                "Break"
+              ],
               "erklaerung": "Danach braucht man zwei Punkte in Folge zum Spielgewinn."
             },
             {
               "id": "g9r2k5",
               "typ": "karteikarte",
               "frage": "Was entscheidet im Tennis meist einen Satz beim Stand von 6:6?",
-              "antwort": "Der Tiebreak"
+              "antwort": "Der Tiebreak",
+              "falsch": [
+                "Der Münzwurf",
+                "Die Zahl der Asse",
+                "Das Los"
+              ]
             },
             {
               "id": "g9r2k6",
               "typ": "karteikarte",
               "frage": "Wie heißt im Basketball der Fehler, zu viele Schritte ohne Dribbeln zu machen?",
-              "antwort": "Schrittfehler"
+              "antwort": "Schrittfehler",
+              "falsch": [
+                "Doppeldribbling",
+                "Rückspiel",
+                "Offensivfoul"
+              ]
             },
             {
               "id": "g9r2k7",
               "typ": "karteikarte",
               "frage": "Wie heißt im Golf ein Loch, das mit einem Schlag unter Par gespielt wird?",
               "antwort": "Birdie",
+              "falsch": [
+                "Eagle",
+                "Bogey",
+                "Albatros"
+              ],
               "erklaerung": "Zwei unter Par heißt Eagle – die Vögel werden größer."
             },
             {
               "id": "g9r2k8",
               "typ": "karteikarte",
               "frage": "Welchen Mehrkampf bestreiten die Frauen bei Olympischen Spielen in der Leichtathletik?",
-              "antwort": "Siebenkampf"
+              "antwort": "Siebenkampf",
+              "falsch": [
+                "Zehnkampf",
+                "Achtkampf",
+                "Sechskampf"
+              ]
             }
           ]
         },
@@ -2520,6 +3535,11 @@
               "typ": "karteikarte",
               "frage": "Wie heißt die Energiegewinnung mit Sauerstoff bei langen, ruhigen Belastungen?",
               "antwort": "Aerob",
+              "falsch": [
+                "Anaerob",
+                "Laktazid",
+                "Alaktazid"
+              ],
               "erklaerung": "Energiegewinnung ohne Sauerstoff nennt man anaerob."
             },
             {
@@ -2527,32 +3547,57 @@
               "typ": "karteikarte",
               "frage": "Welcher Stoff entsteht bei sehr intensiver Belastung vermehrt im Muskel?",
               "antwort": "Laktat",
+              "falsch": [
+                "Glykogen",
+                "Insulin",
+                "Kollagen"
+              ],
               "erklaerung": "Muskelkater entsteht nach heutigem Wissen nicht durch Laktat, sondern durch winzige Verletzungen der Muskelfasern."
             },
             {
               "id": "g9r3k3",
               "typ": "karteikarte",
               "frage": "Welche Muskelfasern sind vor allem für Ausdauer zuständig?",
-              "antwort": "Langsame Typ-I-Fasern"
+              "antwort": "Langsame Typ-I-Fasern",
+              "falsch": [
+                "Schnelle Typ-II-Fasern",
+                "Glatte Muskelfasern",
+                "Langsame Typ-III-Fasern"
+              ]
             },
             {
               "id": "g9r3k4",
               "typ": "karteikarte",
               "frage": "Wie heißt der Effekt, dass der Körper sich nach Training über das Ausgangsniveau hinaus erholt?",
               "antwort": "Superkompensation",
+              "falsch": [
+                "Übertraining",
+                "Plateaueffekt",
+                "Muskelkater"
+              ],
               "erklaerung": "Deshalb sind Pausen genauso wichtig wie das Training selbst."
             },
             {
               "id": "g9r3k5",
               "typ": "karteikarte",
               "frage": "Welche motorische Grundfähigkeit verbessert man vor allem durch Dehnen?",
-              "antwort": "Beweglichkeit"
+              "antwort": "Beweglichkeit",
+              "falsch": [
+                "Ausdauer",
+                "Kraft",
+                "Schnelligkeit"
+              ]
             },
             {
               "id": "g9r3k6",
               "typ": "karteikarte",
               "frage": "Welcher Muskel ist der Gegenspieler des Bizeps?",
               "antwort": "Der Trizeps",
+              "falsch": [
+                "Der Deltamuskel",
+                "Der große Brustmuskel",
+                "Der breite Rückenmuskel"
+              ],
               "erklaerung": "Der Bizeps beugt den Arm, der Trizeps streckt ihn."
             },
             {
@@ -2619,6 +3664,11 @@
               "typ": "karteikarte",
               "frage": "Wie heißt die Verfassung der Bundesrepublik Deutschland?",
               "antwort": "Das Grundgesetz",
+              "falsch": [
+                "Das Bürgerliche Gesetzbuch",
+                "Die Weimarer Reichsverfassung",
+                "Das Strafgesetzbuch"
+              ],
               "erklaerung": "Es wurde am 23. Mai 1949 verkündet."
             },
             {
@@ -2626,6 +3676,11 @@
               "typ": "karteikarte",
               "frage": "Wie heißt das Prinzip, dass Bund und Länder eigene Zuständigkeiten haben?",
               "antwort": "Föderalismus",
+              "falsch": [
+                "Zentralismus",
+                "Parlamentarismus",
+                "Pluralismus"
+              ],
               "erklaerung": "Schule und Polizei sind zum Beispiel vor allem Ländersache."
             },
             {
@@ -2633,44 +3688,79 @@
               "typ": "karteikarte",
               "frage": "Welches Gericht wacht über die Einhaltung des Grundgesetzes?",
               "antwort": "Das Bundesverfassungsgericht",
+              "falsch": [
+                "Der Bundesgerichtshof",
+                "Das Bundesverwaltungsgericht",
+                "Der Europäische Gerichtshof"
+              ],
               "erklaerung": "Sein Sitz ist Karlsruhe."
             },
             {
               "id": "g10r1k4",
               "typ": "karteikarte",
               "frage": "Wer wählt den Bundeskanzler oder die Bundeskanzlerin?",
-              "antwort": "Der Bundestag"
+              "antwort": "Der Bundestag",
+              "falsch": [
+                "Das Volk direkt",
+                "Der Bundespräsident",
+                "Die Ministerpräsidentenkonferenz"
+              ]
             },
             {
               "id": "g10r1k5",
               "typ": "karteikarte",
               "frage": "Über welches Organ wirken die Länder an der Gesetzgebung des Bundes mit?",
-              "antwort": "Der Bundesrat"
+              "antwort": "Der Bundesrat",
+              "falsch": [
+                "Die Landtage",
+                "Die Ministerpräsidentenkonferenz",
+                "Der Ältestenrat"
+              ]
             },
             {
               "id": "g10r1k6",
               "typ": "karteikarte",
               "frage": "Wer wählt den Bundespräsidenten oder die Bundespräsidentin?",
               "antwort": "Die Bundesversammlung",
+              "falsch": [
+                "Das Volk direkt",
+                "Die Bundesregierung",
+                "Die Ministerpräsidentenkonferenz"
+              ],
               "erklaerung": "Sie besteht aus allen Bundestagsabgeordneten und ebenso vielen Vertretern der Länder."
             },
             {
               "id": "g10r1k7",
               "typ": "karteikarte",
               "frage": "Welche Stimme entscheidet bei der Bundestagswahl über die Sitzverteilung der Parteien?",
-              "antwort": "Die Zweitstimme"
+              "antwort": "Die Zweitstimme",
+              "falsch": [
+                "Die Erststimme",
+                "Die Ersatzstimme",
+                "Die Länderstimme"
+              ]
             },
             {
               "id": "g10r1k8",
               "typ": "karteikarte",
               "frage": "Welche Hürde muss eine Partei in der Regel für den Einzug in den Bundestag nehmen?",
-              "antwort": "Die Fünf-Prozent-Hürde"
+              "antwort": "Die Fünf-Prozent-Hürde",
+              "falsch": [
+                "Die Drei-Prozent-Hürde",
+                "Die Sieben-Prozent-Hürde",
+                "Die Zehn-Prozent-Hürde"
+              ]
             },
             {
               "id": "g10r1k9",
               "typ": "karteikarte",
               "frage": "Wie heißt die Abwahl des Kanzlers oder der Kanzlerin durch gleichzeitige Wahl eines Nachfolgers?",
               "antwort": "Konstruktives Misstrauensvotum",
+              "falsch": [
+                "Vertrauensfrage",
+                "Amtsenthebungsverfahren",
+                "Destruktives Misstrauensvotum"
+              ],
               "erklaerung": "Es soll Phasen ohne handlungsfähige Regierung verhindern."
             }
           ]
@@ -2702,44 +3792,79 @@
               "typ": "karteikarte",
               "frage": "Welche Verträge von 1957 gelten als Grundstein der heutigen EU?",
               "antwort": "Die Römischen Verträge",
+              "falsch": [
+                "Die Pariser Verträge",
+                "Die Brüsseler Verträge",
+                "Die Verträge von Locarno"
+              ],
               "erklaerung": "Gründungsmitglieder: Deutschland, Frankreich, Italien und die drei Benelux-Staaten."
             },
             {
               "id": "g10r2k2",
               "typ": "karteikarte",
               "frage": "Welcher 1992 unterzeichnete Vertrag schuf die Europäische Union?",
-              "antwort": "Der Vertrag von Maastricht"
+              "antwort": "Der Vertrag von Maastricht",
+              "falsch": [
+                "Der Vertrag von Nizza",
+                "Der Vertrag von Amsterdam",
+                "Der Élysée-Vertrag"
+              ]
             },
             {
               "id": "g10r2k3",
               "typ": "karteikarte",
               "frage": "Welches Abkommen schaffte Kontrollen an vielen innereuropäischen Grenzen ab?",
               "antwort": "Das Schengener Abkommen",
+              "falsch": [
+                "Das Dubliner Übereinkommen",
+                "Das Pariser Klimaabkommen",
+                "Das Abkommen von Bretton Woods"
+              ],
               "erklaerung": "Schengen ist ein kleiner Ort in Luxemburg."
             },
             {
               "id": "g10r2k4",
               "typ": "karteikarte",
               "frage": "Welches EU-Organ wird direkt von den Bürgerinnen und Bürgern gewählt?",
-              "antwort": "Das Europäische Parlament"
+              "antwort": "Das Europäische Parlament",
+              "falsch": [
+                "Der Europäische Rat",
+                "Der Rat der EU",
+                "Der Europäische Gerichtshof"
+              ]
             },
             {
               "id": "g10r2k5",
               "typ": "karteikarte",
               "frage": "Welches EU-Organ schlägt Gesetze vor und gilt als „Hüterin der Verträge“?",
-              "antwort": "Die Europäische Kommission"
+              "antwort": "Die Europäische Kommission",
+              "falsch": [
+                "Der Europäische Rat",
+                "Der Rat der EU",
+                "Der Europäische Rechnungshof"
+              ]
             },
             {
               "id": "g10r2k6",
               "typ": "karteikarte",
               "frage": "In welcher Stadt hat die Europäische Zentralbank ihren Sitz?",
-              "antwort": "In Frankfurt am Main"
+              "antwort": "In Frankfurt am Main",
+              "falsch": [
+                "In Brüssel",
+                "In Luxemburg",
+                "In Straßburg"
+              ]
             },
             {
               "id": "g10r2k7",
               "typ": "karteikarte",
               "frage": "Wo hat die UNO ihren Hauptsitz?",
               "antwort": "In New York",
+              "falsch": [
+                "In Genf",
+                "In Wien",
+                "In Washington"
+              ],
               "erklaerung": "Gegründet wurde die UNO 1945, nach dem Zweiten Weltkrieg."
             },
             {
@@ -2747,6 +3872,11 @@
               "typ": "karteikarte",
               "frage": "Welches UN-Gremium fasst verbindliche Beschlüsse zu Frieden und Sicherheit?",
               "antwort": "Der UN-Sicherheitsrat",
+              "falsch": [
+                "Die UN-Generalversammlung",
+                "Der UN-Menschenrechtsrat",
+                "Der UN-Wirtschafts- und Sozialrat"
+              ],
               "erklaerung": "Jedes der fünf ständigen Mitglieder kann Beschlüsse mit seinem Veto blockieren."
             },
             {
@@ -2754,6 +3884,11 @@
               "typ": "karteikarte",
               "frage": "Welches 1949 gegründete Bündnis verpflichtet seine Mitglieder zu gegenseitigem Beistand?",
               "antwort": "Die NATO",
+              "falsch": [
+                "Der Warschauer Pakt",
+                "Die OSZE",
+                "Der Europarat"
+              ],
               "erklaerung": "Merkhilfe: Artikel 5 – ein Angriff auf einen ist ein Angriff auf alle."
             }
           ]
@@ -2785,6 +3920,11 @@
               "typ": "karteikarte",
               "frage": "Was ist laut Artikel 1 des Grundgesetzes unantastbar?",
               "antwort": "Die Würde des Menschen",
+              "falsch": [
+                "Das Eigentum",
+                "Die Würde des Staates",
+                "Das Recht auf Arbeit"
+              ],
               "erklaerung": "Der Satz eröffnet das Grundgesetz; alle staatliche Gewalt muss die Menschenwürde achten und schützen."
             },
             {
@@ -2792,6 +3932,11 @@
               "typ": "karteikarte",
               "frage": "Welches Grundrecht erlaubt, die eigene Ansicht in Wort, Schrift und Bild zu äußern?",
               "antwort": "Die Meinungsfreiheit",
+              "falsch": [
+                "Die Versammlungsfreiheit",
+                "Die Glaubensfreiheit",
+                "Die Freizügigkeit"
+              ],
               "erklaerung": "Sie steht in Artikel 5 des Grundgesetzes."
             },
             {
@@ -2799,45 +3944,80 @@
               "typ": "karteikarte",
               "frage": "Wie heißt die Wirtschaftsordnung Deutschlands?",
               "antwort": "Soziale Marktwirtschaft",
+              "falsch": [
+                "Freie Marktwirtschaft",
+                "Planwirtschaft",
+                "Merkantilismus"
+              ],
               "erklaerung": "Sie ist eng mit Wirtschaftsminister Ludwig Erhard verbunden."
             },
             {
               "id": "g10r3k4",
               "typ": "karteikarte",
               "frage": "Welche zwei Größen bestimmen in einer Marktwirtschaft die Preise?",
-              "antwort": "Angebot und Nachfrage"
+              "antwort": "Angebot und Nachfrage",
+              "falsch": [
+                "Regierung und Parlament",
+                "Zentralbank und Banken",
+                "Gewerkschaften und Arbeitgeberverbände"
+              ]
             },
             {
               "id": "g10r3k5",
               "typ": "karteikarte",
               "frage": "Wie nennt man einen dauerhaften Anstieg des allgemeinen Preisniveaus?",
               "antwort": "Inflation",
+              "falsch": [
+                "Deflation",
+                "Rezession",
+                "Hausse"
+              ],
               "erklaerung": "Bei Inflation kann man sich für dasselbe Geld weniger kaufen."
             },
             {
               "id": "g10r3k6",
               "typ": "karteikarte",
               "frage": "Wie heißt der Wert aller in einem Jahr im Land hergestellten Waren und Dienstleistungen?",
-              "antwort": "Bruttoinlandsprodukt (BIP)"
+              "antwort": "Bruttoinlandsprodukt (BIP)",
+              "falsch": [
+                "Bruttonationaleinkommen (BNE)",
+                "Verbraucherpreisindex (VPI)",
+                "Leistungsbilanz"
+              ]
             },
             {
               "id": "g10r3k7",
               "typ": "karteikarte",
               "frage": "Welcher Reichskanzler führte in den 1880er-Jahren die ersten Sozialversicherungen ein?",
               "antwort": "Otto von Bismarck",
+              "falsch": [
+                "Leo von Caprivi",
+                "Bernhard von Bülow",
+                "Theobald von Bethmann Hollweg"
+              ],
               "erklaerung": "Den Anfang machte 1883 die Krankenversicherung."
             },
             {
               "id": "g10r3k8",
               "typ": "karteikarte",
               "frage": "Welche Säule der Sozialversicherung kam 1995 als jüngste hinzu?",
-              "antwort": "Die Pflegeversicherung"
+              "antwort": "Die Pflegeversicherung",
+              "falsch": [
+                "Die Arbeitslosenversicherung",
+                "Die Unfallversicherung",
+                "Die Rentenversicherung"
+              ]
             },
             {
               "id": "g10r3k9",
               "typ": "karteikarte",
               "frage": "Wie heißt das Verfahren, bei dem heutige Beiträge die heutigen Renten bezahlen?",
               "antwort": "Umlageverfahren",
+              "falsch": [
+                "Kapitaldeckungsverfahren",
+                "Ansparverfahren",
+                "Rücklageverfahren"
+              ],
               "erklaerung": "Man spricht auch vom Generationenvertrag."
             }
           ]

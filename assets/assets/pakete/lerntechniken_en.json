@@ -126,31 +126,56 @@
               "id": "g1r1k1",
               "typ": "karteikarte",
               "frage": "Who first described the forgetting curve?",
-              "antwort": "Hermann Ebbinghaus (1885)."
+              "antwort": "Hermann Ebbinghaus (1885).",
+              "falsch": [
+                "Sigmund Freud (1900).",
+                "Ivan Pavlov (1897).",
+                "Wilhelm Wundt (1879)."
+              ]
             },
             {
               "id": "g1r1k2",
               "typ": "karteikarte",
               "frage": "According to the forgetting curve, when do we forget the most?",
-              "antwort": "Shortly after learning."
+              "antwort": "Shortly after learning.",
+              "falsch": [
+                "Only after a few weeks.",
+                "Evenly over the whole time.",
+                "Just before the exam."
+              ]
             },
             {
               "id": "g1r1k3",
               "typ": "karteikarte",
               "frage": "What does a successful review do?",
-              "antwort": "The memory becomes more stable and lasts longer."
+              "antwort": "The memory becomes more stable and lasts longer.",
+              "falsch": [
+                "The memory becomes weaker and fades faster.",
+                "The memory stays exactly as stable as before.",
+                "The memory gets briefly stronger but then fades faster."
+              ]
             },
             {
               "id": "g1r1k4",
               "typ": "lueckentext",
               "frage": "Without review, most of what you learned is forgotten within a few ___.",
-              "antwort": "days"
+              "antwort": "days",
+              "falsch": [
+                "seconds",
+                "minutes",
+                "moments"
+              ]
             },
             {
               "id": "g1r1k5",
               "typ": "karteikarte",
               "frage": "Why can the intervals between reviews grow?",
-              "antwort": "Because each review strengthens the memory, so it lasts longer."
+              "antwort": "Because each review strengthens the memory, so it lasts longer.",
+              "falsch": [
+                "Because the forgetting curve gets steeper with each review.",
+                "Because after the first review you keep the material permanently anyway.",
+                "Because longer intervals only save time and don't affect memory."
+              ]
             }
           ]
         },
@@ -176,31 +201,56 @@
               "id": "g1r2k1",
               "typ": "karteikarte",
               "frage": "What does spaced repetition mean?",
-              "antwort": "Reviewing material at growing intervals."
+              "antwort": "Reviewing material at growing intervals.",
+              "falsch": [
+                "Reviewing material at shrinking intervals.",
+                "Reviewing material several times in a row.",
+                "Learning material only once, but very thoroughly."
+              ]
             },
             {
               "id": "g1r2k2",
               "typ": "karteikarte",
               "frage": "Name a typical review pattern.",
-              "antwort": "For example after 1, 3, 7 and 16 days."
+              "antwort": "For example after 1, 3, 7 and 16 days.",
+              "falsch": [
+                "For example after 16, 7, 3 and 1 days.",
+                "For example five times on the same evening.",
+                "For example only once, the day before the exam."
+              ]
             },
             {
               "id": "g1r2k3",
               "typ": "karteikarte",
               "frage": "Which algorithm does Lerndord use for planning?",
-              "antwort": "FSRS."
+              "antwort": "FSRS.",
+              "falsch": [
+                "SM-2.",
+                "Leitner system.",
+                "HLR."
+              ]
             },
             {
               "id": "g1r2k4",
               "typ": "karteikarte",
               "frage": "When does a card you rated “sure” come back?",
-              "antwort": "Only later, the interval grows."
+              "antwort": "Only later, the interval grows.",
+              "falsch": [
+                "Right away again, the interval stays the same.",
+                "Sooner than before, the interval shrinks.",
+                "Never again, the card is deleted."
+              ]
             },
             {
               "id": "g1r2k5",
               "typ": "karteikarte",
               "frage": "Why is cramming the night before worse than spaced learning?",
-              "antwort": "The knowledge isn't consolidated and is quickly gone after the exam."
+              "antwort": "The knowledge isn't consolidated and is quickly gone after the exam.",
+              "falsch": [
+                "The knowledge gets so firmly fixed that it can no longer be changed.",
+                "The brain basically can't store new information in the evening.",
+                "You learn too little material at once to retain it."
+              ]
             },
             {
               "id": "g1r2k6",
@@ -256,61 +306,111 @@
               "id": "g2r1k1",
               "typ": "karteikarte",
               "frage": "What is active recall?",
-              "antwort": "Actively retrieving knowledge from memory instead of just reading it."
+              "antwort": "Actively retrieving knowledge from memory instead of just reading it.",
+              "falsch": [
+                "Reading knowledge several times carefully and highlighting it.",
+                "Listening to knowledge passively instead of reading it yourself.",
+                "Skimming knowledge as fast as possible instead of testing yourself."
+              ]
             },
             {
               "id": "g2r1k2",
               "typ": "karteikarte",
               "frage": "What is the effect called that quizzing works better than reading?",
-              "antwort": "The testing effect."
+              "antwort": "The testing effect.",
+              "falsch": [
+                "The primacy effect.",
+                "The Zeigarnik effect.",
+                "The placebo effect."
+              ]
             },
             {
               "id": "g2r1k3",
               "typ": "karteikarte",
               "frage": "What should you do before flipping a flashcard?",
-              "antwort": "Form the answer yourself, in your head or on paper."
+              "antwort": "Form the answer yourself, in your head or on paper.",
+              "falsch": [
+                "Flip it right away so you don't waste time.",
+                "Read the question aloud several times, then flip it.",
+                "Shuffle the cards and draw the next one."
+              ]
             },
             {
               "id": "g2r1k4",
               "typ": "karteikarte",
               "frage": "Why are mistakes useful when quizzing yourself?",
-              "antwort": "They show exactly what's still missing."
+              "antwort": "They show exactly what's still missing.",
+              "falsch": [
+                "They show you've already mastered the material.",
+                "They make further reviews unnecessary.",
+                "They lower your expectations for the exam."
+              ]
             },
             {
               "id": "g2r1k5",
               "typ": "karteikarte",
               "frage": "What is the “illusion of knowing”?",
-              "antwort": "Mistaking familiarity from rereading for real ability."
+              "antwort": "Mistaking familiarity from rereading for real ability.",
+              "falsch": [
+                "Believing you've forgotten something you actually still know.",
+                "Quizzing feels harder but helps less than reading.",
+                "People who know a lot automatically think they know nothing."
+              ]
             },
             {
               "id": "g2r1k6",
               "typ": "lueckentext",
               "frage": "If you ___ knowledge from memory, you retain it better.",
-              "antwort": "retrieve"
+              "antwort": "retrieve",
+              "falsch": [
+                "erase",
+                "remove",
+                "delete"
+              ]
             },
             {
               "id": "g2r1k7",
               "typ": "karteikarte",
               "frage": "Name two ways to practice active recall.",
-              "antwort": "E.g. flashcards, practice exams, explaining to someone, the blank page."
+              "antwort": "E.g. flashcards, practice exams, explaining to someone, the blank page.",
+              "falsch": [
+                "E.g. highlighting text, copying summaries, rereading the script.",
+                "E.g. watching study videos, listening to podcasts, reading the solutions.",
+                "E.g. typing up notes, decorating notes with colours, copying model answers."
+              ]
             },
             {
               "id": "g2r1k8",
               "typ": "karteikarte",
               "frage": "What is the “blank page method”?",
-              "antwort": "Writing down all you know about a topic without notes, then comparing."
+              "antwort": "Writing down all you know about a topic without notes, then comparing.",
+              "falsch": [
+                "Copying important sentences from the book onto a blank sheet and highlighting them.",
+                "Taking a break before studying to clear your head.",
+                "Throwing away all notes and relearning the topic from the book."
+              ]
             },
             {
               "id": "g2r1k9",
               "typ": "karteikarte",
               "frage": "Why are practice exams good preparation?",
-              "antwort": "They train recall under exam-like conditions."
+              "antwort": "They train recall under exam-like conditions.",
+              "falsch": [
+                "They replace reviewing in the weeks before.",
+                "They show the exact questions of the real exam.",
+                "They train fast reading of textbook texts."
+              ]
             },
             {
               "id": "g2r1k10",
               "typ": "karteikarte",
               "frage": "When should you rate a card as “sure”?",
-              "antwort": "When you knew the full answer without hesitating."
+              "antwort": "When you knew the full answer without hesitating.",
+              "falsch": [
+                "When you partly knew the answer after thinking for a long time.",
+                "When the answer looked familiar once you flipped the card.",
+                "When you've seen the card before."
+              ]
             }
           ]
         }
@@ -358,43 +458,78 @@
               "id": "g3r1k1",
               "typ": "karteikarte",
               "frage": "Who developed the Pomodoro Technique?",
-              "antwort": "Francesco Cirillo."
+              "antwort": "Francesco Cirillo.",
+              "falsch": [
+                "David Allen.",
+                "Cal Newport.",
+                "Stephen Covey."
+              ]
             },
             {
               "id": "g3r1k2",
               "typ": "karteikarte",
               "frage": "How long is a short break after a pomodoro?",
-              "antwort": "About 5 minutes."
+              "antwort": "About 5 minutes.",
+              "falsch": [
+                "About 1 minute.",
+                "About 20 minutes.",
+                "About 45 minutes."
+              ]
             },
             {
               "id": "g3r1k3",
               "typ": "karteikarte",
               "frage": "After how many pomodoros comes a long break?",
-              "antwort": "After four."
+              "antwort": "After four.",
+              "falsch": [
+                "After two.",
+                "After six.",
+                "After ten."
+              ]
             },
             {
               "id": "g3r1k4",
               "typ": "karteikarte",
               "frage": "How long is the long break?",
-              "antwort": "About 15–30 minutes."
+              "antwort": "About 15–30 minutes.",
+              "falsch": [
+                "About 1–2 minutes.",
+                "About 60–90 minutes.",
+                "About 2–3 hours."
+              ]
             },
             {
               "id": "g3r1k5",
               "typ": "karteikarte",
               "frage": "What do you do with a distraction during a pomodoro?",
-              "antwort": "Jot it down and deal with it during the break."
+              "antwort": "Jot it down and deal with it during the break.",
+              "falsch": [
+                "Deal with it at once to get it out of your head.",
+                "Take the break early and deal with it right away.",
+                "Pause the timer and deal with it first."
+              ]
             },
             {
               "id": "g3r1k6",
               "typ": "karteikarte",
               "frage": "Why does Pomodoro help against procrastination?",
-              "antwort": "Short, fixed stages make it easier to get started."
+              "antwort": "Short, fixed stages make it easier to get started.",
+              "falsch": [
+                "Long stretches without breaks build up more pressure.",
+                "It lets you postpone tasks as you like.",
+                "Short stages make breaks unnecessary."
+              ]
             },
             {
               "id": "g3r1k7",
               "typ": "lueckentext",
               "frage": "A pomodoro lasts ___ minutes.",
-              "antwort": "25"
+              "antwort": "25",
+              "falsch": [
+                "15",
+                "45",
+                "60"
+              ]
             },
             {
               "id": "g3r1k8",
@@ -408,13 +543,23 @@
               "id": "g3r1k9",
               "typ": "karteikarte",
               "frage": "What should you avoid doing during the break?",
-              "antwort": "Scrolling on your phone – better get up, move, drink."
+              "antwort": "Scrolling on your phone – better get up, move, drink.",
+              "falsch": [
+                "Getting up and moving – better scroll on your phone.",
+                "Drinking a glass of water – better keep working.",
+                "Looking out of the window – better answer emails."
+              ]
             },
             {
               "id": "g3r1k10",
               "typ": "karteikarte",
               "frage": "What is Pomodoro especially good for?",
-              "antwort": "Tasks that are hard to focus on or easy to put off."
+              "antwort": "Tasks that are hard to focus on or easy to put off.",
+              "falsch": [
+                "Tasks you enjoy and do effortlessly anyway.",
+                "Long group discussions without a fixed structure.",
+                "Activities that must run for hours without interruption."
+              ]
             }
           ]
         }
@@ -458,61 +603,111 @@
               "id": "g4r1k1",
               "typ": "karteikarte",
               "frage": "Who is the Feynman Technique named after?",
-              "antwort": "The physicist Richard Feynman."
+              "antwort": "The physicist Richard Feynman.",
+              "falsch": [
+                "The physicist Albert Einstein.",
+                "The physicist Stephen Hawking.",
+                "The chemist Linus Pauling."
+              ]
             },
             {
               "id": "g4r1k2",
               "typ": "karteikarte",
               "frage": "What is the core of the Feynman Technique?",
-              "antwort": "Explaining a topic so simply that a child would understand it."
+              "antwort": "Explaining a topic so simply that a child would understand it.",
+              "falsch": [
+                "Explaining a topic in such detail that an expert would be impressed.",
+                "Reading a topic as often as possible until you know it by heart.",
+                "Defining a topic precisely using lots of technical terms."
+              ]
             },
             {
               "id": "g4r1k3",
               "typ": "karteikarte",
               "frage": "What do you do when you get stuck while explaining?",
-              "antwort": "Look it up in your notes and close the gap."
+              "antwort": "Look it up in your notes and close the gap.",
+              "falsch": [
+                "Skip that part and just keep explaining.",
+                "Cover the gap with technical terms.",
+                "Stop explaining because the topic is too hard."
+              ]
             },
             {
               "id": "g4r1k4",
               "typ": "karteikarte",
               "frage": "Why do technical terms hide knowledge gaps?",
-              "antwort": "You can use them without understanding the connections."
+              "antwort": "You can use them without understanding the connections.",
+              "falsch": [
+                "You forget them right away, which creates gaps.",
+                "Textbooks never explain them.",
+                "They automatically make every statement correct."
+              ]
             },
             {
               "id": "g4r1k5",
               "typ": "karteikarte",
               "frage": "What is the last step of the technique?",
-              "antwort": "Simplify the explanation and find examples or comparisons."
+              "antwort": "Simplify the explanation and find examples or comparisons.",
+              "falsch": [
+                "Add as many technical terms as possible to the explanation.",
+                "Choose the topic and write it down.",
+                "Memorise and copy out your notes."
+              ]
             },
             {
               "id": "g4r1k6",
               "typ": "lueckentext",
               "frage": "When ___, you notice right away where your own understanding ends.",
-              "antwort": "explaining"
+              "antwort": "explaining",
+              "falsch": [
+                "reading",
+                "highlighting",
+                "copying"
+              ]
             },
             {
               "id": "g4r1k7",
               "typ": "karteikarte",
               "frage": "Who can you explain the material to if nobody is around?",
-              "antwort": "An imaginary listener, a pet, or yourself out loud."
+              "antwort": "An imaginary listener, a pet, or yourself out loud.",
+              "falsch": [
+                "Nobody – the technique doesn't work without a listener.",
+                "Only a teacher who already knows the material.",
+                "Only an expert who corrects mistakes right away."
+              ]
             },
             {
               "id": "g4r1k8",
               "typ": "karteikarte",
               "frage": "How are the Feynman Technique and active recall connected?",
-              "antwort": "When explaining, you actively recall knowledge."
+              "antwort": "When explaining, you actively recall knowledge.",
+              "falsch": [
+                "Not at all, they rule each other out.",
+                "Active recall completely replaces explaining.",
+                "When explaining, you only read knowledge out passively."
+              ]
             },
             {
               "id": "g4r1k9",
               "typ": "karteikarte",
               "frage": "How do you recognize a good explanation?",
-              "antwort": "It uses simple words and includes an example."
+              "antwort": "It uses simple words and includes an example.",
+              "falsch": [
+                "It uses as many technical terms as possible and no examples.",
+                "It's as long as possible and covers every detail.",
+                "It sounds complicated and impresses listeners."
+              ]
             },
             {
               "id": "g4r1k10",
               "typ": "karteikarte",
               "frage": "What role do comparisons (analogies) play?",
-              "antwort": "They link new ideas to familiar ones and make them clear."
+              "antwort": "They link new ideas to familiar ones and make them clear.",
+              "falsch": [
+                "They replace actually understanding the topic.",
+                "They distract from the topic and should be avoided.",
+                "They're only for entertainment, not understanding."
+              ]
             }
           ]
         }
@@ -560,61 +755,111 @@
               "id": "g5r1k1",
               "typ": "karteikarte",
               "frage": "What goes in the middle of a mind map?",
-              "antwort": "The main topic."
+              "antwort": "The main topic.",
+              "falsch": [
+                "A sub-point.",
+                "The summary.",
+                "The list of sources."
+              ]
             },
             {
               "id": "g5r1k2",
               "typ": "karteikarte",
               "frage": "How many words belong on a branch?",
-              "antwort": "Ideally just one keyword."
+              "antwort": "Ideally just one keyword.",
+              "falsch": [
+                "Ideally a whole sentence.",
+                "Ideally a whole paragraph.",
+                "At least ten words."
+              ]
             },
             {
               "id": "g5r1k3",
               "typ": "karteikarte",
               "frage": "What do cross-links in a mind map show?",
-              "antwort": "Connections between different branches."
+              "antwort": "Connections between different branches.",
+              "falsch": [
+                "The order in which you have to learn.",
+                "How important each single branch is.",
+                "Differences within a single branch."
+              ]
             },
             {
               "id": "g5r1k4",
               "typ": "karteikarte",
               "frage": "Why do colors and small pictures help?",
-              "antwort": "They make content more memorable."
+              "antwort": "They make content more memorable.",
+              "falsch": [
+                "They replace later reviewing.",
+                "They only make content prettier, not more memorable.",
+                "They cut the time you need to draw it."
+              ]
             },
             {
               "id": "g5r1k5",
               "typ": "karteikarte",
               "frage": "What can a mind map not replace?",
-              "antwort": "Actively quizzing yourself on the knowledge."
+              "antwort": "Actively quizzing yourself on the knowledge.",
+              "falsch": [
+                "Collecting keywords.",
+                "An overview of a topic.",
+                "Organising ideas."
+              ]
             },
             {
               "id": "g5r1k6",
               "typ": "karteikarte",
               "frage": "How do you combine a mind map with active recall?",
-              "antwort": "Later, redraw the mind map from memory without a template."
+              "antwort": "Later, redraw the mind map from memory without a template.",
+              "falsch": [
+                "Copy the mind map several times with the original next to you.",
+                "Just look at the mind map and add colours.",
+                "Read the mind map aloud while looking at it."
+              ]
             },
             {
               "id": "g5r1k7",
               "typ": "lueckentext",
               "frage": "From the topic, ___ grow out and split further.",
-              "antwort": "main branches"
+              "antwort": "main branches",
+              "falsch": [
+                "cross-links",
+                "paragraphs",
+                "footnotes"
+              ]
             },
             {
               "id": "g5r1k8",
               "typ": "karteikarte",
               "frage": "When is a mind map especially useful?",
-              "antwort": "For an overview at the start and a summary at the end of a topic."
+              "antwort": "For an overview at the start and a summary at the end of a topic.",
+              "falsch": [
+                "For memorising long texts word for word.",
+                "For quizzing single facts under time pressure.",
+                "For replacing all other study methods."
+              ]
             },
             {
               "id": "g5r1k9",
               "typ": "karteikarte",
               "frage": "What is a downside of long sentences on branches?",
-              "antwort": "The mind map gets cluttered and the structure is lost."
+              "antwort": "The mind map gets cluttered and the structure is lost.",
+              "falsch": [
+                "The mind map then holds too little information.",
+                "The mind map gets too colourful and distracting.",
+                "You're then no longer allowed to use pictures."
+              ]
             },
             {
               "id": "g5r1k10",
               "typ": "karteikarte",
               "frage": "What does a mind map consist of?",
-              "antwort": "A topic, main branches and sub-branches with keywords."
+              "antwort": "A topic, main branches and sub-branches with keywords.",
+              "falsch": [
+                "A table with rows and columns.",
+                "Continuous text with headings.",
+                "A timeline with dates."
+              ]
             }
           ]
         }
@@ -666,61 +911,111 @@
               "id": "g6r1k1",
               "typ": "karteikarte",
               "frage": "Is a little nervousness before an exam harmful?",
-              "antwort": "No, a moderate level boosts performance."
+              "antwort": "No, a moderate level boosts performance.",
+              "falsch": [
+                "Yes, any nervousness lowers performance.",
+                "No, the more nervous you are, the better you perform.",
+                "Yes, you should go in with no tension at all."
+              ]
             },
             {
               "id": "g6r1k2",
               "typ": "karteikarte",
               "frage": "Which breathing technique calms you quickly?",
-              "antwort": "Breathe out longer than in, e.g. 4 seconds in, 6 seconds out."
+              "antwort": "Breathe out longer than in, e.g. 4 seconds in, 6 seconds out.",
+              "falsch": [
+                "Breathe in longer than out, e.g. 6 seconds in, 4 seconds out.",
+                "Breathe fast and shallow, e.g. 1 second in, 1 second out.",
+                "Hold your breath for a long time, e.g. 30 seconds at a stretch."
+              ]
             },
             {
               "id": "g6r1k3",
               "typ": "karteikarte",
               "frage": "How do practice exams help against exam anxiety?",
-              "antwort": "They make the exam situation feel familiar."
+              "antwort": "They make the exam situation feel familiar.",
+              "falsch": [
+                "They replace the real exam.",
+                "They show you don't need to study any more.",
+                "They take your mind off the exam."
+              ]
             },
             {
               "id": "g6r1k4",
               "typ": "karteikarte",
               "frage": "How do you deal with the thought “I'll never manage”?",
-              "antwort": "Replace it with a realistic one, e.g. “I've practiced.”"
+              "antwort": "Replace it with a realistic one, e.g. “I've practiced.”",
+              "falsch": [
+                "Replace it with a stricter one, e.g. “I have to be perfect.”",
+                "Repeat it aloud until it feels normal.",
+                "Take it as proof and stop studying."
+              ]
             },
             {
               "id": "g6r1k5",
               "typ": "karteikarte",
               "frage": "Why is pulling an all-nighter before the exam a bad idea?",
-              "antwort": "Sleep consolidates what you learned; tiredness lowers performance."
+              "antwort": "Sleep consolidates what you learned; tiredness lowers performance.",
+              "falsch": [
+                "At night the brain stores nothing at all; only the morning counts.",
+                "Staying awake consolidates learning; sleep erases it again.",
+                "You learn too little new material; tiredness even boosts performance."
+              ]
             },
             {
               "id": "g6r1k6",
               "typ": "karteikarte",
               "frage": "Name three habits that help before exams.",
-              "antwort": "Enough sleep, exercise and regular breaks."
+              "antwort": "Enough sleep, exercise and regular breaks.",
+              "falsch": [
+                "Lots of coffee, all-nighters and no breaks.",
+                "Little sleep, energy drinks and studying until the last minute.",
+                "Late nights, fast food and constant phone use."
+              ]
             },
             {
               "id": "g6r1k7",
               "typ": "lueckentext",
               "frage": "Too ___ nervousness blocks you; a moderate amount keeps you alert.",
-              "antwort": "much"
+              "antwort": "much",
+              "falsch": [
+                "little",
+                "rare",
+                "late"
+              ]
             },
             {
               "id": "g6r1k8",
               "typ": "karteikarte",
               "frage": "What do you do if you get stuck on a task during the exam?",
-              "antwort": "Solve the other tasks first and come back to it later."
+              "antwort": "Solve the other tasks first and come back to it later.",
+              "falsch": [
+                "Stay on that task until it's solved.",
+                "Stop the exam and hand it in.",
+                "Ask your neighbour for help."
+              ]
             },
             {
               "id": "g6r1k9",
               "typ": "karteikarte",
               "frage": "When should you get help?",
-              "antwort": "When anxiety keeps blocking daily life or studying, e.g. at the university's counseling service."
+              "antwort": "When anxiety keeps blocking daily life or studying, e.g. at the university's counseling service.",
+              "falsch": [
+                "Only once you've already failed the exam.",
+                "Never, exam anxiety always goes away on its own.",
+                "Whenever you feel slightly nervous before an exam."
+              ]
             },
             {
               "id": "g6r1k10",
               "typ": "karteikarte",
               "frage": "What's the best way to behave right before the exam?",
-              "antwort": "Arrive calmly, don't cram new material in a rush, breathe out."
+              "antwort": "Arrive calmly, don't cram new material in a rush, breathe out.",
+              "falsch": [
+                "Arrive at the last minute and quickly learn something new.",
+                "Discuss hard topics you don't know with others.",
+                "Drink lots of coffee and quiz each other on what you haven't learned."
+              ]
             }
           ]
         }
