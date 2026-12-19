@@ -1,0 +1,37 @@
+{
+  "kachel": "zukunft_viertel_a",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 613,
+      "unten": 183,
+      "breite": 298,
+      "art": "thema"
+    },
+    {
+      "x": 461,
+      "unten": 228,
+      "breite": 130,
+      "art": "thema"
+    },
+    {
+      "x": 218,
+      "unten": 368,
+      "breite": 185,
+      "art": "thema"
+    },
+    {
+      "x": 848,
+      "unten": 435,
+      "breite": 212,
+      "art": "thema"
+    },
+    {
+      "x": 554,
+      "unten": 523,
+      "breite": 180,
+      "art": "thema"
+    }
+  ]
+}
