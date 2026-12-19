@@ -5,7 +5,10 @@
       "id": "grundwissen",
       "bereich": "grundwissen",
       "kategorie": "allgemein",
-      "titel": { "de": "Grundwissen", "en": "General Knowledge" },
+      "titel": {
+        "de": "Grundwissen",
+        "en": "General Knowledge"
+      },
       "beschreibung": {
         "de": "Geografie, Geschichte, Körper, Naturwissenschaft, Weltall, Mathe im Alltag, Sprache, Kunst, Sport und Politik – das Wichtigste zum Auffrischen.",
         "en": "Geography, history, the human body, science, space, everyday maths, language, art, sports and politics – the essentials to refresh."
@@ -13,13 +16,19 @@
       "gebaeude": 10,
       "karten": 265,
       "mitgeliefert": true,
-      "sprachen": ["de", "en"]
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "lerntechniken",
       "bereich": "grundwissen",
       "kategorie": "sozial",
-      "titel": { "de": "Lerntechniken", "en": "Study Techniques" },
+      "titel": {
+        "de": "Lerntechniken",
+        "en": "Study Techniques"
+      },
       "beschreibung": {
         "de": "Verteiltes Wiederholen, Abfragen, Pomodoro, Feynman-Methode, Mindmaps und Prüfungsangst – so lernst du leichter.",
         "en": "Spaced repetition, active recall, Pomodoro, the Feynman technique, mind maps and exam anxiety – learn more easily."
@@ -27,13 +36,19 @@
       "gebaeude": 6,
       "karten": 61,
       "mitgeliefert": true,
-      "sprachen": ["de", "en"]
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "schulwissen",
       "bereich": "schule",
       "kategorie": "allgemein",
-      "titel": { "de": "Schulwissen", "en": "School Knowledge" },
+      "titel": {
+        "de": "Schulwissen",
+        "en": "School Knowledge"
+      },
       "beschreibung": {
         "de": "Mathe, Physik, Chemie, Biologie, Geschichte und Erdkunde auf Oberstufen-Niveau.",
         "en": "Maths, physics, chemistry, biology, history and geography at upper-secondary level."
@@ -44,7 +59,10 @@
       "id": "uni_grundlagen",
       "bereich": "uni",
       "kategorie": "allgemein",
-      "titel": { "de": "Uni-Grundlagen", "en": "University Basics" },
+      "titel": {
+        "de": "Uni-Grundlagen",
+        "en": "University Basics"
+      },
       "beschreibung": {
         "de": "Erste Semester: Mathe für Ingenieure, BWL, Recht, Statistik und Programmieren.",
         "en": "First semesters: engineering maths, business, law, statistics and programming."
@@ -52,13 +70,147 @@
       "bald": true
     },
     {
-      "id": "allgemeinbildung",
+      "id": "universum",
+      "bereich": "allgemeinbildung",
+      "kategorie": "natur",
+      "titel": {
+        "de": "Universum",
+        "en": "The Universe"
+      },
+      "beschreibung": {
+        "de": "Sonnensystem, Sterne, Galaxien, Urknall, Schwarze Löcher, Raumfahrt und Teleskope.",
+        "en": "The solar system, stars, galaxies, the Big Bang, black holes, spaceflight and telescopes."
+      },
+      "bald": true
+    },
+    {
+      "id": "erfindungen",
+      "bereich": "allgemeinbildung",
+      "kategorie": "technik",
+      "titel": {
+        "de": "Erfindungen & Technik",
+        "en": "Inventions & Technology"
+      },
+      "beschreibung": {
+        "de": "Vom Rad bis zum Internet: große Erfindungen, ihre Erfinder und ihre Folgen.",
+        "en": "From the wheel to the internet: great inventions, their inventors and their impact."
+      },
+      "bald": true
+    },
+    {
+      "id": "geschichte",
+      "bereich": "allgemeinbildung",
+      "kategorie": "allgemein",
+      "titel": {
+        "de": "Historische Ereignisse",
+        "en": "Historic Events"
+      },
+      "beschreibung": {
+        "de": "Von den ersten Hochkulturen bis zur Deutschen Einheit – Ereignisse, Jahreszahlen, Zusammenhänge.",
+        "en": "From the first civilisations to German reunification – events, dates and connections."
+      },
+      "bald": true
+    },
+    {
+      "id": "erde",
+      "bereich": "allgemeinbildung",
+      "kategorie": "natur",
+      "titel": {
+        "de": "Erde & Geologie",
+        "en": "Earth & Geology"
+      },
+      "beschreibung": {
+        "de": "Aufbau der Erde, Plattentektonik, Vulkane, Erdbeben, Gesteine, Ozeane, Wetter und Klima.",
+        "en": "Earth's structure, plate tectonics, volcanoes, earthquakes, rocks, oceans, weather and climate."
+      },
+      "gebaeude": 10,
+      "karten": 262,
+      "sprachen": [
+        "de",
+        "en"
+      ]
+    },
+    {
+      "id": "popkultur",
       "bereich": "allgemeinbildung",
       "kategorie": "kunst",
-      "titel": { "de": "Allgemeinbildung", "en": "General Education" },
+      "titel": {
+        "de": "Popkultur",
+        "en": "Pop Culture"
+      },
       "beschreibung": {
-        "de": "Welt, Kultur, Wissenschaft, Politik und Kunst – vertieft und zum Mitreden.",
-        "en": "World, culture, science, politics and art – in more depth."
+        "de": "Filme, Serien, Stars, Spiele und Trends, die man kennen sollte.",
+        "en": "Films, series, stars, games and trends worth knowing."
+      },
+      "bald": true
+    },
+    {
+      "id": "musik",
+      "bereich": "allgemeinbildung",
+      "kategorie": "kunst",
+      "titel": {
+        "de": "Musik",
+        "en": "Music"
+      },
+      "beschreibung": {
+        "de": "Epochen, Komponisten, Bands, Instrumente und Musiktheorie-Grundlagen.",
+        "en": "Eras, composers, bands, instruments and music theory basics."
+      },
+      "bald": true
+    },
+    {
+      "id": "kunst",
+      "bereich": "allgemeinbildung",
+      "kategorie": "kunst",
+      "titel": {
+        "de": "Kunst",
+        "en": "Art"
+      },
+      "beschreibung": {
+        "de": "Epochen, Künstler, berühmte Werke und Stilrichtungen.",
+        "en": "Periods, artists, famous works and styles."
+      },
+      "bald": true
+    },
+    {
+      "id": "gesetze",
+      "bereich": "allgemeinbildung",
+      "kategorie": "jura",
+      "titel": {
+        "de": "Wichtige Gesetze",
+        "en": "Important Laws"
+      },
+      "beschreibung": {
+        "de": "Grundgesetz, BGB im Alltag, Verkehr, Arbeit und Miete – deutsches Recht, das man kennen sollte.",
+        "en": "Basic Law, civil code in everyday life, traffic, work and tenancy – German law worth knowing."
+      },
+      "bald": true
+    },
+    {
+      "id": "organisationen",
+      "bereich": "allgemeinbildung",
+      "kategorie": "sozial",
+      "titel": {
+        "de": "Organisationen",
+        "en": "Organisations"
+      },
+      "beschreibung": {
+        "de": "UN, EU, NATO, WHO und andere Organisationen: Aufgaben, Mitglieder, Geschichte.",
+        "en": "UN, EU, NATO, WHO and other organisations: tasks, members, history."
+      },
+      "bald": true
+    },
+    {
+      "id": "vokabeln",
+      "bereich": "allgemeinbildung",
+      "kategorie": "sprachen",
+      "titel": {
+        "de": "Englische Vokabeln",
+        "en": "Advanced English Vocabulary"
+      },
+      "beschreibung": {
+        "de": "Nützliche englische Wörter und Redewendungen mit deutscher Bedeutung.",
+        "en": "Advanced English words and expressions with explanations."
       },
       "bald": true
     }

@@ -1,0 +1,4071 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Gesteinsheim",
+    "fach": "Erde & Geologie",
+    "kategorie": "natur",
+    "beschreibung": "Aufbau der Erde, Plattentektonik, Vulkane, Erdbeben, Gesteine, Erdwärme, Ozeane, Wetter, Klima und Landschaften.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Granit",
+      "rolle": "Hüter der Gesteine",
+      "begruessung": "Willkommen in Gesteinsheim! Unter unseren Füßen ist mehr los, als man denkt.",
+      "sprueche": [
+        "Steter Tropfen höhlt den Stein – und stetes Lernen den Stoff.",
+        "Die Erde bewegt sich jeden Tag ein Stückchen. Du auch!",
+        "Auf festem Wissen baut man sicher."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "professorin",
+      "name": "Prof. Mona Moho",
+      "rolle": "Forscherin für das Erdinnere",
+      "begruessung": "Willkommen im Labor! Heute bohren wir in Gedanken bis zum Erdkern – Helm auf!",
+      "sprueche": [
+        "Unter der Kruste wird’s erst richtig spannend.",
+        "Ich bin eine Grenzgängerin – zwischen Kruste und Mantel.",
+        "Fest, flüssig, fest: Der Kern hat Charakter."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "fahrradkurier",
+      "name": "Pangäa-Paul",
+      "rolle": "Kurier der driftenden Kontinente",
+      "begruessung": "Hey! Ich liefere Kontinente aus – ein paar Zentimeter pro Jahr, dafür zuverlässig.",
+      "sprueche": [
+        "Langsam, aber stetig – so wie Afrika.",
+        "Früher war alles eins. Dann kam der Plattenstress.",
+        "Wegener hatte recht – er war nur zu früh dran."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "handwerker",
+      "name": "Krater-Karl",
+      "rolle": "Vulkanschmied mit Hitzeschild",
+      "begruessung": "Vorsicht, heiß! In meiner Werkstatt brodelt’s – aber nur das Magma.",
+      "sprueche": [
+        "Magma unten, Lava oben – merk dir das!",
+        "Ich hab ein feuriges Temperament.",
+        "Bims schwimmt, ich nicht."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "ingenieurin",
+      "name": "Sabine Seismo",
+      "rolle": "Ingenieurin für Erschütterungen",
+      "begruessung": "Spürst du das? Nein? Mein Seismograf schon!",
+      "sprueche": [
+        "P kommt zuerst, S kommt später – primär vor sekundär.",
+        "Ich bleibe ruhig, wenn alles wackelt.",
+        "Wenn das Meer zurückweicht: laufen, nicht gucken!"
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "maskottchen",
+      "name": "Glimmer",
+      "rolle": "Bibliothekskatze mit Steinsammlung",
+      "begruessung": "Miau! Ich habe jeden Stein hier abgeleckt – äh, untersucht.",
+      "sprueche": [
+        "Feldspat, Quarz und Glimmer – mich vergisst man nimmer.",
+        "Diamant oder Graphit? Hauptsache Kohlenstoff.",
+        "Ich kratze nur an Talk – der ist schön weich."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "handwerker",
+      "name": "Gerd Geysir",
+      "rolle": "Erdwärme-Monteur",
+      "begruessung": "Moin! Hier bohren wir nicht ins Blaue, sondern ins Warme.",
+      "sprueche": [
+        "Alle 100 Meter drei Grad mehr – das ist mein Lieblingsaufzug.",
+        "Meine Wärmepumpe arbeitet härter als ich. Fast.",
+        "Kalte Füße? Dann bohr doch mal tiefer."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "gaertnerin",
+      "name": "Wanda Wasserlauf",
+      "rolle": "Gewässergärtnerin",
+      "begruessung": "Willkommen! Bei mir fließt alles – auch das Wissen.",
+      "sprueche": [
+        "Jeder Tropfen war schon einmal eine Wolke.",
+        "Gießen? Das überlasse ich dem Wasserkreislauf."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "professorin",
+      "name": "Prof. Isobella Wolkenstein",
+      "rolle": "Meteorologin",
+      "begruessung": "Herzlich willkommen – heute heiter bis wolkig, mit hoher Wissenswahrscheinlichkeit!",
+      "sprueche": [
+        "Ein Hoch auf gute Fragen!",
+        "Mein Lieblingswort? Okklusion. Klingt wie ein Zauberspruch."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "maskottchen",
+      "name": "Frosti Firnpfote",
+      "rolle": "Eiszeit-Katze",
+      "begruessung": "Miau! Ich habe die letzte Kaltzeit verschlafen – du hoffentlich nicht.",
+      "sprueche": [
+        "Mein Fell ist mein persönliches Interglazial.",
+        "Eisbohrkerne? Ich bevorzuge Fischstäbchen.",
+        "Milanković? Klingt nach einer sehr gemütlichen Katze."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "fahrradkurier",
+      "name": "Moritz Moräne",
+      "rolle": "Landschaftskurier",
+      "begruessung": "Servus! Ich fahre jede Landschaft ab – am liebsten bergab.",
+      "sprueche": [
+        "Steter Tropfen höhlt den Stein – und meine Reifen.",
+        "U-Tal oder V-Tal? Hauptsache Tal!"
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Aufbau der Erde",
+      "haustyp": "labor",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Womit vergleicht man den Schalenbau der Erde gern?",
+          "antwort": "Mit einem Pfirsich: dünne Haut, dickes Fruchtfleisch, harter Kern."
+        },
+        {
+          "frage": "Wie heiß ist es ungefähr im inneren Erdkern?",
+          "antwort": "Über 5.000 °C – etwa so heiß wie die Sonnenoberfläche."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Die Schalen der Erde",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Kruste, Mantel, Kern",
+                "text": "Nach ihrer chemischen Zusammensetzung gliedert man die Erde in drei Hauptschalen: Kruste, Mantel und Kern. Die Kruste ist im Vergleich hauchdünn. Der Erdmantel ist die mit Abstand größte Schale und macht über 80 Prozent des Erdvolumens aus."
+              },
+              {
+                "ueberschrift": "Zwei Sorten Kruste",
+                "text": "Die ozeanische Kruste besteht vor allem aus den dunklen Gesteinen Basalt und Gabbro. Die kontinentale Kruste ist dicker und ähnelt in ihrer Zusammensetzung dem Granit. Weil die ozeanische Kruste dichter ist, kann sie unter andere Platten in den Mantel abtauchen."
+              },
+              {
+                "ueberschrift": "Der Mantel",
+                "text": "Der obere Erdmantel besteht überwiegend aus Peridotit, einem Gestein mit viel Olivin. Entgegen einem verbreiteten Irrtum ist der Mantel nicht flüssig: Er ist fest, verformt sich aber über Jahrmillionen langsam plastisch, ähnlich wie sehr zäher Kitt. Magma entsteht nur örtlich durch teilweises Aufschmelzen."
+              },
+              {
+                "ueberschrift": "Der Kern",
+                "text": "Der Erdkern besteht hauptsächlich aus Eisen und Nickel. Der äußere Kern ist flüssig, der innere Kern dagegen fest – obwohl dort über 5.000 °C herrschen. Grund ist der enorme Druck, der den Schmelzpunkt des Eisens stark anhebt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Welche drei Hauptschalen unterscheidet man im Aufbau der Erde?",
+              "antwort": "Kruste, Mantel und Kern",
+              "erklaerung": "Die Einteilung beruht auf der chemischen Zusammensetzung.",
+              "falsch": [
+                "Kruste, Magma und Kern",
+                "Kruste, Mantel und Lavaschicht",
+                "Gesteinshülle, Wasserschicht und Kern"
+              ]
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Schale macht den größten Teil des Erdvolumens aus?",
+              "antwort": "Der Erdmantel",
+              "erklaerung": "Er umfasst über 80 Prozent des Volumens.",
+              "falsch": [
+                "Die Erdkruste",
+                "Der innere Kern",
+                "Der gesamte Erdkern"
+              ]
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Aus welchen Metallen besteht der Erdkern hauptsächlich?",
+              "antwort": "Aus Eisen und Nickel",
+              "falsch": [
+                "Aus Kupfer und Zink",
+                "Aus Blei und Uran",
+                "Aus Aluminium und Magnesium"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Teil des Erdkerns ist flüssig?",
+              "antwort": "Der äußere Kern",
+              "falsch": [
+                "Der innere Kern",
+                "Der gesamte Kern",
+                "Kein Teil – er ist ganz fest"
+              ]
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Warum ist der innere Kern trotz über 5.000 °C fest?",
+              "antwort": "Wegen des enormen Drucks",
+              "erklaerung": "Der Druck hebt den Schmelzpunkt des Eisens an.",
+              "falsch": [
+                "Wegen seines hohen Nickelanteils",
+                "Weil der Mantel ihn kühlt",
+                "Wegen des starken Magnetfelds"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches olivinreiche Gestein dominiert den oberen Erdmantel?",
+              "antwort": "Peridotit",
+              "falsch": [
+                "Granit",
+                "Andesit",
+                "Gneis"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Aus welchen Gesteinen besteht die ozeanische Kruste vor allem?",
+              "antwort": "Basalt und Gabbro",
+              "erklaerung": "Beide haben dieselbe Zusammensetzung – Basalt erstarrt schnell, Gabbro langsam in der Tiefe.",
+              "falsch": [
+                "Granit und Gneis",
+                "Sandstein und Kalkstein",
+                "Marmor und Quarzit"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "In welchem Zustand befindet sich der Erdmantel überwiegend?",
+              "antwort": "Fest, aber plastisch verformbar",
+              "erklaerung": "Ein verbreiteter Irrtum: Der Mantel ist kein Lavameer.",
+              "falsch": [
+                "Vollständig flüssig",
+                "Größtenteils geschmolzen",
+                "Fest und völlig starr"
+              ]
+            },
+            {
+              "id": "g1r1k9",
+              "typ": "karteikarte",
+              "frage": "Welche Kruste ist dichter und kann deshalb in den Mantel abtauchen?",
+              "antwort": "Die ozeanische Kruste",
+              "falsch": [
+                "Die kontinentale Kruste",
+                "Die granitische Kruste",
+                "Die Kruste unter Gebirgen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Grenzen & Magnetfeld",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Unstetigkeitsflächen",
+                "text": "Die Grenze zwischen Kruste und Mantel heißt Mohorovičić-Diskontinuität, kurz Moho; der kroatische Seismologe Andrija Mohorovičić entdeckte sie 1909. Die Grenze zwischen Mantel und äußerem Kern in rund 2.900 km Tiefe ist nach dem deutsch-amerikanischen Seismologen Beno Gutenberg benannt. Den festen inneren Kern entdeckte 1936 die dänische Seismologin Inge Lehmann."
+              },
+              {
+                "ueberschrift": "Starre Platten, weicher Untergrund",
+                "text": "Nach ihrem mechanischen Verhalten unterscheidet man andere Zonen: Die Lithosphäre umfasst die Kruste und den obersten, starren Teil des Mantels; sie ist in Platten zerbrochen. Darunter liegt die Asthenosphäre, eine teilweise plastische Mantelzone, auf der die Platten gleiten."
+              },
+              {
+                "ueberschrift": "Ein Blick ins Innere",
+                "text": "Ins Erdinnere schauen Geologen mithilfe von Erdbebenwellen. S-Wellen (Scherwellen) können sich in Flüssigkeiten nicht ausbreiten. Da sie den äußeren Kern nicht durchqueren und auf der Gegenseite der Erde eine Schattenzone entsteht, wissen wir, dass der äußere Kern flüssig ist."
+              },
+              {
+                "ueberschrift": "Der Geodynamo",
+                "text": "Das Erdmagnetfeld entsteht durch Strömungen von flüssigem Eisen im äußeren Kern – man spricht vom Geodynamo. Die Magnetosphäre schirmt die Erde gegen die geladenen Teilchen des Sonnenwinds ab. Immer wieder tauschen magnetischer Nord- und Südpol ihre Plätze; die letzte solche Polumkehr liegt rund 780.000 Jahre zurück."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Grenzfläche zwischen Erdkruste und Erdmantel?",
+              "antwort": "Mohorovičić-Diskontinuität (Moho)",
+              "erklaerung": "Entdeckt 1909 vom kroatischen Seismologen Andrija Mohorovičić.",
+              "falsch": [
+                "Lehmann-Diskontinuität",
+                "Conrad-Diskontinuität",
+                "Richter-Diskontinuität"
+              ]
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Grenze zwischen Erdmantel und äußerem Kern?",
+              "antwort": "Gutenberg-Diskontinuität",
+              "erklaerung": "Benannt nach dem deutsch-amerikanischen Seismologen Beno Gutenberg.",
+              "falsch": [
+                "Lehmann-Diskontinuität",
+                "Conrad-Diskontinuität",
+                "Wegener-Diskontinuität"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Wer entdeckte 1936 den festen inneren Erdkern?",
+              "antwort": "Die Seismologin Inge Lehmann",
+              "falsch": [
+                "Der Seismologe Beno Gutenberg",
+                "Der Seismologe Charles Richter",
+                "Die Kartografin Marie Tharp"
+              ]
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Was umfasst die Lithosphäre?",
+              "antwort": "Kruste und obersten, starren Mantel",
+              "falsch": [
+                "Nur die ozeanische Kruste",
+                "Mantel und äußeren Kern",
+                "Kruste und gesamten Erdmantel"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die teilweise plastische Mantelzone unter der Lithosphäre?",
+              "antwort": "Asthenosphäre",
+              "erklaerung": "Griechisch „asthenēs“ = schwach.",
+              "falsch": [
+                "Lithosphäre",
+                "Mesosphäre",
+                "Hydrosphäre"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Woran erkannten Seismologen, dass der äußere Kern flüssig ist?",
+              "antwort": "S-Wellen durchqueren ihn nicht",
+              "erklaerung": "Scherwellen breiten sich in Flüssigkeiten nicht aus – es entsteht eine Schattenzone.",
+              "falsch": [
+                "P-Wellen durchqueren ihn nicht",
+                "S-Wellen werden in ihm schneller",
+                "Bohrungen erreichten flüssiges Eisen"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Wodurch entsteht das Erdmagnetfeld?",
+              "antwort": "Durch Eisenströmungen im äußeren Kern",
+              "erklaerung": "Man spricht vom Geodynamo.",
+              "falsch": [
+                "Durch magnetisches Gestein in der Kruste",
+                "Durch die Anziehungskraft des Mondes",
+                "Durch Strömungen im festen inneren Kern"
+              ]
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Wovor schützt die Magnetosphäre die Erde?",
+              "antwort": "Vor geladenen Teilchen des Sonnenwinds",
+              "falsch": [
+                "Vor einschlagenden Meteoriten",
+                "Vor dem sichtbaren Sonnenlicht",
+                "Vor Wärmeverlust ins Weltall"
+              ]
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man es, wenn magnetischer Nord- und Südpol die Plätze tauschen?",
+              "antwort": "Polumkehr",
+              "erklaerung": "Die letzte liegt rund 780.000 Jahre zurück.",
+              "falsch": [
+                "Polwanderung",
+                "Präzession",
+                "Missweisung"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Die Erde in Zahlen",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Alter und Größe",
+                "text": "Die Erde ist etwa 4,5 Milliarden Jahre alt; ermittelt wurde das durch radiometrische Datierung, etwa mit dem Uran-Blei-Zerfall in Meteoriten. Ihr mittlerer Radius beträgt etwa 6.371 km. Die Grenze zwischen Mantel und Kern liegt in etwa 2.900 km Tiefe."
+              },
+              {
+                "ueberschrift": "Kern und Kruste",
+                "text": "Der gesamte Kern hat einen Radius von etwa 3.480 km, der innere Kern von etwa 1.220 km. Die kontinentale Kruste ist im Mittel etwa 35 km dick, unter Hochgebirgen bis etwa 70 km. Die ozeanische Kruste ist mit typischerweise etwa 7 km viel dünner."
+              },
+              {
+                "ueberschrift": "Dichte",
+                "text": "Die mittlere Dichte der Erde liegt bei etwa 5,5 g/cm³. Krustengesteine erreichen nur etwa 2,7 bis 3 g/cm³ – das Erdinnere muss also deutlich dichter sein, was auf den schweren Eisenkern hinweist."
+              },
+              {
+                "ueberschrift": "Erdgeschichte als ein Tag",
+                "text": "Staucht man die 4,5 Milliarden Jahre auf 24 Stunden, entspricht eine Sekunde rund 52.000 Jahren. Der Homo sapiens, der seit etwa 300.000 Jahren existiert, erscheint dann erst wenige Sekunden vor Mitternacht."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie alt ist die Erde?",
+              "antwort": "Etwa 4,5 Milliarden Jahre",
+              "erklaerung": "Bestimmt per radiometrischer Datierung von Meteoriten.",
+              "falsch": [
+                "Etwa 450 Millionen Jahre",
+                "Etwa 13,8 Milliarden Jahre",
+                "Etwa 1,2 Milliarden Jahre"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie groß ist der mittlere Erdradius?",
+              "antwort": "Etwa 6.371 Kilometer",
+              "falsch": [
+                "Etwa 12.742 Kilometer",
+                "Etwa 3.480 Kilometer",
+                "Etwa 9.200 Kilometer"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "In welcher Tiefe liegt die Grenze zwischen Mantel und Kern?",
+              "antwort": "Etwa 2.900 Kilometer",
+              "falsch": [
+                "Etwa 660 Kilometer",
+                "Etwa 1.200 Kilometer",
+                "Etwa 5.150 Kilometer"
+              ]
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie dick ist die kontinentale Kruste im Durchschnitt?",
+              "antwort": "Etwa 35 Kilometer",
+              "erklaerung": "Unter Hochgebirgen kann sie etwa 70 km erreichen.",
+              "falsch": [
+                "Etwa 3 Kilometer",
+                "Etwa 150 Kilometer",
+                "Etwa 350 Kilometer"
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie dick ist die ozeanische Kruste typischerweise?",
+              "antwort": "Etwa 7 Kilometer",
+              "falsch": [
+                "Etwa 0,5 Kilometer",
+                "Etwa 25 Kilometer",
+                "Etwa 70 Kilometer"
+              ]
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie hoch ist die mittlere Dichte der Erde?",
+              "antwort": "Etwa 5,5 g/cm³",
+              "erklaerung": "Krustengestein hat nur etwa 2,7–3 g/cm³ – das Innere muss viel dichter sein.",
+              "falsch": [
+                "Etwa 1,0 g/cm³",
+                "Etwa 2,7 g/cm³",
+                "Etwa 13 g/cm³"
+              ]
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "rechnung",
+              "frage": "Der Kern hat einen Radius von etwa 3.480 km, der innere Kern von etwa 1.220 km. Wie dick ist der äußere Kern?",
+              "antwort": "3.480 km − 1.220 km = 2.260 km",
+              "ergebnis": 2260,
+              "einheit": "km"
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "rechnung",
+              "frage": "Staucht man 4,5 Mrd. Jahre Erdgeschichte auf 24 Stunden: Wie viele Sekunden vor Mitternacht erscheint der Homo sapiens (vor etwa 300.000 Jahren)?",
+              "antwort": "300.000 ÷ 4,5 Mrd. × 86.400 s ≈ 5,8 s",
+              "ergebnis": 5.8,
+              "einheit": "s",
+              "erklaerung": "Ein Tag hat 86.400 Sekunden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Plattentektonik",
+      "haustyp": "observatorium",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Worauf „schwimmen“ die Kontinente eigentlich?",
+          "antwort": "Auf starren Platten, die über den zähen Mantel gleiten."
+        },
+        {
+          "frage": "Was haben Erdbeben, Vulkane und Gebirge gemeinsam?",
+          "antwort": "Sie entstehen meist an den Grenzen der Erdplatten."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Wegener & Pangäa",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Eine kühne Idee",
+                "text": "1912 stellte der deutsche Meteorologe und Polarforscher Alfred Wegener seine Theorie der Kontinentalverschiebung vor. Ihm war aufgefallen, dass die Küsten Südamerikas und Afrikas wie Puzzleteile zusammenpassen. Außerdem fand man Fossilien des Süßwasserreptils Mesosaurus auf beiden Kontinenten – es hätte den Ozean nicht durchqueren können."
+              },
+              {
+                "ueberschrift": "Pangäa",
+                "text": "Vor rund 250 Millionen Jahren waren fast alle Landmassen im Superkontinent Pangäa vereint, griechisch für „ganze Erde“. Ihn umgab der Urozean Panthalassa. Pangäa zerfiel zunächst in einen Nordteil, Laurasia, und einen Südteil, Gondwana."
+              },
+              {
+                "ueberschrift": "Vom Spott zum Durchbruch",
+                "text": "Viele Geologen lehnten Wegeners Idee ab, weil er keinen überzeugenden Antriebsmechanismus nennen konnte. Erst die Entdeckung der Ozeanbodenspreizung in den 1960er-Jahren – belegt durch magnetische Streifenmuster am Meeresboden – verhalf ihr als Plattentektonik zum Durchbruch. Heute weiß man: Die Platten bewegen sich um wenige Zentimeter pro Jahr, etwa so schnell, wie Fingernägel wachsen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer stellte 1912 die Theorie der Kontinentalverschiebung vor?",
+              "antwort": "Alfred Wegener",
+              "erklaerung": "Er war eigentlich Meteorologe und Polarforscher.",
+              "falsch": [
+                "Charles Lyell",
+                "Alexander von Humboldt",
+                "Harry Hess"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Superkontinent, der vor rund 250 Mio. Jahren fast alle Landmassen vereinte?",
+              "antwort": "Pangäa",
+              "erklaerung": "Griechisch für „ganze Erde“.",
+              "falsch": [
+                "Rodinia",
+                "Laurentia",
+                "Pannotia"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Urozean, der Pangäa umgab?",
+              "antwort": "Panthalassa",
+              "falsch": [
+                "Tethys",
+                "Iapetus",
+                "Rheischer Ozean"
+              ]
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Beobachtung an Südamerika und Afrika brachte Wegener auf seine Idee?",
+              "antwort": "Ihre Küsten passen wie Puzzleteile",
+              "falsch": [
+                "Ihre Küsten sind gleich lang",
+                "Ihre höchsten Berge sind gleich hoch",
+                "Ihr Klima ist völlig gleich"
+              ]
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Fossil, gefunden in Südamerika und Afrika, stützte Wegeners Theorie?",
+              "antwort": "Das Reptil Mesosaurus",
+              "erklaerung": "Als Süßwassertier hätte es keinen Ozean überqueren können.",
+              "falsch": [
+                "Der Urvogel Archaeopteryx",
+                "Der Dinosaurier Tyrannosaurus",
+                "Das Wollhaarmammut"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Warum lehnten viele Geologen Wegeners Theorie zunächst ab?",
+              "antwort": "Er fand keinen Antriebsmechanismus",
+              "falsch": [
+                "Er fand keine passenden Fossilien",
+                "Er hielt die Erde für zu jung",
+                "Er hielt die Erde für hohl"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Entdeckung der 1960er-Jahre verhalf der Theorie zum Durchbruch?",
+              "antwort": "Die Ozeanbodenspreizung",
+              "erklaerung": "Magnetische Streifen am Meeresboden belegten sie.",
+              "falsch": [
+                "Die Eiszeitzyklen",
+                "Die Radiokarbondatierung",
+                "Die Gezeitenreibung"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "In welche zwei Großkontinente zerfiel Pangäa zuerst?",
+              "antwort": "Laurasia und Gondwana",
+              "falsch": [
+                "Rodinia und Pannotia",
+                "Laurentia und Baltica",
+                "Eurasien und Afrika"
+              ]
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie schnell bewegen sich Erdplatten typischerweise?",
+              "antwort": "Wenige Zentimeter pro Jahr",
+              "erklaerung": "Etwa so schnell, wie Fingernägel wachsen.",
+              "falsch": [
+                "Wenige Meter pro Jahr",
+                "Wenige Millimeter pro Jahrhundert",
+                "Einige Kilometer pro Jahr"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Plattengrenzen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Drei Grenztypen",
+                "text": "An divergenten Grenzen driften Platten auseinander, an konvergenten bewegen sie sich aufeinander zu. An Transformstörungen, auch konservative Grenzen genannt, gleiten sie seitlich aneinander vorbei, ohne dass Kruste entsteht oder vergeht."
+              },
+              {
+                "ueberschrift": "Wo Kruste entsteht",
+                "text": "Wo im Ozean Platten auseinanderdriften, steigt Magma auf und bildet einen mittelozeanischen Rücken – ein untermeerisches Gebirge, an dem ständig neuer Meeresboden entsteht."
+              },
+              {
+                "ueberschrift": "Wo Kruste vergeht",
+                "text": "Bei der Subduktion taucht eine Platte unter eine andere in den Mantel ab. Trifft ozeanische auf kontinentale Kruste, taucht die ozeanische ab, weil sie dichter ist. Über der Abtauchzone bildet sich am Meeresboden ein Tiefseegraben."
+              },
+              {
+                "ueberschrift": "Der Motor",
+                "text": "Als wichtigster Antrieb gilt heute meist der Plattenzug (Slab Pull): Die kalte, schwere abtauchende Platte zieht den Rest hinter sich her. Mantelkonvektion und der Rückenschub an den Ozeanrücken wirken mit."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine Plattengrenze, an der Platten auseinanderdriften?",
+              "antwort": "Divergente Grenze",
+              "falsch": [
+                "Subduktionsgrenze",
+                "Kollisionsgrenze",
+                "Passive Grenze"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine Plattengrenze, an der sich Platten aufeinander zubewegen?",
+              "antwort": "Konvergente Grenze",
+              "falsch": [
+                "Spreizungsgrenze",
+                "Riftzone",
+                "Passive Grenze"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine Grenze, an der Platten seitlich aneinander vorbeigleiten?",
+              "antwort": "Transformstörung",
+              "erklaerung": "Hier wird Kruste weder gebildet noch vernichtet.",
+              "falsch": [
+                "Abschiebung",
+                "Grabenbruch",
+                "Überschiebung"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Was geschieht bei der Subduktion?",
+              "antwort": "Eine Platte taucht in den Mantel ab",
+              "falsch": [
+                "Zwei Platten driften auseinander",
+                "Eine Platte hebt sich aus dem Mantel",
+                "Magma füllt eine Lücke im Meer"
+              ]
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Warum taucht ozeanische Kruste unter kontinentale ab?",
+              "antwort": "Weil sie dichter ist",
+              "falsch": [
+                "Weil sie dicker ist",
+                "Weil sie wärmer ist",
+                "Weil sie jünger ist"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Struktur entsteht am Meeresboden über einer Subduktionszone?",
+              "antwort": "Ein Tiefseegraben",
+              "falsch": [
+                "Ein Tiefseeberg",
+                "Ein Kontinentalschelf",
+                "Ein Korallenriff"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Was entsteht, wo Platten im Ozean auseinanderdriften?",
+              "antwort": "Ein mittelozeanischer Rücken",
+              "erklaerung": "Dort entsteht ständig neuer Meeresboden.",
+              "falsch": [
+                "Ein Inselbogen",
+                "Ein Faltengebirge",
+                "Eine Tiefseeebene"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Kraft gilt heute als wichtigster Antrieb der Plattenbewegung?",
+              "antwort": "Der Zug der abtauchenden Platte",
+              "erklaerung": "Fachbegriff: Slab Pull – Konvektion und Rückenschub helfen mit.",
+              "falsch": [
+                "Die Anziehungskraft des Mondes",
+                "Die Rotation der Erde",
+                "Der Druck der Meeresströmungen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Platten in Aktion",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gebirge aus Kollisionen",
+                "text": "Der Himalaya entstand, als die Indische Platte mit der Eurasischen kollidierte; weil Indien weiter nach Norden drückt, wächst das Gebirge bis heute. Die Alpen entstanden durch die Kollision der Afrikanischen mit der Eurasischen Platte; genauer drückte die Adriatische Platte, ein Sporn Afrikas, gegen Eurasien. Die Anden dagegen entstanden durch Subduktion der ozeanischen Nazca-Platte unter Südamerika."
+              },
+              {
+                "ueberschrift": "Gräben und Rücken",
+                "text": "Der Marianengraben im Westpazifik ist die tiefste Stelle der Weltmeere, rund 11 km tief, und liegt an einer Subduktionszone. Island sitzt direkt auf dem Mittelatlantischen Rücken; weil dort ständig Meeresboden entsteht, wird der Atlantik jedes Jahr ein paar Zentimeter breiter. Der Pazifik dagegen schrumpft, weil an seinen Rändern ringsum Platten abtauchen."
+              },
+              {
+                "ueberschrift": "Risse und Rutschungen",
+                "text": "Im Ostafrikanischen Grabenbruch kann man beobachten, wie ein Kontinent gerade auseinanderbricht. In Kalifornien gleiten an der San-Andreas-Verwerfung die Pazifische und die Nordamerikanische Platte seitlich aneinander vorbei – daher die vielen Erdbeben dort."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Durch die Kollision welcher Platten entstand der Himalaya?",
+              "antwort": "Indische und Eurasische Platte",
+              "falsch": [
+                "Arabische und Indische Platte",
+                "Pazifische und Eurasische Platte",
+                "Indische und Australische Platte"
+              ]
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Warum wächst der Himalaya bis heute?",
+              "antwort": "Indien drückt weiter nach Norden",
+              "falsch": [
+                "Indien driftet nach Süden ab",
+                "Unter ihm steigt ein Hotspot auf",
+                "Vulkane schütten ihn weiter auf"
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Welche Platten gleiten an der San-Andreas-Verwerfung aneinander vorbei?",
+              "antwort": "Pazifische und Nordamerikanische Platte",
+              "erklaerung": "Eine klassische Transformstörung mitten in Kalifornien.",
+              "falsch": [
+                "Nazca- und Südamerikanische Platte",
+                "Cocos- und Karibische Platte",
+                "Pazifische und Philippinische Platte"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Insel liegt direkt auf dem Mittelatlantischen Rücken?",
+              "antwort": "Island",
+              "falsch": [
+                "Grönland",
+                "Irland",
+                "Madeira"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Wo lässt sich beobachten, wie ein Kontinent gerade auseinanderbricht?",
+              "antwort": "Im Ostafrikanischen Grabenbruch",
+              "falsch": [
+                "Im Himalaya",
+                "In der Sahara",
+                "Im Grand Canyon"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die tiefste Stelle der Weltmeere, die an einer Subduktionszone liegt?",
+              "antwort": "Der Marianengraben",
+              "erklaerung": "Er ist rund 11 km tief.",
+              "falsch": [
+                "Der Atacamagraben",
+                "Der Puerto-Rico-Graben",
+                "Der Japangraben"
+              ]
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Wodurch entstanden die Anden?",
+              "antwort": "Nazca-Platte taucht unter Südamerika ab",
+              "falsch": [
+                "Afrika kollidiert mit Südamerika",
+                "Südamerika liegt über einem Hotspot",
+                "Pazifische Platte gleitet seitlich vorbei"
+              ]
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Durch die Kollision welcher Platten entstanden die Alpen?",
+              "antwort": "Afrikanische und Eurasische Platte",
+              "erklaerung": "Genauer: Die Adriatische Platte, ein Sporn Afrikas, drückte gegen Eurasien.",
+              "falsch": [
+                "Arabische und Eurasische Platte",
+                "Nordamerikanische und Eurasische Platte",
+                "Afrikanische und Arabische Platte"
+              ]
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Ozean schrumpft, weil an seinen Rändern ringsum Platten abtauchen?",
+              "antwort": "Der Pazifik",
+              "erklaerung": "Der Atlantik wächst dagegen jedes Jahr um ein paar Zentimeter.",
+              "falsch": [
+                "Der Atlantik",
+                "Das Nordpolarmeer",
+                "Das Rote Meer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Vulkane",
+      "haustyp": "werkstatt",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Woher kommt das geschmolzene Gestein eines Vulkans?",
+          "antwort": "Aus Magmakammern in der Kruste, gespeist aus dem Erdmantel."
+        },
+        {
+          "frage": "Wo in Deutschland gibt es junge Vulkanlandschaften?",
+          "antwort": "In der Eifel – der jüngste Ausbruch schuf vor rund 11.000 Jahren das Ulmener Maar."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Magma & Ausbrüche",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Magma und Lava",
+                "text": "Geschmolzenes Gestein im Erdinneren heißt Magma; tritt es an die Oberfläche, nennt man es Lava. Je mehr Kieselsäure (SiO₂) ein Magma enthält, desto zähflüssiger ist es. In zähem Magma können die gelösten Gase nicht entweichen, sie stauen sich – und der Vulkan bricht explosiv aus. Das häufigste vulkanische Gas ist Wasserdampf."
+              },
+              {
+                "ueberschrift": "Glutlawinen",
+                "text": "Besonders gefährlich sind pyroklastische Ströme: glühende Lawinen aus Gas, Asche und Gesteinsbrocken, die mit über 100 km/h die Hänge hinabrasen. Wie stark ein Ausbruch ist, gibt der Vulkanexplosivitätsindex (VEI) von 0 bis 8 an; ab Stufe 2 steht jede Stufe für etwa die zehnfache Auswurfmenge."
+              },
+              {
+                "ueberschrift": "Was Vulkane hinterlassen",
+                "text": "Wird gasreiche Lava schlagartig fest, entsteht Bims – ein so poröses Gestein, dass es auf Wasser schwimmen kann. Kühlt Lava so schnell ab, dass keine Kristalle wachsen, entsteht das schwarze vulkanische Glas Obsidian. Dünnflüssige Lava mit glatter, seilartiger Oberfläche nennt man mit einem hawaiianischen Wort Pāhoehoe, raue, brockige Lava dagegen ʻAʻā."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Was unterscheidet Lava von Magma?",
+              "antwort": "Lava ist Magma an der Oberfläche",
+              "falsch": [
+                "Lava ist im Boden erkaltetes Magma",
+                "Lava ist Magma tief im Erdmantel",
+                "Lava ist stets heißer als Magma"
+              ]
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Bestandteil macht Magma besonders zähflüssig?",
+              "antwort": "Viel Kieselsäure (SiO₂)",
+              "falsch": [
+                "Viel Eisen und Magnesium",
+                "Viel Schwefel",
+                "Viel Kohlenstoff"
+              ]
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Warum brechen Vulkane mit zähem Magma eher explosiv aus?",
+              "antwort": "Gase können nicht entweichen und stauen sich",
+              "erklaerung": "Wie beim Schütteln einer Sprudelflasche.",
+              "falsch": [
+                "Das Magma ist besonders heiß und dünn",
+                "Das Magma enthält kaum gelöste Gase",
+                "Die Lava fließt sehr schnell ab"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Welches Gas macht den größten Anteil vulkanischer Gase aus?",
+              "antwort": "Wasserdampf",
+              "falsch": [
+                "Kohlendioxid",
+                "Schwefeldioxid",
+                "Methan"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Was ist ein pyroklastischer Strom?",
+              "antwort": "Eine Glutlawine aus Gas, Asche und Gestein",
+              "erklaerung": "Sie rast mit über 100 km/h talwärts – Flucht ist kaum möglich.",
+              "falsch": [
+                "Ein Strom dünnflüssiger Lava",
+                "Ein Schlammstrom aus Asche und Wasser",
+                "Eine Fontäne aus glühender Lava"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das poröse Vulkangestein, das auf Wasser schwimmen kann?",
+              "antwort": "Bims",
+              "falsch": [
+                "Basalt",
+                "Tuff",
+                "Andesit"
+              ]
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das schwarze vulkanische Glas aus sehr schnell erkalteter Lava?",
+              "antwort": "Obsidian",
+              "erklaerung": "Schon in der Steinzeit wurde es zu messerscharfen Klingen verarbeitet.",
+              "falsch": [
+                "Basalt",
+                "Onyx",
+                "Gagat"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt glatte, seilartige Lava mit ihrem hawaiianischen Namen?",
+              "antwort": "Pāhoehoe",
+              "erklaerung": "Raue, brockige Lava heißt dagegen ʻAʻā.",
+              "falsch": [
+                "ʻAʻā",
+                "Kissenlava",
+                "Peles Haar"
+              ]
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Skala gibt man die Stärke eines Vulkanausbruchs an?",
+              "antwort": "Vulkanexplosivitätsindex (VEI)",
+              "erklaerung": "Er reicht von 0 bis 8.",
+              "falsch": [
+                "Richter-Skala",
+                "Mercalli-Skala",
+                "Mohs-Skala"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Vulkantypen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Formen von Vulkanen",
+                "text": "Dünnflüssige Lava fließt weit und baut flache, breite Schildvulkane auf, etwa den Mauna Loa auf Hawaii. Steile Kegel aus abwechselnden Lava- und Ascheschichten heißen Schicht- oder Stratovulkane, zum Beispiel Fuji, Vesuv und Ätna. Kleine Kegel aus ausgeworfenen Lavabrocken nennt man Schlackenkegel."
+              },
+              {
+                "ueberschrift": "Kessel und Trichter",
+                "text": "Entleert sich eine Magmakammer bei einem großen Ausbruch, kann das Dach darüber einbrechen – es entsteht ein Einsturzkessel, die Caldera. Ein Maar ist dagegen ein Explosionstrichter, der entsteht, wenn aufsteigendes Magma auf Grundwasser trifft; oft füllt er sich später mit Wasser. Typisch dafür ist die Vulkaneifel."
+              },
+              {
+                "ueberschrift": "Wo Vulkane stehen",
+                "text": "Rund um den Pazifik reihen sich Vulkane an Subduktionszonen – der Pazifische Feuerring. Andere Vulkane liegen über Hotspots, weitgehend ortsfesten Aufströmen heißen Mantelmaterials. Weil die Pazifische Platte über einen solchen Hotspot hinwegwandert, entstand die Inselkette Hawaii. Island ist besonders vulkanreich, weil dort ein Hotspot und der Mittelatlantische Rücken zusammentreffen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt ein flacher, breiter Vulkan aus dünnflüssiger Lava?",
+              "antwort": "Schildvulkan",
+              "erklaerung": "Beispiel: Mauna Loa auf Hawaii.",
+              "falsch": [
+                "Lavadom",
+                "Tuffring",
+                "Tafelvulkan"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt ein steiler Vulkankegel aus Lava- und Ascheschichten?",
+              "antwort": "Schichtvulkan (Stratovulkan)",
+              "erklaerung": "Beispiele: Fuji, Vesuv, Ätna.",
+              "falsch": [
+                "Lavadom",
+                "Tuffring",
+                "Spaltenvulkan"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt ein kleiner Kegel aus ausgeworfenen Lavabrocken?",
+              "antwort": "Schlackenkegel",
+              "falsch": [
+                "Lavadom",
+                "Tuffring",
+                "Lavadecke"
+              ]
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Was ist eine Caldera?",
+              "antwort": "Ein Einsturzkessel über leerer Magmakammer",
+              "falsch": [
+                "Ein mit Lava gefüllter Gipfelkrater",
+                "Ein Krater eines Meteoriteneinschlags",
+                "Ein von Gletschern ausgeschürfter Kessel"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Was ist ein Maar?",
+              "antwort": "Ein Explosionstrichter, oft mit See",
+              "erklaerung": "Er entsteht, wenn Magma auf Grundwasser trifft – typisch für die Eifel.",
+              "falsch": [
+                "Ein Erdfall, oft mit See",
+                "Ein Meteoritenkrater, oft mit See",
+                "Ein eiszeitlicher Gletschersee"
+              ]
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Vulkangürtel rund um den Pazifik?",
+              "antwort": "Pazifischer Feuerring",
+              "falsch": [
+                "Atlantischer Feuerring",
+                "Polynesisches Dreieck",
+                "Pazifischer Korallengürtel"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Was ist ein Hotspot in der Geologie?",
+              "antwort": "Ein weitgehend ortsfester Aufstrom heißen Mantelgesteins",
+              "falsch": [
+                "Eine Stelle, an der Platten auseinanderdriften",
+                "Ein besonders heißer Lavasee",
+                "Eine Zone, in der eine Platte abtaucht"
+              ]
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie entstand die Inselkette Hawaii?",
+              "antwort": "Die Platte wandert über einen Hotspot",
+              "erklaerung": "Je weiter eine Insel nach Nordwesten liegt, desto älter ist sie.",
+              "falsch": [
+                "Die Platte taucht dort ab",
+                "Zwei Platten driften dort auseinander",
+                "Ein Meteorit traf dort den Meeresboden"
+              ]
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "Warum ist Island so reich an Vulkanen?",
+              "antwort": "Hotspot und Ozeanrücken treffen zusammen",
+              "falsch": [
+                "Dort taucht eine Platte ab",
+                "Es liegt am Pazifischen Feuerring",
+                "Dort stoßen zwei Kontinente zusammen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Berühmte Ausbrüche",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vesuv 79 n. Chr.",
+                "text": "Im Jahr 79 n. Chr. begrub der Vesuv die römischen Städte Pompeji und Herculaneum unter Asche und Glutlawinen. Plinius der Jüngere beschrieb den Ausbruch als Augenzeuge in zwei Briefen; sein Onkel Plinius der Ältere kam bei einem Rettungsversuch ums Leben. Nach ihm heißen solche Ausbrüche „plinianisch“."
+              },
+              {
+                "ueberschrift": "Indonesiens Riesen",
+                "text": "1815 brach der Tambora aus – einer der stärksten Ausbrüche der überlieferten Geschichte. Seine Asche und Schwefelaerosole in der Atmosphäre verursachten 1816 in Europa und Nordamerika das „Jahr ohne Sommer“. 1883 explodierte der Krakatau mit einem der lautesten Knalle der Geschichte, der noch in über 4.000 km Entfernung zu hören war; Tsunamis töteten Zehntausende."
+              },
+              {
+                "ueberschrift": "Jüngere Ereignisse",
+                "text": "1980 sprengte der Mount St. Helens in den USA seine Nordflanke weg. 1991 schleuderte der Pinatubo auf den Philippinen so viel Schwefel in die Stratosphäre, dass sich das Weltklima in den beiden Folgejahren vorübergehend um rund ein halbes Grad abkühlte. 2010 legte die Aschewolke des isländischen Eyjafjallajökull tagelang den Flugverkehr in Europa lahm."
+              },
+              {
+                "ueberschrift": "Vulkane in Deutschland",
+                "text": "Der Laacher-See-Vulkan in der Eifel brach vor rund 13.000 Jahren gewaltig aus; seine Asche findet man bis nach Skandinavien und Norditalien. Heute füllt der Laacher See seine Caldera. Der jüngste Ausbruch der Eifel schuf vor rund 11.000 Jahren das Ulmener Maar."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Welche römischen Städte begrub der Vesuv im Jahr 79 n. Chr.?",
+              "antwort": "Pompeji und Herculaneum",
+              "falsch": [
+                "Neapel und Capua",
+                "Ostia und Paestum",
+                "Syrakus und Catania"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Wer beschrieb den Vesuvausbruch von 79 als Augenzeuge?",
+              "antwort": "Plinius der Jüngere",
+              "erklaerung": "Nach ihm heißen solche Ausbrüche „plinianisch“.",
+              "falsch": [
+                "Plinius der Ältere",
+                "Tacitus",
+                "Seneca"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Vulkan explodierte 1883 mit einem der lautesten Knalle der Geschichte?",
+              "antwort": "Krakatau",
+              "erklaerung": "Der Knall war noch in über 4.000 km Entfernung zu hören.",
+              "falsch": [
+                "Merapi",
+                "Mont Pelée",
+                "Stromboli"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Ausbruch von 1815 verursachte das „Jahr ohne Sommer“?",
+              "antwort": "Tambora (Indonesien)",
+              "erklaerung": "Asche und Schwefelaerosole verdunkelten die Atmosphäre – 1816 gab es Missernten in Europa.",
+              "falsch": [
+                "Laki (Island)",
+                "Ätna (Italien)",
+                "Mont Pelée (Martinique)"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Vulkan sprengte 1980 in den USA seine Nordflanke weg?",
+              "antwort": "Mount St. Helens",
+              "falsch": [
+                "Mount Rainier",
+                "Mount Shasta",
+                "Kīlauea"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Ausbruch von 1991 kühlte das Weltklima vorübergehend um rund ein halbes Grad ab?",
+              "antwort": "Pinatubo (Philippinen)",
+              "erklaerung": "Schwefelaerosole in der Stratosphäre reflektierten Sonnenlicht.",
+              "falsch": [
+                "Unzen (Japan)",
+                "Merapi (Indonesien)",
+                "El Chichón (Mexiko)"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher isländische Vulkan legte 2010 den Flugverkehr in Europa lahm?",
+              "antwort": "Eyjafjallajökull",
+              "falsch": [
+                "Hekla",
+                "Katla",
+                "Bárðarbunga"
+              ]
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Eifelvulkan brach vor rund 13.000 Jahren gewaltig aus?",
+              "antwort": "Der Laacher-See-Vulkan",
+              "erklaerung": "Heute füllt ein See seine Caldera.",
+              "falsch": [
+                "Das Ulmener Maar",
+                "Das Pulvermaar",
+                "Das Weinfelder Maar"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Erdbeben & Tsunamis",
+      "haustyp": "labor",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Welches Land erlebt besonders viele spürbare Erdbeben?",
+          "antwort": "Japan – dort stoßen vier Erdplatten aneinander."
+        },
+        {
+          "frage": "Was sollte man tun, wenn sich das Meer an der Küste plötzlich zurückzieht?",
+          "antwort": "Sofort ins Landesinnere oder auf höheres Gelände flüchten."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Wie Beben entstehen",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Herd und Epizentrum",
+                "text": "Der Ort im Erdinneren, an dem ein Beben beginnt, heißt Hypozentrum oder Erdbebenherd. Der Punkt an der Erdoberfläche direkt darüber ist das Epizentrum. Auf ein starkes Hauptbeben folgen meist schwächere Nachbeben, oft noch über Wochen oder Monate."
+              },
+              {
+                "ueberschrift": "Spannung, die sich löst",
+                "text": "Die meisten Beben entstehen an Verwerfungen: Gesteinsblöcke verhaken sich, Spannung baut sich über Jahre auf und löst sich dann ruckartig. Werden Blöcke zusammengedrückt und schiebt sich einer über den anderen, spricht man von einer Aufschiebung. Bei Dehnung rutscht ein Block an der Bruchfläche ab – eine Abschiebung."
+              },
+              {
+                "ueberschrift": "Tief, menschengemacht, deutsch",
+                "text": "Die tiefsten Beben ereignen sich in abtauchenden Platten an Subduktionszonen, bis in etwa 700 km Tiefe. Auch der Mensch kann Beben auslösen, etwa durch Bergbau, Geothermie oder das Aufstauen großer Stauseen – man spricht von induzierten Beben. Deutschland liegt fern aktiver Plattengrenzen und erlebt daher nur selten starke Beben; am aktivsten sind etwa die Niederrheinische Bucht, die Schwäbische Alb, der Oberrheingraben und das Vogtland."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Ort im Erdinneren, an dem ein Beben beginnt?",
+              "antwort": "Hypozentrum (Erdbebenherd)",
+              "falsch": [
+                "Isoseiste",
+                "Seismogramm",
+                "Antipode"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Punkt an der Oberfläche direkt über dem Bebenherd?",
+              "antwort": "Epizentrum",
+              "erklaerung": "Griechisch „epi“ = auf, über.",
+              "falsch": [
+                "Isoseiste",
+                "Antipode",
+                "Bruchlinie"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Was löst die meisten Erdbeben aus?",
+              "antwort": "Ruckartig gelöste Spannung an Verwerfungen",
+              "erklaerung": "Verhakte Gesteinsblöcke schnellen plötzlich in eine neue Lage.",
+              "falsch": [
+                "Einstürzende Höhlen im Untergrund",
+                "Die Anziehungskraft des Mondes",
+                "Aufsteigendes Magma unter Vulkanen"
+              ]
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die schwächeren Beben, die einem Hauptbeben folgen?",
+              "antwort": "Nachbeben",
+              "falsch": [
+                "Vorbeben",
+                "Schwarmbeben",
+                "Fernbeben"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Wo ereignen sich die tiefsten Erdbeben?",
+              "antwort": "In abtauchenden Platten an Subduktionszonen",
+              "erklaerung": "Bis in etwa 700 km Tiefe.",
+              "falsch": [
+                "An mittelozeanischen Rücken",
+                "Unter Hotspots wie Hawaii",
+                "An Transformstörungen wie in Kalifornien"
+              ]
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man Erdbeben, die durch Bergbau oder Geothermie ausgelöst werden?",
+              "antwort": "Induzierte Erdbeben",
+              "falsch": [
+                "Tektonische Erdbeben",
+                "Vulkanische Erdbeben",
+                "Tiefherdbeben"
+              ]
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Warum gibt es in Deutschland nur selten starke Erdbeben?",
+              "antwort": "Es liegt fern aktiver Plattengrenzen",
+              "erklaerung": "Am aktivsten sind u. a. Niederrheinische Bucht, Schwäbische Alb, Oberrheingraben und Vogtland.",
+              "falsch": [
+                "Seine Mittelgebirge dämpfen die Wellen",
+                "Sein Untergrund hat keinerlei Brüche",
+                "Die Alpen schirmen es ab"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine Verwerfung, an der sich ein Block über den anderen schiebt?",
+              "antwort": "Aufschiebung",
+              "erklaerung": "Typisch bei Zusammenstauchung, etwa an Subduktionszonen.",
+              "falsch": [
+                "Blattverschiebung",
+                "Grabenbruch",
+                "Horst"
+              ]
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine Verwerfung, an der ein Block durch Dehnung abrutscht?",
+              "antwort": "Abschiebung",
+              "falsch": [
+                "Blattverschiebung",
+                "Flexur",
+                "Falte"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Messen & Wellen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Seismische Wellen",
+                "text": "Erschütterungen zeichnet ein Seismograf auf. Zuerst treffen die P-Wellen (Primärwellen) ein: schnelle Druckwellen, die auch Flüssigkeiten durchlaufen. Danach folgen die S-Wellen (Sekundärwellen), Scherwellen, die quer zur Ausbreitungsrichtung schwingen. Die größten Gebäudeschäden richten meist die langsameren Oberflächenwellen an, die Love- und Rayleigh-Wellen."
+              },
+              {
+                "ueberschrift": "Magnitude und Intensität",
+                "text": "Die Magnitude beschreibt die am Herd freigesetzte Energie – ein Wert pro Beben. Die Intensität beschreibt dagegen die Auswirkungen an einem bestimmten Ort, etwa auf der zwölfstufigen Europäischen Makroseismischen Skala (EMS-98) oder der Mercalli-Skala. Die 1935 eingeführte Richter-Skala unterschätzt sehr starke Beben; deshalb nutzen Seismologen heute die Momenten-Magnituden-Skala."
+              },
+              {
+                "ueberschrift": "Rechnen mit Beben",
+                "text": "Die Magnitude ist logarithmisch: Eine Stufe mehr bedeutet etwa 32-mal so viel Energie. Die Entfernung zum Beben lässt sich grob schätzen, weil S-Wellen langsamer sind als P-Wellen. Als Faustregel für nicht allzu ferne Beben gilt: Entfernung in km ≈ 8 × Zeitabstand zwischen P- und S-Welle in Sekunden."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Gerät, das Bodenerschütterungen aufzeichnet?",
+              "antwort": "Seismograf",
+              "falsch": [
+                "Barograf",
+                "Seismogramm",
+                "Gravimeter"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Erdbebenwellen treffen zuerst ein?",
+              "antwort": "Die P-Wellen (Primärwellen)",
+              "erklaerung": "Es sind Druckwellen, die auch Flüssigkeiten durchlaufen.",
+              "falsch": [
+                "Die S-Wellen (Sekundärwellen)",
+                "Die Love-Wellen",
+                "Die Rayleigh-Wellen"
+              ]
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie schwingen S-Wellen?",
+              "antwort": "Quer zur Ausbreitungsrichtung",
+              "falsch": [
+                "In Ausbreitungsrichtung vor und zurück",
+                "Rollend wie Meereswellen",
+                "Spiralförmig um die Erdachse"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Wellen richten meist die größten Gebäudeschäden an?",
+              "antwort": "Die Oberflächenwellen",
+              "erklaerung": "Dazu gehören Love- und Rayleigh-Wellen.",
+              "falsch": [
+                "Die Raumwellen",
+                "Die Schallwellen",
+                "Die Gezeitenwellen"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Was beschreibt die Magnitude eines Erdbebens?",
+              "antwort": "Die am Herd freigesetzte Energie",
+              "falsch": [
+                "Die Zahl der Nachbeben",
+                "Die Dauer der Erschütterung",
+                "Die Tiefe des Bebenherds"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Was beschreibt die Intensität eines Erdbebens?",
+              "antwort": "Die Auswirkungen an einem bestimmten Ort",
+              "erklaerung": "In Europa misst man sie mit der zwölfstufigen EMS-98.",
+              "falsch": [
+                "Die Länge der Bruchfläche",
+                "Die Tiefe des Bebenherds",
+                "Die Dauer der Nachbebenserie"
+              ]
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche Skala nutzen Seismologen heute für starke Beben statt der Richter-Skala?",
+              "antwort": "Die Momenten-Magnituden-Skala",
+              "erklaerung": "Die Richter-Skala unterschätzt sehr starke Beben.",
+              "falsch": [
+                "Die Mercalli-Skala",
+                "Die Mohs-Skala",
+                "Die Beaufort-Skala"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "rechnung",
+              "frage": "Faustregel: Entfernung (km) ≈ 8 × Zeitabstand P–S (s). Die S-Welle trifft 25 s nach der P-Welle ein. Wie weit ist das Beben entfernt?",
+              "antwort": "8 × 25 = 200 km",
+              "ergebnis": 200,
+              "einheit": "km"
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "rechnung",
+              "frage": "Eine Magnitudenstufe bedeutet etwa 32-mal so viel Energie. Wie viel mehr Energie setzt ein Beben der Magnitude 7 frei als eines der Magnitude 5?",
+              "antwort": "32 × 32 ≈ 1.000-mal so viel",
+              "ergebnis": 1000,
+              "einheit": "fach",
+              "erklaerung": "Zwei Stufen sind also schon rund das Tausendfache."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Tsunamis",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wie Tsunamis entstehen",
+                "text": "Die meisten Tsunamis werden durch Seebeben ausgelöst, die den Meeresboden ruckartig anheben oder absenken und so die gesamte Wassersäule darüber in Bewegung setzen. Das japanische Wort „Tsunami“ bedeutet „Hafenwelle“. Auf hoher See ist die Welle oft weniger als einen Meter hoch, aber Hunderte Kilometer lang – Schiffe bemerken sie kaum."
+              },
+              {
+                "ueberschrift": "Tempo und Warnzeichen",
+                "text": "Die Geschwindigkeit eines Tsunamis hängt von der Wassertiefe ab: v = √(g · h). In 4.000 m tiefem Wasser erreicht er über 700 km/h – fast so schnell wie ein Verkehrsflugzeug. Zur Küste hin wird er langsamer und türmt sich auf. Oft zieht sich das Meer vorher plötzlich weit zurück – ein Signal zur sofortigen Flucht."
+              },
+              {
+                "ueberschrift": "Katastrophen der Geschichte",
+                "text": "1755 zerstörten ein Erdbeben, ein Tsunami und Brände Lissabon. Am 26. Dezember 2004 löste ein Seebeben der Magnitude 9,1 vor Sumatra einen Tsunami im Indischen Ozean aus, der rund 230.000 Menschen tötete. Im März 2011 traf nach dem Tōhoku-Beben (Magnitude 9,0–9,1) ein Tsunami Japans Nordosten und beschädigte das Kernkraftwerk Fukushima Daiichi schwer."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Was löst die meisten Tsunamis aus?",
+              "antwort": "Seebeben, die den Meeresboden versetzen",
+              "falsch": [
+                "Starke Stürme über dem Ozean",
+                "Springfluten bei Vollmond",
+                "Meteoriteneinschläge im Meer"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Was bedeutet das japanische Wort „Tsunami“?",
+              "antwort": "Hafenwelle",
+              "falsch": [
+                "Riesenwelle",
+                "Sturmflut",
+                "Todeswelle"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Warum bemerkt man einen Tsunami auf hoher See kaum?",
+              "antwort": "Die Welle ist dort flach und sehr lang",
+              "erklaerung": "Oft unter 1 m hoch, aber Hunderte km lang.",
+              "falsch": [
+                "Die Welle ist dort sehr langsam",
+                "Die Welle entsteht erst an der Küste",
+                "Die Welle ist dort sehr kurz"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Welches Warnzeichen kündigt einen Tsunami an der Küste oft an?",
+              "antwort": "Das Meer zieht sich plötzlich zurück",
+              "erklaerung": "Dann sofort auf höheres Gelände flüchten!",
+              "falsch": [
+                "Das Meer wird plötzlich ganz still",
+                "Der Wind dreht plötzlich aufs Meer",
+                "Das Wasser färbt sich plötzlich braun"
+              ]
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Vor welcher Insel lag das Epizentrum des Seebebens vom 26. Dezember 2004?",
+              "antwort": "Vor Sumatra (Indonesien)",
+              "erklaerung": "Der Tsunami tötete rund 230.000 Menschen rund um den Indischen Ozean.",
+              "falsch": [
+                "Vor Sri Lanka",
+                "Vor Thailand (Phuket)",
+                "Vor Java (Indonesien)"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Welches Kernkraftwerk wurde 2011 durch den Tōhoku-Tsunami schwer beschädigt?",
+              "antwort": "Fukushima Daiichi",
+              "falsch": [
+                "Kashiwazaki-Kariwa",
+                "Tōkai",
+                "Hamaoka"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche europäische Hauptstadt zerstörten 1755 Erdbeben, Tsunami und Brände?",
+              "antwort": "Lissabon",
+              "erklaerung": "Die Katastrophe erschütterte auch das Denken der Aufklärung.",
+              "falsch": [
+                "Madrid",
+                "Rom",
+                "Paris"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "rechnung",
+              "frage": "Ein Tsunami läuft mit v = √(g · h). Wie schnell ist er in 4.000 m tiefem Wasser (g = 9,81 m/s²) in km/h?",
+              "antwort": "√(9,81 × 4.000) ≈ 198 m/s ≈ 713 km/h",
+              "ergebnis": 713,
+              "einheit": "km/h",
+              "erklaerung": "Fast so schnell wie ein Verkehrsflugzeug."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Gesteine & Mineralien",
+      "haustyp": "bibliothek",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist härter: Fensterglas oder Quarz?",
+          "antwort": "Quarz – er ritzt Glas."
+        },
+        {
+          "frage": "Woraus besteht der Sand an den meisten Stränden?",
+          "antwort": "Vor allem aus Quarzkörnern."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Drei Gesteinsfamilien",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Magmatische Gesteine",
+                "text": "Magmatische Gesteine entstehen, wenn Magma oder Lava erstarrt. Erstarrt Magma langsam tief in der Erde, bilden sich große, gut sichtbare Kristalle – solche Tiefengesteine heißen Plutonite, zum Beispiel Granit. Erstarrt dieselbe Schmelze schnell an der Oberfläche, entstehen feinkörnige Vulkanite: Aus granitischer Schmelze wird so Rhyolith, aus basaltischer Basalt."
+              },
+              {
+                "ueberschrift": "Sedimentgesteine",
+                "text": "Sedimentgesteine entstehen durch Ablagerung und Verfestigung von Material wie Sand, Schlamm oder Muschelschalen. Beispiele sind Sandstein, Tonstein und Kalkstein."
+              },
+              {
+                "ueberschrift": "Metamorphe Gesteine",
+                "text": "Metamorphe Gesteine entstehen, wenn bestehende Gesteine unter hohem Druck und hoher Temperatur umgewandelt werden, ohne zu schmelzen. So wird Kalkstein zu Marmor, Tonstein zu Tonschiefer und Granit häufig zu Gneis."
+              },
+              {
+                "ueberschrift": "Der Kreislauf der Gesteine",
+                "text": "Kein Gestein bleibt für immer, was es ist: Es verwittert, wird abgelagert, umgewandelt, aufgeschmolzen und erstarrt neu. Diesen endlosen Umbau nennt man den Kreislauf der Gesteine."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie entstehen magmatische Gesteine?",
+              "antwort": "Durch Erstarren von Magma oder Lava",
+              "falsch": [
+                "Durch Verdunsten von Meerwasser",
+                "Durch Verwitterung von Granit",
+                "Durch Auskristallisieren aus Grundwasser"
+              ]
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißen magmatische Gesteine, die langsam tief in der Erde erstarrt sind?",
+              "antwort": "Plutonite (Tiefengesteine)",
+              "erklaerung": "Langsames Abkühlen lässt große Kristalle wachsen, etwa im Granit.",
+              "falsch": [
+                "Vulkanite (Ergussgesteine)",
+                "Metamorphite (Umwandlungsgesteine)",
+                "Sedimentite (Ablagerungsgesteine)"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Welches Vulkangestein hat dieselbe Zusammensetzung wie Granit?",
+              "antwort": "Rhyolith",
+              "erklaerung": "Gleiche Schmelze, nur schnell an der Oberfläche erstarrt.",
+              "falsch": [
+                "Basalt",
+                "Andesit",
+                "Gabbro"
+              ]
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie entstehen Sedimentgesteine?",
+              "antwort": "Durch Ablagerung und Verfestigung",
+              "falsch": [
+                "Durch Erstarren von Lava",
+                "Durch Aufschmelzen von Gestein",
+                "Durch Kristallisation in der Tiefe"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie entstehen metamorphe Gesteine?",
+              "antwort": "Durch Umwandlung unter Druck und Hitze",
+              "erklaerung": "Das Gestein schmilzt dabei nicht.",
+              "falsch": [
+                "Durch Erstarren in großer Tiefe",
+                "Durch Ablagerung am Meeresboden",
+                "Durch Verwitterung an der Oberfläche"
+              ]
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Zu welchem Gestein wird Kalkstein bei der Metamorphose?",
+              "antwort": "Marmor",
+              "falsch": [
+                "Quarzit",
+                "Granit",
+                "Tonschiefer"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Sedimentgestein entsteht Tonschiefer?",
+              "antwort": "Tonstein",
+              "erklaerung": "Tonschiefer lässt sich in dünne Platten spalten – ideal für Dächer.",
+              "falsch": [
+                "Kalkstein",
+                "Sandstein",
+                "Konglomerat"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches metamorphe Gestein entsteht häufig aus Granit?",
+              "antwort": "Gneis",
+              "falsch": [
+                "Quarzit",
+                "Tonschiefer",
+                "Basalt"
+              ]
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man den endlosen Umbau der Gesteine ineinander?",
+              "antwort": "Kreislauf der Gesteine",
+              "falsch": [
+                "Wasserkreislauf",
+                "Kohlenstoffkreislauf",
+                "Plattentektonik"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Mineralien",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Mineral oder Gestein?",
+                "text": "Ein Mineral ist ein natürlich entstandener, meist kristalliner Stoff mit bestimmter chemischer Zusammensetzung. Ein Gestein ist dagegen ein Gemenge aus einem oder mehreren Mineralen. Granit zum Beispiel besteht aus Feldspat, Quarz und Glimmer. Die häufigste Mineralgruppe der Erdkruste sind die Feldspäte; sie machen grob die Hälfte der Kruste aus – je nach Schätzung 40 bis 60 Prozent."
+              },
+              {
+                "ueberschrift": "Die Mohs-Skala",
+                "text": "1812 stellte der Mineraloge Friedrich Mohs eine Härteskala von 1 bis 10 auf: Ein härteres Mineral ritzt ein weicheres. Am unteren Ende steht Talk (Härte 1), am oberen Diamant (Härte 10). Quarz, chemisch Siliziumdioxid (SiO₂), hat Härte 7 und ritzt Glas."
+              },
+              {
+                "ueberschrift": "Gleicher Stoff, andere Struktur",
+                "text": "Diamant und Graphit bestehen beide aus reinem Kohlenstoff. Im Diamant ist jedes Atom fest mit vier Nachbarn verbunden – daher die enorme Härte. Graphit besteht dagegen aus Schichten, die nur locker aneinander haften und leicht abgleiten; darum schreibt ein Bleistift."
+              },
+              {
+                "ueberschrift": "Falsches Gold",
+                "text": "Pyrit, ein Eisensulfid, glänzt messinggelb und wird deshalb „Katzengold“ genannt. Schon so mancher Goldsucher fiel darauf herein."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Was unterscheidet ein Gestein von einem Mineral?",
+              "antwort": "Ein Gestein ist ein Gemenge aus Mineralen",
+              "falsch": [
+                "Ein Gestein ist stets ein einziger Kristall",
+                "Ein Gestein ist immer weicher als ein Mineral",
+                "Ein Gestein hat eine feste chemische Formel"
+              ]
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Wer stellte 1812 eine Härteskala für Mineralien auf?",
+              "antwort": "Friedrich Mohs",
+              "erklaerung": "Prinzip: Das härtere Mineral ritzt das weichere.",
+              "falsch": [
+                "Charles Richter",
+                "Georgius Agricola",
+                "Carl von Linné"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Mineral steht mit Härte 1 am unteren Ende der Mohs-Skala?",
+              "antwort": "Talk",
+              "falsch": [
+                "Gips",
+                "Calcit",
+                "Glimmer"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Welches Mineral ist chemisch Siliziumdioxid (SiO₂)?",
+              "antwort": "Quarz",
+              "erklaerung": "Mit Härte 7 ritzt er Glas.",
+              "falsch": [
+                "Korund",
+                "Calcit",
+                "Olivin"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Woraus bestehen Diamant und Graphit gleichermaßen?",
+              "antwort": "Aus reinem Kohlenstoff",
+              "falsch": [
+                "Aus reinem Silizium",
+                "Aus Siliziumdioxid",
+                "Aus Calciumcarbonat"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Warum ist Graphit weich, Diamant aber extrem hart?",
+              "antwort": "Graphit besteht aus locker gebundenen Schichten",
+              "erklaerung": "Im Diamant ist jedes Atom fest mit vier Nachbarn verbunden.",
+              "falsch": [
+                "Graphit enthält eingelagertes Wasser",
+                "Graphit besteht aus leichteren Atomen",
+                "Graphit ist mit Blei vermischt"
+              ]
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Aus welchen drei Mineralen besteht Granit?",
+              "antwort": "Feldspat, Quarz und Glimmer",
+              "erklaerung": "Merkspruch: „Feldspat, Quarz und Glimmer – die drei vergess’ ich nimmer.“",
+              "falsch": [
+                "Quarz, Calcit und Talk",
+                "Feldspat, Olivin und Pyrit",
+                "Glimmer, Gips und Steinsalz"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Mineralgruppe ist die häufigste in der Erdkruste?",
+              "antwort": "Die Feldspäte",
+              "erklaerung": "Sie machen grob die Hälfte der Erdkruste aus.",
+              "falsch": [
+                "Die Karbonate",
+                "Die Glimmer",
+                "Die Tonminerale"
+              ]
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "Welches Mineral wird wegen seines Glanzes „Katzengold“ genannt?",
+              "antwort": "Pyrit",
+              "falsch": [
+                "Bleiglanz",
+                "Zinnober",
+                "Malachit"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Fossilien & Karst",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Versteinerte Zeitzeugen",
+                "text": "Leitfossilien sind Fossilien von Lebewesen, die weit verbreitet waren, aber nur kurze Zeit existierten – etwa Ammoniten. Mit ihnen lassen sich Gesteinsschichten datieren und vergleichen. Bernstein ist fossiles Baumharz, in dem manchmal Insekten eingeschlossen sind."
+              },
+              {
+                "ueberschrift": "Berühmte Fundstellen",
+                "text": "Im Solnhofener Plattenkalk in Bayern wurden die berühmten Fossilien des Urvogels Archaeopteryx gefunden. Die Grube Messel bei Darmstadt ist seit 1995 UNESCO-Welterbe; sie bewahrt rund 48 Millionen Jahre alte Fossilien, oft mit Haut und Mageninhalt."
+              },
+              {
+                "ueberschrift": "Kalk und Karst",
+                "text": "Kalkstein besteht überwiegend aus Calciumcarbonat (Calcit), oft aus Schalen und Korallen. Kohlensäurehaltiges Regenwasser löst ihn langsam auf – so entstehen Karstlandschaften mit Höhlen und trichterförmigen Einsturzlöchern, den Dolinen. In Höhlen wachsen Tropfsteine: Stalaktiten hängen von der Decke, Stalagmiten wachsen vom Boden empor. Ein Paradebeispiel ist die Schwäbische Alb mit dem tiefblauen Blautopf bei Blaubeuren, einer Karstquelle."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Was sind Leitfossilien?",
+              "antwort": "Fossilien zur Datierung von Schichten",
+              "erklaerung": "Sie waren weit verbreitet, lebten aber nur kurz – z. B. Ammoniten.",
+              "falsch": [
+                "Fossilien besonders langlebiger Arten",
+                "Die ältesten bekannten Fossilien",
+                "In Bernstein erhaltene Fossilien"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "In welchem Gestein fand man die berühmten Archaeopteryx-Fossilien?",
+              "antwort": "Im Solnhofener Plattenkalk",
+              "erklaerung": "Der feine Kalkschlamm bewahrte sogar Federabdrücke.",
+              "falsch": [
+                "Im Holzmadener Posidonienschiefer",
+                "Im Pfälzer Buntsandstein",
+                "In der Kreide von Rügen"
+              ]
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Welche Fossilienfundstätte bei Darmstadt ist UNESCO-Welterbe?",
+              "antwort": "Die Grube Messel",
+              "falsch": [
+                "Das Geiseltal",
+                "Der Steinbruch Holzmaden",
+                "Der Kaiserstuhl"
+              ]
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Was ist Bernstein?",
+              "antwort": "Fossiles Baumharz",
+              "falsch": [
+                "Versteinertes Holz",
+                "Erstarrter Vulkanschaum",
+                "Gepresster Torf"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Woraus besteht Kalkstein überwiegend?",
+              "antwort": "Aus Calciumcarbonat (Calcit)",
+              "erklaerung": "Oft stammt es aus Muschelschalen und Korallen.",
+              "falsch": [
+                "Aus Siliziumdioxid (Quarz)",
+                "Aus Calciumsulfat (Gips)",
+                "Aus Natriumchlorid (Steinsalz)"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Wodurch wird Kalkstein bei der Verkarstung gelöst?",
+              "antwort": "Durch kohlensäurehaltiges Wasser",
+              "falsch": [
+                "Durch salzhaltiges Meerwasser",
+                "Durch Frost und Hitze",
+                "Durch aufsteigendes Magma"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißen Tropfsteine, die von der Höhlendecke herabhängen?",
+              "antwort": "Stalaktiten",
+              "erklaerung": "Merkhilfe: Stalaktiten tropfen von der Decke, Stalagmiten stehen am Boden.",
+              "falsch": [
+                "Stalagmiten",
+                "Stalagnaten",
+                "Sinterterrassen"
+              ]
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt ein trichterförmiges Einsturzloch im Karst?",
+              "antwort": "Doline",
+              "falsch": [
+                "Polje",
+                "Karren",
+                "Kar"
+              ]
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die tiefblaue Karstquelle bei Blaubeuren?",
+              "antwort": "Der Blautopf",
+              "falsch": [
+                "Der Aachtopf",
+                "Der Königssee",
+                "Der Blausee"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Geothermie & Erdwärme",
+      "haustyp": "werkstatt",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Was bedeutet das Wort „Geothermie“?",
+          "antwort": "Erdwärme – von griechisch gē (Erde) und thermós (warm)."
+        },
+        {
+          "frage": "Warum wird es in tiefen Bergwerken immer wärmer?",
+          "antwort": "Weil Wärme aus dem Erdinneren nach außen strömt."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Wärmequellen der Erde",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der geothermische Gradient",
+                "text": "Je tiefer man in die Erdkruste bohrt, desto wärmer wird es. Diese Temperaturzunahme heißt geothermischer Gradient und beträgt im Mittel etwa 3 °C pro 100 m. In Vulkangebieten an Plattengrenzen, etwa in Island oder Italien, liegt Magma nahe der Oberfläche – dort ist der Gradient deutlich höher."
+              },
+              {
+                "ueberschrift": "Rechnen mit dem Gradienten",
+                "text": "Die Temperatur in der Tiefe ist die Oberflächentemperatur plus Gradient mal Tiefe. Bei 10 °C an der Oberfläche und 3 °C pro 100 m herrschen in 2000 m Tiefe also 10 + 20 · 3 = 70 °C. Umgekehrt braucht man für 100 °C eine Zunahme von 90 °C, also etwa 3000 m Tiefe."
+              },
+              {
+                "ueberschrift": "Woher die Wärme stammt",
+                "text": "Ein großer Teil der Erdwärme entsteht laufend durch den Zerfall radioaktiver Elemente, vor allem Uran, Thorium und Kalium-40. Der andere große Teil ist Restwärme aus der Entstehung der Erde, als Zusammenstöße und das Absinken von Eisen in den Kern enorme Energie freisetzten. Der innere Erdkern ist etwa 5000 bis 6000 °C heiß – ungefähr so heiß wie die Oberfläche der Sonne."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Zunahme der Temperatur mit der Tiefe in der Erdkruste?",
+              "antwort": "Geothermischer Gradient",
+              "falsch": [
+                "Adiabatischer Gradient",
+                "Thermokline",
+                "Wärmeleitfähigkeit"
+              ]
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Um wie viel steigt die Temperatur in der Erdkruste im Mittel pro 100 m Tiefe?",
+              "antwort": "Um etwa 3 °C",
+              "falsch": [
+                "Um etwa 0,3 °C",
+                "Um etwa 10 °C",
+                "Um etwa 30 °C"
+              ],
+              "erklaerung": "Merkhilfe: ein Kilometer tiefer – rund 30 Grad wärmer."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Der Zerfall welcher Elemente erzeugt laufend Wärme im Erdinneren?",
+              "antwort": "Uran, Thorium und Kalium-40",
+              "falsch": [
+                "Eisen, Nickel und Kobalt",
+                "Plutonium, Cäsium-137 und Strontium-90",
+                "Kohlenstoff, Silizium und Sauerstoff"
+              ]
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Was ist neben dem radioaktiven Zerfall die zweite große Quelle der Erdwärme?",
+              "antwort": "Restwärme aus der Erdentstehung",
+              "falsch": [
+                "Kernfusion im inneren Erdkern",
+                "Gespeicherte Sonnenwärme im Gestein",
+                "Verbrennung von Kohle und Erdöl in der Tiefe"
+              ],
+              "erklaerung": "Zusammenstöße bei der Entstehung und das Absinken von Eisen in den Kern setzten enorme Energie frei."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "rechnung",
+              "frage": "An der Oberfläche herrschen 10 °C, der Gradient beträgt 3 °C pro 100 m. Wie warm ist es in 2000 m Tiefe?",
+              "antwort": "10 °C + 20 · 3 °C = 70 °C",
+              "ergebnis": 70,
+              "einheit": "°C"
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "rechnung",
+              "frage": "Bei 10 °C an der Oberfläche und 3 °C pro 100 m: In welcher Tiefe erreicht das Gestein 100 °C?",
+              "antwort": "(100 − 10) : 3 · 100 m = 3000 m",
+              "ergebnis": 3000,
+              "einheit": "m",
+              "erklaerung": "Ab etwa 100 °C wird Erdwärme für die Stromerzeugung interessant."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie heiß ist der innere Erdkern ungefähr?",
+              "antwort": "Etwa 5000 bis 6000 °C",
+              "falsch": [
+                "Etwa 1000 bis 1500 °C",
+                "Etwa 2000 bis 3000 °C",
+                "Etwa 15 000 bis 20 000 °C"
+              ],
+              "erklaerung": "Das ist ungefähr so heiß wie die Oberfläche der Sonne."
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Warum ist der geothermische Gradient in Island deutlich höher als im Mittel?",
+              "antwort": "Magma liegt dort nahe der Oberfläche",
+              "falsch": [
+                "Die Erdkruste ist dort besonders alt",
+                "Dunkles Gestein speichert dort Sonnenwärme",
+                "Der Golfstrom erwärmt dort den Boden"
+              ],
+              "erklaerung": "Island liegt auf dem Mittelatlantischen Rücken, einer Plattengrenze."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Geysire & heiße Quellen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wie ein Geysir funktioniert",
+                "text": "Ein Geysir ist eine heiße Quelle, die in Abständen eine Fontäne aus Wasser und Dampf ausstößt. In seinem engen Schlot steht das Wasser unter dem Druck der Wassersäule und wird über 100 °C erhitzt, ohne zu sieden. Beginnt es zu kochen, verdampft das überhitzte Wasser schlagartig und schleudert die Säule nach oben."
+              },
+              {
+                "ueberschrift": "Berühmte Geysire",
+                "text": "Alle Geysire tragen den Namen des Großen Geysirs im isländischen Haukadalur; das isländische Verb „geysa“ bedeutet „hervorströmen“. Sein Nachbar Strokkur bricht etwa alle 5 bis 10 Minuten aus. Im Yellowstone-Nationalpark in den USA ist Old Faithful berühmt, weil er recht regelmäßig etwa alle ein bis zwei Stunden ausbricht."
+              },
+              {
+                "ueberschrift": "Dampf, Schlamm und Sinter",
+                "text": "Wo nur heißer Dampf und vulkanische Gase austreten, spricht man von einer Fumarole. Zersetzt heißes, saures Wasser das Gestein zu Ton, entstehen blubbernde Schlammtöpfe. Heiße, kalkreiche Quellen lagern Travertin ab – so entstanden die weißen Terrassen von Pamukkale in der Türkei."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Was ist ein Geysir?",
+              "antwort": "Eine Quelle, die periodisch heißes Wasser ausstößt",
+              "falsch": [
+                "Eine Quelle, die ständig kaltes Mineralwasser abgibt",
+                "Ein Krater, aus dem glühende Lava fließt",
+                "Eine Spalte, aus der nur heißer Dampf entweicht"
+              ]
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "Nach welcher Quelle ist das Wort „Geysir“ benannt?",
+              "antwort": "Nach dem Großen Geysir in Island",
+              "falsch": [
+                "Nach einer heißen Quelle in Neuseeland",
+                "Nach einer Thermalquelle im Yellowstone-Park",
+                "Nach einer Vulkanquelle auf Sizilien"
+              ],
+              "erklaerung": "Das isländische Verb „geysa“ bedeutet „hervorströmen“."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher isländische Geysir bricht etwa alle 5 bis 10 Minuten aus?",
+              "antwort": "Strokkur",
+              "falsch": [
+                "Geysir",
+                "Gullfoss",
+                "Hekla"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Geysir im Yellowstone-Nationalpark ist für seine regelmäßigen Ausbrüche berühmt?",
+              "antwort": "Old Faithful",
+              "falsch": [
+                "Steamboat Geyser",
+                "Grand Prismatic Spring",
+                "Mammoth Hot Springs"
+              ],
+              "erklaerung": "Den Namen („der alte Getreue“) gab ihm 1870 eine Expedition, die seine Zuverlässigkeit bewunderte."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Was löst den Ausbruch eines Geysirs aus?",
+              "antwort": "Überhitztes Wasser verdampft schlagartig im Schlot",
+              "falsch": [
+                "Aufsteigendes Magma drückt das Wasser nach oben",
+                "Vulkanische Gase sprengen den Schlot auf",
+                "Grundwasser gefriert und dehnt sich im Schlot aus"
+              ],
+              "erklaerung": "Der Druck der Wassersäule erlaubt Temperaturen über 100 °C, bis das Sieden einsetzt."
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man eine Austrittsstelle, aus der nur heißer Dampf und Gase entweichen?",
+              "antwort": "Fumarole",
+              "falsch": [
+                "Caldera",
+                "Maar",
+                "Lavadom"
+              ]
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt ein blubbernder Tümpel aus heißem Schlamm in Vulkangebieten?",
+              "antwort": "Schlammtopf",
+              "falsch": [
+                "Sinterterrasse",
+                "Kratersee",
+                "Lavasee"
+              ],
+              "erklaerung": "Heißes, saures Wasser zersetzt dort das Gestein zu Ton."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Welches Gestein haben heiße Quellen in Pamukkale als weiße Terrassen abgelagert?",
+              "antwort": "Travertin",
+              "falsch": [
+                "Marmor",
+                "Gips",
+                "Basalt"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Erdwärme nutzen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Oberflächennah und tief",
+                "text": "In Deutschland spricht man bis etwa 400 m Bohrtiefe von oberflächennaher Geothermie, darunter von tiefer Geothermie. Oberflächennah arbeiten meist Erdwärmesonden: senkrechte Rohre im Boden, in denen eine Flüssigkeit Wärme aufnimmt. Tiefe Geothermie fördert heißes Wasser für Fernwärme oder Strom."
+              },
+              {
+                "ueberschrift": "Die Wärmepumpe",
+                "text": "Eine Wärmepumpe hebt Umweltwärme aus Boden, Grundwasser oder Luft auf ein Temperaturniveau, das zum Heizen reicht; dafür braucht sie Strom. Die Jahresarbeitszahl gibt das Verhältnis von abgegebener Wärme zu eingesetztem Strom über ein Jahr an. Bei einer Jahresarbeitszahl von 4 braucht eine Anlage für 12 000 kWh Wärme also 3000 kWh Strom."
+              },
+              {
+                "ueberschrift": "Pioniere und Vorreiter",
+                "text": "Im italienischen Larderello in der Toskana wurde 1904 erstmals Strom aus Erdwärme erzeugt; 1913 ging dort das erste Geothermiekraftwerk in Betrieb. Island heizt rund neun von zehn Wohnungen mit Erdwärme."
+              },
+              {
+                "ueberschrift": "Vor- und Nachteile",
+                "text": "Erdwärme steht unabhängig von Wetter und Tageszeit zur Verfügung und kann daher rund um die Uhr Grundlast liefern – ein Vorteil gegenüber Wind und Sonne. Bohrungen sind aber teuer, und bei tiefer Geothermie kann das Einpressen von Wasser spürbare kleine Erdbeben auslösen. In Basel wurde ein Projekt deshalb nach einem Beben im Jahr 2006 gestoppt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Bis zu welcher Bohrtiefe spricht man in Deutschland von oberflächennaher Geothermie?",
+              "antwort": "Bis etwa 400 m",
+              "falsch": [
+                "Bis etwa 50 m",
+                "Bis etwa 1500 m",
+                "Bis etwa 4000 m"
+              ]
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche Wärme bringt eine Wärmepumpe auf ein höheres Temperaturniveau?",
+              "antwort": "Umweltwärme aus Boden, Wasser oder Luft",
+              "falsch": [
+                "Wärme aus der Verbrennung von Erdgas",
+                "Magmawärme aus mehreren Kilometern Tiefe",
+                "Wärme aus einem elektrischen Heizstab"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die senkrechten Rohre im Boden, über die eine Erdwärmepumpe Wärme aufnimmt?",
+              "antwort": "Erdwärmesonden",
+              "falsch": [
+                "Erdwärmekollektoren",
+                "Fernwärmeleitungen",
+                "Drainagerohre"
+              ]
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Was gibt die Jahresarbeitszahl einer Wärmepumpe an?",
+              "antwort": "Verhältnis von Wärme zu eingesetztem Strom",
+              "falsch": [
+                "Verhältnis von Strom zu abgegebener Wärme",
+                "Jährlich erzeugte Wärmemenge in kWh",
+                "Zahl der Betriebsstunden pro Jahr"
+              ],
+              "erklaerung": "Je höher die Zahl, desto effizienter die Anlage."
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "rechnung",
+              "frage": "Eine Wärmepumpe mit der Jahresarbeitszahl 4 liefert 12 000 kWh Wärme im Jahr. Wie viel Strom braucht sie?",
+              "antwort": "12 000 kWh : 4 = 3000 kWh",
+              "ergebnis": 3000,
+              "einheit": "kWh",
+              "erklaerung": "Die übrigen 9000 kWh stammen aus der Umwelt."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Wo wurde 1904 erstmals Strom aus Erdwärme erzeugt?",
+              "antwort": "In Larderello in der Toskana",
+              "falsch": [
+                "In Reykjavík auf Island",
+                "In The Geysers in Kalifornien",
+                "In Wairakei in Neuseeland"
+              ],
+              "erklaerung": "Dort ging 1913 auch das erste Geothermiekraftwerk in Betrieb."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Land heizt rund neun von zehn Wohnungen mit Erdwärme?",
+              "antwort": "Island",
+              "falsch": [
+                "Neuseeland",
+                "Italien",
+                "Norwegen"
+              ]
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Welchen Vorteil hat Erdwärme gegenüber Wind- und Sonnenenergie?",
+              "antwort": "Sie ist rund um die Uhr verfügbar (grundlastfähig)",
+              "falsch": [
+                "Sie kommt ganz ohne Bohrungen aus",
+                "Ihre Anlagen sind besonders billig zu bauen",
+                "Sie lässt sich überall gleich gut nutzen"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "Welches Risiko kann das Einpressen von Wasser bei tiefer Geothermie mit sich bringen?",
+              "antwort": "Spürbare kleine Erdbeben",
+              "falsch": [
+                "Kleine Vulkanausbrüche",
+                "Örtliche Tsunamis",
+                "Starke Wirbelstürme"
+              ],
+              "erklaerung": "In Basel wurde ein Geothermieprojekt nach einem Beben 2006 gestoppt und später ganz aufgegeben."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Wasser & Ozeane",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Welcher Anteil der Erdoberfläche ist von Meer bedeckt?",
+          "antwort": "Etwa 71 Prozent."
+        },
+        {
+          "frage": "Warum ist Meerwasser salzig?",
+          "antwort": "Flüsse lösen Salze aus Gestein und tragen sie ins Meer; beim Verdunsten bleibt das Salz zurück."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Der Wasserkreislauf",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Salz- und Süßwasser",
+                "text": "Etwa 97 Prozent des Wassers der Erde sind salziges Meerwasser. Vom kleinen Rest an Süßwasser ist der größte Teil – gut zwei Drittel – in Gletschern und Eisschilden gebunden. Ein großer Teil des übrigen Süßwassers liegt als Grundwasser im Boden."
+              },
+              {
+                "ueberschrift": "Der Antrieb",
+                "text": "Die Sonnenstrahlung treibt den Wasserkreislauf an: Sie lässt Wasser verdunsten, das als Dampf aufsteigt, kondensiert und als Niederschlag fällt. Pflanzen geben über ihre Blätter Wasser an die Luft ab; diesen Vorgang nennt man Transpiration. Ein Wassermolekül bleibt im Mittel nur etwa neun bis zehn Tage in der Atmosphäre."
+              },
+              {
+                "ueberschrift": "Grundwasser",
+                "text": "Versickertes Regenwasser füllt Poren und Klüfte im Gestein und wird so zu Grundwasser. Eine Gesteinsschicht, die Grundwasser speichert und weiterleitet, heißt Grundwasserleiter oder Aquifer. In Deutschland stammen rund 70 Prozent des Trinkwassers aus Grund- und Quellwasser."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Anteil des Wassers der Erde ist Salzwasser?",
+              "antwort": "Etwa 97 Prozent",
+              "falsch": [
+                "Etwa 71 Prozent",
+                "Etwa 85 Prozent",
+                "Etwa 99,9 Prozent"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Wo ist der größte Teil des Süßwassers der Erde gespeichert?",
+              "antwort": "In Gletschern und Eisschilden",
+              "falsch": [
+                "In Seen und Flüssen",
+                "In der Atmosphäre als Wasserdampf",
+                "In Böden und Pflanzen"
+              ],
+              "erklaerung": "Allein der antarktische Eisschild hält den Löwenanteil davon."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Abgabe von Wasserdampf über die Blätter von Pflanzen?",
+              "antwort": "Transpiration",
+              "falsch": [
+                "Evaporation",
+                "Kondensation",
+                "Sublimation"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Energiequelle treibt den Wasserkreislauf an?",
+              "antwort": "Die Sonnenstrahlung",
+              "falsch": [
+                "Die Erdwärme",
+                "Die Gezeitenkraft des Mondes",
+                "Die Erdrotation"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie lange bleibt ein Wassermolekül im Mittel in der Atmosphäre?",
+              "antwort": "Etwa neun bis zehn Tage",
+              "falsch": [
+                "Etwa ein bis zwei Stunden",
+                "Etwa drei Monate",
+                "Etwa ein Jahr"
+              ],
+              "erklaerung": "Dann fällt es meist als Niederschlag wieder aus."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man versickertes Wasser, das Poren und Klüfte im Gestein füllt?",
+              "antwort": "Grundwasser",
+              "falsch": [
+                "Oberflächenwasser",
+                "Brackwasser",
+                "Tauwasser"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine Gesteinsschicht, die Grundwasser speichert und weiterleitet?",
+              "antwort": "Grundwasserleiter (Aquifer)",
+              "falsch": [
+                "Grundwasserstauer (Aquiclude)",
+                "Verwitterungsdecke",
+                "Kapillarsaum"
+              ],
+              "erklaerung": "Gute Grundwasserleiter sind z. B. Sand, Kies und klüftiger Kalkstein."
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Woher stammt in Deutschland der größte Teil des Trinkwassers?",
+              "antwort": "Aus Grund- und Quellwasser",
+              "falsch": [
+                "Aus Talsperren und Stauseen",
+                "Aus entsalztem Meerwasser",
+                "Aus gesammeltem Regenwasser"
+              ],
+              "erklaerung": "Das sind rund 70 Prozent; der Rest kommt vor allem aus Talsperren, Seen und Flüssen."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Meere & Strömungen",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ozeane und Tiefsee",
+                "text": "Der Pazifik ist der größte und tiefste Ozean. Seine tiefste bekannte Stelle ist das Challengertief im Marianengraben, knapp 11 000 m unter dem Meeresspiegel. Meerwasser enthält im Mittel etwa 3,5 Prozent Salz, also rund 35 g pro Liter. Die Ostsee ist dagegen nur brackig, weil viele Flüsse Süßwasser einleiten und der Austausch mit der Nordsee gering ist."
+              },
+              {
+                "ueberschrift": "Strömungen",
+                "text": "Der Golfstrom transportiert warmes Wasser aus der Karibik und dem Golf von Mexiko über den Atlantik; als Nordatlantikstrom mildert er das Klima Nord- und Westeuropas. Die weltweite Umwälzung der Meere, angetrieben durch Unterschiede in Temperatur und Salzgehalt, heißt thermohaline Zirkulation oder „globales Förderband“."
+              },
+              {
+                "ueberschrift": "El Niño und Gezeiten",
+                "text": "Bei El Niño erwärmt sich alle paar Jahre der östliche tropische Pazifik ungewöhnlich stark, mit Folgen für das Wetter in vielen Teilen der Welt. Ebbe und Flut entstehen durch die Anziehungskraft des Mondes und der Sonne, wobei der Mond den größeren Einfluss hat."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Ozean ist der größte und zugleich tiefste?",
+              "antwort": "Der Pazifik",
+              "falsch": [
+                "Der Atlantik",
+                "Der Indische Ozean",
+                "Der Südliche Ozean"
+              ]
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die tiefste bekannte Stelle der Ozeane?",
+              "antwort": "Challengertief im Marianengraben",
+              "falsch": [
+                "Horizonttief im Tongagraben",
+                "Milwaukeetief im Puerto-Rico-Graben",
+                "Galatheatief im Philippinengraben"
+              ],
+              "erklaerung": "Benannt nach dem britischen Forschungsschiff HMS Challenger."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie tief reicht der Marianengraben ungefähr unter den Meeresspiegel?",
+              "antwort": "Knapp 11 000 m",
+              "falsch": [
+                "Knapp 6000 m",
+                "Knapp 8800 m",
+                "Gut 15 000 m"
+              ],
+              "erklaerung": "Der Mount Everest fände darin Platz – und läge noch gut 2 km unter Wasser."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Meeresströmung mildert als Nordatlantikstrom das Klima Westeuropas?",
+              "antwort": "Der Golfstrom",
+              "falsch": [
+                "Der Humboldtstrom",
+                "Der Labradorstrom",
+                "Der Kanarenstrom"
+              ]
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die weltweite, von Temperatur und Salzgehalt angetriebene Meeresumwälzung?",
+              "antwort": "Thermohaline Zirkulation",
+              "falsch": [
+                "Ekman-Transport",
+                "Walker-Zirkulation",
+                "Hadley-Zirkulation"
+              ],
+              "erklaerung": "„Thermo“ steht für Wärme, „halin“ für Salz."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie hoch ist der mittlere Salzgehalt des Meerwassers?",
+              "antwort": "Etwa 3,5 Prozent",
+              "falsch": [
+                "Etwa 0,35 Prozent",
+                "Etwa 1 Prozent",
+                "Etwa 10 Prozent"
+              ],
+              "erklaerung": "Das entspricht rund 35 g Salz pro Liter."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Phänomen, bei dem sich der östliche tropische Pazifik alle paar Jahre stark erwärmt?",
+              "antwort": "El Niño",
+              "falsch": [
+                "La Niña",
+                "Monsun",
+                "Nordatlantische Oszillation"
+              ],
+              "erklaerung": "Spanisch für „das (Christ-)Kind“, weil es sich oft um Weihnachten bemerkbar macht."
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Was verursacht Ebbe und Flut?",
+              "antwort": "Die Anziehungskraft von Mond und Sonne",
+              "falsch": [
+                "Die Anziehungskraft von Mars und Venus",
+                "Wind und Luftdruckschwankungen",
+                "Die Erwärmung des Wassers durch die Sonne"
+              ]
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Warum ist die Ostsee viel weniger salzig als der Atlantik?",
+              "antwort": "Viel Flusswasser, wenig Austausch mit der Nordsee",
+              "falsch": [
+                "Wenig Flusswasser, viel Austausch mit der Nordsee",
+                "Salzarmes Gestein am Meeresboden",
+                "Starke Verdunstung im Sommer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Flüsse & Deltas",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Mündungen",
+                "text": "Lagert ein Fluss an seiner Mündung viel Sediment ab, entsteht ein fächerförmiges Delta. Der Name geht auf den griechischen Buchstaben Δ zurück, an dessen Form das Nildelta erinnert. Wo starke Gezeiten das Sediment fortspülen, bildet sich stattdessen eine trichterförmige Mündung, ein Ästuar – etwa an der Elbe oder der Themse."
+              },
+              {
+                "ueberschrift": "Flussschlingen",
+                "text": "Im flachen Land bildet ein Fluss weite Schleifen, die Mäander; der Name stammt vom Fluss Maiandros in der heutigen Türkei. Schneidet der Fluss eine Schleife ab, bleibt ein Altarm zurück."
+              },
+              {
+                "ueberschrift": "Einzugsgebiete",
+                "text": "Das gesamte Gebiet, das ein Fluss mit seinen Nebenflüssen entwässert, ist sein Einzugsgebiet. Die Grenze zwischen zwei Einzugsgebieten heißt Wasserscheide. Die Donau fließt ins Schwarze Meer, der Rhein in die Nordsee. Der Amazonas führt mehr Wasser als jeder andere Fluss der Erde."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine fächerförmige Flussmündung aus abgelagertem Sediment?",
+              "antwort": "Delta",
+              "falsch": [
+                "Lagune",
+                "Watt",
+                "Bucht"
+              ]
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Woher hat das Flussdelta seinen Namen?",
+              "antwort": "Vom griechischen Buchstaben Δ",
+              "falsch": [
+                "Vom griechischen Wort für „Schlamm“",
+                "Von einem ägyptischen Flussgott",
+                "Vom lateinischen Wort für „Mündung“"
+              ],
+              "erklaerung": "Die Form des Nildeltas erinnert an das Dreieck."
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine trichterförmige Flussmündung, die von Gezeiten offen gehalten wird?",
+              "antwort": "Ästuar",
+              "falsch": [
+                "Fjord",
+                "Lagune",
+                "Nehrung"
+              ],
+              "erklaerung": "Beispiele sind die Mündungen von Elbe, Weser und Themse."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Fluss führt weltweit am meisten Wasser?",
+              "antwort": "Der Amazonas",
+              "falsch": [
+                "Der Nil",
+                "Der Kongo",
+                "Der Jangtsekiang"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die weiten Schleifen eines Flusses im Flachland?",
+              "antwort": "Mäander",
+              "falsch": [
+                "Katarakte",
+                "Stromschnellen",
+                "Kolke"
+              ],
+              "erklaerung": "Benannt nach dem Fluss Maiandros in der heutigen Türkei."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Was bleibt zurück, wenn ein Fluss eine seiner Schleifen abschneidet?",
+              "antwort": "Ein Altarm",
+              "falsch": [
+                "Ein Prallhang",
+                "Ein Schwemmkegel",
+                "Ein Wasserfall"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Grenze zwischen zwei Einzugsgebieten?",
+              "antwort": "Wasserscheide",
+              "falsch": [
+                "Talweg",
+                "Uferlinie",
+                "Talsperre"
+              ]
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "In welches Meer mündet die Donau?",
+              "antwort": "Ins Schwarze Meer",
+              "falsch": [
+                "Ins Mittelmeer",
+                "In die Adria",
+                "Ins Kaspische Meer"
+              ],
+              "erklaerung": "Der Rhein fließt dagegen in die Nordsee."
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man das gesamte Gebiet, das ein Fluss mit seinen Nebenflüssen entwässert?",
+              "antwort": "Einzugsgebiet",
+              "falsch": [
+                "Flussaue",
+                "Uferzone",
+                "Mündungsgebiet"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Atmosphäre & Wetter",
+      "haustyp": "observatorium",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Warum ist der Himmel blau?",
+          "antwort": "Blaues Licht wird an den Luftmolekülen stärker gestreut als rotes."
+        },
+        {
+          "frage": "Warum wird es kälter, je höher man auf einen Berg steigt?",
+          "antwort": "In der unteren Atmosphäre sinkt die Temperatur im Mittel um etwa 0,65 °C pro 100 m."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Aufbau der Atmosphäre",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Schichten",
+                "text": "Die unterste Schicht ist die Troposphäre; sie reicht in mittleren Breiten bis etwa 12 km Höhe und enthält fast das gesamte Wetter. Darüber liegt bis etwa 50 km die Stratosphäre, dann bis rund 85 km die Mesosphäre, in der die meisten Meteore verglühen. In der darüberliegenden Thermosphäre leuchten Polarlichter und kreist die Internationale Raumstation."
+              },
+              {
+                "ueberschrift": "Grenze zum Weltraum",
+                "text": "Die Kármán-Linie in 100 km Höhe gilt häufig als Beginn des Weltraums. Eine scharfe Obergrenze hat die Atmosphäre aber nicht; sie wird nach oben immer dünner."
+              },
+              {
+                "ueberschrift": "Zusammensetzung",
+                "text": "Trockene Luft besteht zu etwa 78 Prozent aus Stickstoff und zu 21 Prozent aus Sauerstoff. Das Edelgas Argon folgt mit knapp 1 Prozent an dritter Stelle; Kohlendioxid macht nur rund 0,04 Prozent aus."
+              },
+              {
+                "ueberschrift": "Die Ozonschicht",
+                "text": "Der größte Teil des Ozons befindet sich in der Stratosphäre. Diese Ozonschicht filtert einen Großteil der schädlichen UV-Strahlung der Sonne heraus. Weil FCKW das Ozon zerstören, wurden sie mit dem Montrealer Protokoll von 1987 schrittweise verboten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die unterste Schicht der Atmosphäre, in der sich das Wetter abspielt?",
+              "antwort": "Troposphäre",
+              "falsch": [
+                "Exosphäre",
+                "Ionosphäre",
+                "Heterosphäre"
+              ],
+              "erklaerung": "Griechisch „tropos“ = Wendung, Umschwung – hier wird die Luft ständig durchmischt."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Schicht der Atmosphäre liegt der größte Teil des Ozons?",
+              "antwort": "Stratosphäre",
+              "falsch": [
+                "Exosphäre",
+                "Ionosphäre",
+                "Mesopause"
+              ]
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "In welcher Schicht verglühen die meisten Meteore?",
+              "antwort": "Mesosphäre",
+              "falsch": [
+                "Exosphäre",
+                "Tropopause",
+                "Stratopause"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Schicht leuchten Polarlichter und kreist die ISS?",
+              "antwort": "Thermosphäre",
+              "falsch": [
+                "Tropopause",
+                "Stratopause",
+                "Ozonschicht"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche Grenzlinie in 100 km Höhe gilt häufig als Beginn des Weltraums?",
+              "antwort": "Kármán-Linie",
+              "falsch": [
+                "Armstrong-Grenze",
+                "Van-Allen-Gürtel",
+                "Roche-Grenze"
+              ],
+              "erklaerung": "Benannt nach dem Physiker Theodore von Kármán."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche zwei Gase machen zusammen etwa 99 Prozent der trockenen Luft aus?",
+              "antwort": "Stickstoff und Sauerstoff",
+              "falsch": [
+                "Sauerstoff und Kohlendioxid",
+                "Stickstoff und Argon",
+                "Sauerstoff und Wasserstoff"
+              ],
+              "erklaerung": "Etwa 78 Prozent Stickstoff und 21 Prozent Sauerstoff."
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Edelgas ist mit knapp 1 Prozent das dritthäufigste Gas der Luft?",
+              "antwort": "Argon",
+              "falsch": [
+                "Neon",
+                "Helium",
+                "Krypton"
+              ]
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Wovor schützt die Ozonschicht das Leben auf der Erde?",
+              "antwort": "Vor schädlicher UV-Strahlung",
+              "falsch": [
+                "Vor dem Sonnenwind",
+                "Vor einschlagenden Meteoren",
+                "Vor kosmischer Teilchenstrahlung"
+              ]
+            },
+            {
+              "id": "g8r1k9",
+              "typ": "karteikarte",
+              "frage": "Welches Abkommen von 1987 regelte den Ausstieg aus den FCKW?",
+              "antwort": "Montrealer Protokoll",
+              "falsch": [
+                "Kyoto-Protokoll",
+                "Rio-Erklärung",
+                "Stockholmer Übereinkommen"
+              ],
+              "erklaerung": "Es gilt als eines der erfolgreichsten Umweltabkommen; die Ozonschicht erholt sich langsam."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Druck, Wind & Fronten",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Hoch und Tief",
+                "text": "Auf Meereshöhe beträgt der mittlere Luftdruck etwa 1013 hPa. Linien gleichen Luftdrucks auf Wetterkarten heißen Isobaren. In einem Hoch sinkt Luft ab, Wolken lösen sich auf, und das Wetter ist meist heiter; in einem Tief steigt Luft auf, und es bilden sich Wolken und Niederschlag."
+              },
+              {
+                "ueberschrift": "Wind und Corioliskraft",
+                "text": "Wind entsteht, weil Luft vom hohen zum tiefen Druck strömt. Wegen der Erddrehung wirkt die Corioliskraft, eine Scheinkraft, die Winde auf der Nordhalbkugel nach rechts ablenkt. Deshalb umströmt die Luft ein Tief auf der Nordhalbkugel gegen den Uhrzeigersinn. Mitteleuropa liegt in der Westwindzone; der Wind weht hier am häufigsten aus West bis Südwest."
+              },
+              {
+                "ueberschrift": "Fronten",
+                "text": "Eine Warmfront kündigt sich oft schon viele Stunden vorher durch hohe Federwolken, die Cirren, an. Zieht eine Kaltfront durch, bringt sie Schauer, oft Gewitter und böigen Wind, danach wird es kühler. Holt die schnellere Kaltfront die Warmfront ein, entsteht eine Okklusion."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Welches Wetter bringt ein Hochdruckgebiet meist mit sich?",
+              "antwort": "Absinkende Luft und meist heiteres Wetter",
+              "falsch": [
+                "Aufsteigende Luft und meist Regen",
+                "Absinkende Luft und meist Dauerregen",
+                "Aufsteigende Luft und meist Gewitter"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Richtung umströmt die Luft auf der Nordhalbkugel ein Tief?",
+              "antwort": "Gegen den Uhrzeigersinn",
+              "falsch": [
+                "Im Uhrzeigersinn",
+                "Geradlinig ins Zentrum hinein",
+                "Geradlinig aus dem Zentrum heraus"
+              ],
+              "erklaerung": "Auf der Südhalbkugel ist es genau umgekehrt."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Welche Scheinkraft lenkt Winde auf der Nordhalbkugel nach rechts ab?",
+              "antwort": "Die Corioliskraft",
+              "falsch": [
+                "Die Zentrifugalkraft",
+                "Die Gradientkraft",
+                "Die Reibungskraft"
+              ],
+              "erklaerung": "Sie entsteht durch die Drehung der Erde."
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie hoch ist der mittlere Luftdruck auf Meereshöhe?",
+              "antwort": "Etwa 1013 hPa",
+              "falsch": [
+                "Etwa 760 hPa",
+                "Etwa 101 hPa",
+                "Etwa 1100 hPa"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißen Linien gleichen Luftdrucks auf einer Wetterkarte?",
+              "antwort": "Isobaren",
+              "falsch": [
+                "Isothermen",
+                "Isohyeten",
+                "Isohypsen"
+              ],
+              "erklaerung": "Liegen sie eng beieinander, weht starker Wind."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Wetter bringt der Durchzug einer Kaltfront?",
+              "antwort": "Schauer, böiger Wind, danach kühler",
+              "falsch": [
+                "Landregen, Windstille, danach wärmer",
+                "Nebel, Windstille, danach wärmer",
+                "Hitze, Trockenheit, danach schwül"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt es, wenn eine Kaltfront die vorauslaufende Warmfront einholt?",
+              "antwort": "Okklusion",
+              "falsch": [
+                "Inversion",
+                "Konvergenz",
+                "Zyklogenese"
+              ]
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Wolken kündigen häufig eine nahende Warmfront an?",
+              "antwort": "Hohe Federwolken (Cirren)",
+              "falsch": [
+                "Tiefe Schichtwolken (Stratus)",
+                "Gewittertürme (Cumulonimbus)",
+                "Schönwetterwolken (Cumulus humilis)"
+              ]
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Richtung weht der Wind in Mitteleuropa am häufigsten?",
+              "antwort": "Aus West bis Südwest",
+              "falsch": [
+                "Aus Nord bis Nordost",
+                "Aus Ost bis Südost",
+                "Aus Süd bis Südost"
+              ],
+              "erklaerung": "Mitteleuropa liegt in der Westwindzone der mittleren Breiten."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Wolken & Stürme",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wolken und Taupunkt",
+                "text": "Wolken entstehen, wenn aufsteigende Luft bis unter ihren Taupunkt abkühlt – die Temperatur, bei der sie mit Wasserdampf gesättigt ist. Stratus ist eine graue, gleichförmige Schichtwolke. Die mächtige Gewitterwolke Cumulonimbus reicht oft bis an die Obergrenze der Troposphäre und breitet sich dort zu einem Amboss aus."
+              },
+              {
+                "ueberschrift": "Blitz und Donner",
+                "text": "Ein Blitz erhitzt die Luft in seinem Kanal schlagartig auf Zehntausende Grad. Die Luft dehnt sich explosionsartig aus, und diese Druckwelle hören wir als Donner."
+              },
+              {
+                "ueberschrift": "Tropische Wirbelstürme",
+                "text": "Tropische Wirbelstürme heißen im Atlantik und Nordostpazifik Hurrikan, im Nordwestpazifik Taifun und im Indischen Ozean Zyklon. Sie entstehen nur über Meerwasser von mindestens etwa 26 °C und nicht direkt am Äquator, weil dort die Corioliskraft fehlt, die den Wirbel in Drehung versetzt. Im ruhigen Zentrum, dem Auge, ist es fast windstill und oft wolkenlos. Die Saffir-Simpson-Skala teilt Hurrikane nach ihrer Windgeschwindigkeit in fünf Kategorien ein."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Welche Wolke ist die typische Gewitterwolke mit Amboss?",
+              "antwort": "Cumulonimbus",
+              "falsch": [
+                "Cirrostratus",
+                "Nimbostratus",
+                "Altocumulus"
+              ],
+              "erklaerung": "Lateinisch „cumulus“ = Haufen, „nimbus“ = Regenwolke."
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine graue, gleichförmige Schichtwolke?",
+              "antwort": "Stratus",
+              "falsch": [
+                "Cumulus",
+                "Cirrus",
+                "Altocumulus"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Temperatur, bei der Luft mit Wasserdampf gesättigt ist?",
+              "antwort": "Taupunkt",
+              "falsch": [
+                "Siedepunkt",
+                "Gefrierpunkt",
+                "Tripelpunkt"
+              ],
+              "erklaerung": "Kühlt die Luft darunter ab, kondensiert Wasser zu Tröpfchen."
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißen tropische Wirbelstürme im Nordwestpazifik?",
+              "antwort": "Taifune",
+              "falsch": [
+                "Hurrikane",
+                "Zyklone",
+                "Tornados"
+              ]
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie warm muss das Meerwasser mindestens sein, damit ein Hurrikan entsteht?",
+              "antwort": "Etwa 26 °C",
+              "falsch": [
+                "Etwa 16 °C",
+                "Etwa 20 °C",
+                "Etwa 35 °C"
+              ],
+              "erklaerung": "Das warme Wasser liefert über Verdunstung die Energie des Sturms."
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das ruhige Zentrum eines Hurrikans?",
+              "antwort": "Das Auge",
+              "falsch": [
+                "Die Augenwand",
+                "Der Trichter",
+                "Der Amboss"
+              ]
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Warum entstehen Hurrikane nicht direkt am Äquator?",
+              "antwort": "Dort fehlt die Corioliskraft",
+              "falsch": [
+                "Dort ist das Meer zu kalt",
+                "Dort ist die Luft zu trocken",
+                "Dort weht ständig starker Wind"
+              ]
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche Skala teilt Hurrikane in fünf Kategorien ein?",
+              "antwort": "Saffir-Simpson-Skala",
+              "falsch": [
+                "Beaufort-Skala",
+                "Fujita-Skala",
+                "Richter-Skala"
+              ]
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "Wodurch entsteht der Donner?",
+              "antwort": "Explosionsartige Ausdehnung der vom Blitz erhitzten Luft",
+              "falsch": [
+                "Zusammenstoß zweier Gewitterwolken",
+                "Plötzliches Gefrieren von Regentropfen",
+                "Aufprall großer Hagelkörner am Boden"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Klima & Eiszeiten",
+      "haustyp": "labor",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Wie dick war der Eisschild über Skandinavien in der letzten Kaltzeit?",
+          "antwort": "Stellenweise rund 3 km."
+        },
+        {
+          "frage": "Warum sind Eisbohrkerne für die Klimaforschung so wertvoll?",
+          "antwort": "Sie sind Klimaarchive: Im Eis ist Luft aus längst vergangenen Zeiten eingeschlossen."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Wetter, Klima & Treibhaus",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wetter oder Klima?",
+                "text": "Wetter ist der Zustand der Atmosphäre an einem Ort zu einer bestimmten Zeit. Klima ist das langjährige Mittel des Wetters samt seiner Schwankungen; die Weltorganisation für Meteorologie (WMO) mittelt dafür standardmäßig über 30 Jahre."
+              },
+              {
+                "ueberschrift": "Der Treibhauseffekt",
+                "text": "Treibhausgase lassen Sonnenlicht durch, halten aber einen Teil der Wärmestrahlung der Erde zurück. Ohne diesen natürlichen Treibhauseffekt läge die mittlere Temperatur bei etwa −18 °C statt bei rund +15 °C. Den größten Beitrag zum natürlichen Treibhauseffekt leistet Wasserdampf, gefolgt von Kohlendioxid. Das Treibhausgas Methan entsteht unter anderem bei der Verdauung von Rindern, in Reisfeldern und in Feuchtgebieten."
+              },
+              {
+                "ueberschrift": "CO₂ messen",
+                "text": "Schon 1896 berechnete der schwedische Chemiker Svante Arrhenius, dass mehr CO₂ in der Luft die Erde erwärmt. Vor der Industrialisierung lag der CO₂-Gehalt bei etwa 280 ppm. Seit 1958 wird er auf dem Mauna Loa auf Hawaii gemessen; die ansteigende Messkurve heißt Keeling-Kurve."
+              },
+              {
+                "ueberschrift": "Albedo",
+                "text": "Die Albedo ist das Rückstrahlvermögen einer Oberfläche. Frischer Schnee wirft den Großteil des Sonnenlichts zurück, dunkles Meerwasser nur wenig. Schmilzt Eis, nimmt die Erde daher mehr Wärme auf."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Was unterscheidet Klima von Wetter?",
+              "antwort": "Klima ist das langjährige Mittel des Wetters",
+              "falsch": [
+                "Wetter ist das langjährige Mittel des Klimas",
+                "Klima ist das Wetter in großer Höhe",
+                "Klima ist das Wetter einer Jahreszeit"
+              ]
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Über welchen Zeitraum wird Klima nach WMO-Standard gemittelt?",
+              "antwort": "Über 30 Jahre",
+              "falsch": [
+                "Über 5 Jahre",
+                "Über 10 Jahre",
+                "Über 100 Jahre"
+              ]
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Was hält die mittlere Temperatur der Erde bei etwa +15 °C statt −18 °C?",
+              "antwort": "Der natürliche Treibhauseffekt",
+              "falsch": [
+                "Die Wärme aus dem Erdinneren",
+                "Die Ozonschicht",
+                "Der Golfstrom"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Welches Gas trägt am meisten zum natürlichen Treibhauseffekt bei?",
+              "antwort": "Wasserdampf",
+              "falsch": [
+                "Kohlendioxid",
+                "Lachgas",
+                "Ozon"
+              ],
+              "erklaerung": "Seine Menge folgt aber der Temperatur – er verstärkt Erwärmung, statt sie anzustoßen."
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Treibhausgas entsteht unter anderem bei der Verdauung von Rindern und in Reisfeldern?",
+              "antwort": "Methan",
+              "falsch": [
+                "Ozon",
+                "FCKW",
+                "Schwefelhexafluorid"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher schwedische Chemiker berechnete 1896 die Erwärmung durch mehr CO₂?",
+              "antwort": "Svante Arrhenius",
+              "falsch": [
+                "Anders Celsius",
+                "Alfred Nobel",
+                "Carl von Linné"
+              ],
+              "erklaerung": "Er erhielt 1903 den Chemie-Nobelpreis – allerdings für eine andere Arbeit."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die seit 1958 auf dem Mauna Loa gemessene CO₂-Kurve?",
+              "antwort": "Keeling-Kurve",
+              "falsch": [
+                "Hockeyschläger-Kurve",
+                "Milanković-Kurve",
+                "Callendar-Kurve"
+              ],
+              "erklaerung": "Benannt nach dem Forscher Charles David Keeling."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie hoch war der CO₂-Gehalt der Luft vor der Industrialisierung?",
+              "antwort": "Etwa 280 ppm",
+              "falsch": [
+                "Etwa 180 ppm",
+                "Etwa 420 ppm",
+                "Etwa 1000 ppm"
+              ],
+              "erklaerung": "ppm = Teile pro Million."
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man das Rückstrahlvermögen einer Oberfläche?",
+              "antwort": "Albedo",
+              "falsch": [
+                "Emissivität",
+                "Absorption",
+                "Transmission"
+              ],
+              "erklaerung": "Lateinisch „albus“ = weiß."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Eiszeiten & ihre Ursachen",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Eiszeitalter, Kalt- und Warmzeiten",
+                "text": "Ein Eiszeitalter ist ein Zeitraum, in dem es große Eisschilde gibt. Weil Grönland und die Antarktis vergletschert sind, leben wir streng genommen noch im Eiszeitalter des Quartärs. Darin wechseln Kaltzeiten (Glaziale) mit Warmzeiten (Interglazialen); unsere heutige Warmzeit, das Holozän, begann vor etwa 11 700 Jahren."
+              },
+              {
+                "ueberschrift": "Milanković-Zyklen",
+                "text": "Den Takt von Kalt- und Warmzeiten geben die Milanković-Zyklen vor: periodische Änderungen der Erdbahn und der Erdachse. Dazu gehören die Exzentrizität (die Form der Bahn, Periode etwa 100 000 Jahre), die Neigung der Erdachse (etwa 41 000 Jahre) und die Präzession (die Kreiselbewegung der Achse). Sie verändern, wie viel Sonnenlicht im Sommer in hohen nördlichen Breiten ankommt."
+              },
+              {
+                "ueberschrift": "Die letzte Kaltzeit",
+                "text": "Das letzte glaziale Maximum lag vor etwa 20 000 Jahren. Damals war so viel Wasser in Eis gebunden, dass der Meeresspiegel rund 120 m tiefer lag als heute. In Norddeutschland heißt die letzte Kaltzeit Weichsel-Kaltzeit, im Alpenvorland Würm-Kaltzeit."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die Zyklen der Erdbahn und Erdachse, die Kalt- und Warmzeiten takten?",
+              "antwort": "Milanković-Zyklen",
+              "falsch": [
+                "Dansgaard-Oeschger-Zyklen",
+                "Sonnenfleckenzyklen",
+                "Bond-Zyklen"
+              ],
+              "erklaerung": "Benannt nach dem serbischen Mathematiker Milutin Milanković."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche drei Schwankungen von Erdbahn und Erdachse bilden die Milanković-Zyklen?",
+              "antwort": "Exzentrizität, Achsneigung, Präzession",
+              "falsch": [
+                "Exzentrizität, Erdrotation, Sonnenflecken",
+                "Achsneigung, Mondphasen, Gezeiten",
+                "Präzession, Polwanderung, Plattentektonik"
+              ]
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Periode ändert sich die Exzentrizität der Erdbahn ungefähr?",
+              "antwort": "Etwa 100 000 Jahre",
+              "falsch": [
+                "Etwa 11 Jahre",
+                "Etwa 23 000 Jahre",
+                "Etwa 10 Millionen Jahre"
+              ],
+              "erklaerung": "Die Neigung der Erdachse schwankt mit einer Periode von etwa 41 000 Jahren."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man eine wärmere Phase zwischen zwei Kaltzeiten?",
+              "antwort": "Warmzeit (Interglazial)",
+              "falsch": [
+                "Kaltzeit (Glazial)",
+                "Stadial",
+                "Eiszeitalter"
+              ]
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Wann war das letzte glaziale Maximum?",
+              "antwort": "Vor etwa 20 000 Jahren",
+              "falsch": [
+                "Vor etwa 2000 Jahren",
+                "Vor etwa 200 000 Jahren",
+                "Vor etwa 2 Millionen Jahren"
+              ]
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die letzte Kaltzeit in Norddeutschland?",
+              "antwort": "Weichsel-Kaltzeit",
+              "falsch": [
+                "Riß-Kaltzeit",
+                "Elster-Kaltzeit",
+                "Saale-Kaltzeit"
+              ],
+              "erklaerung": "Im Alpenvorland heißt sie Würm-Kaltzeit – benannt nach Flüssen."
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie viel tiefer lag der Meeresspiegel im letzten glazialen Maximum?",
+              "antwort": "Etwa 120 m",
+              "falsch": [
+                "Etwa 12 m",
+                "Etwa 40 m",
+                "Etwa 500 m"
+              ],
+              "erklaerung": "Damals konnte man trockenen Fußes von England nach Kontinentaleuropa gehen."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die heutige Warmzeit, die vor etwa 11 700 Jahren begann?",
+              "antwort": "Holozän",
+              "falsch": [
+                "Pleistozän",
+                "Pliozän",
+                "Miozän"
+              ]
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Warum leben wir streng genommen noch in einem Eiszeitalter?",
+              "antwort": "Es gibt noch große Eisschilde in beiden Polarregionen",
+              "falsch": [
+                "Die Alpen sind noch ganz von Eis bedeckt",
+                "Die Erde kühlt seit Jahrzehnten ab",
+                "Die Nordsee friert jeden Winter zu"
+              ],
+              "erklaerung": "Gemeint sind Grönland und die Antarktis."
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Eisarchive & Klimazonen",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Eisbohrkerne",
+                "text": "In Eisschilden sind Luftbläschen eingeschlossen, die die Zusammensetzung der früheren Atmosphäre bewahren. Aus dem Verhältnis schwerer und leichter Sauerstoff- oder Wasserstoffisotope im Eis lässt sich die damalige Temperatur ablesen. Der Eisbohrkern von EPICA Dome C aus der Antarktis reicht etwa 800 000 Jahre zurück."
+              },
+              {
+                "ueberschrift": "Klimazonen",
+                "text": "Die bekannteste Einteilung der Klimate ist die Köppen-Geiger-Klassifikation mit Kürzeln wie „Cfb“. Deutschland liegt überwiegend im feuchten, gemäßigten Klima (Cfb). Als Permafrost bezeichnet man Boden, der mindestens zwei Jahre ununterbrochen gefroren ist."
+              },
+              {
+                "ueberschrift": "Gesicherte Fakten zum Klimawandel",
+                "text": "Der Weltklimarat (IPCC) fasst seit 1988 den Stand der Klimaforschung für die Vereinten Nationen zusammen. Bei Erwärmung steigt der Meeresspiegel, weil sich Meerwasser ausdehnt und Landeis schmilzt. Im Pariser Abkommen von 2015 vereinbarten die Staaten, die Erwärmung auf deutlich unter 2 °C zu begrenzen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Was bewahren die Luftbläschen in Eisbohrkernen?",
+              "antwort": "Die Zusammensetzung der früheren Luft",
+              "falsch": [
+                "Die Temperatur des früheren Meerwassers",
+                "Reste früherer Mikroorganismen",
+                "Den Salzgehalt früherer Ozeane"
+              ],
+              "erklaerung": "So lässt sich etwa der CO₂-Gehalt vergangener Zeiten messen."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Woraus schließt man an Eisbohrkernen auf frühere Temperaturen?",
+              "antwort": "Aus dem Verhältnis von Isotopen im Eis",
+              "falsch": [
+                "Aus der Farbe des Eises",
+                "Aus der Größe der Luftbläschen",
+                "Aus der Härte des Eises"
+              ],
+              "erklaerung": "Bei Kälte enthält der Schnee weniger schwere Sauerstoffatome (¹⁸O)."
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie weit reicht der antarktische Eisbohrkern von EPICA Dome C zurück?",
+              "antwort": "Etwa 800 000 Jahre",
+              "falsch": [
+                "Etwa 8000 Jahre",
+                "Etwa 80 000 Jahre",
+                "Etwa 8 Millionen Jahre"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die bekannteste Klimaklassifikation mit Kürzeln wie „Cfb“?",
+              "antwort": "Köppen-Geiger-Klassifikation",
+              "falsch": [
+                "Thornthwaite-Klassifikation",
+                "Troll-Paffen-Klassifikation",
+                "Beaufort-Klassifikation"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "In welchem Klima liegt Deutschland überwiegend?",
+              "antwort": "Im feuchten, gemäßigten Klima",
+              "falsch": [
+                "Im trockenen Steppenklima",
+                "Im subtropischen Mittelmeerklima",
+                "Im subpolaren Tundrenklima"
+              ]
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Was versteht man unter Permafrost?",
+              "antwort": "Boden, der mindestens zwei Jahre durchgehend gefroren ist",
+              "falsch": [
+                "Boden, der nur im Winter gefroren ist",
+                "Dauerhaft auf dem Meer treibendes Eis",
+                "Schnee, der einen Sommer überdauert hat"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Warum steigt der Meeresspiegel, wenn sich das Klima erwärmt?",
+              "antwort": "Wasser dehnt sich aus und Landeis schmilzt",
+              "falsch": [
+                "Vor allem schmilzt das Meereis am Nordpol",
+                "Es regnet mehr über den Ozeanen",
+                "Die Meeresböden heben sich an"
+              ],
+              "erklaerung": "Schmelzendes Meereis hebt den Meeresspiegel dagegen kaum – es schwimmt bereits."
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Gremium fasst den Stand der Klimaforschung für die Vereinten Nationen zusammen?",
+              "antwort": "Der Weltklimarat (IPCC)",
+              "falsch": [
+                "Der Club of Rome",
+                "Die Internationale Energieagentur (IEA)",
+                "Der Weltbiodiversitätsrat (IPBES)"
+              ]
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "Welches Abkommen von 2015 setzt das Ziel, die Erwärmung deutlich unter 2 °C zu halten?",
+              "antwort": "Das Pariser Abkommen",
+              "falsch": [
+                "Das Kyoto-Protokoll",
+                "Die Agenda 21",
+                "Der Klimapakt von Glasgow"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Landschaften & Erosion",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Woher stammen die großen Findlinge in Norddeutschland?",
+          "antwort": "Eiszeitliche Gletscher haben sie aus Skandinavien herantransportiert."
+        },
+        {
+          "frage": "Wie konnte der Grand Canyon so tief werden?",
+          "antwort": "Der Colorado River schnitt sich über Millionen Jahre ein, während sich das Land hob."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Verwitterung & Abtragung",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Verwitterung und Erosion",
+                "text": "Verwitterung zerkleinert oder zersetzt Gestein an Ort und Stelle. Erosion trägt das Material ab und transportiert es fort. Die wichtigsten Transportkräfte sind Wasser, Eis und Wind."
+              },
+              {
+                "ueberschrift": "Physikalisch, chemisch, biologisch",
+                "text": "Gefriert Wasser in Felsspalten, dehnt es sich um etwa 9 Prozent aus und sprengt das Gestein – das ist Frostsprengung. Kohlensäurehaltiges Regenwasser löst Kalkstein auf (Kohlensäureverwitterung), und eisenhaltiges Gestein rostet durch Oxidation und färbt sich rot. Bei der biologischen Verwitterung sprengen Pflanzenwurzeln das Gestein oder Flechten zersetzen es."
+              },
+              {
+                "ueberschrift": "Schutt und Staub",
+                "text": "Am Fuß steiler Felswände sammelt sich abgebrochener Gesteinsschutt in Schutthalden. In den Kaltzeiten blies der Wind feinen Staub aus den kahlen Gletschervorfeldern weit ins Land. Dieser Löss bildet heute sehr fruchtbare Böden, etwa in der Magdeburger Börde."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Was unterscheidet Verwitterung von Erosion?",
+              "antwort": "Verwitterung zerkleinert, Erosion transportiert ab",
+              "falsch": [
+                "Erosion zerkleinert, Verwitterung transportiert ab",
+                "Verwitterung wirkt nur durch Wind, Erosion nur durch Wasser",
+                "Verwitterung lagert ab, Erosion zerkleinert"
+              ]
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Aufsprengen von Gestein durch gefrierendes Wasser in Spalten?",
+              "antwort": "Frostsprengung",
+              "falsch": [
+                "Salzsprengung",
+                "Insolationsverwitterung",
+                "Wurzelsprengung"
+              ],
+              "erklaerung": "Wasser dehnt sich beim Gefrieren um etwa 9 Prozent aus."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Auflösung von Kalkstein durch kohlensäurehaltiges Regenwasser?",
+              "antwort": "Kohlensäureverwitterung",
+              "falsch": [
+                "Hydrolyse",
+                "Hydratation",
+                "Deflation"
+              ]
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man Verwitterung durch Pflanzenwurzeln und Flechten?",
+              "antwort": "Biologische Verwitterung",
+              "falsch": [
+                "Insolationsverwitterung",
+                "Druckentlastungsverwitterung",
+                "Salzverwitterung"
+              ]
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Welcher chemische Vorgang färbt eisenhaltiges Gestein rot?",
+              "antwort": "Oxidation (Rostbildung)",
+              "falsch": [
+                "Reduktion",
+                "Kalklösung",
+                "Salzkristallisation"
+              ],
+              "erklaerung": "Daher stammt die rote Farbe vieler Sandsteine und Wüstenböden."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche drei Kräfte transportieren abgetragenes Gesteinsmaterial vor allem?",
+              "antwort": "Wasser, Eis und Wind",
+              "falsch": [
+                "Sonne, Frost und Hitze",
+                "Pflanzen, Tiere und Pilze",
+                "Magma, Lava und Asche"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Hang aus Gesteinsschutt am Fuß einer Felswand?",
+              "antwort": "Schutthalde",
+              "falsch": [
+                "Schwemmkegel",
+                "Sanderfläche",
+                "Wanderdüne"
+              ]
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der vom Wind abgelagerte Eiszeitstaub, der sehr fruchtbare Böden bildet?",
+              "antwort": "Löss",
+              "falsch": [
+                "Flugsand",
+                "Torf",
+                "Mergel"
+              ],
+              "erklaerung": "Beispiel: die Magdeburger Börde."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Gletscher, Flüsse & Wüsten",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Formen aus Eis",
+                "text": "Gletscher hobeln Täler zu U-förmigen Trogtälern aus. Den Schutt, den sie mitführen und ablagern, nennt man Moräne. Große Gesteinsblöcke, die das Eis weit verfrachtet hat, heißen Findlinge; in Norddeutschland stammen sie aus Skandinavien. Läuft ein Trogtal an der Küste mit Meerwasser voll, entsteht ein Fjord."
+              },
+              {
+                "ueberschrift": "Formen aus Wasser",
+                "text": "Flüsse schneiden sich im Gebirge in V-förmige Kerbtäler ein. Der Colorado River hat über Millionen Jahre den Grand Canyon geschaffen, während sich das Colorado-Plateau hob. Die Schlucht ist an ihrer tiefsten Stelle etwa 1,8 km tief."
+              },
+              {
+                "ueberschrift": "Wüsten und Dünen",
+                "text": "Nur rund ein Fünftel der Wüstenflächen der Erde ist von Sand bedeckt; die meisten Wüsten sind Fels- oder Kieswüsten. Sichelförmige Dünen heißen Barchane; ihre beiden Spitzen zeigen in Windrichtung."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Talform hinterlassen Gletscher?",
+              "antwort": "Ein U-förmiges Trogtal",
+              "falsch": [
+                "Eine enge Klamm",
+                "Ein tektonischer Grabenbruch",
+                "Ein flaches Muldental"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Talform schneiden Flüsse ins Gebirge?",
+              "antwort": "Ein V-förmiges Kerbtal",
+              "falsch": [
+                "Ein kesselförmiges Kar",
+                "Ein Hängetal",
+                "Ein Zungenbecken"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man den Schutt, den ein Gletscher mitführt und ablagert?",
+              "antwort": "Moräne",
+              "falsch": [
+                "Toteis",
+                "Firn",
+                "Kar"
+              ]
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißen große Gesteinsblöcke, die Gletscher weit verfrachtet haben?",
+              "antwort": "Findlinge",
+              "falsch": [
+                "Drumlins",
+                "Geoden",
+                "Vulkanbomben"
+              ],
+              "erklaerung": "Die Findlinge Norddeutschlands stammen aus Skandinavien."
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt ein vom Meer überflutetes Gletschertal an der Küste?",
+              "antwort": "Fjord",
+              "falsch": [
+                "Ria",
+                "Lagune",
+                "Atoll"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Fluss hat den Grand Canyon geschaffen?",
+              "antwort": "Der Colorado River",
+              "falsch": [
+                "Der Rio Grande",
+                "Der Mississippi",
+                "Der Columbia River"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie tief ist der Grand Canyon an seiner tiefsten Stelle ungefähr?",
+              "antwort": "Etwa 1,8 km",
+              "falsch": [
+                "Etwa 180 m",
+                "Etwa 800 m",
+                "Etwa 5 km"
+              ]
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißen sichelförmige Dünen, deren Spitzen in Windrichtung zeigen?",
+              "antwort": "Barchane",
+              "falsch": [
+                "Sterndünen",
+                "Längsdünen (Seifs)",
+                "Parabeldünen"
+              ]
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Anteil der Wüstenflächen der Erde ist ungefähr von Sand bedeckt?",
+              "antwort": "Nur rund ein Fünftel",
+              "falsch": [
+                "Rund drei Viertel",
+                "Etwa die Hälfte",
+                "Fast die gesamte Fläche"
+              ],
+              "erklaerung": "Die meisten Wüsten sind Fels- oder Kieswüsten."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Küsten, Karst & Alpen",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Küsten",
+                "text": "Wo die Brandung eine Felsküste angreift, entsteht ein steiles Kliff, etwa die Kreidefelsen auf Rügen oder bei Dover. Wellen, die schräg auf den Strand treffen, verfrachten Sand an der Küste entlang; das nennt man Küstenlängstransport. So entstehen Nehrungen: schmale Landzungen, die eine Bucht weitgehend vom Meer abtrennen, wie die Kurische Nehrung."
+              },
+              {
+                "ueberschrift": "Karst",
+                "text": "Karst ist eine Landschaft, die durch die Lösung von Kalkstein geprägt ist; der Name stammt von einer Kalkhochfläche in Slowenien. Typisch sind trichterförmige Senken, die Dolinen, und Höhlen mit Tropfsteinen. Stalaktiten wachsen von der Decke herab, Stalagmiten vom Boden nach oben."
+              },
+              {
+                "ueberschrift": "Die Alpen",
+                "text": "Die Alpen entstanden, als die Afrikanische Platte – mit der vorgelagerten Adriatischen Platte – gegen die Eurasische Platte drückte. Dabei wurden Gesteine, die einst Meeresboden waren, gefaltet und hoch emporgehoben; deshalb findet man Meeresfossilien in großer Höhe. Die Zugspitze besteht aus Wettersteinkalk, einem Kalkstein, der im Meer der Triaszeit entstand."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine von der Brandung geschaffene steile Felsküste?",
+              "antwort": "Kliff",
+              "falsch": [
+                "Schäre",
+                "Watt",
+                "Strandwall"
+              ],
+              "erklaerung": "Beispiele: die Kreidefelsen auf Rügen oder bei Dover."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine schmale Landzunge, die eine Bucht weitgehend vom Meer abtrennt?",
+              "antwort": "Nehrung",
+              "falsch": [
+                "Tombolo",
+                "Atoll",
+                "Sandbank"
+              ],
+              "erklaerung": "Beispiel: die Kurische Nehrung an der Ostsee."
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Verfrachtung von Sand entlang der Küste durch schräg auflaufende Wellen?",
+              "antwort": "Küstenlängstransport",
+              "falsch": [
+                "Küstenquertransport",
+                "Rippströmung",
+                "Brandungserosion"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt eine Landschaft, die durch die Lösung von Kalkstein geprägt ist?",
+              "antwort": "Karst",
+              "falsch": [
+                "Badlands",
+                "Marsch",
+                "Tundra"
+              ],
+              "erklaerung": "Benannt nach einer Kalkhochfläche in Slowenien."
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die Tropfsteine, die von der Höhlendecke herabwachsen?",
+              "antwort": "Stalaktiten",
+              "falsch": [
+                "Stalagmiten",
+                "Sinterbecken",
+                "Geoden"
+              ],
+              "erklaerung": "Merkhilfe: Stalak-t-iten tropfen von der Decke."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißen trichterförmige Senken in Karstgebieten?",
+              "antwort": "Dolinen",
+              "falsch": [
+                "Poljen",
+                "Kare",
+                "Maare"
+              ]
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Durch das Zusammenstoßen welcher Platten entstanden die Alpen?",
+              "antwort": "Afrikanische und Eurasische Platte",
+              "falsch": [
+                "Nordamerikanische und Eurasische Platte",
+                "Arabische und Indische Platte",
+                "Pazifische und Eurasische Platte"
+              ],
+              "erklaerung": "Die kleine Adriatische Platte wirkte dabei wie ein Rammbock."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Aus welchem Gestein besteht die Zugspitze?",
+              "antwort": "Aus Wettersteinkalk",
+              "falsch": [
+                "Aus Granit",
+                "Aus Gneis",
+                "Aus Buntsandstein"
+              ],
+              "erklaerung": "Dieser Kalkstein entstand im Meer der Triaszeit."
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "Was verraten Meeresfossilien hoch oben in den Alpen?",
+              "antwort": "Das Gestein war einst Meeresboden",
+              "falsch": [
+                "Die Alpen waren einst vulkanisch",
+                "Eine Sintflut bedeckte einst die Berge",
+                "Vögel trugen die Fossilien hinauf"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

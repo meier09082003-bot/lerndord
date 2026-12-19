@@ -1,0 +1,4072 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Bedrock",
+    "fach": "Earth & Geology",
+    "kategorie": "natur",
+    "beschreibung": "Earth's structure, plate tectonics, volcanoes, earthquakes, rocks, geothermal energy, oceans, weather, climate and landscapes.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Granite",
+      "rolle": "Keeper of the rocks",
+      "begruessung": "Welcome to Bedrock! There's more going on beneath your feet than you'd think.",
+      "sprueche": [
+        "Constant dripping wears away the stone – and constant learning the subject.",
+        "The Earth moves a little every day. So can you!",
+        "Build on solid knowledge."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "professorin",
+      "name": "Prof. Mona Moho",
+      "rolle": "Deep-Earth researcher",
+      "begruessung": "Welcome to the lab! Today we drill all the way to the core – in our heads, at least. Hard hats on!",
+      "sprueche": [
+        "Things only get interesting below the crust.",
+        "I’m a borderline case – right between crust and mantle.",
+        "Solid, liquid, solid: the core has character."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "fahrradkurier",
+      "name": "Pangaea Pete",
+      "rolle": "Courier for drifting continents",
+      "begruessung": "Hey there! I deliver continents – only a few centimetres a year, but always on time.",
+      "sprueche": [
+        "Slow and steady – just like Africa.",
+        "Once everything was one. Then came the plate drama.",
+        "Wegener was right – just ahead of his time."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "handwerker",
+      "name": "Crater Carl",
+      "rolle": "Volcano smith with a heat shield",
+      "begruessung": "Careful, it’s hot! Things are bubbling in my workshop – but only the magma.",
+      "sprueche": [
+        "Magma below, lava above – remember that!",
+        "I’ve got a fiery temper.",
+        "Pumice floats. I don’t."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "ingenieurin",
+      "name": "Sadie Seismo",
+      "rolle": "Engineer for things that shake",
+      "begruessung": "Feel that? No? My seismograph does!",
+      "sprueche": [
+        "P arrives first, S follows – primary and secondary.",
+        "I stay calm when everything shakes.",
+        "If the sea pulls back: run, don’t look!"
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "maskottchen",
+      "name": "Mica",
+      "rolle": "Library cat with a rock collection",
+      "begruessung": "Meow! I’ve licked every rock in here – er, examined them.",
+      "sprueche": [
+        "Feldspar, quartz and mica – I’m the shiny one.",
+        "Diamond or graphite? It’s all carbon to me.",
+        "I only scratch talc – it’s nice and soft."
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "handwerker",
+      "name": "Gus Geyser",
+      "rolle": "Geothermal fitter",
+      "begruessung": "Hi there! We don't drill into thin air here – we drill into the warm.",
+      "sprueche": [
+        "Three degrees more every hundred metres – my favourite lift.",
+        "My heat pump works harder than I do. Almost.",
+        "Cold feet? Just drill a bit deeper."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "gaertnerin",
+      "name": "Brooke Rivers",
+      "rolle": "Water gardener",
+      "begruessung": "Welcome! Everything flows here – knowledge included.",
+      "sprueche": [
+        "Every drop has been a cloud before.",
+        "Watering? I leave that to the water cycle."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "professorin",
+      "name": "Prof. Isobel Cloudsley",
+      "rolle": "Meteorologist",
+      "begruessung": "Welcome – today's forecast: bright spells with a high chance of learning!",
+      "sprueche": [
+        "Three cheers for a good high!",
+        "My favourite word? Occlusion. It sounds like a spell."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "maskottchen",
+      "name": "Frosty Snowpaw",
+      "rolle": "Ice-age cat",
+      "begruessung": "Meow! I napped through the last glacial – I hope you didn't.",
+      "sprueche": [
+        "My fur is my personal interglacial.",
+        "Ice cores? I prefer fish fingers.",
+        "Milanković? Sounds like a very cosy cat."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "fahrradkurier",
+      "name": "Rocky Ridgeway",
+      "rolle": "Landscape courier",
+      "begruessung": "Hey! I ride every landscape there is – downhill preferred.",
+      "sprueche": [
+        "Dripping water wears away stone – and my tyres.",
+        "U-valley or V-valley? As long as it's downhill!"
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Structure of the Earth",
+      "haustyp": "labor",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "What is the Earth’s layered structure often compared to?",
+          "antwort": "A peach: thin skin, thick flesh, hard stone in the middle."
+        },
+        {
+          "frage": "Roughly how hot is the Earth’s inner core?",
+          "antwort": "Over 5,000 °C – about as hot as the surface of the Sun."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "The Earth’s layers",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Crust, mantle, core",
+                "text": "By chemical composition, the Earth is divided into three main layers: crust, mantle and core. The crust is wafer-thin by comparison. The mantle is by far the largest layer, making up more than 80 per cent of the Earth’s volume."
+              },
+              {
+                "ueberschrift": "Two kinds of crust",
+                "text": "Oceanic crust consists mainly of the dark rocks basalt and gabbro. Continental crust is thicker and roughly granitic in composition. Because oceanic crust is denser, it can sink beneath other plates into the mantle."
+              },
+              {
+                "ueberschrift": "The mantle",
+                "text": "The upper mantle consists largely of peridotite, a rock rich in olivine. Contrary to a common misconception, the mantle is not liquid: it is solid but deforms slowly and plastically over millions of years, rather like extremely stiff putty. Magma forms only locally, where rock partly melts."
+              },
+              {
+                "ueberschrift": "The core",
+                "text": "The core is made mainly of iron and nickel. The outer core is liquid, whereas the inner core is solid – even though temperatures there exceed 5,000 °C. The reason is the immense pressure, which drives up the melting point of iron."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Which three main layers make up the Earth?",
+              "antwort": "Crust, mantle and core",
+              "erklaerung": "This division is based on chemical composition.",
+              "falsch": [
+                "Crust, magma and core",
+                "Crust, mantle and lava layer",
+                "Rock shell, water layer and core"
+              ]
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Which layer makes up most of the Earth’s volume?",
+              "antwort": "The mantle",
+              "erklaerung": "It accounts for more than 80 per cent of the volume.",
+              "falsch": [
+                "The crust",
+                "The inner core",
+                "The core as a whole"
+              ]
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Which metals is the Earth’s core mainly made of?",
+              "antwort": "Iron and nickel",
+              "falsch": [
+                "Copper and zinc",
+                "Lead and uranium",
+                "Aluminium and magnesium"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Which part of the Earth’s core is liquid?",
+              "antwort": "The outer core",
+              "falsch": [
+                "The inner core",
+                "The entire core",
+                "No part – it is entirely solid"
+              ]
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Why is the inner core solid despite temperatures above 5,000 °C?",
+              "antwort": "Because of the immense pressure",
+              "erklaerung": "The pressure raises the melting point of iron.",
+              "falsch": [
+                "Because of its high nickel content",
+                "Because the mantle cools it",
+                "Because of the strong magnetic field"
+              ]
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Which olivine-rich rock dominates the upper mantle?",
+              "antwort": "Peridotite",
+              "falsch": [
+                "Granite",
+                "Andesite",
+                "Gneiss"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Which rocks mainly make up the oceanic crust?",
+              "antwort": "Basalt and gabbro",
+              "erklaerung": "Both share the same composition – basalt cools quickly, gabbro slowly at depth.",
+              "falsch": [
+                "Granite and gneiss",
+                "Sandstone and limestone",
+                "Marble and quartzite"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "What physical state is the mantle mostly in?",
+              "antwort": "Solid but able to flow plastically",
+              "erklaerung": "A common myth: the mantle is not a sea of lava.",
+              "falsch": [
+                "Completely liquid",
+                "Mostly molten",
+                "Solid and completely rigid"
+              ]
+            },
+            {
+              "id": "g1r1k9",
+              "typ": "karteikarte",
+              "frage": "Which type of crust is denser and can therefore sink into the mantle?",
+              "antwort": "Oceanic crust",
+              "falsch": [
+                "Continental crust",
+                "Granitic crust",
+                "Crust beneath mountain ranges"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Boundaries & magnetism",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Discontinuities",
+                "text": "The boundary between crust and mantle is called the Mohorovičić discontinuity, or Moho for short; the Croatian seismologist Andrija Mohorovičić discovered it in 1909. The boundary between mantle and outer core, about 2,900 km down, is named after the German-American seismologist Beno Gutenberg. The solid inner core was discovered in 1936 by the Danish seismologist Inge Lehmann."
+              },
+              {
+                "ueberschrift": "Rigid plates, soft ground",
+                "text": "Looking at mechanical behaviour gives different zones: the lithosphere comprises the crust and the rigid uppermost mantle, and it is broken into plates. Beneath it lies the asthenosphere, a partly plastic zone of the mantle on which the plates glide."
+              },
+              {
+                "ueberschrift": "Looking inside",
+                "text": "Geologists look inside the Earth using earthquake waves. S-waves (shear waves) cannot travel through liquids. Because they fail to cross the outer core, leaving a shadow zone on the far side of the planet, we know the outer core is liquid."
+              },
+              {
+                "ueberschrift": "The geodynamo",
+                "text": "The Earth’s magnetic field is generated by flows of liquid iron in the outer core – the so-called geodynamo. The magnetosphere shields the Earth from the charged particles of the solar wind. From time to time, the magnetic north and south poles swap places; the last such reversal was about 780,000 years ago."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "What is the boundary between the crust and the mantle called?",
+              "antwort": "Mohorovičić discontinuity (Moho)",
+              "erklaerung": "Discovered in 1909 by the Croatian seismologist Andrija Mohorovičić.",
+              "falsch": [
+                "Lehmann discontinuity",
+                "Conrad discontinuity",
+                "Richter discontinuity"
+              ]
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "What is the boundary between the mantle and the outer core called?",
+              "antwort": "Gutenberg discontinuity",
+              "erklaerung": "Named after the German-American seismologist Beno Gutenberg.",
+              "falsch": [
+                "Lehmann discontinuity",
+                "Conrad discontinuity",
+                "Wegener discontinuity"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Who discovered the solid inner core in 1936?",
+              "antwort": "The seismologist Inge Lehmann",
+              "falsch": [
+                "The seismologist Beno Gutenberg",
+                "The seismologist Charles Richter",
+                "The cartographer Marie Tharp"
+              ]
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "What does the lithosphere consist of?",
+              "antwort": "Crust plus the rigid uppermost mantle",
+              "falsch": [
+                "Only the oceanic crust",
+                "Mantle plus the outer core",
+                "Crust plus the entire mantle"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "What is the partly plastic mantle zone beneath the lithosphere called?",
+              "antwort": "Asthenosphere",
+              "erklaerung": "From Greek “asthenēs”, meaning weak.",
+              "falsch": [
+                "Lithosphere",
+                "Mesosphere",
+                "Hydrosphere"
+              ]
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "How did seismologists work out that the outer core is liquid?",
+              "antwort": "S-waves cannot pass through it",
+              "erklaerung": "Shear waves cannot travel through liquids, which creates a shadow zone.",
+              "falsch": [
+                "P-waves cannot pass through it",
+                "S-waves speed up inside it",
+                "Boreholes have reached liquid iron"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "What generates the Earth’s magnetic field?",
+              "antwort": "Flows of molten iron in the outer core",
+              "erklaerung": "This process is called the geodynamo.",
+              "falsch": [
+                "Magnetised rocks in the crust",
+                "The Moon’s gravitational pull",
+                "Currents in the solid inner core"
+              ]
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "What does the magnetosphere protect the Earth from?",
+              "antwort": "Charged particles of the solar wind",
+              "falsch": [
+                "Incoming meteorites",
+                "Visible sunlight",
+                "Heat loss into space"
+              ]
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "What is it called when the magnetic north and south poles swap places?",
+              "antwort": "Geomagnetic reversal",
+              "erklaerung": "The last one happened about 780,000 years ago.",
+              "falsch": [
+                "Polar wander",
+                "Precession",
+                "Magnetic declination"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Earth by numbers",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Age and size",
+                "text": "The Earth is about 4.5 billion years old, a figure obtained by radiometric dating, for example uranium–lead decay in meteorites. Its mean radius is about 6,371 km. The boundary between mantle and core lies at a depth of about 2,900 km."
+              },
+              {
+                "ueberschrift": "Core and crust",
+                "text": "The whole core has a radius of about 3,480 km, the inner core about 1,220 km. Continental crust averages about 35 km in thickness, reaching about 70 km beneath high mountain ranges. Oceanic crust is far thinner, typically about 7 km."
+              },
+              {
+                "ueberschrift": "Density",
+                "text": "The Earth’s mean density is about 5.5 g/cm³. Crustal rocks reach only about 2.7 to 3 g/cm³, so the interior must be much denser – a clue to the heavy iron core."
+              },
+              {
+                "ueberschrift": "Earth history as one day",
+                "text": "Squeeze the 4.5 billion years into 24 hours and one second corresponds to roughly 52,000 years. Homo sapiens, around for about 300,000 years, then appears only a few seconds before midnight."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "How old is the Earth?",
+              "antwort": "About 4.5 billion years",
+              "erklaerung": "Determined by radiometric dating of meteorites.",
+              "falsch": [
+                "About 450 million years",
+                "About 13.8 billion years",
+                "About 1.2 billion years"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "What is the Earth’s mean radius?",
+              "antwort": "About 6,371 kilometres",
+              "falsch": [
+                "About 12,742 kilometres",
+                "About 3,480 kilometres",
+                "About 9,200 kilometres"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "At what depth does the mantle–core boundary lie?",
+              "antwort": "About 2,900 kilometres",
+              "falsch": [
+                "About 660 kilometres",
+                "About 1,200 kilometres",
+                "About 5,150 kilometres"
+              ]
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "How thick is continental crust on average?",
+              "antwort": "About 35 kilometres",
+              "erklaerung": "Beneath high mountains it can reach about 70 km.",
+              "falsch": [
+                "About 3 kilometres",
+                "About 150 kilometres",
+                "About 350 kilometres"
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "How thick is oceanic crust typically?",
+              "antwort": "About 7 kilometres",
+              "falsch": [
+                "About 0.5 kilometres",
+                "About 25 kilometres",
+                "About 70 kilometres"
+              ]
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the Earth’s mean density?",
+              "antwort": "About 5.5 g/cm³",
+              "erklaerung": "Crustal rock is only about 2.7–3 g/cm³, so the interior must be much denser.",
+              "falsch": [
+                "About 1.0 g/cm³",
+                "About 2.7 g/cm³",
+                "About 13 g/cm³"
+              ]
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "rechnung",
+              "frage": "The core has a radius of about 3,480 km and the inner core about 1,220 km. How thick is the outer core?",
+              "antwort": "3,480 km − 1,220 km = 2,260 km",
+              "ergebnis": 2260,
+              "einheit": "km"
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "rechnung",
+              "frage": "If 4.5 billion years of Earth history are squeezed into 24 hours, how many seconds before midnight does Homo sapiens (about 300,000 years ago) appear?",
+              "antwort": "300,000 ÷ 4.5 billion × 86,400 s ≈ 5.8 s",
+              "ergebnis": 5.8,
+              "einheit": "s",
+              "erklaerung": "A day has 86,400 seconds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Plate Tectonics",
+      "haustyp": "observatorium",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "What do the continents actually “float” on?",
+          "antwort": "On rigid plates that glide over the slowly flowing mantle."
+        },
+        {
+          "frage": "What do earthquakes, volcanoes and mountain ranges have in common?",
+          "antwort": "Most of them form at the boundaries of tectonic plates."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Wegener & Pangaea",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "A bold idea",
+                "text": "In 1912 the German meteorologist and polar explorer Alfred Wegener presented his theory of continental drift. He had noticed that the coasts of South America and Africa fit together like jigsaw pieces. Fossils of the freshwater reptile Mesosaurus were also found on both continents – an animal that could never have crossed an ocean."
+              },
+              {
+                "ueberschrift": "Pangaea",
+                "text": "Around 250 million years ago, almost all land was joined in the supercontinent Pangaea, Greek for “all the Earth”. It was surrounded by the global ocean Panthalassa. Pangaea first split into a northern part, Laurasia, and a southern part, Gondwana."
+              },
+              {
+                "ueberschrift": "From ridicule to breakthrough",
+                "text": "Many geologists rejected Wegener’s idea because he could not offer a convincing driving mechanism. Only the discovery of seafloor spreading in the 1960s – backed by magnetic stripes on the ocean floor – brought the breakthrough, now as plate tectonics. Today we know the plates move a few centimetres a year, roughly as fast as fingernails grow."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Who proposed the theory of continental drift in 1912?",
+              "antwort": "Alfred Wegener",
+              "erklaerung": "He was actually a meteorologist and polar explorer.",
+              "falsch": [
+                "Charles Lyell",
+                "Alexander von Humboldt",
+                "Harry Hess"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "What was the supercontinent that united almost all land about 250 million years ago?",
+              "antwort": "Pangaea",
+              "erklaerung": "Greek for “all the Earth”.",
+              "falsch": [
+                "Rodinia",
+                "Laurentia",
+                "Pannotia"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "What was the global ocean surrounding Pangaea called?",
+              "antwort": "Panthalassa",
+              "falsch": [
+                "Tethys",
+                "Iapetus",
+                "Rheic Ocean"
+              ]
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "What observation about South America and Africa gave Wegener his idea?",
+              "antwort": "Their coastlines fit like jigsaw pieces",
+              "falsch": [
+                "Their coastlines are equally long",
+                "Their highest peaks are equally tall",
+                "Their climates are identical"
+              ]
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Which fossil, found in both South America and Africa, supported Wegener’s theory?",
+              "antwort": "The reptile Mesosaurus",
+              "erklaerung": "As a freshwater animal, it could not have crossed an ocean.",
+              "falsch": [
+                "The early bird Archaeopteryx",
+                "The dinosaur Tyrannosaurus",
+                "The woolly mammoth"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Why did many geologists reject Wegener’s theory at first?",
+              "antwort": "He could not name a driving mechanism",
+              "falsch": [
+                "He found no matching fossils",
+                "He thought the Earth was too young",
+                "He claimed the Earth was hollow"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Which discovery in the 1960s led to the theory’s breakthrough?",
+              "antwort": "Seafloor spreading",
+              "erklaerung": "Magnetic stripes on the seafloor provided the evidence.",
+              "falsch": [
+                "Ice-age cycles",
+                "Radiocarbon dating",
+                "Tidal friction"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Which two large continents did Pangaea first split into?",
+              "antwort": "Laurasia and Gondwana",
+              "falsch": [
+                "Rodinia and Pannotia",
+                "Laurentia and Baltica",
+                "Eurasia and Africa"
+              ]
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "How fast do tectonic plates typically move?",
+              "antwort": "A few centimetres a year",
+              "erklaerung": "Roughly as fast as fingernails grow.",
+              "falsch": [
+                "A few metres a year",
+                "A few millimetres a century",
+                "Several kilometres a year"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Plate boundaries",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Three types of boundary",
+                "text": "At divergent boundaries plates move apart; at convergent boundaries they move towards each other. At transform faults, also called conservative boundaries, they slide past each other sideways, so crust is neither created nor destroyed."
+              },
+              {
+                "ueberschrift": "Where crust is made",
+                "text": "Where plates pull apart in the ocean, magma rises and builds a mid-ocean ridge – an underwater mountain chain where new seafloor is constantly formed."
+              },
+              {
+                "ueberschrift": "Where crust is destroyed",
+                "text": "In subduction, one plate sinks beneath another into the mantle. When oceanic crust meets continental crust, the oceanic plate goes down because it is denser. Above the subduction zone, a deep-sea trench forms on the ocean floor."
+              },
+              {
+                "ueberschrift": "The engine",
+                "text": "Today slab pull is generally thought to be the main driving force: the cold, heavy sinking plate drags the rest of the plate behind it. Mantle convection and ridge push at the ocean ridges also contribute."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "What is a plate boundary where plates move apart called?",
+              "antwort": "Divergent boundary",
+              "falsch": [
+                "Subduction boundary",
+                "Collision boundary",
+                "Passive boundary"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "What is a plate boundary where plates move towards each other called?",
+              "antwort": "Convergent boundary",
+              "falsch": [
+                "Spreading boundary",
+                "Rift zone",
+                "Passive boundary"
+              ]
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "What is a boundary where plates slide past each other sideways called?",
+              "antwort": "Transform fault",
+              "erklaerung": "Here crust is neither created nor destroyed.",
+              "falsch": [
+                "Normal fault",
+                "Rift valley",
+                "Thrust fault"
+              ]
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "What happens during subduction?",
+              "antwort": "One plate sinks into the mantle",
+              "falsch": [
+                "Two plates drift apart",
+                "A plate rises out of the mantle",
+                "Magma fills a gap in the ocean"
+              ]
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Why does oceanic crust sink beneath continental crust?",
+              "antwort": "Because it is denser",
+              "falsch": [
+                "Because it is thicker",
+                "Because it is warmer",
+                "Because it is younger"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "What feature forms on the seafloor above a subduction zone?",
+              "antwort": "A deep-sea trench",
+              "falsch": [
+                "A seamount",
+                "A continental shelf",
+                "A coral reef"
+              ]
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "What forms where plates pull apart in the ocean?",
+              "antwort": "A mid-ocean ridge",
+              "erklaerung": "New seafloor is constantly formed there.",
+              "falsch": [
+                "An island arc",
+                "A fold mountain range",
+                "An abyssal plain"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Which force is now considered the main driver of plate motion?",
+              "antwort": "The pull of the sinking slab",
+              "erklaerung": "Known as slab pull – convection and ridge push help too.",
+              "falsch": [
+                "The Moon’s gravitational pull",
+                "The Earth’s rotation",
+                "The push of ocean currents"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Plates in action",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Mountains from collisions",
+                "text": "The Himalayas formed when the Indian Plate collided with the Eurasian Plate; because India keeps pushing north, the range is still rising. The Alps formed through the collision of the African and Eurasian plates; more precisely, the Adriatic Plate, a spur of Africa, pushed against Eurasia. The Andes, by contrast, arose from the oceanic Nazca Plate subducting beneath South America."
+              },
+              {
+                "ueberschrift": "Trenches and ridges",
+                "text": "The Mariana Trench in the western Pacific is the deepest point of the oceans, about 11 km deep, and lies at a subduction zone. Iceland sits right on the Mid-Atlantic Ridge; because new seafloor forms there constantly, the Atlantic grows a few centimetres wider every year. The Pacific, by contrast, is shrinking, because plates are sinking along its margins all around."
+              },
+              {
+                "ueberschrift": "Rifts and slips",
+                "text": "In the East African Rift you can watch a continent in the process of splitting apart. In California, the Pacific and North American plates slide past each other along the San Andreas Fault – hence the many earthquakes there."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "The collision of which plates created the Himalayas?",
+              "antwort": "The Indian and Eurasian plates",
+              "falsch": [
+                "The Arabian and Indian plates",
+                "The Pacific and Eurasian plates",
+                "The Indian and Australian plates"
+              ]
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Why are the Himalayas still rising today?",
+              "antwort": "India is still pushing northwards",
+              "falsch": [
+                "India is drifting away southwards",
+                "A hotspot is rising beneath it",
+                "Volcanoes keep building it up"
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Which plates slide past each other along the San Andreas Fault?",
+              "antwort": "The Pacific and North American plates",
+              "erklaerung": "A textbook transform fault running through California.",
+              "falsch": [
+                "The Nazca and South American plates",
+                "The Cocos and Caribbean plates",
+                "The Pacific and Philippine Sea plates"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Which island sits directly on the Mid-Atlantic Ridge?",
+              "antwort": "Iceland",
+              "falsch": [
+                "Greenland",
+                "Ireland",
+                "Madeira"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Where can you watch a continent in the process of splitting apart?",
+              "antwort": "In the East African Rift",
+              "falsch": [
+                "In the Himalayas",
+                "In the Sahara",
+                "In the Grand Canyon"
+              ]
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the deepest point of the oceans, located at a subduction zone?",
+              "antwort": "The Mariana Trench",
+              "erklaerung": "It is about 11 km deep.",
+              "falsch": [
+                "The Atacama Trench",
+                "The Puerto Rico Trench",
+                "The Japan Trench"
+              ]
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "How did the Andes form?",
+              "antwort": "Nazca Plate subducting under South America",
+              "falsch": [
+                "Africa colliding with South America",
+                "South America sitting over a hotspot",
+                "Pacific Plate sliding past sideways"
+              ]
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "The collision of which plates formed the Alps?",
+              "antwort": "The African and Eurasian plates",
+              "erklaerung": "More precisely, the Adriatic Plate, a spur of Africa, pushed against Eurasia.",
+              "falsch": [
+                "The Arabian and Eurasian plates",
+                "The North American and Eurasian plates",
+                "The African and Arabian plates"
+              ]
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Which ocean is shrinking because plates are sinking along its margins all around?",
+              "antwort": "The Pacific",
+              "erklaerung": "The Atlantic, by contrast, grows a few centimetres wider every year.",
+              "falsch": [
+                "The Atlantic",
+                "The Arctic Ocean",
+                "The Red Sea"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Volcanoes",
+      "haustyp": "werkstatt",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Where does a volcano’s molten rock come from?",
+          "antwort": "From magma chambers in the crust, fed from the mantle below."
+        },
+        {
+          "frage": "Where in Germany are there young volcanic landscapes?",
+          "antwort": "In the Eifel – the youngest eruption created the Ulmen Maar about 11,000 years ago."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Magma & eruptions",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Magma and lava",
+                "text": "Molten rock underground is called magma; once it reaches the surface it is called lava. The more silica (SiO₂) a magma contains, the more viscous it is. In sticky magma the dissolved gases cannot escape, pressure builds up – and the volcano erupts explosively. The most abundant volcanic gas is water vapour."
+              },
+              {
+                "ueberschrift": "Glowing avalanches",
+                "text": "Pyroclastic flows are especially deadly: glowing avalanches of gas, ash and rock that race down slopes at more than 100 km/h. The size of an eruption is given by the Volcanic Explosivity Index (VEI) from 0 to 8; from level 2 upwards, each step means roughly ten times more erupted material."
+              },
+              {
+                "ueberschrift": "What volcanoes leave behind",
+                "text": "When gas-rich lava solidifies suddenly, it forms pumice – a rock so porous that it can float on water. If lava cools so fast that no crystals can grow, it becomes the black volcanic glass obsidian. Runny lava with a smooth, ropy surface is known by the Hawaiian word pāhoehoe, while rough, rubbly lava is called ʻaʻā."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the difference between lava and magma?",
+              "antwort": "Lava is magma that has reached the surface",
+              "falsch": [
+                "Lava is magma that has cooled underground",
+                "Lava is magma deep in the mantle",
+                "Lava is always hotter than magma"
+              ]
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Which component makes magma especially viscous?",
+              "antwort": "A high silica (SiO₂) content",
+              "falsch": [
+                "A high iron and magnesium content",
+                "A high sulphur content",
+                "A high carbon content"
+              ]
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Why do volcanoes with viscous magma tend to erupt explosively?",
+              "antwort": "Gases cannot escape and pressure builds up",
+              "erklaerung": "Like shaking a bottle of fizzy drink.",
+              "falsch": [
+                "The magma is especially hot and runny",
+                "The magma contains hardly any gas",
+                "The lava drains away very quickly"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Which gas makes up the largest share of volcanic gases?",
+              "antwort": "Water vapour",
+              "falsch": [
+                "Carbon dioxide",
+                "Sulphur dioxide",
+                "Methane"
+              ]
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "What is a pyroclastic flow?",
+              "antwort": "A glowing avalanche of gas, ash and rock",
+              "erklaerung": "It races downhill at over 100 km/h – outrunning it is almost impossible.",
+              "falsch": [
+                "A stream of runny lava",
+                "A mudflow of ash and water",
+                "A fountain of glowing lava"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "What is the porous volcanic rock that can float on water called?",
+              "antwort": "Pumice",
+              "falsch": [
+                "Basalt",
+                "Tuff",
+                "Andesite"
+              ]
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "What is the black volcanic glass formed from very rapidly cooled lava called?",
+              "antwort": "Obsidian",
+              "erklaerung": "Since the Stone Age it has been worked into razor-sharp blades.",
+              "falsch": [
+                "Basalt",
+                "Onyx",
+                "Jet"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "What is smooth, ropy lava called, using its Hawaiian name?",
+              "antwort": "Pāhoehoe",
+              "erklaerung": "Rough, rubbly lava, by contrast, is called ʻaʻā.",
+              "falsch": [
+                "ʻAʻā",
+                "Pillow lava",
+                "Pele’s hair"
+              ]
+            },
+            {
+              "id": "g3r1k9",
+              "typ": "karteikarte",
+              "frage": "Which scale is used to rate the size of a volcanic eruption?",
+              "antwort": "Volcanic Explosivity Index (VEI)",
+              "erklaerung": "It runs from 0 to 8.",
+              "falsch": [
+                "Richter scale",
+                "Mercalli scale",
+                "Mohs scale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Types of volcano",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Volcano shapes",
+                "text": "Runny lava flows far and builds broad, gently sloping shield volcanoes such as Mauna Loa on Hawaii. Steep cones made of alternating layers of lava and ash are called stratovolcanoes, for example Fuji, Vesuvius and Etna. Small cones of ejected lava fragments are called cinder cones."
+              },
+              {
+                "ueberschrift": "Craters and basins",
+                "text": "If a magma chamber empties during a large eruption, the roof above it can collapse, forming a caldera. A maar, by contrast, is an explosion crater created when rising magma meets groundwater; it often fills with water later. The Eifel region in Germany is famous for them."
+              },
+              {
+                "ueberschrift": "Where volcanoes are",
+                "text": "Around the Pacific, volcanoes line up along subduction zones – the Pacific Ring of Fire. Other volcanoes sit above hotspots, largely stationary upwellings of hot mantle material. Because the Pacific Plate moves over such a hotspot, the Hawaiian island chain was formed. Iceland is especially volcanic because a hotspot and the Mid-Atlantic Ridge coincide there."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "What is a broad, gently sloping volcano built from runny lava called?",
+              "antwort": "Shield volcano",
+              "erklaerung": "Example: Mauna Loa on Hawaii.",
+              "falsch": [
+                "Lava dome",
+                "Tuff ring",
+                "Tuya"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "What is a steep volcanic cone built of layers of lava and ash called?",
+              "antwort": "Stratovolcano",
+              "erklaerung": "Examples: Fuji, Vesuvius, Etna.",
+              "falsch": [
+                "Lava dome",
+                "Tuff ring",
+                "Fissure volcano"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "What is a small cone built from ejected lava fragments called?",
+              "antwort": "Cinder cone",
+              "falsch": [
+                "Lava dome",
+                "Tuff ring",
+                "Lava plateau"
+              ]
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "What is a caldera?",
+              "antwort": "A collapse basin above an emptied magma chamber",
+              "falsch": [
+                "A summit crater filled with lava",
+                "A crater left by a meteorite impact",
+                "A basin scoured out by glaciers"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "What is a maar?",
+              "antwort": "An explosion crater, often holding a lake",
+              "erklaerung": "It forms when magma meets groundwater – typical of the Eifel.",
+              "falsch": [
+                "A sinkhole, often holding a lake",
+                "A meteorite crater, often holding a lake",
+                "An ice-age glacial lake"
+              ]
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the belt of volcanoes around the Pacific called?",
+              "antwort": "The Ring of Fire",
+              "falsch": [
+                "The Atlantic Ring of Fire",
+                "The Polynesian Triangle",
+                "The Pacific Coral Belt"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "What is a hotspot in geology?",
+              "antwort": "A largely stationary upwelling of hot mantle rock",
+              "falsch": [
+                "A place where plates drift apart",
+                "A particularly hot lava lake",
+                "A zone where a plate sinks"
+              ]
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "How did the Hawaiian island chain form?",
+              "antwort": "The plate moves over a hotspot",
+              "erklaerung": "The farther north-west an island lies, the older it is.",
+              "falsch": [
+                "The plate subducts there",
+                "Two plates drift apart there",
+                "A meteorite struck the seabed there"
+              ]
+            },
+            {
+              "id": "g3r2k9",
+              "typ": "karteikarte",
+              "frage": "Why does Iceland have so many volcanoes?",
+              "antwort": "A hotspot coincides with an ocean ridge",
+              "falsch": [
+                "A plate is subducting there",
+                "It lies on the Pacific Ring of Fire",
+                "Two continents collide there"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Famous eruptions",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vesuvius, AD 79",
+                "text": "In AD 79 Vesuvius buried the Roman towns of Pompeii and Herculaneum under ash and pyroclastic flows. Pliny the Younger described the eruption as an eyewitness in two letters; his uncle Pliny the Elder died during a rescue attempt. Such eruptions are therefore called “Plinian”."
+              },
+              {
+                "ueberschrift": "Indonesia’s giants",
+                "text": "In 1815 Tambora erupted – one of the most powerful eruptions in recorded history. Its ash and sulphur aerosols in the atmosphere caused the “Year Without a Summer” of 1816 in Europe and North America. In 1883 Krakatoa exploded with one of the loudest bangs in history, heard more than 4,000 km away; tsunamis killed tens of thousands."
+              },
+              {
+                "ueberschrift": "More recent events",
+                "text": "In 1980 Mount St. Helens in the USA blew out its north flank. In 1991 Pinatubo in the Philippines blasted so much sulphur into the stratosphere that the global climate cooled temporarily by about half a degree over the following two years. In 2010 the ash cloud of Iceland’s Eyjafjallajökull grounded air traffic across Europe for days."
+              },
+              {
+                "ueberschrift": "Volcanoes in Germany",
+                "text": "The Laacher See volcano in the Eifel erupted violently about 13,000 years ago; its ash has been found as far away as Scandinavia and northern Italy. Today the lake Laacher See fills its caldera. The Eifel’s youngest eruption created the Ulmen Maar about 11,000 years ago."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Which Roman towns did Vesuvius bury in AD 79?",
+              "antwort": "Pompeii and Herculaneum",
+              "falsch": [
+                "Naples and Capua",
+                "Ostia and Paestum",
+                "Syracuse and Catania"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Who described the eruption of Vesuvius in AD 79 as an eyewitness?",
+              "antwort": "Pliny the Younger",
+              "erklaerung": "Such eruptions are called “Plinian” after him.",
+              "falsch": [
+                "Pliny the Elder",
+                "Tacitus",
+                "Seneca"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Which volcano exploded in 1883 with one of the loudest bangs in history?",
+              "antwort": "Krakatoa",
+              "erklaerung": "The bang was heard more than 4,000 km away.",
+              "falsch": [
+                "Merapi",
+                "Mount Pelée",
+                "Stromboli"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Which 1815 eruption caused the “Year Without a Summer”?",
+              "antwort": "Tambora (Indonesia)",
+              "erklaerung": "Ash and sulphur aerosols dimmed the atmosphere – 1816 brought crop failures in Europe.",
+              "falsch": [
+                "Laki (Iceland)",
+                "Etna (Italy)",
+                "Mount Pelée (Martinique)"
+              ]
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Which US volcano blew out its north flank in 1980?",
+              "antwort": "Mount St. Helens",
+              "falsch": [
+                "Mount Rainier",
+                "Mount Shasta",
+                "Kīlauea"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Which 1991 eruption temporarily cooled global climate by about half a degree?",
+              "antwort": "Pinatubo (Philippines)",
+              "erklaerung": "Sulphate aerosols in the stratosphere reflected sunlight.",
+              "falsch": [
+                "Unzen (Japan)",
+                "Merapi (Indonesia)",
+                "El Chichón (Mexico)"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Which Icelandic volcano grounded air traffic in Europe in 2010?",
+              "antwort": "Eyjafjallajökull",
+              "falsch": [
+                "Hekla",
+                "Katla",
+                "Bárðarbunga"
+              ]
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Which Eifel volcano erupted violently about 13,000 years ago?",
+              "antwort": "The Laacher See volcano",
+              "erklaerung": "Today a lake fills its caldera.",
+              "falsch": [
+                "The Ulmen Maar",
+                "The Pulvermaar",
+                "The Weinfelder Maar"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Earthquakes & Tsunamis",
+      "haustyp": "labor",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Which country experiences a particularly large number of felt earthquakes?",
+          "antwort": "Japan – four tectonic plates meet there."
+        },
+        {
+          "frage": "What should you do if the sea suddenly pulls back from the shore?",
+          "antwort": "Head inland or to higher ground immediately."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "How quakes happen",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Focus and epicentre",
+                "text": "The point underground where an earthquake starts is called the hypocentre or focus. The point on the surface directly above it is the epicentre. A strong main shock is usually followed by weaker aftershocks, often for weeks or months."
+              },
+              {
+                "ueberschrift": "Stress released",
+                "text": "Most earthquakes occur on faults: blocks of rock lock together, stress builds up over years and is then released in a sudden jolt. When blocks are squeezed and one is pushed up over the other, it is a reverse (thrust) fault. When the crust is stretched and one block slips down the fault plane, it is a normal fault."
+              },
+              {
+                "ueberschrift": "Deep, man-made, German",
+                "text": "The deepest earthquakes occur in sinking plates at subduction zones, down to about 700 km. Humans can trigger quakes too, for example through mining, geothermal projects or filling large reservoirs – these are called induced earthquakes. Germany lies far from active plate boundaries and so rarely has strong quakes; the most active areas include the Lower Rhine Embayment, the Swabian Jura, the Upper Rhine Graben and the Vogtland."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the point underground where an earthquake starts called?",
+              "antwort": "Hypocentre (focus)",
+              "falsch": [
+                "Isoseismal",
+                "Seismogram",
+                "Antipode"
+              ]
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the point on the surface directly above the focus called?",
+              "antwort": "Epicentre",
+              "erklaerung": "Greek “epi” means upon or above.",
+              "falsch": [
+                "Isoseismal",
+                "Antipode",
+                "Fault line"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "What causes most earthquakes?",
+              "antwort": "Sudden release of stress along faults",
+              "erklaerung": "Locked blocks of rock suddenly snap into a new position.",
+              "falsch": [
+                "Caves collapsing underground",
+                "The Moon’s gravitational pull",
+                "Magma rising beneath volcanoes"
+              ]
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "What are the weaker quakes that follow a main shock called?",
+              "antwort": "Aftershocks",
+              "falsch": [
+                "Foreshocks",
+                "Earthquake swarms",
+                "Distant quakes"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Where do the deepest earthquakes occur?",
+              "antwort": "In sinking plates at subduction zones",
+              "erklaerung": "Down to about 700 km.",
+              "falsch": [
+                "At mid-ocean ridges",
+                "Beneath hotspots such as Hawaii",
+                "At transform faults such as in California"
+              ]
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "What are earthquakes triggered by mining or geothermal projects called?",
+              "antwort": "Induced earthquakes",
+              "falsch": [
+                "Tectonic earthquakes",
+                "Volcanic earthquakes",
+                "Deep-focus earthquakes"
+              ]
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Why does Germany rarely have strong earthquakes?",
+              "antwort": "It lies far from active plate boundaries",
+              "erklaerung": "The most active areas include the Lower Rhine Embayment, Swabian Jura, Upper Rhine Graben and Vogtland.",
+              "falsch": [
+                "Its uplands absorb the waves",
+                "Its bedrock has no faults at all",
+                "The Alps shield it"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "What is a fault where one block is pushed up over the other called?",
+              "antwort": "Reverse (thrust) fault",
+              "erklaerung": "Typical where the crust is compressed, e.g. at subduction zones.",
+              "falsch": [
+                "Strike-slip fault",
+                "Rift valley",
+                "Horst"
+              ]
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "What is a fault where one block slips down because the crust is stretched?",
+              "antwort": "Normal fault",
+              "falsch": [
+                "Strike-slip fault",
+                "Monocline",
+                "Fold"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Measuring & waves",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Seismic waves",
+                "text": "Ground shaking is recorded by a seismograph. The first to arrive are the P-waves (primary waves): fast compressional waves that can also travel through liquids. Next come the S-waves (secondary waves), shear waves that vibrate at right angles to their direction of travel. Most damage to buildings is usually done by the slower surface waves, Love and Rayleigh waves."
+              },
+              {
+                "ueberschrift": "Magnitude and intensity",
+                "text": "Magnitude describes the energy released at the source – one value per earthquake. Intensity, by contrast, describes the effects at a particular place, for example on the twelve-level European Macroseismic Scale (EMS-98) or the Mercalli scale. The Richter scale, introduced in 1935, underestimates very large quakes, so seismologists today use the moment magnitude scale."
+              },
+              {
+                "ueberschrift": "Doing the maths",
+                "text": "Magnitude is logarithmic: one step up means about 32 times as much energy. The distance to an earthquake can be roughly estimated because S-waves are slower than P-waves. As a rule of thumb for quakes that are not too distant, distance in km ≈ 8 × the time gap between P- and S-wave in seconds."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "What is the instrument that records ground shaking called?",
+              "antwort": "Seismograph",
+              "falsch": [
+                "Barograph",
+                "Seismogram",
+                "Gravimeter"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Which earthquake waves arrive first?",
+              "antwort": "P-waves (primary waves)",
+              "erklaerung": "They are compressional waves that also pass through liquids.",
+              "falsch": [
+                "S-waves (secondary waves)",
+                "Love waves",
+                "Rayleigh waves"
+              ]
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "How do S-waves vibrate?",
+              "antwort": "At right angles to their direction of travel",
+              "falsch": [
+                "Back and forth along their direction of travel",
+                "In a rolling motion like ocean waves",
+                "In a spiral around the Earth’s axis"
+              ]
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Which waves usually cause the most damage to buildings?",
+              "antwort": "Surface waves",
+              "erklaerung": "These include Love and Rayleigh waves.",
+              "falsch": [
+                "Body waves",
+                "Sound waves",
+                "Tidal waves"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "What does an earthquake’s magnitude describe?",
+              "antwort": "The energy released at the source",
+              "falsch": [
+                "The number of aftershocks",
+                "How long the shaking lasts",
+                "The depth of the focus"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "What does an earthquake’s intensity describe?",
+              "antwort": "The effects at a particular place",
+              "erklaerung": "In Europe it is rated on the twelve-level EMS-98.",
+              "falsch": [
+                "The length of the rupture",
+                "The depth of the focus",
+                "How long the aftershocks last"
+              ]
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Which scale do seismologists now use for large quakes instead of the Richter scale?",
+              "antwort": "The moment magnitude scale",
+              "erklaerung": "The Richter scale underestimates very large quakes.",
+              "falsch": [
+                "The Mercalli scale",
+                "The Mohs scale",
+                "The Beaufort scale"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "rechnung",
+              "frage": "Rule of thumb: distance (km) ≈ 8 × P–S time gap (s). The S-wave arrives 25 s after the P-wave. How far away is the earthquake?",
+              "antwort": "8 × 25 = 200 km",
+              "ergebnis": 200,
+              "einheit": "km"
+            },
+            {
+              "id": "g4r2k9",
+              "typ": "rechnung",
+              "frage": "One step of magnitude means about 32 times as much energy. How much more energy does a magnitude 7 quake release than a magnitude 5 quake?",
+              "antwort": "32 × 32 ≈ 1,000 times as much",
+              "ergebnis": 1000,
+              "einheit": "times",
+              "erklaerung": "So just two steps mean roughly a thousandfold increase."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Tsunamis",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "How tsunamis form",
+                "text": "Most tsunamis are triggered by undersea earthquakes that suddenly lift or drop the seabed, setting the entire water column above it in motion. The Japanese word “tsunami” means “harbour wave”. On the open ocean the wave is often less than a metre high but hundreds of kilometres long, so ships barely notice it."
+              },
+              {
+                "ueberschrift": "Speed and warning signs",
+                "text": "A tsunami’s speed depends on water depth: v = √(g · h). In water 4,000 m deep it travels at over 700 km/h – almost as fast as a jet airliner. Near the coast it slows down and piles up. Often the sea first pulls back suddenly and far – a signal to flee immediately."
+              },
+              {
+                "ueberschrift": "Historic disasters",
+                "text": "In 1755 an earthquake, a tsunami and fires destroyed Lisbon. On 26 December 2004 a magnitude 9.1 undersea quake off Sumatra triggered a tsunami in the Indian Ocean that killed around 230,000 people. In March 2011, after the Tōhoku earthquake (magnitude 9.0–9.1), a tsunami struck north-eastern Japan and severely damaged the Fukushima Daiichi nuclear power plant."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "What triggers most tsunamis?",
+              "antwort": "Undersea quakes that shift the seabed",
+              "falsch": [
+                "Strong storms over the ocean",
+                "Spring tides at full moon",
+                "Meteorite impacts in the sea"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "What does the Japanese word “tsunami” mean?",
+              "antwort": "Harbour wave",
+              "falsch": [
+                "Giant wave",
+                "Storm surge",
+                "Death wave"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Why is a tsunami barely noticeable on the open ocean?",
+              "antwort": "The wave is low there but extremely long",
+              "erklaerung": "Often under 1 m high but hundreds of km long.",
+              "falsch": [
+                "The wave is very slow there",
+                "The wave only forms at the coast",
+                "The wave is very short there"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Which warning sign often announces a tsunami at the coast?",
+              "antwort": "The sea suddenly pulls back",
+              "erklaerung": "Head for higher ground at once!",
+              "falsch": [
+                "The sea suddenly goes completely calm",
+                "The wind suddenly turns offshore",
+                "The water suddenly turns brown"
+              ]
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Off which island was the epicentre of the undersea quake of 26 December 2004?",
+              "antwort": "Off Sumatra (Indonesia)",
+              "erklaerung": "The tsunami killed around 230,000 people around the Indian Ocean.",
+              "falsch": [
+                "Off Sri Lanka",
+                "Off Thailand (Phuket)",
+                "Off Java (Indonesia)"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Which nuclear power plant was severely damaged by the 2011 Tōhoku tsunami?",
+              "antwort": "Fukushima Daiichi",
+              "falsch": [
+                "Kashiwazaki-Kariwa",
+                "Tōkai",
+                "Hamaoka"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Which European capital was destroyed in 1755 by an earthquake, tsunami and fires?",
+              "antwort": "Lisbon",
+              "erklaerung": "The disaster also shook the thinkers of the Enlightenment.",
+              "falsch": [
+                "Madrid",
+                "Rome",
+                "Paris"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "rechnung",
+              "frage": "A tsunami travels at v = √(g · h). How fast is it in water 4,000 m deep (g = 9.81 m/s²), in km/h?",
+              "antwort": "√(9.81 × 4,000) ≈ 198 m/s ≈ 713 km/h",
+              "ergebnis": 713,
+              "einheit": "km/h",
+              "erklaerung": "Almost as fast as a jet airliner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Rocks & Minerals",
+      "haustyp": "bibliothek",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Which is harder: window glass or quartz?",
+          "antwort": "Quartz – it scratches glass."
+        },
+        {
+          "frage": "What is the sand on most beaches mainly made of?",
+          "antwort": "Mostly grains of quartz."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Three rock families",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Igneous rocks",
+                "text": "Igneous rocks form when magma or lava solidifies. If magma cools slowly deep underground, large, clearly visible crystals grow – such intrusive rocks are called plutonic rocks, granite being an example. If the same melt cools quickly at the surface, fine-grained volcanic rocks form: granitic melt becomes rhyolite, basaltic melt becomes basalt."
+              },
+              {
+                "ueberschrift": "Sedimentary rocks",
+                "text": "Sedimentary rocks form when material such as sand, mud or shells is deposited and then compacted and cemented. Examples include sandstone, shale and limestone."
+              },
+              {
+                "ueberschrift": "Metamorphic rocks",
+                "text": "Metamorphic rocks form when existing rocks are transformed by high pressure and temperature without melting. In this way limestone becomes marble, shale becomes slate and granite often becomes gneiss."
+              },
+              {
+                "ueberschrift": "The rock cycle",
+                "text": "No rock stays the same forever: it is weathered, deposited, transformed, melted and solidifies again. This never-ending recycling is called the rock cycle."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "How do igneous rocks form?",
+              "antwort": "When magma or lava solidifies",
+              "falsch": [
+                "When seawater evaporates",
+                "When granite weathers",
+                "When groundwater crystallises"
+              ]
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "What are igneous rocks that cooled slowly deep underground called?",
+              "antwort": "Plutonic (intrusive) rocks",
+              "erklaerung": "Slow cooling lets large crystals grow, as in granite.",
+              "falsch": [
+                "Volcanic (extrusive) rocks",
+                "Metamorphic rocks",
+                "Sedimentary rocks"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Which volcanic rock has the same composition as granite?",
+              "antwort": "Rhyolite",
+              "erklaerung": "Same melt, just cooled quickly at the surface.",
+              "falsch": [
+                "Basalt",
+                "Andesite",
+                "Gabbro"
+              ]
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "How do sedimentary rocks form?",
+              "antwort": "Through deposition and compaction",
+              "falsch": [
+                "Through solidification of lava",
+                "Through melting of rock",
+                "Through crystallisation at depth"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "How do metamorphic rocks form?",
+              "antwort": "Transformation by pressure and heat",
+              "erklaerung": "The rock does not melt in the process.",
+              "falsch": [
+                "Solidification at great depth",
+                "Deposition on the seabed",
+                "Weathering at the surface"
+              ]
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "What does limestone turn into through metamorphism?",
+              "antwort": "Marble",
+              "falsch": [
+                "Quartzite",
+                "Granite",
+                "Slate"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Which sedimentary rock does slate form from?",
+              "antwort": "Shale",
+              "erklaerung": "Slate splits into thin sheets – ideal for roofs.",
+              "falsch": [
+                "Limestone",
+                "Sandstone",
+                "Conglomerate"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Which metamorphic rock often forms from granite?",
+              "antwort": "Gneiss",
+              "falsch": [
+                "Quartzite",
+                "Slate",
+                "Basalt"
+              ]
+            },
+            {
+              "id": "g5r1k9",
+              "typ": "karteikarte",
+              "frage": "What is the endless transformation of rocks into one another called?",
+              "antwort": "The rock cycle",
+              "falsch": [
+                "The water cycle",
+                "The carbon cycle",
+                "Plate tectonics"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Minerals",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Mineral or rock?",
+                "text": "A mineral is a naturally formed, usually crystalline substance with a definite chemical composition. A rock, by contrast, is an aggregate of one or more minerals. Granite, for example, consists of feldspar, quartz and mica. The most common mineral group in the Earth’s crust is the feldspars, which make up roughly half of the crust – 40 to 60 per cent, depending on the estimate."
+              },
+              {
+                "ueberschrift": "The Mohs scale",
+                "text": "In 1812 the mineralogist Friedrich Mohs devised a hardness scale from 1 to 10: a harder mineral scratches a softer one. Talc sits at the bottom (hardness 1) and diamond at the top (hardness 10). Quartz, chemically silicon dioxide (SiO₂), has hardness 7 and scratches glass."
+              },
+              {
+                "ueberschrift": "Same stuff, different structure",
+                "text": "Diamond and graphite both consist of pure carbon. In diamond every atom is firmly bonded to four neighbours – hence its extreme hardness. Graphite, by contrast, consists of layers that are only loosely held together and slide off easily; that is why a pencil writes."
+              },
+              {
+                "ueberschrift": "Fake gold",
+                "text": "Pyrite, an iron sulphide, has a brassy yellow sheen and is therefore nicknamed “fool’s gold”. Many a prospector has been taken in by it."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "What distinguishes a rock from a mineral?",
+              "antwort": "A rock is an aggregate of minerals",
+              "falsch": [
+                "A rock is always a single crystal",
+                "A rock is always softer than a mineral",
+                "A rock has a fixed chemical formula"
+              ]
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Who devised a hardness scale for minerals in 1812?",
+              "antwort": "Friedrich Mohs",
+              "erklaerung": "Principle: the harder mineral scratches the softer one.",
+              "falsch": [
+                "Charles Richter",
+                "Georgius Agricola",
+                "Carl Linnaeus"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Which mineral sits at the bottom of the Mohs scale with hardness 1?",
+              "antwort": "Talc",
+              "falsch": [
+                "Gypsum",
+                "Calcite",
+                "Mica"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Which mineral is chemically silicon dioxide (SiO₂)?",
+              "antwort": "Quartz",
+              "erklaerung": "With hardness 7, it scratches glass.",
+              "falsch": [
+                "Corundum",
+                "Calcite",
+                "Olivine"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "What are both diamond and graphite made of?",
+              "antwort": "Pure carbon",
+              "falsch": [
+                "Pure silicon",
+                "Silicon dioxide",
+                "Calcium carbonate"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Why is graphite soft while diamond is extremely hard?",
+              "antwort": "Graphite consists of loosely bonded layers",
+              "erklaerung": "In diamond each atom is firmly bonded to four neighbours.",
+              "falsch": [
+                "Graphite contains trapped water",
+                "Graphite is made of lighter atoms",
+                "Graphite is mixed with lead"
+              ]
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Which three minerals make up granite?",
+              "antwort": "Feldspar, quartz and mica",
+              "erklaerung": "Granite’s sparkle comes from mica flakes; the pink or white grains are feldspar.",
+              "falsch": [
+                "Quartz, calcite and talc",
+                "Feldspar, olivine and pyrite",
+                "Mica, gypsum and rock salt"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Which mineral group is the most common in the Earth’s crust?",
+              "antwort": "The feldspars",
+              "erklaerung": "They make up roughly half of the Earth’s crust.",
+              "falsch": [
+                "The carbonates",
+                "The micas",
+                "The clay minerals"
+              ]
+            },
+            {
+              "id": "g5r2k9",
+              "typ": "karteikarte",
+              "frage": "Which mineral is nicknamed “fool’s gold” because of its sheen?",
+              "antwort": "Pyrite",
+              "falsch": [
+                "Galena",
+                "Cinnabar",
+                "Malachite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Fossils & karst",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Fossil witnesses",
+                "text": "Index fossils are the remains of organisms that were widespread but existed only for a short time – ammonites, for example. They allow rock layers to be dated and correlated. Amber is fossilised tree resin, which sometimes contains trapped insects."
+              },
+              {
+                "ueberschrift": "Famous sites",
+                "text": "The famous fossils of the early bird Archaeopteryx were found in the Solnhofen limestone in Bavaria. The Messel Pit near Darmstadt has been a UNESCO World Heritage Site since 1995; it preserves fossils about 48 million years old, often with skin and stomach contents."
+              },
+              {
+                "ueberschrift": "Limestone and karst",
+                "text": "Limestone consists mainly of calcium carbonate (calcite), often from shells and corals. Rainwater containing carbonic acid slowly dissolves it, creating karst landscapes with caves and funnel-shaped collapse holes called dolines (sinkholes). In caves, dripstones grow: stalactites hang from the ceiling, stalagmites rise from the floor. A prime example is the Swabian Jura with the deep-blue Blautopf near Blaubeuren, a karst spring."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "What are index fossils?",
+              "antwort": "Fossils used to date rock layers",
+              "erklaerung": "They were widespread but short-lived – ammonites, for example.",
+              "falsch": [
+                "Fossils of especially long-lived species",
+                "The oldest known fossils",
+                "Fossils preserved in amber"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "In which rock were the famous Archaeopteryx fossils found?",
+              "antwort": "In the Solnhofen limestone",
+              "erklaerung": "The fine lime mud preserved even feather impressions.",
+              "falsch": [
+                "In the Holzmaden Posidonia Shale",
+                "In the Palatinate red sandstone",
+                "In the chalk cliffs of Rügen"
+              ]
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Which fossil site near Darmstadt is a UNESCO World Heritage Site?",
+              "antwort": "The Messel Pit",
+              "falsch": [
+                "The Geiseltal",
+                "The Holzmaden quarry",
+                "The Kaiserstuhl"
+              ]
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "What is amber?",
+              "antwort": "Fossilised tree resin",
+              "falsch": [
+                "Petrified wood",
+                "Solidified volcanic froth",
+                "Compressed peat"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "What is limestone mainly made of?",
+              "antwort": "Calcium carbonate (calcite)",
+              "erklaerung": "Often it comes from shells and corals.",
+              "falsch": [
+                "Silicon dioxide (quartz)",
+                "Calcium sulphate (gypsum)",
+                "Sodium chloride (rock salt)"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "What dissolves limestone to form karst?",
+              "antwort": "Water containing carbonic acid",
+              "falsch": [
+                "Salty seawater",
+                "Frost and heat",
+                "Rising magma"
+              ]
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "What are dripstones hanging from a cave ceiling called?",
+              "antwort": "Stalactites",
+              "erklaerung": "Memory hook: stalaCtites hang from the Ceiling, stalaGmites rise from the Ground.",
+              "falsch": [
+                "Stalagmites",
+                "Columns",
+                "Flowstone terraces"
+              ]
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "What is a funnel-shaped collapse hole in karst called?",
+              "antwort": "Doline (sinkhole)",
+              "falsch": [
+                "Polje",
+                "Karren",
+                "Cirque"
+              ]
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "What is the deep-blue karst spring near Blaubeuren called?",
+              "antwort": "The Blautopf",
+              "falsch": [
+                "The Aachtopf",
+                "The Königssee",
+                "The Blausee"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Geothermal Energy",
+      "haustyp": "werkstatt",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "What does the word “geothermal” mean?",
+          "antwort": "Earth heat – from Greek gē (earth) and thermós (warm)."
+        },
+        {
+          "frage": "Why do deep mines get warmer and warmer?",
+          "antwort": "Because heat flows outwards from Earth's interior."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Where Earth's Heat Comes From",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The geothermal gradient",
+                "text": "The deeper you drill into Earth's crust, the warmer it gets. This increase in temperature is called the geothermal gradient and averages about 3 °C per 100 m. In volcanic regions at plate boundaries, such as Iceland or Italy, magma lies close to the surface, so the gradient there is much steeper."
+              },
+              {
+                "ueberschrift": "Calculating with the gradient",
+                "text": "The temperature at depth is the surface temperature plus the gradient times the depth. With 10 °C at the surface and 3 °C per 100 m, it is 10 + 20 × 3 = 70 °C at a depth of 2,000 m. Conversely, reaching 100 °C needs a rise of 90 °C, i.e. a depth of about 3,000 m."
+              },
+              {
+                "ueberschrift": "Where the heat comes from",
+                "text": "A large share of Earth's heat is produced continuously by the decay of radioactive elements, mainly uranium, thorium and potassium-40. The other large share is residual heat from Earth's formation, when collisions and iron sinking into the core released enormous energy. The inner core is about 5,000 to 6,000 °C hot – roughly as hot as the surface of the Sun."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the increase in temperature with depth in Earth's crust called?",
+              "antwort": "Geothermal gradient",
+              "falsch": [
+                "Adiabatic lapse rate",
+                "Thermocline",
+                "Thermal conductivity"
+              ]
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "By how much does the temperature in Earth's crust rise on average per 100 m of depth?",
+              "antwort": "By about 3 °C",
+              "falsch": [
+                "By about 0.3 °C",
+                "By about 10 °C",
+                "By about 30 °C"
+              ],
+              "erklaerung": "Memory hook: one kilometre down, roughly 30 degrees warmer."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "The decay of which elements continuously produces heat inside Earth?",
+              "antwort": "Uranium, thorium and potassium-40",
+              "falsch": [
+                "Iron, nickel and cobalt",
+                "Plutonium, caesium-137 and strontium-90",
+                "Carbon, silicon and oxygen"
+              ]
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Besides radioactive decay, what is the second major source of Earth's internal heat?",
+              "antwort": "Residual heat from Earth's formation",
+              "falsch": [
+                "Nuclear fusion in the inner core",
+                "Solar heat stored in the rock",
+                "Burning of coal and oil deep underground"
+              ],
+              "erklaerung": "Collisions during formation and iron sinking into the core released enormous energy."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "rechnung",
+              "frage": "The surface temperature is 10 °C and the gradient is 3 °C per 100 m. How warm is it at a depth of 2,000 m?",
+              "antwort": "10 °C + 20 × 3 °C = 70 °C",
+              "ergebnis": 70,
+              "einheit": "°C"
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "rechnung",
+              "frage": "With 10 °C at the surface and 3 °C per 100 m: at what depth does the rock reach 100 °C?",
+              "antwort": "(100 − 10) ÷ 3 × 100 m = 3,000 m",
+              "ergebnis": 3000,
+              "einheit": "m",
+              "erklaerung": "From about 100 °C upwards, geothermal heat becomes interesting for generating electricity."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Roughly how hot is Earth's inner core?",
+              "antwort": "About 5,000 to 6,000 °C",
+              "falsch": [
+                "About 1,000 to 1,500 °C",
+                "About 2,000 to 3,000 °C",
+                "About 15,000 to 20,000 °C"
+              ],
+              "erklaerung": "That is roughly as hot as the surface of the Sun."
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Why is the geothermal gradient in Iceland much steeper than average?",
+              "antwort": "Magma lies close to the surface there",
+              "falsch": [
+                "Earth's crust is especially old there",
+                "Dark rock stores solar heat there",
+                "The Gulf Stream warms the ground there"
+              ],
+              "erklaerung": "Iceland sits on the Mid-Atlantic Ridge, a plate boundary."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Geysers & Hot Springs",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "How a geyser works",
+                "text": "A geyser is a hot spring that ejects a fountain of water and steam at intervals. In its narrow conduit the water is under the pressure of the water column above it and is heated beyond 100 °C without boiling. Once it starts to boil, the superheated water flashes into steam and hurls the column upwards."
+              },
+              {
+                "ueberschrift": "Famous geysers",
+                "text": "All geysers are named after the Great Geysir in Haukadalur, Iceland; the Icelandic verb “geysa” means “to gush”. Its neighbour Strokkur erupts about every 5 to 10 minutes. In Yellowstone National Park in the USA, Old Faithful is famous for erupting fairly regularly, roughly every one to two hours."
+              },
+              {
+                "ueberschrift": "Steam, mud and sinter",
+                "text": "Where only hot steam and volcanic gases escape, the vent is called a fumarole. Where hot, acidic water breaks rock down into clay, bubbling mud pots form. Hot springs rich in lime deposit travertine – this is how the white terraces of Pamukkale in Turkey were formed."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "What is a geyser?",
+              "antwort": "A spring that periodically ejects hot water",
+              "falsch": [
+                "A spring that constantly releases cold mineral water",
+                "A crater from which glowing lava flows",
+                "A crack from which only hot steam escapes"
+              ]
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "Which spring gave its name to the word “geyser”?",
+              "antwort": "The Great Geysir in Iceland",
+              "falsch": [
+                "A hot spring in New Zealand",
+                "A thermal spring in Yellowstone",
+                "A volcanic spring in Sicily"
+              ],
+              "erklaerung": "The Icelandic verb “geysa” means “to gush”."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Which Icelandic geyser erupts about every 5 to 10 minutes?",
+              "antwort": "Strokkur",
+              "falsch": [
+                "Geysir",
+                "Gullfoss",
+                "Hekla"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Which geyser in Yellowstone National Park is famous for its regular eruptions?",
+              "antwort": "Old Faithful",
+              "falsch": [
+                "Steamboat Geyser",
+                "Grand Prismatic Spring",
+                "Mammoth Hot Springs"
+              ],
+              "erklaerung": "It was named in 1870 by an expedition that admired how dependably it erupted."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "What triggers a geyser's eruption?",
+              "antwort": "Superheated water flashes into steam in the conduit",
+              "falsch": [
+                "Rising magma pushes the water upwards",
+                "Volcanic gases blast the conduit open",
+                "Groundwater freezes and expands in the conduit"
+              ],
+              "erklaerung": "The pressure of the water column allows temperatures above 100 °C until boiling begins."
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "What is a vent called from which only hot steam and gases escape?",
+              "antwort": "Fumarole",
+              "falsch": [
+                "Caldera",
+                "Maar",
+                "Lava dome"
+              ]
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "What is a bubbling pool of hot mud in volcanic areas called?",
+              "antwort": "Mud pot",
+              "falsch": [
+                "Sinter terrace",
+                "Crater lake",
+                "Lava lake"
+              ],
+              "erklaerung": "Hot, acidic water breaks the rock down into clay there."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Which rock did hot springs deposit as the white terraces of Pamukkale?",
+              "antwort": "Travertine",
+              "falsch": [
+                "Marble",
+                "Gypsum",
+                "Basalt"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Using Geothermal Heat",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Near-surface and deep",
+                "text": "In Germany, geothermal use down to a drilling depth of about 400 m is called near-surface geothermal energy; deeper than that, it is deep geothermal energy. Near-surface systems mostly use borehole heat exchangers: vertical pipes in the ground in which a fluid picks up heat. Deep geothermal energy brings up hot water for district heating or electricity."
+              },
+              {
+                "ueberschrift": "The heat pump",
+                "text": "A heat pump raises ambient heat from the ground, groundwater or air to a temperature high enough for heating; to do so it needs electricity. The seasonal performance factor is the ratio of heat delivered to electricity used over a year. With a seasonal performance factor of 4, a system therefore needs 3,000 kWh of electricity for 12,000 kWh of heat."
+              },
+              {
+                "ueberschrift": "Pioneers and front-runners",
+                "text": "In Larderello in Tuscany, Italy, electricity was generated from geothermal heat for the first time in 1904; the first geothermal power station went into operation there in 1913. Iceland heats about nine out of ten homes with geothermal energy."
+              },
+              {
+                "ueberschrift": "Pros and cons",
+                "text": "Geothermal heat is available regardless of weather and time of day and can therefore supply baseload power around the clock – an advantage over wind and solar. Drilling is expensive, though, and in deep geothermal projects injecting water can trigger small but noticeable earthquakes. In Basel a project was stopped for this reason after a quake in 2006."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Down to what drilling depth is geothermal use called “near-surface” in Germany?",
+              "antwort": "Down to about 400 m",
+              "falsch": [
+                "Down to about 50 m",
+                "Down to about 1,500 m",
+                "Down to about 4,000 m"
+              ]
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "What kind of heat does a heat pump raise to a higher temperature?",
+              "antwort": "Ambient heat from ground, water or air",
+              "falsch": [
+                "Heat from burning natural gas",
+                "Magma heat from several kilometres down",
+                "Heat from an electric heating element"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "What are the vertical pipes in the ground called through which a ground-source heat pump collects heat?",
+              "antwort": "Borehole heat exchangers",
+              "falsch": [
+                "Ground heat collectors",
+                "District heating pipes",
+                "Drainage pipes"
+              ]
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "What does a heat pump's seasonal performance factor express?",
+              "antwort": "Ratio of heat delivered to electricity used",
+              "falsch": [
+                "Ratio of electricity used to heat delivered",
+                "Amount of heat produced per year in kWh",
+                "Number of operating hours per year"
+              ],
+              "erklaerung": "The higher the number, the more efficient the system."
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "rechnung",
+              "frage": "A heat pump with a seasonal performance factor of 4 delivers 12,000 kWh of heat a year. How much electricity does it need?",
+              "antwort": "12,000 kWh ÷ 4 = 3,000 kWh",
+              "ergebnis": 3000,
+              "einheit": "kWh",
+              "erklaerung": "The remaining 9,000 kWh come from the environment."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Where was electricity first generated from geothermal heat, in 1904?",
+              "antwort": "In Larderello, Tuscany",
+              "falsch": [
+                "In Reykjavík, Iceland",
+                "At The Geysers, California",
+                "In Wairakei, New Zealand"
+              ],
+              "erklaerung": "The first geothermal power station also opened there in 1913."
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Which country heats about nine out of ten homes with geothermal energy?",
+              "antwort": "Iceland",
+              "falsch": [
+                "New Zealand",
+                "Italy",
+                "Norway"
+              ]
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "What advantage does geothermal energy have over wind and solar power?",
+              "antwort": "It is available around the clock (baseload)",
+              "falsch": [
+                "It needs no drilling at all",
+                "Its plants are especially cheap to build",
+                "It can be used equally well anywhere"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "What risk can injecting water in deep geothermal projects bring?",
+              "antwort": "Small but noticeable earthquakes",
+              "falsch": [
+                "Small volcanic eruptions",
+                "Local tsunamis",
+                "Severe windstorms"
+              ],
+              "erklaerung": "In Basel a geothermal project was halted after a quake in 2006 and later abandoned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Water & Oceans",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "What share of Earth's surface is covered by sea?",
+          "antwort": "About 71 per cent."
+        },
+        {
+          "frage": "Why is seawater salty?",
+          "antwort": "Rivers dissolve salts from rock and carry them to the sea; when water evaporates, the salt stays behind."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "The Water Cycle",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Salt water and fresh water",
+                "text": "About 97 per cent of Earth's water is salty seawater. Of the small remainder of fresh water, most – a good two thirds – is locked up in glaciers and ice sheets. A large part of the rest of the fresh water lies underground as groundwater."
+              },
+              {
+                "ueberschrift": "The driving force",
+                "text": "Solar radiation drives the water cycle: it makes water evaporate, rise as vapour, condense and fall as precipitation. Plants release water into the air through their leaves; this process is called transpiration. On average a water molecule stays in the atmosphere for only about nine to ten days."
+              },
+              {
+                "ueberschrift": "Groundwater",
+                "text": "Rainwater that seeps into the ground fills pores and cracks in the rock and becomes groundwater. A rock layer that stores and transmits groundwater is called an aquifer. In Germany about 70 per cent of drinking water comes from groundwater and spring water."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "What share of Earth's water is salt water?",
+              "antwort": "About 97 per cent",
+              "falsch": [
+                "About 71 per cent",
+                "About 85 per cent",
+                "About 99.9 per cent"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Where is most of Earth's fresh water stored?",
+              "antwort": "In glaciers and ice sheets",
+              "falsch": [
+                "In lakes and rivers",
+                "In the atmosphere as water vapour",
+                "In soils and plants"
+              ],
+              "erklaerung": "The Antarctic ice sheet alone holds the lion's share of it."
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the release of water vapour through plant leaves called?",
+              "antwort": "Transpiration",
+              "falsch": [
+                "Evaporation",
+                "Condensation",
+                "Sublimation"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Which energy source drives the water cycle?",
+              "antwort": "Solar radiation",
+              "falsch": [
+                "Geothermal heat",
+                "The Moon's tidal force",
+                "Earth's rotation"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "On average, how long does a water molecule stay in the atmosphere?",
+              "antwort": "About nine to ten days",
+              "falsch": [
+                "About one to two hours",
+                "About three months",
+                "About a year"
+              ],
+              "erklaerung": "After that it usually falls out again as precipitation."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "What is water called that has seeped into the ground and fills pores and cracks in rock?",
+              "antwort": "Groundwater",
+              "falsch": [
+                "Surface water",
+                "Brackish water",
+                "Meltwater"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "What is a rock layer called that stores and transmits groundwater?",
+              "antwort": "Aquifer",
+              "falsch": [
+                "Aquiclude",
+                "Regolith",
+                "Capillary fringe"
+              ],
+              "erklaerung": "Good aquifers include sand, gravel and fissured limestone."
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Where does most of Germany's drinking water come from?",
+              "antwort": "From groundwater and spring water",
+              "falsch": [
+                "From dams and reservoirs",
+                "From desalinated seawater",
+                "From collected rainwater"
+              ],
+              "erklaerung": "That is about 70 per cent; the rest comes mainly from reservoirs, lakes and rivers."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Seas & Currents",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Oceans and the deep sea",
+                "text": "The Pacific is the largest and deepest ocean. Its deepest known point is the Challenger Deep in the Mariana Trench, almost 11,000 m below sea level. Seawater contains on average about 3.5 per cent salt, i.e. around 35 g per litre. The Baltic Sea, by contrast, is only brackish, because many rivers pour in fresh water and exchange with the North Sea is limited."
+              },
+              {
+                "ueberschrift": "Currents",
+                "text": "The Gulf Stream carries warm water from the Caribbean and the Gulf of Mexico across the Atlantic; as the North Atlantic Current it softens the climate of northern and western Europe. The worldwide overturning of the oceans, driven by differences in temperature and salinity, is called thermohaline circulation or the “global conveyor belt”."
+              },
+              {
+                "ueberschrift": "El Niño and tides",
+                "text": "During El Niño, the eastern tropical Pacific warms unusually strongly every few years, affecting the weather in many parts of the world. Tides are caused by the gravitational pull of the Moon and the Sun, with the Moon having the greater influence."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Which ocean is both the largest and the deepest?",
+              "antwort": "The Pacific",
+              "falsch": [
+                "The Atlantic",
+                "The Indian Ocean",
+                "The Southern Ocean"
+              ]
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "What is the deepest known point in the oceans called?",
+              "antwort": "Challenger Deep in the Mariana Trench",
+              "falsch": [
+                "Horizon Deep in the Tonga Trench",
+                "Milwaukee Deep in the Puerto Rico Trench",
+                "Galathea Depth in the Philippine Trench"
+              ],
+              "erklaerung": "Named after the British research ship HMS Challenger."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Roughly how far below sea level does the Mariana Trench reach?",
+              "antwort": "Almost 11,000 m",
+              "falsch": [
+                "Almost 6,000 m",
+                "Almost 8,800 m",
+                "Over 15,000 m"
+              ],
+              "erklaerung": "Mount Everest would fit inside it and still be some 2 km under water."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Which ocean current, continuing as the North Atlantic Current, softens western Europe's climate?",
+              "antwort": "The Gulf Stream",
+              "falsch": [
+                "The Humboldt Current",
+                "The Labrador Current",
+                "The Canary Current"
+              ]
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "What is the worldwide ocean overturning driven by temperature and salinity called?",
+              "antwort": "Thermohaline circulation",
+              "falsch": [
+                "Ekman transport",
+                "Walker circulation",
+                "Hadley circulation"
+              ],
+              "erklaerung": "“Thermo” stands for heat, “haline” for salt."
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the average salinity of seawater?",
+              "antwort": "About 3.5 per cent",
+              "falsch": [
+                "About 0.35 per cent",
+                "About 1 per cent",
+                "About 10 per cent"
+              ],
+              "erklaerung": "That is about 35 g of salt per litre."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "What is the phenomenon called in which the eastern tropical Pacific warms strongly every few years?",
+              "antwort": "El Niño",
+              "falsch": [
+                "La Niña",
+                "Monsoon",
+                "North Atlantic Oscillation"
+              ],
+              "erklaerung": "Spanish for “the (Christ) child”, because it often shows up around Christmas."
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "What causes the tides?",
+              "antwort": "The gravitational pull of Moon and Sun",
+              "falsch": [
+                "The gravitational pull of Mars and Venus",
+                "Wind and changes in air pressure",
+                "The Sun heating the water"
+              ]
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Why is the Baltic Sea much less salty than the Atlantic?",
+              "antwort": "Much river water, little exchange with the North Sea",
+              "falsch": [
+                "Little river water, much exchange with the North Sea",
+                "Salt-poor rock on the seabed",
+                "Strong evaporation in summer"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Rivers & Deltas",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "River mouths",
+                "text": "When a river deposits a lot of sediment at its mouth, a fan-shaped delta forms. The name comes from the Greek letter Δ, whose shape the Nile Delta resembles. Where strong tides wash the sediment away, a funnel-shaped mouth, an estuary, forms instead – for example on the Elbe or the Thames."
+              },
+              {
+                "ueberschrift": "River loops",
+                "text": "On flat land a river forms wide loops called meanders; the name comes from the river Maiandros in present-day Turkey. When the river cuts off a loop, an oxbow lake is left behind."
+              },
+              {
+                "ueberschrift": "Drainage basins",
+                "text": "The whole area drained by a river and its tributaries is its drainage basin. The boundary between two drainage basins is called a drainage divide (in British English also a watershed). The Danube flows into the Black Sea, the Rhine into the North Sea. The Amazon carries more water than any other river on Earth."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "What is a fan-shaped river mouth built from deposited sediment called?",
+              "antwort": "Delta",
+              "falsch": [
+                "Lagoon",
+                "Tidal flat",
+                "Cove"
+              ]
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Where does the river delta get its name from?",
+              "antwort": "From the Greek letter Δ",
+              "falsch": [
+                "From the Greek word for “mud”",
+                "From an Egyptian river god",
+                "From the Latin word for “mouth”"
+              ],
+              "erklaerung": "The shape of the Nile Delta resembles the triangle."
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "What is a funnel-shaped river mouth kept open by tides called?",
+              "antwort": "Estuary",
+              "falsch": [
+                "Fjord",
+                "Lagoon",
+                "Spit"
+              ],
+              "erklaerung": "Examples are the mouths of the Elbe, the Weser and the Thames."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Which river carries the most water in the world?",
+              "antwort": "The Amazon",
+              "falsch": [
+                "The Nile",
+                "The Congo",
+                "The Yangtze"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "What are the wide loops of a river on flat land called?",
+              "antwort": "Meanders",
+              "falsch": [
+                "Cataracts",
+                "Rapids",
+                "Plunge pools"
+              ],
+              "erklaerung": "Named after the river Maiandros in present-day Turkey."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "What is left behind when a river cuts off one of its loops?",
+              "antwort": "An oxbow lake",
+              "falsch": [
+                "A cut bank",
+                "An alluvial fan",
+                "A waterfall"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "What is the boundary between two drainage basins called?",
+              "antwort": "Drainage divide",
+              "falsch": [
+                "Thalweg",
+                "Shoreline",
+                "Dam"
+              ],
+              "erklaerung": "In British English it is also called a watershed – but in American English “watershed” usually means the drainage basin itself."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Into which sea does the Danube flow?",
+              "antwort": "Into the Black Sea",
+              "falsch": [
+                "Into the Mediterranean",
+                "Into the Adriatic",
+                "Into the Caspian Sea"
+              ],
+              "erklaerung": "The Rhine, by contrast, flows into the North Sea."
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "What is the whole area drained by a river and its tributaries called?",
+              "antwort": "Drainage basin",
+              "falsch": [
+                "Floodplain",
+                "Riparian zone",
+                "River mouth area"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Atmosphere & Weather",
+      "haustyp": "observatorium",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Why is the sky blue?",
+          "antwort": "Blue light is scattered more strongly by air molecules than red light."
+        },
+        {
+          "frage": "Why does it get colder the higher you climb a mountain?",
+          "antwort": "In the lower atmosphere the temperature drops on average by about 0.65 °C per 100 m."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Layers of the Atmosphere",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "The layers",
+                "text": "The lowest layer is the troposphere; in the mid-latitudes it reaches up to about 12 km and contains almost all of the weather. Above it lies the stratosphere up to about 50 km, then the mesosphere up to around 85 km, where most meteors burn up. In the thermosphere above, auroras glow and the International Space Station orbits."
+              },
+              {
+                "ueberschrift": "The edge of space",
+                "text": "The Kármán line at an altitude of 100 km is often taken as the beginning of space. The atmosphere has no sharp upper boundary, though; it simply grows thinner and thinner."
+              },
+              {
+                "ueberschrift": "Composition",
+                "text": "Dry air consists of about 78 per cent nitrogen and 21 per cent oxygen. The noble gas argon comes third at just under 1 per cent; carbon dioxide makes up only about 0.04 per cent."
+              },
+              {
+                "ueberschrift": "The ozone layer",
+                "text": "Most of the ozone is found in the stratosphere. This ozone layer filters out much of the Sun's harmful UV radiation. Because CFCs destroy ozone, they were phased out under the Montreal Protocol of 1987."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the lowest layer of the atmosphere, where weather happens, called?",
+              "antwort": "Troposphere",
+              "falsch": [
+                "Exosphere",
+                "Ionosphere",
+                "Heterosphere"
+              ],
+              "erklaerung": "Greek “tropos” = turning – the air here is constantly being mixed."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "In which layer of the atmosphere is most of the ozone found?",
+              "antwort": "Stratosphere",
+              "falsch": [
+                "Exosphere",
+                "Ionosphere",
+                "Mesopause"
+              ]
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "In which layer do most meteors burn up?",
+              "antwort": "Mesosphere",
+              "falsch": [
+                "Exosphere",
+                "Tropopause",
+                "Stratopause"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "In which layer do auroras glow and the ISS orbit?",
+              "antwort": "Thermosphere",
+              "falsch": [
+                "Tropopause",
+                "Stratopause",
+                "Ozone layer"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Which line at 100 km altitude is often taken as the beginning of space?",
+              "antwort": "Kármán line",
+              "falsch": [
+                "Armstrong limit",
+                "Van Allen belt",
+                "Roche limit"
+              ],
+              "erklaerung": "Named after the physicist Theodore von Kármán."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Which two gases together make up about 99 per cent of dry air?",
+              "antwort": "Nitrogen and oxygen",
+              "falsch": [
+                "Oxygen and carbon dioxide",
+                "Nitrogen and argon",
+                "Oxygen and hydrogen"
+              ],
+              "erklaerung": "About 78 per cent nitrogen and 21 per cent oxygen."
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Which noble gas, at just under 1 per cent, is the third most common gas in air?",
+              "antwort": "Argon",
+              "falsch": [
+                "Neon",
+                "Helium",
+                "Krypton"
+              ]
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "What does the ozone layer protect life on Earth from?",
+              "antwort": "From harmful UV radiation",
+              "falsch": [
+                "From the solar wind",
+                "From incoming meteors",
+                "From cosmic particle radiation"
+              ]
+            },
+            {
+              "id": "g8r1k9",
+              "typ": "karteikarte",
+              "frage": "Which agreement of 1987 phased out CFCs?",
+              "antwort": "Montreal Protocol",
+              "falsch": [
+                "Kyoto Protocol",
+                "Rio Declaration",
+                "Stockholm Convention"
+              ],
+              "erklaerung": "It is regarded as one of the most successful environmental treaties; the ozone layer is slowly recovering."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Pressure, Wind & Fronts",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Highs and lows",
+                "text": "At sea level the average air pressure is about 1013 hPa. Lines of equal air pressure on weather maps are called isobars. In a high, air sinks, clouds dissolve and the weather is mostly fair; in a low, air rises and clouds and precipitation form."
+              },
+              {
+                "ueberschrift": "Wind and the Coriolis effect",
+                "text": "Wind arises because air flows from high to low pressure. Earth's rotation produces the Coriolis effect, an apparent force that deflects winds to the right in the Northern Hemisphere. That is why air circulates anticlockwise around a low in the Northern Hemisphere. Central Europe lies in the westerlies; the wind here blows most often from the west to south-west."
+              },
+              {
+                "ueberschrift": "Fronts",
+                "text": "A warm front often announces itself many hours in advance with high, feathery clouds called cirrus. When a cold front passes, it brings showers, often thunderstorms and gusty winds, and afterwards it turns cooler. When the faster cold front catches up with the warm front, an occlusion forms."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "What kind of weather does a high-pressure area usually bring?",
+              "antwort": "Sinking air and mostly fair weather",
+              "falsch": [
+                "Rising air and mostly rain",
+                "Sinking air and mostly steady rain",
+                "Rising air and mostly thunderstorms"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "In which direction does air circulate around a low in the Northern Hemisphere?",
+              "antwort": "Anticlockwise",
+              "falsch": [
+                "Clockwise",
+                "Straight into the centre",
+                "Straight out of the centre"
+              ],
+              "erklaerung": "In the Southern Hemisphere it is the other way round."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Which apparent force deflects winds to the right in the Northern Hemisphere?",
+              "antwort": "The Coriolis effect",
+              "falsch": [
+                "Centrifugal force",
+                "The pressure-gradient force",
+                "Friction"
+              ],
+              "erklaerung": "It results from Earth's rotation."
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "What is the average air pressure at sea level?",
+              "antwort": "About 1013 hPa",
+              "falsch": [
+                "About 760 hPa",
+                "About 101 hPa",
+                "About 1100 hPa"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "What are lines of equal air pressure on a weather map called?",
+              "antwort": "Isobars",
+              "falsch": [
+                "Isotherms",
+                "Isohyets",
+                "Contour lines"
+              ],
+              "erklaerung": "Where they are close together, the wind is strong."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "What weather does a passing cold front bring?",
+              "antwort": "Showers, gusty wind, then cooler",
+              "falsch": [
+                "Steady rain, calm, then warmer",
+                "Fog, calm, then warmer",
+                "Heat, drought, then muggy"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "What is it called when a cold front catches up with the warm front ahead of it?",
+              "antwort": "Occlusion",
+              "falsch": [
+                "Inversion",
+                "Convergence",
+                "Cyclogenesis"
+              ]
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Which clouds often announce an approaching warm front?",
+              "antwort": "High feathery clouds (cirrus)",
+              "falsch": [
+                "Low layer clouds (stratus)",
+                "Towering thunderclouds (cumulonimbus)",
+                "Fair-weather clouds (cumulus humilis)"
+              ]
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "From which direction does the wind most often blow in Central Europe?",
+              "antwort": "From the west to south-west",
+              "falsch": [
+                "From the north to north-east",
+                "From the east to south-east",
+                "From the south to south-east"
+              ],
+              "erklaerung": "Central Europe lies in the westerly belt of the mid-latitudes."
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Clouds & Storms",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Clouds and dew point",
+                "text": "Clouds form when rising air cools below its dew point – the temperature at which it is saturated with water vapour. Stratus is a grey, uniform layer cloud. The towering thundercloud, cumulonimbus, often reaches the top of the troposphere and spreads out there into an anvil."
+              },
+              {
+                "ueberschrift": "Lightning and thunder",
+                "text": "A lightning bolt suddenly heats the air in its channel to tens of thousands of degrees. The air expands explosively, and we hear this pressure wave as thunder."
+              },
+              {
+                "ueberschrift": "Tropical cyclones",
+                "text": "Tropical cyclones are called hurricanes in the Atlantic and north-east Pacific, typhoons in the north-west Pacific and cyclones in the Indian Ocean. They only form over seawater of at least about 26 °C and not right at the equator, because the Coriolis effect that sets the vortex spinning is missing there. In the calm centre, the eye, it is almost windless and often cloud-free. The Saffir–Simpson scale divides hurricanes into five categories according to wind speed."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Which cloud is the typical thundercloud with an anvil top?",
+              "antwort": "Cumulonimbus",
+              "falsch": [
+                "Cirrostratus",
+                "Nimbostratus",
+                "Altocumulus"
+              ],
+              "erklaerung": "Latin “cumulus” = heap, “nimbus” = rain cloud."
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "What is a grey, uniform layer cloud called?",
+              "antwort": "Stratus",
+              "falsch": [
+                "Cumulus",
+                "Cirrus",
+                "Altocumulus"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the temperature at which air is saturated with water vapour called?",
+              "antwort": "Dew point",
+              "falsch": [
+                "Boiling point",
+                "Freezing point",
+                "Triple point"
+              ],
+              "erklaerung": "If the air cools below it, water condenses into droplets."
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "What are tropical cyclones called in the north-west Pacific?",
+              "antwort": "Typhoons",
+              "falsch": [
+                "Hurricanes",
+                "Cyclones",
+                "Tornadoes"
+              ]
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "At least how warm must seawater be for a hurricane to form?",
+              "antwort": "About 26 °C",
+              "falsch": [
+                "About 16 °C",
+                "About 20 °C",
+                "About 35 °C"
+              ],
+              "erklaerung": "The warm water supplies the storm's energy through evaporation."
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the calm centre of a hurricane called?",
+              "antwort": "The eye",
+              "falsch": [
+                "The eyewall",
+                "The funnel",
+                "The anvil"
+              ]
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Why do hurricanes not form right at the equator?",
+              "antwort": "The Coriolis effect is missing there",
+              "falsch": [
+                "The sea there is too cold",
+                "The air there is too dry",
+                "Strong winds blow there all the time"
+              ]
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Which scale divides hurricanes into five categories?",
+              "antwort": "Saffir–Simpson scale",
+              "falsch": [
+                "Beaufort scale",
+                "Fujita scale",
+                "Richter scale"
+              ]
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "What causes thunder?",
+              "antwort": "Explosive expansion of air heated by lightning",
+              "falsch": [
+                "Collision of two thunderclouds",
+                "Sudden freezing of raindrops",
+                "Large hailstones hitting the ground"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Climate & Ice Ages",
+      "haustyp": "labor",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "How thick was the ice sheet over Scandinavia during the last glacial period?",
+          "antwort": "Around 3 km in places."
+        },
+        {
+          "frage": "Why are ice cores so valuable for climate research?",
+          "antwort": "They are climate archives: the ice traps air from long-gone times."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Weather, Climate & Greenhouse",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Weather or climate?",
+                "text": "Weather is the state of the atmosphere at a place at a particular time. Climate is the long-term average of the weather, including its variability; the World Meteorological Organization (WMO) uses a standard period of 30 years for this."
+              },
+              {
+                "ueberschrift": "The greenhouse effect",
+                "text": "Greenhouse gases let sunlight through but hold back part of the heat radiated by Earth. Without this natural greenhouse effect, the average temperature would be about −18 °C instead of around +15 °C. Water vapour makes the largest contribution to the natural greenhouse effect, followed by carbon dioxide. The greenhouse gas methane is produced, among other sources, by cattle digesting their food, in rice paddies and in wetlands."
+              },
+              {
+                "ueberschrift": "Measuring CO₂",
+                "text": "As early as 1896, the Swedish chemist Svante Arrhenius calculated that more CO₂ in the air would warm the Earth. Before industrialisation, CO₂ levels were about 280 ppm. Since 1958 they have been measured on Mauna Loa in Hawaii; the rising curve of measurements is called the Keeling Curve."
+              },
+              {
+                "ueberschrift": "Albedo",
+                "text": "Albedo is the reflectivity of a surface. Fresh snow reflects most sunlight, dark ocean water only a little. When ice melts, Earth therefore absorbs more heat."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "What distinguishes climate from weather?",
+              "antwort": "Climate is the long-term average of weather",
+              "falsch": [
+                "Weather is the long-term average of climate",
+                "Climate is the weather at high altitude",
+                "Climate is the weather of a single season"
+              ]
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Over what period is climate averaged according to the WMO standard?",
+              "antwort": "Over 30 years",
+              "falsch": [
+                "Over 5 years",
+                "Over 10 years",
+                "Over 100 years"
+              ]
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "What keeps Earth's average temperature at about +15 °C instead of −18 °C?",
+              "antwort": "The natural greenhouse effect",
+              "falsch": [
+                "Heat from Earth's interior",
+                "The ozone layer",
+                "The Gulf Stream"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Which gas contributes most to the natural greenhouse effect?",
+              "antwort": "Water vapour",
+              "falsch": [
+                "Carbon dioxide",
+                "Nitrous oxide",
+                "Ozone"
+              ],
+              "erklaerung": "Its amount follows temperature, though – it amplifies warming rather than starting it."
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Which greenhouse gas is produced, among other sources, by cattle digesting their food and in rice paddies?",
+              "antwort": "Methane",
+              "falsch": [
+                "Ozone",
+                "CFCs",
+                "Sulphur hexafluoride"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Which Swedish chemist calculated in 1896 that more CO₂ would warm the Earth?",
+              "antwort": "Svante Arrhenius",
+              "falsch": [
+                "Anders Celsius",
+                "Alfred Nobel",
+                "Carl Linnaeus"
+              ],
+              "erklaerung": "He won the 1903 Nobel Prize in Chemistry – though for different work."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "What is the CO₂ curve measured on Mauna Loa since 1958 called?",
+              "antwort": "Keeling Curve",
+              "falsch": [
+                "Hockey-stick curve",
+                "Milankovitch curve",
+                "Callendar curve"
+              ],
+              "erklaerung": "Named after the scientist Charles David Keeling."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "What was the CO₂ concentration of the air before industrialisation?",
+              "antwort": "About 280 ppm",
+              "falsch": [
+                "About 180 ppm",
+                "About 420 ppm",
+                "About 1,000 ppm"
+              ],
+              "erklaerung": "ppm = parts per million."
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "What is the reflectivity of a surface called?",
+              "antwort": "Albedo",
+              "falsch": [
+                "Emissivity",
+                "Absorptance",
+                "Transmittance"
+              ],
+              "erklaerung": "Latin “albus” = white."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Ice Ages & Their Causes",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ice ages, glacials and interglacials",
+                "text": "An ice age is a period in which large ice sheets exist. Because Greenland and Antarctica are covered in ice, we are strictly speaking still living in the Quaternary ice age. Within it, cold glacial periods alternate with warm interglacials; our present interglacial, the Holocene, began about 11,700 years ago."
+              },
+              {
+                "ueberschrift": "Milankovitch cycles",
+                "text": "The rhythm of glacials and interglacials is set by the Milankovitch cycles: periodic changes in Earth's orbit and axis. They comprise eccentricity (the shape of the orbit, period about 100,000 years), the tilt of Earth's axis (about 41,000 years) and precession (the wobble of the axis). They change how much sunlight reaches high northern latitudes in summer."
+              },
+              {
+                "ueberschrift": "The last glacial period",
+                "text": "The Last Glacial Maximum was about 20,000 years ago. So much water was locked up in ice at the time that sea level was around 120 m lower than today. In northern Germany the last glacial period is called the Weichselian; in the Alpine foothills it is called the Würm glaciation."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "What are the cycles of Earth's orbit and axis that pace glacials and interglacials called?",
+              "antwort": "Milankovitch cycles",
+              "falsch": [
+                "Dansgaard–Oeschger cycles",
+                "Sunspot cycles",
+                "Bond cycles"
+              ],
+              "erklaerung": "Named after the Serbian mathematician Milutin Milanković."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Which three variations of Earth's orbit and axis make up the Milankovitch cycles?",
+              "antwort": "Eccentricity, axial tilt, precession",
+              "falsch": [
+                "Eccentricity, Earth's rotation, sunspots",
+                "Axial tilt, lunar phases, tides",
+                "Precession, polar wander, plate tectonics"
+              ]
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Roughly what is the period of the changes in the eccentricity of Earth's orbit?",
+              "antwort": "About 100,000 years",
+              "falsch": [
+                "About 11 years",
+                "About 23,000 years",
+                "About 10 million years"
+              ],
+              "erklaerung": "The tilt of Earth's axis varies with a period of about 41,000 years."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "What is a warmer phase between two glacial periods called?",
+              "antwort": "Interglacial",
+              "falsch": [
+                "Glacial",
+                "Stadial",
+                "Ice age"
+              ]
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "When was the Last Glacial Maximum?",
+              "antwort": "About 20,000 years ago",
+              "falsch": [
+                "About 2,000 years ago",
+                "About 200,000 years ago",
+                "About 2 million years ago"
+              ]
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "What is the last glacial period called in northern Germany?",
+              "antwort": "Weichselian glaciation",
+              "falsch": [
+                "Riss glaciation",
+                "Elsterian glaciation",
+                "Saalian glaciation"
+              ],
+              "erklaerung": "In the Alpine foothills it is called the Würm – both are named after rivers."
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "How much lower was sea level during the Last Glacial Maximum?",
+              "antwort": "About 120 m",
+              "falsch": [
+                "About 12 m",
+                "About 40 m",
+                "About 500 m"
+              ],
+              "erklaerung": "Back then you could walk from England to continental Europe without getting your feet wet."
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "What is the present interglacial, which began about 11,700 years ago, called?",
+              "antwort": "Holocene",
+              "falsch": [
+                "Pleistocene",
+                "Pliocene",
+                "Miocene"
+              ]
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Why are we, strictly speaking, still living in an ice age?",
+              "antwort": "Large ice sheets still exist in both polar regions",
+              "falsch": [
+                "The Alps are still completely covered in ice",
+                "Earth has been cooling for decades",
+                "The North Sea freezes over every winter"
+              ],
+              "erklaerung": "That is, Greenland and Antarctica."
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Ice Archives & Climate Zones",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ice cores",
+                "text": "Ice sheets contain trapped air bubbles that preserve the composition of the past atmosphere. The ratio of heavy to light oxygen or hydrogen isotopes in the ice reveals the temperature at the time. The EPICA Dome C ice core from Antarctica goes back about 800,000 years."
+              },
+              {
+                "ueberschrift": "Climate zones",
+                "text": "The best-known classification of climates is the Köppen–Geiger system with codes such as “Cfb”. Germany lies mainly in the humid temperate climate (Cfb). Permafrost is ground that has stayed frozen without interruption for at least two years."
+              },
+              {
+                "ueberschrift": "Well-established facts on climate change",
+                "text": "Since 1988 the Intergovernmental Panel on Climate Change (IPCC) has summarised the state of climate science for the United Nations. As the climate warms, sea level rises because seawater expands and land ice melts. In the Paris Agreement of 2015, countries agreed to limit warming to well below 2 °C."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "What do the air bubbles in ice cores preserve?",
+              "antwort": "The composition of past air",
+              "falsch": [
+                "The temperature of past seawater",
+                "Remains of ancient microorganisms",
+                "The salinity of past oceans"
+              ],
+              "erklaerung": "This makes it possible, for example, to measure CO₂ levels of the past."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "From what do scientists infer past temperatures in ice cores?",
+              "antwort": "From the ratio of isotopes in the ice",
+              "falsch": [
+                "From the colour of the ice",
+                "From the size of the air bubbles",
+                "From the hardness of the ice"
+              ],
+              "erklaerung": "In cold conditions, snow contains fewer heavy oxygen atoms (¹⁸O)."
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "How far back does the EPICA Dome C ice core from Antarctica reach?",
+              "antwort": "About 800,000 years",
+              "falsch": [
+                "About 8,000 years",
+                "About 80,000 years",
+                "About 8 million years"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the best-known climate classification with codes such as “Cfb” called?",
+              "antwort": "Köppen–Geiger classification",
+              "falsch": [
+                "Thornthwaite classification",
+                "Troll–Paffen classification",
+                "Beaufort classification"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "In what type of climate does Germany mainly lie?",
+              "antwort": "In a humid temperate climate",
+              "falsch": [
+                "In a dry steppe climate",
+                "In a subtropical Mediterranean climate",
+                "In a subpolar tundra climate"
+              ]
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "What is permafrost?",
+              "antwort": "Ground frozen continuously for at least two years",
+              "falsch": [
+                "Ground that is frozen only in winter",
+                "Ice that floats permanently on the sea",
+                "Snow that has survived one summer"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Why does sea level rise as the climate warms?",
+              "antwort": "Water expands and land ice melts",
+              "falsch": [
+                "Mainly the sea ice at the North Pole melts",
+                "More rain falls over the oceans",
+                "The seabeds are rising"
+              ],
+              "erklaerung": "Melting sea ice, by contrast, barely raises sea level – it is already floating."
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Which body summarises the state of climate science for the United Nations?",
+              "antwort": "The IPCC",
+              "falsch": [
+                "The Club of Rome",
+                "The IEA",
+                "The IPBES"
+              ]
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "Which agreement of 2015 sets the goal of keeping warming well below 2 °C?",
+              "antwort": "The Paris Agreement",
+              "falsch": [
+                "The Kyoto Protocol",
+                "Agenda 21",
+                "The Glasgow Climate Pact"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Landscapes & Erosion",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Where do the large boulders scattered across northern Germany come from?",
+          "antwort": "Ice-age glaciers carried them there from Scandinavia."
+        },
+        {
+          "frage": "How did the Grand Canyon become so deep?",
+          "antwort": "The Colorado River cut down over millions of years while the land was rising."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Weathering & Erosion",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Weathering and erosion",
+                "text": "Weathering breaks down or decomposes rock in place. Erosion removes the material and carries it away. The main transporting agents are water, ice and wind."
+              },
+              {
+                "ueberschrift": "Physical, chemical, biological",
+                "text": "When water freezes in rock cracks, it expands by about 9 per cent and splits the rock – this is frost shattering. Rainwater containing carbonic acid dissolves limestone (carbonation), and iron-bearing rock rusts through oxidation and turns red. In biological weathering, plant roots prise rock apart or lichens decompose it."
+              },
+              {
+                "ueberschrift": "Debris and dust",
+                "text": "At the foot of steep rock faces, broken-off rock debris collects in scree slopes. During the glacial periods, the wind blew fine dust from the bare land in front of the glaciers far across the country. This loess forms very fertile soils today, for example in the Magdeburg Börde in Germany."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "What distinguishes weathering from erosion?",
+              "antwort": "Weathering breaks down, erosion carries away",
+              "falsch": [
+                "Erosion breaks down, weathering carries away",
+                "Weathering acts only by wind, erosion only by water",
+                "Weathering deposits, erosion breaks down"
+              ]
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the splitting of rock by water freezing in cracks called?",
+              "antwort": "Frost shattering",
+              "falsch": [
+                "Salt weathering",
+                "Thermal stress weathering",
+                "Root wedging"
+              ],
+              "erklaerung": "Water expands by about 9 per cent when it freezes."
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the dissolving of limestone by rainwater containing carbonic acid called?",
+              "antwort": "Carbonation",
+              "falsch": [
+                "Hydrolysis",
+                "Hydration",
+                "Deflation"
+              ]
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "What is weathering by plant roots and lichens called?",
+              "antwort": "Biological weathering",
+              "falsch": [
+                "Thermal weathering",
+                "Pressure-release weathering",
+                "Salt weathering"
+              ]
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Which chemical process turns iron-bearing rock red?",
+              "antwort": "Oxidation (rusting)",
+              "falsch": [
+                "Reduction",
+                "Dissolution of lime",
+                "Salt crystallisation"
+              ],
+              "erklaerung": "This is where the red colour of many sandstones and desert soils comes from."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Which three agents mainly transport eroded rock material?",
+              "antwort": "Water, ice and wind",
+              "falsch": [
+                "Sun, frost and heat",
+                "Plants, animals and fungi",
+                "Magma, lava and ash"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "What is the slope of rock debris at the foot of a cliff called?",
+              "antwort": "Scree slope (talus)",
+              "falsch": [
+                "Alluvial fan",
+                "Outwash plain",
+                "Shifting dune"
+              ]
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "What is the wind-blown ice-age dust that forms very fertile soils called?",
+              "antwort": "Loess",
+              "falsch": [
+                "Blown sand",
+                "Peat",
+                "Marl"
+              ],
+              "erklaerung": "Example: the Magdeburg Börde in Germany."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Glaciers, Rivers & Deserts",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Shapes carved by ice",
+                "text": "Glaciers scour valleys into U-shaped troughs. The debris they carry and deposit is called moraine. Large rocks that the ice has carried far from their origin are called erratics; in northern Germany they come from Scandinavia. When a glacial trough on the coast floods with seawater, a fjord forms."
+              },
+              {
+                "ueberschrift": "Shapes carved by water",
+                "text": "In mountains, rivers cut down into V-shaped valleys. Over millions of years the Colorado River carved the Grand Canyon while the Colorado Plateau was rising. At its deepest point the canyon is about 1.8 km deep."
+              },
+              {
+                "ueberschrift": "Deserts and dunes",
+                "text": "Only about a fifth of the world's desert area is covered by sand; most deserts are rocky or gravel deserts. Crescent-shaped dunes are called barchans; their two horns point downwind."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "What valley shape do glaciers leave behind?",
+              "antwort": "A U-shaped trough",
+              "falsch": [
+                "A narrow gorge",
+                "A tectonic rift valley",
+                "A shallow, gently sloping valley"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "What valley shape do rivers cut into mountains?",
+              "antwort": "A V-shaped valley",
+              "falsch": [
+                "A bowl-shaped cirque",
+                "A hanging valley",
+                "A glacial tongue basin"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "What is the debris that a glacier carries and deposits called?",
+              "antwort": "Moraine",
+              "falsch": [
+                "Dead ice",
+                "Firn",
+                "Cirque"
+              ]
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "What are large rocks carried far by glaciers called?",
+              "antwort": "Erratics",
+              "falsch": [
+                "Drumlins",
+                "Geodes",
+                "Volcanic bombs"
+              ],
+              "erklaerung": "The erratics of northern Germany come from Scandinavia."
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "What is a glacial valley on the coast that has been flooded by the sea called?",
+              "antwort": "Fjord",
+              "falsch": [
+                "Ria",
+                "Lagoon",
+                "Atoll"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Which river carved the Grand Canyon?",
+              "antwort": "The Colorado River",
+              "falsch": [
+                "The Rio Grande",
+                "The Mississippi",
+                "The Columbia River"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Roughly how deep is the Grand Canyon at its deepest point?",
+              "antwort": "About 1.8 km",
+              "falsch": [
+                "About 180 m",
+                "About 800 m",
+                "About 5 km"
+              ]
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "What are crescent-shaped dunes whose horns point downwind called?",
+              "antwort": "Barchans",
+              "falsch": [
+                "Star dunes",
+                "Linear dunes (seifs)",
+                "Parabolic dunes"
+              ]
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Roughly what share of the world's desert area is covered by sand?",
+              "antwort": "Only about a fifth",
+              "falsch": [
+                "About three quarters",
+                "About half",
+                "Almost all of it"
+              ],
+              "erklaerung": "Most deserts are rocky or gravel deserts."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Coasts, Karst & Alps",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Coasts",
+                "text": "Where breaking waves attack a rocky coast, a steep cliff forms – for example the chalk cliffs of Rügen or the White Cliffs of Dover. Waves striking the beach at an angle move sand along the coast; this is called longshore drift. This is how spits form: narrow tongues of land that largely cut a bay off from the sea, such as the Curonian Spit on the Baltic."
+              },
+              {
+                "ueberschrift": "Karst",
+                "text": "Karst is a landscape shaped by the dissolution of limestone; the name comes from a limestone plateau in Slovenia. Typical features are funnel-shaped hollows called sinkholes (dolines) and caves with dripstone formations. Stalactites grow down from the ceiling, stalagmites grow up from the floor."
+              },
+              {
+                "ueberschrift": "The Alps",
+                "text": "The Alps formed when the African plate – with the Adriatic plate in front of it – pushed against the Eurasian plate. Rocks that were once seabed were folded and lifted high up; that is why marine fossils are found at great heights. The Zugspitze, Germany's highest mountain, is made of Wetterstein limestone, which formed in a sea during the Triassic period."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "What is a steep rocky coast shaped by breaking waves called?",
+              "antwort": "Cliff",
+              "falsch": [
+                "Skerry",
+                "Mudflat",
+                "Beach ridge"
+              ],
+              "erklaerung": "Examples: the chalk cliffs of Rügen or the White Cliffs of Dover."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "What is a narrow tongue of land that largely cuts a bay off from the sea called?",
+              "antwort": "Spit",
+              "falsch": [
+                "Tombolo",
+                "Atoll",
+                "Sandbank"
+              ],
+              "erklaerung": "Example: the Curonian Spit on the Baltic."
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the movement of sand along the coast by waves striking at an angle called?",
+              "antwort": "Longshore drift",
+              "falsch": [
+                "Cross-shore transport",
+                "Rip current",
+                "Wave-cut erosion"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "What is a landscape shaped by the dissolution of limestone called?",
+              "antwort": "Karst",
+              "falsch": [
+                "Badlands",
+                "Marsh",
+                "Tundra"
+              ],
+              "erklaerung": "Named after a limestone plateau in Slovenia."
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "What are the dripstones growing down from a cave ceiling called?",
+              "antwort": "Stalactites",
+              "falsch": [
+                "Stalagmites",
+                "Rimstone pools",
+                "Geodes"
+              ],
+              "erklaerung": "Memory hook: stalactites hold on “tight” to the ceiling, stalagmites “might” reach the top one day."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "What are funnel-shaped hollows in karst areas called?",
+              "antwort": "Sinkholes (dolines)",
+              "falsch": [
+                "Poljes",
+                "Cirques",
+                "Maars"
+              ]
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "The collision of which plates formed the Alps?",
+              "antwort": "The African and Eurasian plates",
+              "falsch": [
+                "The North American and Eurasian plates",
+                "The Arabian and Indian plates",
+                "The Pacific and Eurasian plates"
+              ],
+              "erklaerung": "The small Adriatic plate acted like a battering ram."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "What rock is the Zugspitze, Germany's highest mountain, made of?",
+              "antwort": "Wetterstein limestone",
+              "falsch": [
+                "Granite",
+                "Gneiss",
+                "Sandstone"
+              ],
+              "erklaerung": "This limestone formed in a Triassic sea."
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "What do marine fossils high up in the Alps reveal?",
+              "antwort": "The rock was once seabed",
+              "falsch": [
+                "The Alps were once volcanic",
+                "A great flood once covered the mountains",
+                "Birds carried the fossils up there"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
