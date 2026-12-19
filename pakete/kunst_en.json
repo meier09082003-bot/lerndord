@@ -1,0 +1,4093 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Brushwick",
+    "fach": "Art",
+    "kategorie": "kunst",
+    "beschreibung": "From antiquity to today: periods, artists, famous works, design, architecture, techniques and museums.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Frame",
+      "rolle": "Keeper of the gallery",
+      "begruessung": "Welcome to Brushwick! There's a masterpiece on every corner.",
+      "sprueche": [
+        "Art takes skill – and skill takes practice.",
+        "Every picture tells a story.",
+        "Look closely and it will stick."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "bibliothekarin",
+      "name": "Hilda Vellum",
+      "rolle": "Keeper of Manuscripts",
+      "begruessung": "Welcome! Between columns, icons and cathedrals, everything here is at least 500 years old – except me.",
+      "sprueche": [
+        "A little contrapposto in the morning keeps you relaxed all day.",
+        "Round arch or pointed arch? That's the question of style around here.",
+        "Shh – the monks are still illuminating."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "handwerker",
+      "name": "Freddie Fresco",
+      "rolle": "Master of Perspective",
+      "begruessung": "Buongiorno! In my workshop all lines meet – at the vanishing point.",
+      "sprueche": [
+        "Perspective first, espresso second.",
+        "Michelangelo spent four years on that ceiling – I can't even finish my bathroom.",
+        "Sfumato? That's the world when my glasses fog up."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "barista",
+      "name": "Rosie Rococo",
+      "rolle": "Barista with a Flair for Flourishes",
+      "begruessung": "A cappuccino with extra gold stucco? In the Baroque, more is always more!",
+      "sprueche": [
+        "Light and dark? That's just my espresso with foam.",
+        "No straight lines here – not even in the queue.",
+        "My trompe-l'œil biscuit looks real, but it's only painted."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "maskottchen",
+      "name": "Caspar Mistpaw",
+      "rolle": "Wandering Tomcat above the Sea of Fog",
+      "begruessung": "Meow. I like to sit with my back to you, gazing sublimely into the distance – that's Romanticism.",
+      "sprueche": [
+        "Noble simplicity, quiet grandeur – that's how I nap, too.",
+        "The sublime? A storm outside and me on a cushion inside.",
+        "My favourite colour: fog grey with a touch of moonlight."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "gaertnerin",
+      "name": "Claudine Lilypond",
+      "rolle": "Gardener at the Water-Lily Pond",
+      "begruessung": "Bonjour! Quick, the light is about to change – let's paint the moment before it's gone!",
+      "sprueche": [
+        "My water lilies look completely different in the morning than in the evening.",
+        "Black shadows? Not here – only violet ones.",
+        "Paint in tubes – and off we went into the open air!"
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "studentin",
+      "name": "Kiki Cube",
+      "rolle": "Art student with a thing for angles",
+      "begruessung": "Hi! In here every shape gets taken apart first – don’t worry, you’ll stay in one piece.",
+      "sprueche": [
+        "Why paint a face from the front when you can have it from every side?",
+        "My favourite animal? A blue horse, of course.",
+        "Corners are just curves with character."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "handwerker",
+      "name": "Max Minimal",
+      "rolle": "Master carpenter from the Bauhaus workshop",
+      "begruessung": "Hello! We don’t decorate here – we design.",
+      "sprueche": [
+        "A flourish? Over my workbench, maybe.",
+        "Function first, then form – then coffee.",
+        "My favourite chair has no back legs and still never falls over."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "erfinderin",
+      "name": "Dottie Dada",
+      "rolle": "Inventor of utterly useless machines",
+      "begruessung": "Welcome to the lab! Please don’t tidy up – chance is doing research in here.",
+      "sprueche": [
+        "My coffee machine makes tea. On purpose.",
+        "Is it art or can it go in the bin? Both!",
+        "Last night I dreamt of a melting clock – it still kept perfect time."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "barista",
+      "name": "Polly Pop",
+      "rolle": "Barista with screen-printed mugs",
+      "begruessung": "Hi! It’s art to go today – you’ll be famous in fifteen minutes.",
+      "sprueche": [
+        "Soup from a can? Only as a screen print.",
+        "My milk foam is social sculpture.",
+        "Art or coffee? Here you get both – mass-produced."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "maskottchen",
+      "name": "Curator Whiskers",
+      "rolle": "Museum cat and night watchman",
+      "begruessung": "Meow! Please don’t touch anything – except your flashcards.",
+      "sprueche": [
+        "I only nap on genuine paintings. Fakes are scratchy.",
+        "Varnish smells of adventure.",
+        "The Mona Lisa smiles because she knows where I sleep at night."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Antiquity & Middle Ages",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "What was new about the statues of Classical Greece?",
+          "antwort": "They stand relaxed and natural – instead of stiff and strictly frontal."
+        },
+        {
+          "frage": "Why is most medieval art religious?",
+          "antwort": "The Church was the main patron – pictures explained the faith."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Greece & Rome",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Greek sculpture",
+                "text": "Sculptors of Classical Greece (5th century BC) posed their figures in contrapposto: one leg carries the weight while the other is relaxed – which makes the body look alive. Polykleitos created the “Doryphoros” (Spear-Bearer) and set out ideal proportions in his treatise, the “Canon”. Phidias directed the sculptural decoration of the Parthenon on the Athenian Acropolis."
+              },
+              {
+                "ueberschrift": "Columns and marble",
+                "text": "The Doric order is the plainest: its columns have no base and a simple, cushion-like capital. The Ionic order is recognised by its scroll-shaped volutes, the Corinthian by acanthus leaves. Lord Elgin had large parts of the Parthenon sculptures shipped to London in the early 19th century; as the “Elgin Marbles” they are in the British Museum."
+              },
+              {
+                "ueberschrift": "Hellenism and Rome",
+                "text": "The ancient Laocoön Group shows a Trojan priest and his sons in a deadly struggle with serpents; its rediscovery in Rome in 1506 thrilled Michelangelo. In Pompeii, buried by Vesuvius in AD 79, excavators found the Alexander Mosaic: Alexander the Great battling the Persian king Darius III. The Romans built with concrete – the dome of the Pantheon in Rome has a round opening at the top, the oculus."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "What is the stance with one weight-bearing leg and one relaxed leg that makes Greek statues look alive?",
+              "antwort": "Contrapposto",
+              "falsch": [
+                "Frontality",
+                "Striding pose",
+                "Orant pose"
+              ],
+              "erklaerung": "The weight rests on one leg – hips and shoulders tilt in opposite directions."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Which sculptor created the “Doryphoros” and described ideal body proportions in his “Canon”?",
+              "antwort": "Polykleitos",
+              "falsch": [
+                "Praxiteles",
+                "Myron",
+                "Skopas"
+              ]
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Which sculptor directed the sculptural decoration of the Parthenon?",
+              "antwort": "Phidias",
+              "falsch": [
+                "Praxiteles",
+                "Myron",
+                "Iktinos"
+              ],
+              "erklaerung": "Phidias also made the colossal gold-and-ivory statue of Athena inside the temple."
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Which Greek order of columns has no base and a plain, cushion-like capital?",
+              "antwort": "The Doric order",
+              "falsch": [
+                "The Ionic order",
+                "The Corinthian order",
+                "The Tuscan order"
+              ],
+              "erklaerung": "Memory hook: Doric = plain, Ionic = scrolls, Corinthian = leaves."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "By what name are the Parthenon sculptures in the British Museum known?",
+              "antwort": "The “Elgin Marbles”",
+              "falsch": [
+                "The “Arundel Marbles”",
+                "The “Townley Marbles”",
+                "The “Hamilton Marbles”"
+              ],
+              "erklaerung": "Greece has been asking for their return to Athens for decades."
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Which ancient marble group shows a Trojan priest and his sons fighting serpents?",
+              "antwort": "The Laocoön Group",
+              "falsch": [
+                "The Niobid Group",
+                "The Farnese Bull",
+                "The Dying Gaul"
+              ],
+              "erklaerung": "Laocoön had warned the Trojans about the wooden horse."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "In which city buried by Vesuvius was the Alexander Mosaic found?",
+              "antwort": "Pompeii",
+              "falsch": [
+                "Herculaneum",
+                "Stabiae",
+                "Oplontis"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Which Roman building has a dome with a round opening at its top, the oculus?",
+              "antwort": "The Pantheon in Rome",
+              "falsch": [
+                "Hagia Sophia in Constantinople",
+                "The Basilica of Maxentius in Rome",
+                "The Mausoleum of Theodoric in Ravenna"
+              ],
+              "erklaerung": "The dome is about 43 metres across, and the height from floor to oculus is the same – a sphere of that size would fit exactly."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Byzantium & Romanesque",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Byzantium",
+                "text": "In the Byzantine Empire people venerated icons – images of saints on a gold ground. In Ravenna, the mosaics of the church of San Vitale show Emperor Justinian and Empress Theodora with their courts. In the 8th and 9th centuries, emperors had many images destroyed during iconoclasm."
+              },
+              {
+                "ueberschrift": "Romanesque",
+                "text": "Romanesque churches (about 1000–1250) have round arches, thick walls and small windows. Key German examples are the imperial cathedrals of Speyer, Worms and Mainz; Speyer Cathedral is considered the largest surviving Romanesque church in the world. Around 1015, Bishop Bernward had massive bronze doors with biblical scenes cast in Hildesheim."
+              },
+              {
+                "ueberschrift": "Pictures on cloth and parchment",
+                "text": "The Bayeux Tapestry, about 70 metres long, tells the story of the Norman conquest of England in 1066 – strictly speaking it is an embroidery. In monasteries, monks decorated manuscripts with illuminations; the word “miniature” comes from “minium”, red lead. In the 12th century, the abbess Hildegard of Bingen had her visions recorded in illuminations."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "What are the images of saints on a gold ground venerated in the Eastern Church called?",
+              "antwort": "Icons",
+              "falsch": [
+                "Frescoes",
+                "Votive panels",
+                "Altar retables"
+              ],
+              "erklaerung": "Greek “eikōn” simply means “image”."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "In which city do mosaics in the church of San Vitale show Emperor Justinian and Empress Theodora?",
+              "antwort": "Ravenna",
+              "falsch": [
+                "Venice",
+                "Palermo",
+                "Constantinople"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "What is the name of the conflict in which many images were destroyed in Byzantium in the 8th and 9th centuries?",
+              "antwort": "Iconoclasm",
+              "falsch": [
+                "The Great Schism",
+                "The Investiture Controversy",
+                "The Arian controversy"
+              ],
+              "erklaerung": "“Iconoclast” literally means “image breaker”."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Which features are typical of Romanesque churches?",
+              "antwort": "Round arches, thick walls, small windows",
+              "falsch": [
+                "Pointed arches, flying buttresses, huge windows",
+                "Domes, colonnades, triangular pediments",
+                "Onion domes, stucco, ceiling frescoes"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Which three imperial cathedrals on the Rhine are the key works of Romanesque architecture in Germany?",
+              "antwort": "Speyer, Worms and Mainz",
+              "falsch": [
+                "Cologne, Aachen and Trier",
+                "Bamberg, Naumburg and Magdeburg",
+                "Freiburg, Ulm and Regensburg"
+              ],
+              "erklaerung": "Speyer Cathedral is the burial place of several emperors and a UNESCO World Heritage Site."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Which bishop had bronze doors with biblical scenes cast in Hildesheim around 1015?",
+              "antwort": "Bishop Bernward",
+              "falsch": [
+                "Bishop Godehard",
+                "Archbishop Willigis",
+                "Bishop Meinwerk"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Which strip of pictures, about 70 metres long, tells the story of the conquest of England in 1066?",
+              "antwort": "The Bayeux Tapestry",
+              "falsch": [
+                "The Apocalypse Tapestry of Angers",
+                "The Zittau Lenten Veil",
+                "The Quedlinburg knotted carpet"
+              ],
+              "erklaerung": "Strictly speaking it is not a woven tapestry but embroidery on linen."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "What are the hand-painted pictures in medieval manuscripts called?",
+              "antwort": "Illuminations",
+              "falsch": [
+                "Woodcuts",
+                "Copper engravings",
+                "Etchings"
+              ],
+              "erklaerung": "“Miniature” comes from “minium”, the red lead used for initials – not from “small”."
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "Which abbess had her visions recorded in illuminations in the 12th century?",
+              "antwort": "Hildegard of Bingen",
+              "falsch": [
+                "Mechthild of Magdeburg",
+                "Elizabeth of Thuringia",
+                "Gertrude of Helfta"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Gothic",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Light instead of walls",
+                "text": "The Gothic style began around 1140 with the new choir of the abbey church of Saint-Denis near Paris: Abbot Suger wanted to fill his church with “divine light”. Pointed arches and rib vaults, together with external flying buttresses and buttress piers, carry the loads – which makes enormous windows possible. Above the portals shine great round rose windows with tracery."
+              },
+              {
+                "ueberschrift": "Glass and stone",
+                "text": "Chartres Cathedral is famous for its medieval stained glass in glowing blue. Naumburg Cathedral has life-size 13th-century donor figures; Uta of Naumburg is often called the most beautiful woman of the Middle Ages."
+              },
+              {
+                "ueberschrift": "Late Gothic carved altarpieces",
+                "text": "Around 1500, woodcarving in Germany reached a high point. Tilman Riemenschneider of Würzburg left his limewood altarpieces unpainted, for example the Altar of the Virgin in Creglingen. Veit Stoss of Nuremberg created the huge altarpiece of St Mary's Basilica in Kraków."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Which church is regarded as the starting point of Gothic architecture?",
+              "antwort": "The abbey church of Saint-Denis",
+              "falsch": [
+                "Notre-Dame Cathedral in Paris",
+                "Reims Cathedral",
+                "The Sainte-Chapelle in Paris"
+              ],
+              "erklaerung": "Saint-Denis was also the burial place of nearly all French kings."
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Which abbot wanted to fill his church with “divine light” around 1140, thus paving the way for the Gothic style?",
+              "antwort": "Abbot Suger",
+              "falsch": [
+                "Abbot Bernard of Clairvaux",
+                "Abbot Hugh of Cluny",
+                "Abbot Odo of Cluny"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Which structural elements carry the thrust of Gothic vaults outwards?",
+              "antwort": "Flying buttresses and buttress piers",
+              "falsch": [
+                "Round arches and barrel vaults",
+                "Pilaster strips and arched friezes",
+                "Pilasters and cornices"
+              ],
+              "erklaerung": "Because the walls hardly carry any load, they can be made almost entirely of glass."
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the large round tracery window on Gothic façades called?",
+              "antwort": "The rose window",
+              "falsch": [
+                "The lunette",
+                "The triforium",
+                "The clerestory"
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Which French cathedral is famous for its medieval stained glass in glowing blue?",
+              "antwort": "Chartres",
+              "falsch": [
+                "Amiens",
+                "Beauvais",
+                "Reims"
+              ],
+              "erklaerung": "“Chartres blue” has become proverbial."
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Which donor figure in Naumburg Cathedral is called “the most beautiful woman of the Middle Ages”?",
+              "antwort": "Uta of Naumburg",
+              "falsch": [
+                "Reglindis of Naumburg",
+                "Gisela of Swabia",
+                "Empress Theophanu"
+              ]
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Which Würzburg woodcarver left his limewood altarpieces unpainted, for example in Creglingen?",
+              "antwort": "Tilman Riemenschneider",
+              "falsch": [
+                "Michael Pacher",
+                "Hans Leinberger",
+                "Erasmus Grasser"
+              ],
+              "erklaerung": "Without paint, light and shadow play especially finely on the wood."
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Which Nuremberg woodcarver created the high altar of St Mary's Basilica in Kraków?",
+              "antwort": "Veit Stoss",
+              "falsch": [
+                "Michael Pacher",
+                "Hans Leinberger",
+                "Bernt Notke"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Renaissance",
+      "haustyp": "studiohaus",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "What does “Renaissance” mean?",
+          "antwort": "“Rebirth” – meaning the rebirth of ancient art and learning."
+        },
+        {
+          "frage": "Why is Florence called the cradle of the Renaissance?",
+          "antwort": "Wealthy families such as the Medici supported artists, scholars and buildings there."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Early Renaissance in Florence",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The forerunner Giotto",
+                "text": "As early as around 1305, Giotto di Bondone painted figures with real weight and genuine emotion in the Arena (Scrovegni) Chapel in Padua. In doing so he broke away from the flat, rigid imagery of the Middle Ages."
+              },
+              {
+                "ueberschrift": "Perspective and dome",
+                "text": "In the early 15th century, Florentines developed linear perspective, in which all lines recede to a single vanishing point: Filippo Brunelleschi demonstrated it and Leon Battista Alberti described it in 1435. Brunelleschi also designed the mighty dome of Florence Cathedral. With the “Holy Trinity” in Santa Maria Novella, Masaccio painted one of the first pictures in correct linear perspective – he died aged only 26."
+              },
+              {
+                "ueberschrift": "Bronze and patrons",
+                "text": "Lorenzo Ghiberti made gilded bronze doors for the Baptistery; Michelangelo is said to have called the eastern pair the “Gates of Paradise”. Donatello's bronze David is considered the first free-standing nude since antiquity. The Medici banking family supported artists such as Botticelli, whose “Primavera” shows Venus, the Three Graces and Flora in an orange grove."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Which painter gave his figures real weight and genuine emotion in the Arena Chapel in Padua around 1305?",
+              "antwort": "Giotto di Bondone",
+              "falsch": [
+                "Cimabue",
+                "Duccio di Buoninsegna",
+                "Simone Martini"
+              ],
+              "erklaerung": "Legend has it that Cimabue discovered Giotto as a shepherd boy drawing sheep."
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the method developed in Florence in which all receding lines meet at a single point?",
+              "antwort": "Linear perspective",
+              "falsch": [
+                "Hierarchical perspective",
+                "Aerial perspective",
+                "Worm's-eye view"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Who designed the huge dome of Florence Cathedral?",
+              "antwort": "Filippo Brunelleschi",
+              "falsch": [
+                "Leon Battista Alberti",
+                "Michelozzo",
+                "Donato Bramante"
+              ],
+              "erklaerung": "He built it without supporting centring – using a double shell and herringbone brickwork."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Which painter, who died young, created the “Holy Trinity” in Santa Maria Novella?",
+              "antwort": "Masaccio",
+              "falsch": [
+                "Masolino",
+                "Fra Angelico",
+                "Paolo Uccello"
+              ],
+              "erklaerung": "His nickname means something like “clumsy Tom”."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Whose bronze David is considered the first free-standing nude since antiquity?",
+              "antwort": "Donatello",
+              "falsch": [
+                "Andrea del Verrocchio",
+                "Luca della Robbia",
+                "Jacopo della Quercia"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Who created the gilded bronze “Gates of Paradise” of the Florence Baptistery?",
+              "antwort": "Lorenzo Ghiberti",
+              "falsch": [
+                "Filippo Brunelleschi",
+                "Antonio del Pollaiuolo",
+                "Benvenuto Cellini"
+              ],
+              "erklaerung": "In all, he spent about 50 years on two pairs of doors for the Baptistery."
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Which banking family in Florence supported artists such as Botticelli and Michelangelo?",
+              "antwort": "The Medici",
+              "falsch": [
+                "The Fugger",
+                "The Sforza",
+                "The Este"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Which Botticelli painting shows Venus, the Three Graces and Flora in an orange grove?",
+              "antwort": "“Primavera”",
+              "falsch": [
+                "“The Birth of Venus”",
+                "“Venus and Mars”",
+                "“Pallas and the Centaur”"
+              ],
+              "erklaerung": "On the right, the wind god Zephyr pursues the nymph Chloris, who turns into Flora."
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "High Renaissance",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Leonardo",
+                "text": "Leonardo da Vinci developed sfumato: soft, smoky transitions without hard outlines. He painted his mural “The Last Supper” in the refectory of a monastery in Milan. Because he painted on the dry wall instead of into wet plaster, it soon began to deteriorate."
+              },
+              {
+                "ueberschrift": "Michelangelo",
+                "text": "The marble Pietà in St Peter's Basilica is considered the only work Michelangelo ever signed – on the sash across Mary's chest. On the Sistine Chapel ceiling, “The Creation of Adam” shows the fingers of God and Adam almost touching. Decades later he painted “The Last Judgement” on the altar wall."
+              },
+              {
+                "ueberschrift": "Raphael and Titian",
+                "text": "In the Vatican's Stanze, Raphael painted “The School of Athens” with Plato and Aristotle at its centre. His “Sistine Madonna”, with the two little angels gazing upwards at the bottom edge, hangs in Dresden. In Venice, Titian was the master of glowing colour; his “Venus of Urbino” is famous."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "What is Leonardo's painting technique with soft, smoky transitions called?",
+              "antwort": "Sfumato",
+              "falsch": [
+                "Impasto",
+                "Grisaille",
+                "Pentimento"
+              ],
+              "erklaerung": "Italian “fumo” means smoke."
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "In which city is Leonardo's mural “The Last Supper”?",
+              "antwort": "Milan",
+              "falsch": [
+                "Florence",
+                "Rome",
+                "Venice"
+              ],
+              "erklaerung": "It decorates the refectory of the monastery of Santa Maria delle Grazie."
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Which fresco by Raphael in the Vatican Stanze shows Plato and Aristotle at its centre?",
+              "antwort": "“The School of Athens”",
+              "falsch": [
+                "“The Disputation”",
+                "“The Parnassus”",
+                "“The Liberation of Saint Peter”"
+              ],
+              "erklaerung": "Plato is said to bear Leonardo's features."
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Which marble sculpture in St Peter's Basilica is considered the only work Michelangelo signed?",
+              "antwort": "The Pietà",
+              "falsch": [
+                "The Moses",
+                "The Bruges Madonna",
+                "The Bacchus"
+              ],
+              "erklaerung": "He reportedly carved his name after hearing visitors credit the work to someone else."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Which scene on the Sistine Chapel ceiling shows the fingers of God and Adam almost touching?",
+              "antwort": "“The Creation of Adam”",
+              "falsch": [
+                "“The Creation of Eve”",
+                "“The Fall of Man”",
+                "“The Separation of Light from Darkness”"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Which huge fresco did Michelangelo later paint on the altar wall of the Sistine Chapel?",
+              "antwort": "“The Last Judgement”",
+              "falsch": [
+                "“The Deluge”",
+                "“The Conversion of Saint Paul”",
+                "“The Crucifixion of Saint Peter”"
+              ],
+              "erklaerung": "Many of its nude figures were partly painted over after his death."
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Which painting by Raphael, with two little angels gazing upwards at the bottom, hangs in Dresden?",
+              "antwort": "“The Sistine Madonna”",
+              "falsch": [
+                "“The Madonna of the Meadow”",
+                "“The Madonna della Seggiola”",
+                "“The Conestabile Madonna”"
+              ],
+              "erklaerung": "The name comes from the church of San Sisto in Piacenza, for which Raphael painted it."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Which Venetian master of glowing colour painted the “Venus of Urbino”?",
+              "antwort": "Titian",
+              "falsch": [
+                "Giorgione",
+                "Tintoretto",
+                "Paolo Veronese"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Northern Renaissance",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Flemish oil painting",
+                "text": "In Flanders, Jan van Eyck perfected oil painting with the finest detail. He completed the Ghent Altarpiece in 1432 – according to its inscription, his brother Hubert had begun it. In his “Arnolfini Portrait” the couple is reflected in a convex mirror on the back wall."
+              },
+              {
+                "ueberschrift": "Dürer and Grünewald",
+                "text": "Albrecht Dürer of Nuremberg brought the Renaissance to Germany. His engraving “Melencolia I” (1514) is full of puzzling symbols, such as a magic square. In his self-portrait of 1500 he presents himself frontally, in a Christ-like pose. Matthias Grünewald painted the Isenheim Altarpiece with its harrowingly suffering Christ."
+              },
+              {
+                "ueberschrift": "Cranach and Holbein",
+                "text": "Lucas Cranach the Elder ran a large workshop in Wittenberg and painted his friend Martin Luther again and again. Hans Holbein the Younger became court painter to Henry VIII of England. His painting “The Ambassadors” hides a distorted skull that only looks right from the side – an anamorphosis."
+              },
+              {
+                "ueberschrift": "Bosch and Bruegel",
+                "text": "Hieronymus Bosch filled his “Garden of Earthly Delights” with fantastical hybrid creatures. Pieter Bruegel the Elder depicted peasant life, for example in “Hunters in the Snow”."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Which Flemish painter completed the Ghent Altarpiece in 1432?",
+              "antwort": "Jan van Eyck",
+              "falsch": [
+                "Rogier van der Weyden",
+                "Hans Memling",
+                "Robert Campin"
+              ],
+              "erklaerung": "According to the inscription on its frame, his brother Hubert had begun the work."
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Which painting by Jan van Eyck shows a couple reflected in a convex mirror on the back wall?",
+              "antwort": "“The Arnolfini Portrait”",
+              "falsch": [
+                "“The Madonna of Chancellor Rolin”",
+                "“The Moneylender and His Wife”",
+                "“Portrait of a Man in a Red Turban”"
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Which artist created the enigmatic engraving “Melencolia I”?",
+              "antwort": "Albrecht Dürer",
+              "falsch": [
+                "Martin Schongauer",
+                "Hans Baldung Grien",
+                "Albrecht Altdorfer"
+              ],
+              "erklaerung": "The bottom row of the magic square contains the year it was made: 1514."
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "How does Dürer portray himself in his self-portrait of 1500?",
+              "antwort": "Frontally, in a Christ-like pose",
+              "falsch": [
+                "In profile as a knight in armour",
+                "As an old man with a white beard",
+                "As a beggar by the roadside"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Which painter with a large workshop in Wittenberg portrayed Martin Luther again and again?",
+              "antwort": "Lucas Cranach the Elder",
+              "falsch": [
+                "Hans Burgkmair the Elder",
+                "Albrecht Altdorfer",
+                "Hans Baldung Grien"
+              ],
+              "erklaerung": "Cranach was also an apothecary, publisher and mayor of Wittenberg."
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Who painted the Isenheim Altarpiece with its harrowingly suffering Christ?",
+              "antwort": "Matthias Grünewald",
+              "falsch": [
+                "Martin Schongauer",
+                "Hans Holbein the Elder",
+                "Hans Baldung Grien"
+              ],
+              "erklaerung": "It was made for the hospital of the Antonite monks, who cared for victims of the agonising “St Anthony's fire”."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Which painting by Hans Holbein the Younger hides a distorted skull?",
+              "antwort": "“The Ambassadors”",
+              "falsch": [
+                "“The Merchant Georg Gisze”",
+                "“The Body of the Dead Christ in the Tomb”",
+                "“Portrait of Henry VIII”"
+              ],
+              "erklaerung": "The skull is a reminder of death – amid all the splendour and learning."
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Which Flemish painter depicted peasant life, for example in “Hunters in the Snow”?",
+              "antwort": "Pieter Bruegel the Elder",
+              "falsch": [
+                "David Teniers the Younger",
+                "Joachim Patinir",
+                "Quentin Matsys"
+              ]
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Which Netherlandish painter filled the “Garden of Earthly Delights” with fantastical hybrid creatures?",
+              "antwort": "Hieronymus Bosch",
+              "falsch": [
+                "Joachim Patinir",
+                "Jan Gossaert",
+                "Rogier van der Weyden"
+              ],
+              "erklaerung": "The Surrealists later saw Bosch as a forerunner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Baroque & Rococo",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Where does the name “Baroque” probably come from?",
+          "antwort": "From the Portuguese “barroco” – an irregularly shaped pearl."
+        },
+        {
+          "frage": "What was Baroque art meant to do to its viewers?",
+          "antwort": "It was meant to overwhelm and inspire them – in the service of Church and princes."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Italy & Spain",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Caravaggio and his followers",
+                "text": "Around 1600, Caravaggio revolutionised painting in Rome: his figures emerge from an almost black background into harsh light – a style known as tenebrism. He painted saints from models off the street, with dirty feet. Following his example, Artemisia Gentileschi painted “Judith Slaying Holofernes”; in 1616 she became the first woman admitted to the Florentine Academy of Arts."
+              },
+              {
+                "ueberschrift": "Bernini and Borromini",
+                "text": "Gian Lorenzo Bernini designed St Peter's Square with its sweeping colonnades. His sculpture “The Ecstasy of Saint Teresa” shows an angel aiming a golden arrow at the saint's heart. His rival Francesco Borromini built churches with undulating façades such as San Carlo alle Quattro Fontane."
+              },
+              {
+                "ueberschrift": "Spain and deceiving the eye",
+                "text": "In “Las Meninas”, Diego Velázquez painted the little Infanta Margarita with her maids of honour – and himself at the easel. Baroque artists loved trompe-l'œil (“deceive the eye”): painting that fakes real space. In the Roman church of Sant'Ignazio, Andrea Pozzo even painted a flat illusionistic dome."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Which painter shocked Rome around 1600 with harsh light and saints with dirty feet?",
+              "antwort": "Caravaggio",
+              "falsch": [
+                "Annibale Carracci",
+                "Guido Reni",
+                "Guercino"
+              ],
+              "erklaerung": "Caravaggio lived as wildly as he painted: after killing a man he had to flee Rome."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the style called in which figures emerge from an almost black background into harsh light?",
+              "antwort": "Tenebrism",
+              "falsch": [
+                "Sfumato",
+                "Grisaille",
+                "Impasto"
+              ],
+              "erklaerung": "From Italian “tenebroso” – dark, gloomy."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Which painter became the first woman admitted to the Florentine Academy of Arts in 1616?",
+              "antwort": "Artemisia Gentileschi",
+              "falsch": [
+                "Sofonisba Anguissola",
+                "Lavinia Fontana",
+                "Elisabetta Sirani"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Which artist designed St Peter's Square with its sweeping colonnades?",
+              "antwort": "Gian Lorenzo Bernini",
+              "falsch": [
+                "Carlo Maderno",
+                "Pietro da Cortona",
+                "Carlo Rainaldi"
+              ],
+              "erklaerung": "The colonnades are meant to look like two arms embracing the faithful."
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Which sculpture by Bernini shows an angel aiming a golden arrow at a saint's heart?",
+              "antwort": "“The Ecstasy of Saint Teresa”",
+              "falsch": [
+                "“Apollo and Daphne”",
+                "“The Rape of Proserpina”",
+                "“The Blessed Ludovica Albertoni”"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Which rival of Bernini built the church of San Carlo alle Quattro Fontane with its undulating façade?",
+              "antwort": "Francesco Borromini",
+              "falsch": [
+                "Carlo Maderno",
+                "Pietro da Cortona",
+                "Guarino Guarini"
+              ]
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Which painting by Velázquez shows the little Infanta with her maids of honour and the painter himself at the easel?",
+              "antwort": "“Las Meninas”",
+              "falsch": [
+                "“The Surrender of Breda”",
+                "“The Spinners”",
+                "“The Rokeby Venus”"
+              ],
+              "erklaerung": "The king and queen appear in the mirror on the back wall – are they standing where we stand?"
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "What is a trompe-l'œil?",
+              "antwort": "Painting that fakes real space",
+              "falsch": [
+                "Painting made of many small dots of colour",
+                "Painting on fresh, wet lime plaster",
+                "Painting with heated wax colours"
+              ],
+              "erklaerung": "In Sant'Ignazio in Rome, Andrea Pozzo painted a dome on a flat canvas."
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Flanders & Holland",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Rubens and van Dyck",
+                "text": "Peter Paul Rubens ran a huge workshop in Antwerp and painted pictures full of movement, colour and voluptuous bodies. His most gifted assistant, Anthony van Dyck, became court painter to Charles I of England."
+              },
+              {
+                "ueberschrift": "Rembrandt and Hals",
+                "text": "Rembrandt's “Night Watch” shows an Amsterdam civic militia company setting off; it only got its name later because the varnish had darkened so much. Frans Hals of Haarlem painted laughing, lively portraits with quick, loose brushstrokes."
+              },
+              {
+                "ueberschrift": "Vermeer",
+                "text": "Johannes Vermeer came from Delft, which he captured in his “View of Delft”. Quiet interiors lit from a window are his subject, as in “The Milkmaid”, in which a maid pours milk from a jug."
+              },
+              {
+                "ueberschrift": "Pictures for citizens",
+                "text": "In Protestant Holland, citizens rather than the Church bought pictures. Genre painting with everyday scenes was popular, such as Jan Steen's chaotic households, as were vanitas still lifes, which use skulls and guttering candles as reminders of transience."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Which painter ran a huge workshop in Antwerp and painted dynamic pictures full of voluptuous bodies?",
+              "antwort": "Peter Paul Rubens",
+              "falsch": [
+                "Jacob Jordaens",
+                "Frans Snyders",
+                "David Teniers the Younger"
+              ],
+              "erklaerung": "Rubens was also a diplomat who negotiated with England on behalf of Spain."
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Which assistant of Rubens became court painter to Charles I of England?",
+              "antwort": "Anthony van Dyck",
+              "falsch": [
+                "Jacob Jordaens",
+                "Peter Lely",
+                "Godfrey Kneller"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "What is the name of Rembrandt's large group portrait of an Amsterdam civic militia?",
+              "antwort": "“The Night Watch”",
+              "falsch": [
+                "“The Anatomy Lesson of Dr Tulp”",
+                "“The Syndics of the Drapers' Guild”",
+                "“The Jewish Bride”"
+              ],
+              "erklaerung": "It is not a night scene – only the heavily darkened varnish made the picture look so gloomy."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Which Haarlem painter became famous for quick, loose brushstrokes and laughing portraits?",
+              "antwort": "Frans Hals",
+              "falsch": [
+                "Jacob van Ruisdael",
+                "Pieter de Hooch",
+                "Gerard ter Borch"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Which city did Johannes Vermeer come from?",
+              "antwort": "Delft",
+              "falsch": [
+                "Haarlem",
+                "Leiden",
+                "Utrecht"
+              ],
+              "erklaerung": "Only about 35 of his paintings survive."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Which Vermeer painting shows a maid pouring milk from a jug in a kitchen?",
+              "antwort": "“The Milkmaid”",
+              "falsch": [
+                "“Girl Reading a Letter at an Open Window”",
+                "“The Lacemaker”",
+                "“The Art of Painting”"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "What is painting of everyday scenes, for example in homes and taverns, called?",
+              "antwort": "Genre painting",
+              "falsch": [
+                "History painting",
+                "Veduta painting",
+                "Landscape painting"
+              ],
+              "erklaerung": "Jan Steen's scenes are so chaotic that “a Jan Steen household” became a Dutch saying."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "What are still lifes called that use skulls and guttering candles as reminders of transience?",
+              "antwort": "Vanitas still lifes",
+              "falsch": [
+                "Pronk still lifes",
+                "Hunting still lifes",
+                "Kitchen still lifes"
+              ],
+              "erklaerung": "Latin “vanitas” means emptiness, vanity."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Palaces, Churches, Rococo",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Versailles",
+                "text": "From 1661, Louis XIV had the hunting lodge of Versailles expanded into a magnificent palace – a model for palaces across Europe. In 1871 the German Empire was proclaimed in its Hall of Mirrors."
+              },
+              {
+                "ueberschrift": "Baroque in Germany",
+                "text": "Balthasar Neumann designed the Würzburg Residence and the pilgrimage church of Vierzehnheiligen. The vast ceiling fresco above the Residence's staircase was painted by the Venetian Giovanni Battista Tiepolo. In Dresden, Matthäus Daniel Pöppelmann built the Zwinger for Augustus the Strong."
+              },
+              {
+                "ueberschrift": "Rococo",
+                "text": "Rococo is named after the rocaille, a shell-like, often asymmetrical ornament. A masterpiece is the Wieskirche in the Pfaffenwinkel region of Bavaria, built by Dominikus Zimmermann and now a UNESCO World Heritage Site."
+              },
+              {
+                "ueberschrift": "Gallant parties",
+                "text": "In France, Antoine Watteau painted dreamy outdoor courtship parties, the “fêtes galantes”, such as “The Embarkation for Cythera”. In “The Swing”, Jean-Honoré Fragonard shows a young woman playfully kicking her shoe into the air."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Which palace did Louis XIV have expanded into a magnificent residence from 1661?",
+              "antwort": "The Palace of Versailles",
+              "falsch": [
+                "The Palace of Fontainebleau",
+                "The Château de Chambord",
+                "The Château de Vaux-le-Vicomte"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "In which room at Versailles was the German Empire proclaimed in 1871?",
+              "antwort": "The Hall of Mirrors",
+              "falsch": [
+                "The Hercules Salon",
+                "The War Salon",
+                "The Royal Chapel"
+              ],
+              "erklaerung": "In 1919 the Treaty of Versailles was signed in the same room."
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Who painted the vast ceiling fresco above the staircase of the Würzburg Residence?",
+              "antwort": "Giovanni Battista Tiepolo",
+              "falsch": [
+                "Cosmas Damian Asam",
+                "Johann Baptist Zimmermann",
+                "Andrea Pozzo"
+              ],
+              "erklaerung": "The fresco depicts the four continents known at the time."
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Which architect designed the Würzburg Residence and the pilgrimage church of Vierzehnheiligen?",
+              "antwort": "Balthasar Neumann",
+              "falsch": [
+                "Johann Dientzenhofer",
+                "Johann Michael Fischer",
+                "François de Cuvilliés"
+              ],
+              "erklaerung": "His portrait appeared on the last 50-Deutschmark note."
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Which architect built the Dresden Zwinger for Augustus the Strong?",
+              "antwort": "Matthäus Daniel Pöppelmann",
+              "falsch": [
+                "George Bähr",
+                "Andreas Schlüter",
+                "Johann Conrad Schlaun"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Which ornament gave Rococo its name?",
+              "antwort": "The rocaille, a shell ornament",
+              "falsch": [
+                "The volute, a scroll ornament",
+                "The palmette, a fan-leaf ornament",
+                "The meander, a band ornament"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Which pilgrimage church in Bavaria's Pfaffenwinkel is considered a masterpiece of Rococo?",
+              "antwort": "The Wieskirche",
+              "falsch": [
+                "Vierzehnheiligen Basilica",
+                "Birnau pilgrimage church",
+                "Ottobeuren Basilica"
+              ],
+              "erklaerung": "Dominikus Zimmermann built it; his brother Johann Baptist painted the frescoes."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Which painter founded the fête galante with “The Embarkation for Cythera”?",
+              "antwort": "Antoine Watteau",
+              "falsch": [
+                "François Boucher",
+                "Nicolas Lancret",
+                "Jean-Baptiste Pater"
+              ]
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "karteikarte",
+              "frage": "Who painted “The Swing”, in which a young woman kicks her shoe into the air?",
+              "antwort": "Jean-Honoré Fragonard",
+              "falsch": [
+                "François Boucher",
+                "Jean-Baptiste Greuze",
+                "Jean-Siméon Chardin"
+              ],
+              "erklaerung": "Hidden in the bushes, an admirer snatches a cheeky glimpse up her skirt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Neoclassicism & Romanticism",
+      "haustyp": "bibliothek",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "What did Neoclassicism turn against?",
+          "antwort": "Against the playful splendour of Baroque and Rococo – its model was the clarity of antiquity."
+        },
+        {
+          "frage": "What did Romanticism put centre stage?",
+          "antwort": "Feeling, nature, longing and the mysterious instead of cool reason."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Neoclassicism",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Back to antiquity",
+                "text": "From about 1760, Neoclassicism turned against the swirl of Baroque and Rococo. Johann Joachim Winckelmann praised Greek art for its “noble simplicity and quiet grandeur”. In France, Jacques-Louis David painted the “Oath of the Horatii”: three brothers swear on their swords to their father that they will fight for Rome."
+              },
+              {
+                "ueberschrift": "Painting the Revolution",
+                "text": "David also painted the murdered revolutionary Jean-Paul Marat in his bathtub. His pupil Jean-Auguste-Dominique Ingres noticeably lengthened the figure's back in the “Grande Odalisque” – for the sake of an elegant line."
+              },
+              {
+                "ueberschrift": "Sculptors and gates",
+                "text": "The Italian Antonio Canova carved the reclining marble figure of Pauline Borghese as Venus. In Berlin, Johann Gottfried Schadow designed the Quadriga on top of the Brandenburg Gate. The gate itself was built by Carl Gotthard Langhans, modelled on the Propylaea, the gateway of the Athenian Acropolis."
+              },
+              {
+                "ueberschrift": "Neoclassical architecture",
+                "text": "Karl Friedrich Schinkel shaped Berlin with the Altes Museum and the theatre on the Gendarmenmarkt. In Munich, Leo von Klenze built the Glyptothek, and near Regensburg the Walhalla hall of fame."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Which German scholar praised Greek art for its “noble simplicity and quiet grandeur”?",
+              "antwort": "Johann Joachim Winckelmann",
+              "falsch": [
+                "Gotthold Ephraim Lessing",
+                "Johann Gottfried Herder",
+                "Friedrich Schiller"
+              ],
+              "erklaerung": "Winckelmann is regarded as a founder of art history and classical archaeology."
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Which painting by Jacques-Louis David shows three brothers swearing an oath on their swords to their father?",
+              "antwort": "“The Oath of the Horatii”",
+              "falsch": [
+                "“The Intervention of the Sabine Women”",
+                "“The Death of Socrates”",
+                "“Leonidas at Thermopylae”"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Which revolutionary lies murdered in his bathtub in a famous painting by David?",
+              "antwort": "Jean-Paul Marat",
+              "falsch": [
+                "Maximilien de Robespierre",
+                "Georges Danton",
+                "Camille Desmoulins"
+              ],
+              "erklaerung": "He was stabbed by Charlotte Corday in 1793."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Which pupil of David painted the “Grande Odalisque” with a strikingly elongated back?",
+              "antwort": "Jean-Auguste-Dominique Ingres",
+              "falsch": [
+                "Théodore Géricault",
+                "Antoine-Jean Gros",
+                "François Gérard"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Which Italian sculptor carved the reclining marble figure of Pauline Borghese as Venus?",
+              "antwort": "Antonio Canova",
+              "falsch": [
+                "Bertel Thorvaldsen",
+                "Jean-Antoine Houdon",
+                "Christian Daniel Rauch"
+              ],
+              "erklaerung": "Pauline was one of Napoleon's sisters."
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Which Berlin sculptor designed the Quadriga on top of the Brandenburg Gate?",
+              "antwort": "Johann Gottfried Schadow",
+              "falsch": [
+                "Reinhold Begas",
+                "Christian Friedrich Tieck",
+                "Andreas Schlüter"
+              ],
+              "erklaerung": "Napoleon had the Quadriga taken to Paris in 1806; it returned in 1814."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Which ancient structure was the model for the Brandenburg Gate?",
+              "antwort": "The Propylaea of the Acropolis",
+              "falsch": [
+                "The Arch of Titus in Rome",
+                "The Lion Gate of Mycenae",
+                "The Ishtar Gate of Babylon"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Which architect shaped Berlin with the Altes Museum and the theatre on the Gendarmenmarkt?",
+              "antwort": "Karl Friedrich Schinkel",
+              "falsch": [
+                "Carl Gotthard Langhans",
+                "Gottfried Semper",
+                "Friedrich Weinbrenner"
+              ],
+              "erklaerung": "Schinkel also designed stage sets, for example for Mozart's “Magic Flute”."
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "Which architect built the Glyptothek in Munich and the Walhalla near Regensburg?",
+              "antwort": "Leo von Klenze",
+              "falsch": [
+                "Friedrich von Gärtner",
+                "Gottfried Semper",
+                "Friedrich Weinbrenner"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Romanticism in Germany",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Caspar David Friedrich",
+                "text": "The most important painter of German Romanticism was born in Greifswald in 1774 but lived and worked in Dresden from 1798 until his death. In “Wanderer above the Sea of Fog”, a man looks down from a rock onto swirling mist. Such figures seen from behind (Rückenfiguren) invite the viewer to look into the landscape through their eyes."
+              },
+              {
+                "ueberschrift": "Ice and chalk",
+                "text": "“The Sea of Ice” shows a shipwreck almost swallowed by towering slabs of ice. Around 1818, the year of his marriage, Friedrich painted the chalk cliffs on Rügen."
+              },
+              {
+                "ueberschrift": "Runge and the Nazarenes",
+                "text": "Philipp Otto Runge, who worked in Hamburg, designed the symbolic cycle “The Times of Day”. From 1810, young German painters around Friedrich Overbeck lived in an empty monastery in Rome; they were mockingly called the “Nazarenes”. They wanted to renew art through piety and the example of the old masters."
+              },
+              {
+                "ueberschrift": "Biedermeier",
+                "text": "In the Biedermeier period (about 1815–1848), many middle-class people retreated into private, cosy domestic life. Carl Spitzweg painted humorous pictures of eccentrics, such as “The Poor Poet” in his attic room or “The Bookworm” on a library ladder."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Which painting by Caspar David Friedrich shows a man on a rock above swirling mist?",
+              "antwort": "“Wanderer above the Sea of Fog”",
+              "falsch": [
+                "“The Monk by the Sea”",
+                "“Two Men Contemplating the Moon”",
+                "“Woman before the Setting Sun”"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "What are figures called that turn their backs to the viewer, as in the “Wanderer”?",
+              "antwort": "Figures seen from behind",
+              "falsch": [
+                "Donor figures",
+                "Attendant figures",
+                "Half-length figures"
+              ],
+              "erklaerung": "German art history calls them “Rückenfiguren”: we don't see their faces – we see what they see."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "In which city did Caspar David Friedrich live and paint from 1798 until his death?",
+              "antwort": "Dresden",
+              "falsch": [
+                "Greifswald",
+                "Weimar",
+                "Berlin"
+              ],
+              "erklaerung": "He was born in 1774 in Greifswald on the Baltic coast."
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "What does Friedrich's painting “The Sea of Ice” show?",
+              "antwort": "A shipwreck among slabs of ice",
+              "falsch": [
+                "A whaler under the northern lights",
+                "A lighthouse in a snowstorm",
+                "A polar bear on an ice floe"
+              ],
+              "erklaerung": "The painting found no buyer during Friedrich's lifetime."
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Which coastal subject on Rügen did Friedrich paint around 1818?",
+              "antwort": "The chalk cliffs",
+              "falsch": [
+                "The basalt columns",
+                "The sandstone towers",
+                "The granite crags"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Which Romantic painter working in Hamburg designed the cycle “The Times of Day”?",
+              "antwort": "Philipp Otto Runge",
+              "falsch": [
+                "Georg Friedrich Kersting",
+                "Johan Christian Dahl",
+                "Carl Blechen"
+              ],
+              "erklaerung": "Runge died of tuberculosis at just 33."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "What were the German painters called who lived in a monastery in Rome from 1810 and looked back to the old masters?",
+              "antwort": "The Nazarenes",
+              "falsch": [
+                "The Pre-Raphaelites",
+                "The Munich School",
+                "The Düsseldorf School"
+              ],
+              "erklaerung": "The nickname is said to have mocked their long, parted hair, worn “like Jesus of Nazareth”."
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Which painter showed endearing eccentrics in “The Poor Poet” and “The Bookworm”?",
+              "antwort": "Carl Spitzweg",
+              "falsch": [
+                "Moritz von Schwind",
+                "Ludwig Richter",
+                "Ferdinand Georg Waldmüller"
+              ],
+              "erklaerung": "Spitzweg trained as a pharmacist and taught himself to paint."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Romanticism in Europe",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "France",
+                "text": "In “The Raft of the Medusa”, Théodore Géricault painted the desperate survivors of a real shipwreck of 1816. In “Liberty Leading the People”, Eugène Delacroix celebrated the July Revolution of 1830: a woman carrying the tricolour storms across a barricade."
+              },
+              {
+                "ueberschrift": "Goya",
+                "text": "In “The Third of May 1808”, Francisco de Goya shows French soldiers executing Spanish insurgents. In old age he covered the walls of his country house with dark scenes such as “Saturn Devouring His Son” – the “Black Paintings”."
+              },
+              {
+                "ueberschrift": "England",
+                "text": "William Turner dissolved storms, fog and steam into light and colour, as in “Rain, Steam and Speed”. John Constable, by contrast, painted closely observed rural scenes such as “The Hay Wain”. In 1848, Dante Gabriel Rossetti, John Everett Millais and William Holman Hunt founded the Pre-Raphaelite Brotherhood, taking the painters before Raphael as their model."
+              },
+              {
+                "ueberschrift": "The sublime",
+                "text": "A key idea of Romanticism is the sublime: a mixture of terror and awe in the face of overwhelming nature – storms, mountains, abysses. Turner's storms at sea and Friedrich's “Sea of Ice” show it powerfully."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Which painting by Théodore Géricault shows the survivors of a shipwreck of 1816?",
+              "antwort": "“The Raft of the Medusa”",
+              "falsch": [
+                "“The Barque of Dante”",
+                "“The Massacre at Chios”",
+                "“The Death of Sardanapalus”"
+              ],
+              "erklaerung": "For the painting, Géricault even studied corpses in hospitals."
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Which painting by Delacroix shows a woman with the tricolour on a barricade in 1830?",
+              "antwort": "“Liberty Leading the People”",
+              "falsch": [
+                "“The Massacre at Chios”",
+                "“The Death of Sardanapalus”",
+                "“The Women of Algiers”"
+              ],
+              "erklaerung": "Liberty wears a Phrygian cap – like Marianne, the symbol of France."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Which Spanish painter shows the execution of insurgents in “The Third of May 1808”?",
+              "antwort": "Francisco de Goya",
+              "falsch": [
+                "Diego Velázquez",
+                "Bartolomé Esteban Murillo",
+                "Francisco de Zurbarán"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "What are Goya's dark murals from his country house, such as “Saturn Devouring His Son”, called?",
+              "antwort": "The “Black Paintings”",
+              "falsch": [
+                "The “Disasters of War”",
+                "The “Caprichos”",
+                "The “Tauromaquia”"
+              ],
+              "erklaerung": "They were later removed from the walls and transferred to canvas."
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Which English painter dissolved storms and steam into light, as in “Rain, Steam and Speed”?",
+              "antwort": "William Turner",
+              "falsch": [
+                "Thomas Gainsborough",
+                "John Martin",
+                "Samuel Palmer"
+              ],
+              "erklaerung": "A famous British art award is named after him: the Turner Prize."
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Which English landscape painter painted “The Hay Wain”?",
+              "antwort": "John Constable",
+              "falsch": [
+                "Thomas Gainsborough",
+                "Joseph Wright of Derby",
+                "John Crome"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "What is the mixture of terror and awe before overwhelming nature, a key idea of Romanticism, called?",
+              "antwort": "The sublime",
+              "falsch": [
+                "The picturesque",
+                "The idyllic",
+                "The grotesque"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "What was the English artists' group founded in 1848 around Rossetti and Millais called?",
+              "antwort": "The Pre-Raphaelite Brotherhood",
+              "falsch": [
+                "The Nazarenes",
+                "The Newlyn School",
+                "The Camden Town Group"
+              ],
+              "erklaerung": "A famous work of the group is Millais's “Ophelia”, floating and singing in a stream."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Impressionism",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "What did the Impressionists want to capture?",
+          "antwort": "The fleeting moment: light, colour and atmosphere."
+        },
+        {
+          "frage": "Why do Impressionist paintings look so unfinished close up?",
+          "antwort": "They are made of quick, visible brushstrokes that only come together from a distance."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Breakthrough in Paris",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Scandals around the Salon",
+                "text": "The official Paris Salon decided what counted as good art. Gustave Courbet, pioneer of Realism, painted ordinary people on a huge scale, as in “A Burial at Ornans”. In 1863, Emperor Napoleon III had the rejected works shown in the “Salon des Refusés”, the Salon of the Rejected – where Édouard Manet's “Luncheon on the Grass” caused a scandal."
+              },
+              {
+                "ueberschrift": "Olympia",
+                "text": "Manet's “Olympia”, exhibited in 1865, caused even greater outrage: a naked courtesan who looks the viewer confidently in the eye – not a goddess but a woman from contemporary Paris. Its model was Titian's “Venus of Urbino”."
+              },
+              {
+                "ueberschrift": "The first exhibition",
+                "text": "In 1874 a group of young painters exhibited independently of the Salon – in the former studio of the photographer Nadar. Monet's painting “Impression, Sunrise” prompted the critic Louis Leroy to coin the mocking name “Impressionists”. Because oil paint now came in tubes, painters could easily work outdoors."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Which painter caused a scandal in 1863 with “Luncheon on the Grass”?",
+              "antwort": "Édouard Manet",
+              "falsch": [
+                "Claude Monet",
+                "Edgar Degas",
+                "Gustave Caillebotte"
+              ],
+              "erklaerung": "What shocked people was a naked woman sitting with two fully dressed modern men."
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "What was the 1863 exhibition of works rejected by the official Salon called?",
+              "antwort": "Salon des Refusés",
+              "falsch": [
+                "Salon d'Automne",
+                "Salon des Indépendants",
+                "Salon de la Rose-Croix"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Which Manet painting shows a naked courtesan looking the viewer confidently in the eye?",
+              "antwort": "“Olympia”",
+              "falsch": [
+                "“The Fifer”",
+                "“A Bar at the Folies-Bergère”",
+                "“The Balcony”"
+              ],
+              "erklaerung": "Its model was Titian's “Venus of Urbino”."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Which pioneer of Realism painted “A Burial at Ornans”?",
+              "antwort": "Gustave Courbet",
+              "falsch": [
+                "Jean-François Millet",
+                "Honoré Daumier",
+                "Camille Corot"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Which painting by Claude Monet gave Impressionism its name?",
+              "antwort": "“Impression, Sunrise”",
+              "falsch": [
+                "“Poppy Field near Argenteuil”",
+                "“The Magpie”",
+                "“Women in the Garden”"
+              ],
+              "erklaerung": "It shows the harbour of Le Havre in the morning haze."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Where did the Impressionists hold their first exhibition in 1874?",
+              "antwort": "In the photographer Nadar's studio",
+              "falsch": [
+                "In Paul Durand-Ruel's gallery",
+                "In Frédéric Bazille's studio",
+                "In Émile Zola's apartment"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Which critic mocked the group as “Impressionists” in 1874?",
+              "antwort": "Louis Leroy",
+              "falsch": [
+                "Émile Zola",
+                "Charles Baudelaire",
+                "Théophile Gautier"
+              ],
+              "erklaerung": "His mockery became the proud name of an entire era."
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Which innovation made it easier for the Impressionists to paint outdoors?",
+              "antwort": "Oil paint in tubes",
+              "falsch": [
+                "Acrylic paint in tins",
+                "The roll-film camera",
+                "The electric studio lamp"
+              ],
+              "erklaerung": "Renoir is said to have remarked that without paint in tubes there would have been no Impressionism."
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "The Impressionists",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Monet",
+                "text": "Claude Monet painted the same subject in series under changing light – more than 30 times, for example, the façade of Rouen Cathedral. From 1883 he lived in Giverny, where he created a garden with a water-lily pond and a Japanese bridge that occupied him until his death in 1926."
+              },
+              {
+                "ueberschrift": "Renoir and Degas",
+                "text": "In the “Bal du moulin de la Galette”, Pierre-Auguste Renoir painted a cheerful open-air dance under the trees of Montmartre. Edgar Degas, who disliked the label “Impressionist”, mostly painted ballet dancers. His wax figure “Little Dancer Aged Fourteen” wore a real tulle tutu and shocked the public in 1881."
+              },
+              {
+                "ueberschrift": "Women and loyalty to the group",
+                "text": "Berthe Morisot, Édouard Manet's sister-in-law, showed at almost all the Impressionist exhibitions. The American Mary Cassatt mostly painted mothers with children. Camille Pissarro was the only one to take part in all eight group exhibitions from 1874 to 1886."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Where did Monet live from 1883, creating a garden there with a water-lily pond and a Japanese bridge?",
+              "antwort": "In Giverny",
+              "falsch": [
+                "In Argenteuil",
+                "In Étretat",
+                "In Barbizon"
+              ],
+              "erklaerung": "He painted his water lilies in around 250 pictures."
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Which building did Monet paint more than 30 times under changing light?",
+              "antwort": "Rouen Cathedral",
+              "falsch": [
+                "Notre-Dame Cathedral in Paris",
+                "Amiens Cathedral",
+                "Mont-Saint-Michel Abbey"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Which Renoir painting shows a cheerful open-air dance under the trees of Montmartre?",
+              "antwort": "“Bal du moulin de la Galette”",
+              "falsch": [
+                "“Luncheon of the Boating Party”",
+                "“La Loge”",
+                "“The Umbrellas”"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Which subject did Edgar Degas paint particularly often?",
+              "antwort": "Ballet dancers",
+              "falsch": [
+                "Water-lily ponds",
+                "Sailing regattas",
+                "Paris railway stations"
+              ],
+              "erklaerung": "Degas preferred to call himself a “realist” or an “independent” rather than an “Impressionist”."
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Which figure by Degas wore a real tulle tutu and shocked the public in 1881?",
+              "antwort": "“Little Dancer Aged Fourteen”",
+              "falsch": [
+                "“Grand Arabesque”",
+                "“The Tub”",
+                "“Dancer with a Tambourine”"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Which painter was Manet's sister-in-law and showed at almost all the Impressionist exhibitions?",
+              "antwort": "Berthe Morisot",
+              "falsch": [
+                "Eva Gonzalès",
+                "Marie Bracquemond",
+                "Suzanne Valadon"
+              ],
+              "erklaerung": "She married Manet's brother Eugène."
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Which American painter exhibited with the Impressionists and mostly painted mothers with children?",
+              "antwort": "Mary Cassatt",
+              "falsch": [
+                "Cecilia Beaux",
+                "Lilla Cabot Perry",
+                "Georgia O'Keeffe"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Which painter was the only one to take part in all eight Impressionist exhibitions?",
+              "antwort": "Camille Pissarro",
+              "falsch": [
+                "Alfred Sisley",
+                "Claude Monet",
+                "Gustave Caillebotte"
+              ],
+              "erklaerung": "Pissarro was a fatherly friend to the group – Cézanne called him a “father”."
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "New Paths & Germany",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Dots and forms",
+                "text": "After Impressionism, painters looked for new paths. In Pointillism, Georges Seurat built pictures from countless dots of colour that only mix in the eye; his masterpiece is “A Sunday on La Grande Jatte”. Paul Cézanne constructed landscapes such as Mont Sainte-Victoire from clear forms and is regarded as the “father of modern art”."
+              },
+              {
+                "ueberschrift": "Wanderlust and nightlife",
+                "text": "Paul Gauguin sought a simpler, unspoilt life on Tahiti and painted there in strong, flat colours. Henri de Toulouse-Lautrec drew Paris nightlife and designed posters for the Moulin Rouge. In Arles, in the south of France, Vincent van Gogh painted “The Yellow House” and his “Sunflowers”."
+              },
+              {
+                "ueberschrift": "Japan as a model",
+                "text": "Japanese colour woodblock prints (ukiyo-e), for example by Hokusai and Hiroshige, delighted painters with their flat colours and unusual cropping. This is known as Japonisme."
+              },
+              {
+                "ueberschrift": "Impressionism in Germany",
+                "text": "In Germany, Max Liebermann, Lovis Corinth and Max Slevogt are regarded as the “triumvirate” of Impressionism. From 1898 Liebermann led the Berlin Secession, and he painted his garden on the Wannsee again and again. Corinth came from East Prussia."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "What is the painting technique that builds pictures from many small dots of colour called?",
+              "antwort": "Pointillism",
+              "falsch": [
+                "Fauvism",
+                "Expressionism",
+                "Cubism"
+              ],
+              "erklaerung": "The colours only mix in the viewer's eye."
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Which painting is considered Georges Seurat's masterpiece?",
+              "antwort": "“A Sunday on La Grande Jatte”",
+              "falsch": [
+                "“The Port of Saint-Tropez”",
+                "“The Card Players”",
+                "“Luncheon of the Boating Party”"
+              ],
+              "erklaerung": "Seurat worked on the large canvas for about two years."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Which painter of Mont Sainte-Victoire is regarded as the “father of modern art”?",
+              "antwort": "Paul Cézanne",
+              "falsch": [
+                "Paul Signac",
+                "Pierre Bonnard",
+                "Émile Bernard"
+              ],
+              "erklaerung": "He wanted to treat nature in terms of the cylinder, the sphere and the cone."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Which painter sought a simpler, unspoilt life on Tahiti and painted there in strong colours?",
+              "antwort": "Paul Gauguin",
+              "falsch": [
+                "Émile Bernard",
+                "Paul Sérusier",
+                "Henri Rousseau"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Which painter drew Paris nightlife and designed posters for the Moulin Rouge?",
+              "antwort": "Henri de Toulouse-Lautrec",
+              "falsch": [
+                "Pierre Bonnard",
+                "Alphonse Mucha",
+                "Félix Vallotton"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "In which town in the south of France did van Gogh paint “The Yellow House” and his “Sunflowers”?",
+              "antwort": "Arles",
+              "falsch": [
+                "Saint-Rémy-de-Provence",
+                "Auvers-sur-Oise",
+                "Aix-en-Provence"
+              ],
+              "erklaerung": "In 1888 Gauguin stayed with him there for several weeks – until the quarrel after which van Gogh cut off part of his ear."
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Which Japanese art, for example by Hokusai and Hiroshige, inspired the painters of Japonisme?",
+              "antwort": "Woodblock prints (ukiyo-e)",
+              "falsch": [
+                "Ink paintings (sumi-e)",
+                "Lacquerwork (maki-e)",
+                "Stencil-dyed textiles (katazome)"
+              ],
+              "erklaerung": "Van Gogh even copied prints by Hiroshige in oils."
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Which painter led the Berlin Secession from 1898 and often painted his garden on the Wannsee?",
+              "antwort": "Max Liebermann",
+              "falsch": [
+                "Max Slevogt",
+                "Fritz von Uhde",
+                "Leopold von Kalckreuth"
+              ],
+              "erklaerung": "His villa on the Wannsee is now a museum."
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "Which painter from East Prussia forms the “triumvirate” of German Impressionism with Liebermann and Slevogt?",
+              "antwort": "Lovis Corinth",
+              "falsch": [
+                "Fritz von Uhde",
+                "Wilhelm Leibl",
+                "Wilhelm Trübner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Expressionism & Cubism",
+      "haustyp": "studiohaus",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "What did the Expressionists above all want to show?",
+          "antwort": "Inner feelings rather than outward reality."
+        },
+        {
+          "frage": "Where does Cubism get its name from?",
+          "antwort": "From a mocking comparison of its pictures with little cubes."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Die Brücke",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Founded in Dresden",
+                "text": "On 7 June 1905, Ernst Ludwig Kirchner, Erich Heckel, Karl Schmidt-Rottluff and Fritz Bleyl founded the artists’ group “Die Brücke” (The Bridge) in Dresden. All four were architecture students at the Technical University in Dresden and self-taught as painters. Max Pechstein, Emil Nolde and Otto Mueller, among others, joined later."
+              },
+              {
+                "ueberschrift": "Colour, woodcut, nature",
+                "text": "The Brücke painters relied on loud, unmixed colours, angular forms and spontaneous expression. Above all they revived the woodcut, an old relief printing technique with rough, angular areas. In the summers of 1909 to 1911 they painted nudes outdoors at the Moritzburg lakes near Dresden."
+              },
+              {
+                "ueberschrift": "Berlin, quarrel and end",
+                "text": "From 1911 the artists moved to Berlin, where Kirchner painted his famous street scenes. In 1913 the group broke up over a quarrel about Kirchner’s “Chronicle of the Brücke”, in which he exaggerated his own role. After a breakdown during the First World War, Kirchner moved to Davos in Switzerland in 1917, where he died in 1938."
+              },
+              {
+                "ueberschrift": "Condemned as “degenerate”",
+                "text": "In 1937 the Nazis staged the propaganda show “Degenerate Art” in Munich, which ridiculed modern works – many by Brücke artists among them. At the same time the “Great German Art Exhibition” showed officially approved art. Emil Nolde was an antisemite and in 1934 joined the Nazi party of the German minority in North Schleswig (Denmark); even so, more than 1,000 of his works were confiscated from German museums in 1937."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "In which city was the artists’ group “Die Brücke” founded in 1905?",
+              "antwort": "In Dresden",
+              "falsch": [
+                "In Munich",
+                "In Berlin",
+                "In Weimar"
+              ]
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "What subject did the four founders of “Die Brücke” study?",
+              "antwort": "Architecture",
+              "falsch": [
+                "Sculpture",
+                "Medicine",
+                "Art history"
+              ],
+              "erklaerung": "As painters they were self-taught."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Who founded “Die Brücke” together with Kirchner, Heckel and Bleyl?",
+              "antwort": "Karl Schmidt-Rottluff",
+              "falsch": [
+                "Max Pechstein",
+                "Otto Mueller",
+                "Cuno Amiet"
+              ],
+              "erklaerung": "Pechstein and Mueller only joined the group later."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Which old relief printing technique did the Brücke artists especially revive?",
+              "antwort": "Woodcut",
+              "falsch": [
+                "Engraving",
+                "Etching",
+                "Lithography"
+              ],
+              "erklaerung": "Engraving and etching are intaglio, lithography is planographic printing."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Where did Brücke artists paint nudes outdoors in the summers of 1909 to 1911?",
+              "antwort": "At the Moritzburg lakes",
+              "falsch": [
+                "At the Wannsee",
+                "At Lake Starnberg",
+                "At the Chiemsee"
+              ],
+              "erklaerung": "The lakes lie just north of Dresden."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "What caused “Die Brücke” to break up in 1913?",
+              "antwort": "A quarrel over Kirchner’s “Chronicle of the Brücke”",
+              "falsch": [
+                "The outbreak of the First World War",
+                "An exhibition ban by the authorities",
+                "The death of Erich Heckel"
+              ],
+              "erklaerung": "In it Kirchner presented himself as the group’s leading figure."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Where did Ernst Ludwig Kirchner move in 1917 after his wartime breakdown?",
+              "antwort": "To Davos in Switzerland",
+              "falsch": [
+                "To Paris",
+                "To Ascona on Lake Maggiore",
+                "To New York"
+              ]
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "What was the name of the 1937 Nazi propaganda show in Munich that ridiculed modern art?",
+              "antwort": "“Degenerate Art”",
+              "falsch": [
+                "“Great German Art Exhibition”",
+                "“Art and Race”",
+                "“Decadent Art”"
+              ],
+              "erklaerung": "The “Great German Art Exhibition” showed approved Nazi art at the same time."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "Which Expressionist was a member of a Nazi party and was still condemned as “degenerate”?",
+              "antwort": "Emil Nolde",
+              "falsch": [
+                "Ernst Barlach",
+                "Max Beckmann",
+                "Otto Dix"
+              ],
+              "erklaerung": "From 1934 he belonged to the Nazi party of the German minority in North Schleswig; in 1937 more than 1,000 of his works were confiscated."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Blue Rider & Fauves",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The “wild beasts” in Paris",
+                "text": "In 1905 Henri Matisse, André Derain and others shocked visitors to the Paris Salon d’Automne with loud, unnatural colours. The critic Louis Vauxcelles called them “Fauves” – the wild beasts. Fauvism also influenced the German Expressionists."
+              },
+              {
+                "ueberschrift": "The Blue Rider in Munich",
+                "text": "In 1911 Wassily Kandinsky and Franz Marc founded “Der Blaue Reiter” (The Blue Rider) in Munich. In the same year Kandinsky published his book “On the Spiritual in Art” and became a pioneer of abstract painting. During the Nazi era Gabriele Münter hid many of Kandinsky’s works in her house in Murnau and in 1957 gave them to Munich’s Lenbachhaus."
+              },
+              {
+                "ueberschrift": "Colours and fates",
+                "text": "Franz Marc gave colours a meaning: blue stood for the male, spiritual principle, yellow for the gentle female one, red for heavy, brutal matter. On a trip to Tunisia in 1914 Paul Klee discovered colour (“Colour has taken possession of me”). August Macke was killed in 1914 and Franz Marc in 1916 near Verdun, both in the First World War."
+              },
+              {
+                "ueberschrift": "Expressionism in Vienna",
+                "text": "In Vienna Egon Schiele painted unsparing, angular nudes and self-portraits. He died of the Spanish flu in 1918, aged just 28. Oskar Kokoschka is another of the great Viennese Expressionists."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "What did a critic call the Paris painters around Henri Matisse in 1905?",
+              "antwort": "“Fauves” – the wild beasts",
+              "falsch": [
+                "“Nabis” – the prophets",
+                "“Pompiers” – the firemen",
+                "“Incohérents” – the incoherent ones"
+              ],
+              "erklaerung": "The reason was their loud, unnatural colours."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "In which city did “Der Blaue Reiter” emerge in 1911?",
+              "antwort": "In Munich",
+              "falsch": [
+                "In Dresden",
+                "In Vienna",
+                "In Berlin"
+              ]
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Who founded “Der Blaue Reiter” together with Franz Marc?",
+              "antwort": "Wassily Kandinsky",
+              "falsch": [
+                "Paul Klee",
+                "Alexej von Jawlensky",
+                "Lyonel Feininger"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "What did the colour blue stand for in Franz Marc’s colour symbolism?",
+              "antwort": "The male, spiritual principle",
+              "falsch": [
+                "The gentle, female principle",
+                "Heavy, brutal matter",
+                "Grief and death"
+              ]
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Which trip in 1914 turned Paul Klee into a painter, in his own words?",
+              "antwort": "A trip to Tunisia",
+              "falsch": [
+                "A trip to Italy",
+                "A trip to Egypt",
+                "A trip to Morocco"
+              ],
+              "erklaerung": "“Colour has taken possession of me … Colour and I are one. I am a painter.”"
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Which two Blue Rider painters were killed in the First World War?",
+              "antwort": "August Macke and Franz Marc",
+              "falsch": [
+                "Paul Klee and Lyonel Feininger",
+                "Wassily Kandinsky and Alexej von Jawlensky",
+                "Marianne von Werefkin and Heinrich Campendonk"
+              ],
+              "erklaerung": "Macke died in 1914, Marc in 1916 near Verdun."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Which book did Kandinsky publish in 1911 as a manifesto for abstract art?",
+              "antwort": "“On the Spiritual in Art”",
+              "falsch": [
+                "“Ornament and Crime”",
+                "“Pedagogical Sketchbook”",
+                "“The Art of Seeing”"
+              ]
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Which painter hid many of Kandinsky’s works from the Nazis in Murnau?",
+              "antwort": "Gabriele Münter",
+              "falsch": [
+                "Marianne von Werefkin",
+                "Paula Modersohn-Becker",
+                "Käthe Kollwitz"
+              ],
+              "erklaerung": "In 1957 she gave the pictures to the Lenbachhaus in Munich."
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "karteikarte",
+              "frage": "Which Viennese Expressionist died of the Spanish flu in 1918, aged 28?",
+              "antwort": "Egon Schiele",
+              "falsch": [
+                "Oskar Kokoschka",
+                "Richard Gerstl",
+                "Koloman Moser"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Cubism",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The road to Cubism",
+                "text": "Paul Cézanne advised treating nature in terms of the cylinder, the sphere and the cone – which is why he is seen as a key model for the Cubists. In 1907 Picasso painted “Les Demoiselles d’Avignon”, regarded as the forerunner of Cubism. In 1908 the critic Louis Vauxcelles – the same man who had named the Fauves – mocked Braque’s pictures as made of “little cubes”."
+              },
+              {
+                "ueberschrift": "Analytic and synthetic",
+                "text": "In Analytic Cubism (about 1909–1912) Picasso and Braque broke objects down into many facets, mostly in muted browns and greys. In Synthetic Cubism from 1912 onwards they built pictures from flat, coloured shapes and real materials. The Spaniard Juan Gris is considered the third great Cubist."
+              },
+              {
+                "ueberschrift": "Collage and papier collé",
+                "text": "In 1912 Picasso glued a printed oilcloth with a chair-caning pattern into his “Still Life with Chair Caning” and framed it with a rope – the picture counts as the first collage of modern art. Shortly afterwards Braque invented papier collé, in which pieces of paper such as scraps of wallpaper are pasted on."
+              },
+              {
+                "ueberschrift": "Futurism and “Guernica”",
+                "text": "In Italy, Futurism celebrated speed, machines and the big city from 1909 onwards and borrowed much from the Cubist breaking-up of forms. In 1937 Picasso painted “Guernica” as an indictment of the destruction of the Basque town by air raids of the German Condor Legion and Italian aircraft."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Which 1907 picture by Picasso is regarded as the forerunner of Cubism?",
+              "antwort": "“Les Demoiselles d’Avignon”",
+              "falsch": [
+                "“Guernica”",
+                "“La Vie”",
+                "“Family of Saltimbanques”"
+              ]
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Which painter advised treating nature in terms of the cylinder, sphere and cone?",
+              "antwort": "Paul Cézanne",
+              "falsch": [
+                "Georges Seurat",
+                "Paul Gauguin",
+                "Édouard Manet"
+              ],
+              "erklaerung": "That is why he is seen as a key model for the Cubists."
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Which critic named the Fauves and mocked Braque’s “little cubes”?",
+              "antwort": "Louis Vauxcelles",
+              "falsch": [
+                "Guillaume Apollinaire",
+                "Ambroise Vollard",
+                "Clement Greenberg"
+              ]
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the early phase of Cubism with splintered forms in browns and greys called?",
+              "antwort": "Analytic Cubism",
+              "falsch": [
+                "Synthetic Cubism",
+                "Orphism",
+                "Cubo-Futurism"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "What did Picasso glue into his “Still Life with Chair Caning” in 1912?",
+              "antwort": "A printed oilcloth with a caning pattern",
+              "falsch": [
+                "A real piece of chair caning",
+                "A whole page from a newspaper",
+                "A piece of flowery wallpaper"
+              ],
+              "erklaerung": "The picture counts as the first collage of modern art."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the technique with pasted pieces of paper that Braque invented in 1912 called?",
+              "antwort": "Papier collé",
+              "falsch": [
+                "Frottage",
+                "Décollage",
+                "Assemblage"
+              ]
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Which Spaniard is considered the third great Cubist besides Picasso and Braque?",
+              "antwort": "Juan Gris",
+              "falsch": [
+                "Joan Miró",
+                "Salvador Dalí",
+                "Antoni Tàpies"
+              ]
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Which Italian movement celebrated speed, machines and the big city from 1909?",
+              "antwort": "Futurism",
+              "falsch": [
+                "Verism",
+                "Pittura metafisica",
+                "Vorticism"
+              ],
+              "erklaerung": "Vorticism was a British movement."
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "Which event did Picasso respond to in his 1937 picture “Guernica”?",
+              "antwort": "The destruction of a Basque town from the air",
+              "falsch": [
+                "The execution of rebels in Madrid",
+                "A severe earthquake in Andalusia",
+                "The long siege of Barcelona"
+              ],
+              "erklaerung": "The attackers were the German Condor Legion and Italian aircraft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Bauhaus, Design & Architecture",
+      "haustyp": "werkstatt",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "What does the name “Bauhaus” allude to?",
+          "antwort": "To the medieval masons’ lodge, where all the crafts worked together."
+        },
+        {
+          "frage": "What is industrial design?",
+          "antwort": "Designing mass-produced goods so that form, function and manufacture fit together."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Bauhaus history",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Founded in Weimar",
+                "text": "In 1919 Walter Gropius founded the State Bauhaus in Weimar. The founding manifesto carried a woodcut of a cathedral by Lyonel Feininger and proclaimed: “The ultimate aim of all creative activity is the building!” Art and craft were to be united in the shared work of building."
+              },
+              {
+                "ueberschrift": "Masters and preliminary course",
+                "text": "Every student began with the preliminary course developed by Johannes Itten. The teachers were called masters; among them were Paul Klee, Wassily Kandinsky and Oskar Schlemmer, who created the “Triadic Ballet” with its geometric costumes."
+              },
+              {
+                "ueberschrift": "Dessau, Berlin, the end",
+                "text": "Under political pressure the school moved to Dessau in 1925, where Gropius built the famous Bauhaus building. In 1928 Hannes Meyer succeeded him with the motto “the people’s needs instead of luxury”, and in 1930 Ludwig Mies van der Rohe became the last director. In 1932 the Bauhaus moved to Berlin as a private school and dissolved itself in 1933 under pressure from the Nazis."
+              },
+              {
+                "ueberschrift": "The Bauhaus goes global",
+                "text": "Many Bauhaus members emigrated. From 1937 Gropius taught at Harvard University, while in 1938 Mies van der Rohe went to Chicago, to what became the Illinois Institute of Technology. In this way Bauhaus ideas spread around the world."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "What did Feininger’s woodcut on the 1919 Bauhaus manifesto show?",
+              "antwort": "A cathedral",
+              "falsch": [
+                "A factory chimney",
+                "A lighthouse",
+                "A bridge over a river"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "What did the Bauhaus manifesto name as the ultimate aim of all the arts?",
+              "antwort": "The building, uniting art and craft",
+              "falsch": [
+                "Pure painting, free from craft",
+                "Art made only for museums and collectors",
+                "A return to academic painting"
+              ],
+              "erklaerung": "“The ultimate aim of all creative activity is the building!”"
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Who developed the compulsory preliminary course at the Bauhaus?",
+              "antwort": "Johannes Itten",
+              "falsch": [
+                "Lyonel Feininger",
+                "Gerhard Marcks",
+                "Wassily Kandinsky"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Which Bauhaus master created the “Triadic Ballet” with geometric costumes?",
+              "antwort": "Oskar Schlemmer",
+              "falsch": [
+                "László Moholy-Nagy",
+                "Paul Klee",
+                "Kurt Schwitters"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Which town did the Bauhaus move to in 1925 after having to leave Weimar?",
+              "antwort": "Dessau",
+              "falsch": [
+                "Leipzig",
+                "Erfurt",
+                "Halle"
+              ],
+              "erklaerung": "There Gropius built the famous Bauhaus building."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Which Bauhaus director coined the motto “the people’s needs instead of luxury”?",
+              "antwort": "Hannes Meyer",
+              "falsch": [
+                "Walter Gropius",
+                "Josef Albers",
+                "Marcel Breuer"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Who was the last director of the Bauhaus, until 1933?",
+              "antwort": "Ludwig Mies van der Rohe",
+              "falsch": [
+                "Walter Gropius",
+                "Josef Albers",
+                "Herbert Bayer"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "In which city did the Bauhaus last exist as a private school?",
+              "antwort": "In Berlin",
+              "falsch": [
+                "In Potsdam",
+                "In Hamburg",
+                "In Frankfurt am Main"
+              ],
+              "erklaerung": "In 1933 it dissolved itself under pressure from the Nazis."
+            },
+            {
+              "id": "g7r1k9",
+              "typ": "karteikarte",
+              "frage": "At which university did Walter Gropius teach in exile from 1937?",
+              "antwort": "Harvard University",
+              "falsch": [
+                "Yale University",
+                "Massachusetts Institute of Technology",
+                "Illinois Institute of Technology"
+              ],
+              "erklaerung": "Mies van der Rohe, by contrast, went to Chicago in 1938, to what became the Illinois Institute of Technology."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Design classics",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Before the Bauhaus",
+                "text": "As early as 1859 Michael Thonet launched his café chair No. 14, made of wood bent under steam (bentwood). In 1907 artists, architects and industrialists founded the Deutscher Werkbund in Munich to bring industry and good design together. In the same year Peter Behrens became artistic adviser to AEG and designed its factories, products and logo – one of the first corporate designs."
+              },
+              {
+                "ueberschrift": "Tubular steel and metal",
+                "text": "In 1925 Marcel Breuer built an armchair of tubular steel at the Bauhaus, by his own account inspired by his bicycle’s handlebars; today it is called the “Wassily”. With his 1926 design Mart Stam is regarded as the inventor of the cantilever chair, a chair without back legs; made of springy tubular steel, a cantilever chair gives gently when you sit. In the metal workshop Marianne Brandt designed teapots and lamps and for a time ran the workshop."
+              },
+              {
+                "ueberschrift": "Kitchen, appliance, sign",
+                "text": "In 1926 Margarete Schütte-Lihotzky designed the “Frankfurt Kitchen”, a model for the modern fitted kitchen. Dieter Rams shaped the design of Braun and summed up his approach in ten principles: “Less, but better”. Otl Aicher, co-founder of the Ulm School of Design, created the pictograms for the 1972 Olympic Games in Munich."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "How did Michael Thonet make his café chair No. 14?",
+              "antwort": "From wood bent under steam",
+              "falsch": [
+                "From wood chips pressed into moulds",
+                "From glued and pressed plywood",
+                "From a single turned block of wood"
+              ],
+              "erklaerung": "This is called bentwood."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Which association was founded in 1907 to bring industry and good design together?",
+              "antwort": "The Deutscher Werkbund",
+              "falsch": [
+                "The Wiener Werkstätte",
+                "The Deutscher Künstlerbund",
+                "The Darmstadt Artists’ Colony"
+              ],
+              "erklaerung": "It was founded in Munich."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Which architect designed factories, products and the logo for AEG from 1907?",
+              "antwort": "Peter Behrens",
+              "falsch": [
+                "Henry van de Velde",
+                "Hermann Muthesius",
+                "Richard Riemerschmid"
+              ],
+              "erklaerung": "This counts as one of the first corporate designs."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Who built a tubular-steel armchair in 1925, by his own account inspired by bicycle handlebars?",
+              "antwort": "Marcel Breuer",
+              "falsch": [
+                "Wilhelm Wagenfeld",
+                "Mart Stam",
+                "Josef Hartwig"
+              ],
+              "erklaerung": "The chair is known today as the “Wassily”."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "What is special about a cantilever chair?",
+              "antwort": "It has no back legs and gives when you sit",
+              "falsch": [
+                "It folds completely flat",
+                "It stands on a single central pedestal",
+                "It stands on just three legs"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Which Bauhaus woman designed teapots and lamps and for a time ran the metal workshop?",
+              "antwort": "Marianne Brandt",
+              "falsch": [
+                "Gunta Stölzl",
+                "Anni Albers",
+                "Lilly Reich"
+              ]
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Who designed the “Frankfurt Kitchen” in 1926, a model for the fitted kitchen?",
+              "antwort": "Margarete Schütte-Lihotzky",
+              "falsch": [
+                "Charlotte Perriand",
+                "Eileen Gray",
+                "Lilly Reich"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Which Braun designer summed up good design in ten principles (“Less, but better”)?",
+              "antwort": "Dieter Rams",
+              "falsch": [
+                "Hans Gugelot",
+                "Max Bill",
+                "Luigi Colani"
+              ]
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Who designed the pictograms for the 1972 Olympic Games in Munich?",
+              "antwort": "Otl Aicher",
+              "falsch": [
+                "Max Bill",
+                "Kurt Weidemann",
+                "Erik Spiekermann"
+              ],
+              "erklaerung": "He was a co-founder of the Ulm School of Design."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Modern architecture",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Mottos of modernism",
+                "text": "In 1896 the Chicago architect Louis Sullivan coined the principle “form follows function”. In Vienna, Adolf Loos fought superfluous decoration with his essay “Ornament and Crime”. Mies van der Rohe’s clear buildings of steel and glass are often summed up by the formula “Less is more”."
+              },
+              {
+                "ueberschrift": "Le Corbusier and Weissenhof",
+                "text": "Le Corbusier called the house a “machine for living in” and set out five points of a new architecture; the first are the pilotis, columns on which the house floats above the ground. In 1927 the Deutscher Werkbund presented the Weissenhof Estate in Stuttgart, with buildings by Le Corbusier, Mies van der Rohe, Gropius and others."
+              },
+              {
+                "ueberschrift": "Icons up to today",
+                "text": "In the 1930s Frank Lloyd Wright built the house Fallingwater directly over a waterfall. In 1997 Frank Gehry clad the Guggenheim Museum in Bilbao in titanium. In Germany the British architect Norman Foster placed a glass dome on the Reichstag building in 1999, and Herzog & de Meuron built the Elbphilharmonie, opened in 2017, on top of an old Hamburg quay warehouse."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Which US architect coined the principle “form follows function”?",
+              "antwort": "Louis Sullivan",
+              "falsch": [
+                "Frank Lloyd Wright",
+                "Philip Johnson",
+                "Daniel Burnham"
+              ],
+              "erklaerung": "Frank Lloyd Wright was his pupil."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Which Viennese architect wrote the essay “Ornament and Crime”?",
+              "antwort": "Adolf Loos",
+              "falsch": [
+                "Otto Wagner",
+                "Josef Hoffmann",
+                "Joseph Maria Olbrich"
+              ]
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Which formula is often used to sum up Mies van der Rohe’s architecture?",
+              "antwort": "“Less is more”",
+              "falsch": [
+                "“Less, but better”",
+                "“A house is a machine for living in”",
+                "“Form follows function”"
+              ]
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "What are the columns called on which Le Corbusier’s houses float above the ground?",
+              "antwort": "Pilotis",
+              "falsch": [
+                "Pergolas",
+                "Pilaster strips",
+                "Caryatids"
+              ],
+              "erklaerung": "They are the first of his “five points of a new architecture”."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Which model estate was built in Stuttgart in 1927 with houses by Le Corbusier and Mies?",
+              "antwort": "The Weissenhof Estate",
+              "falsch": [
+                "The Horseshoe Estate",
+                "The Hellerau Garden City",
+                "The Dammerstock Estate"
+              ]
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the name of Frank Lloyd Wright’s house built directly over a waterfall?",
+              "antwort": "Fallingwater",
+              "falsch": [
+                "Villa Savoye",
+                "Farnsworth House",
+                "Glass House"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Who designed the titanium-clad Guggenheim Museum in Bilbao?",
+              "antwort": "Frank Gehry",
+              "falsch": [
+                "Zaha Hadid",
+                "Renzo Piano",
+                "Daniel Libeskind"
+              ],
+              "erklaerung": "It opened in 1997."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Which practice built Hamburg’s Elbphilharmonie on top of an old quay warehouse?",
+              "antwort": "Herzog & de Meuron",
+              "falsch": [
+                "gmp (von Gerkan, Marg and Partners)",
+                "Snøhetta",
+                "Behnisch Architekten"
+              ]
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "Which British architect designed the glass dome of the Reichstag building?",
+              "antwort": "Norman Foster",
+              "falsch": [
+                "Richard Rogers",
+                "David Chipperfield",
+                "James Stirling"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Dada & Surrealism",
+      "haustyp": "labor",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "According to legend, where does the name “Dada” come from?",
+          "antwort": "Picked at random from a dictionary: French “dada” means hobby horse."
+        },
+        {
+          "frage": "What does “Surrealism” literally mean?",
+          "antwort": "“Super-reality” – a reality beyond the visible one."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Dada & Duchamp",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Cabaret Voltaire",
+                "text": "In the middle of the First World War, in February 1916, Hugo Ball and Emmy Hennings opened the Cabaret Voltaire in Zurich. There Dada was born, an anti-art movement that mocked war, faith in reason and bourgeois art. The Romanian poet Tristan Tzara became its spokesman and took Dada to Paris."
+              },
+              {
+                "ueberschrift": "Sound and chance",
+                "text": "Wearing a cardboard costume, Hugo Ball recited sound poems such as “Karawane” – poems made of invented words without meaning. For his “collages arranged according to the laws of chance”, Hans Arp, by his own account, dropped scraps of paper onto a sheet and glued them where they landed."
+              },
+              {
+                "ueberschrift": "Marcel Duchamp",
+                "text": "As early as 1913 Duchamp’s painting “Nude Descending a Staircase, No. 2” caused a scandal at the Armory Show in New York. Everyday objects that he declared to be art with hardly any changes he called readymades – the first, in 1913, was a bicycle wheel on a stool. In 1917 an upturned porcelain urinal signed “R. Mutt” was submitted as the sculpture “Fountain”; the readymade is regarded as Duchamp’s work, though some researchers credit the idea to the Dada artist Elsa von Freytag-Loringhoven. In 1919 Duchamp drew a moustache and goatee on a postcard of the Mona Lisa (“L.H.O.O.Q.”)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "In which Zurich venue was the Dada movement born in 1916?",
+              "antwort": "The Cabaret Voltaire",
+              "falsch": [
+                "The Café Stefanie",
+                "The Café des Westens",
+                "The Chat Noir"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Who opened the Cabaret Voltaire together with Emmy Hennings?",
+              "antwort": "Hugo Ball",
+              "falsch": [
+                "Richard Huelsenbeck",
+                "Marcel Janco",
+                "Hans Richter"
+              ]
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Which Romanian poet became Dada’s spokesman and took it to Paris?",
+              "antwort": "Tristan Tzara",
+              "falsch": [
+                "Eugène Ionesco",
+                "Paul Celan",
+                "Emil Cioran"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "What is a sound poem such as Hugo Ball’s “Karawane”?",
+              "antwort": "A poem of invented words without meaning",
+              "falsch": [
+                "A poem that may only be sung",
+                "A poem made of newspaper headlines",
+                "A poem without any vowels"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "How did Hans Arp make his “collages arranged according to the laws of chance”?",
+              "antwort": "He glued scraps of paper where they fell",
+              "falsch": [
+                "He rolled dice to choose the paper colours",
+                "He cut up photos blindfolded",
+                "He let the audience glue the pieces"
+              ]
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Which Duchamp painting caused a scandal at the 1913 Armory Show in New York?",
+              "antwort": "“Nude Descending a Staircase, No. 2”",
+              "falsch": [
+                "“The Large Glass”",
+                "“The City Rises”",
+                "“The Twittering Machine”"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "What did Duchamp call everyday objects he declared to be art with hardly any changes?",
+              "antwort": "Readymades",
+              "falsch": [
+                "Assemblages",
+                "Merz pictures",
+                "Combines"
+              ],
+              "erklaerung": "The first, in 1913, was a bicycle wheel on a stool."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "What was submitted under the name “R. Mutt” as the sculpture “Fountain” in 1917?",
+              "antwort": "An upturned porcelain urinal",
+              "falsch": [
+                "An upturned porcelain washbasin",
+                "A cast-iron drinking fountain",
+                "A bicycle wheel on a stool"
+              ],
+              "erklaerung": "It is regarded as a Duchamp readymade; some credit the idea to Elsa von Freytag-Loringhoven."
+            },
+            {
+              "id": "g8r1k9",
+              "typ": "karteikarte",
+              "frage": "What did Duchamp draw on the face of a Mona Lisa postcard in 1919?",
+              "antwort": "A moustache and a goatee",
+              "falsch": [
+                "Glasses and a cigarette",
+                "A crown and a scar",
+                "Bunny ears and a clown nose"
+              ],
+              "erklaerung": "The work is called “L.H.O.O.Q.”."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Dada in Germany",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Photomontage in Berlin",
+                "text": "In Berlin, Dada became political. Hannah Höch and Raoul Hausmann were among the pioneers of photomontage made from cut-out press photographs; George Grosz and John Heartfield also claimed to have invented it. Höch’s large work “Cut with the Kitchen Knife Dada through the Last Weimar Beer-Belly Cultural Epoch of Germany” (1919/20) takes aim at the young Weimar Republic."
+              },
+              {
+                "ueberschrift": "John Heartfield and the Dada Fair",
+                "text": "In 1916 Helmut Herzfeld renamed himself John Heartfield in protest against the anti-English hatred of the First World War. Later he fought the Nazis with photomontages in the “Workers’ Illustrated Newspaper” (AIZ). At the First International Dada Fair in Berlin in 1920, a dummy in an officer’s uniform with a pig’s head hung from the ceiling – a trial for insulting the army followed."
+              },
+              {
+                "ueberschrift": "Cologne and Hanover",
+                "text": "In Cologne in 1920, at a Dada exhibition by Max Ernst and Johannes Baargeld, an axe was provided so that visitors could destroy a work of art. In Hanover Kurt Schwitters created his one-man version “Merz” – the word comes from the scrap of paper “Commerz- und Privatbank”. Over many years he turned rooms of his house in Hanover into the “Merzbau”, a sprawling room-sized sculpture destroyed in an air raid in 1943, and he wrote the sound poem “Ursonate”, built like a piece of music."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Which technique using cut-out press photos did Hannah Höch and Raoul Hausmann pioneer?",
+              "antwort": "Photomontage",
+              "falsch": [
+                "Frottage",
+                "Décollage",
+                "The photogram"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "How does the title of Hannah Höch’s large photomontage about the Weimar Republic begin?",
+              "antwort": "“Cut with the Kitchen Knife …”",
+              "falsch": [
+                "“The Spirit of Our Time …”",
+                "“The Pillars of Society …”",
+                "“Germany, a Winter’s Tale …”"
+              ]
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Who fought the Nazis with photomontages in the “AIZ”?",
+              "antwort": "John Heartfield",
+              "falsch": [
+                "George Grosz",
+                "Raoul Hausmann",
+                "Johannes Baader"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Why did Helmut Herzfeld call himself “John Heartfield” in 1916?",
+              "antwort": "To protest against wartime hatred of England",
+              "falsch": [
+                "To win commissions in the USA",
+                "Because he had emigrated to London",
+                "To hide from Nazi censorship"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "What hung from the ceiling at the First International Dada Fair in Berlin in 1920?",
+              "antwort": "An officer dummy with a pig’s head",
+              "falsch": [
+                "A stuffed imperial eagle",
+                "A bicycle covered in candles",
+                "A portrait of the Kaiser in a jester’s cap"
+              ],
+              "erklaerung": "A trial for insulting the army followed."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "What was provided for visitors at the 1920 Cologne Dada exhibition by Max Ernst and Johannes Baargeld?",
+              "antwort": "An axe for destroying a work of art",
+              "falsch": [
+                "Paint for painting over the pictures",
+                "Eggs for pelting the artists",
+                "A book for insults"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "What did Kurt Schwitters call his one-man version of Dada in Hanover?",
+              "antwort": "Merz",
+              "falsch": [
+                "Dadamax",
+                "Fluxus",
+                "Zaum"
+              ],
+              "erklaerung": "The word comes from a scrap reading “Commerz- und Privatbank”."
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "What was Kurt Schwitters’ “Merzbau”?",
+              "antwort": "A room-sized sculpture that spread through his house",
+              "falsch": [
+                "A theatre for sound poems",
+                "An artists’ colony near Hanover",
+                "A mobile studio made of scrap"
+              ],
+              "erklaerung": "It was destroyed in an air raid in 1943."
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "What is Schwitters’ long sound poem, built like a piece of music, called?",
+              "antwort": "“Ursonate”",
+              "falsch": [
+                "“Karawane”",
+                "“To Anna Blume”",
+                "“Gadji beri bimba”"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Surrealism",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Breton and Freud",
+                "text": "In 1924 André Breton published the “Manifesto of Surrealism” in Paris, which launched the movement. The Surrealists wanted to bring the unconscious and dreams into art; they were most strongly influenced by Sigmund Freud and his interpretation of dreams. The poet Guillaume Apollinaire had coined the term “Surrealism” back in 1917."
+              },
+              {
+                "ueberschrift": "Games and techniques",
+                "text": "In automatic writing (écriture automatique) the Surrealists wrote without any control by reason. In the game “cadavre exquis” (exquisite corpse) several people draw or write in turn without seeing the others’ parts. In 1925 Max Ernst invented frottage, rubbing the grain of wooden boards onto paper with a pencil."
+              },
+              {
+                "ueberschrift": "Pictures and objects",
+                "text": "Salvador Dalí used his “paranoiac-critical method” to exploit delusions deliberately for double images. In 1929 René Magritte wrote “Ceci n’est pas une pipe” – “This is not a pipe” – beneath a picture of a pipe, because it is only a picture. In 1936 Meret Oppenheim covered a cup, saucer and spoon in fur."
+              },
+              {
+                "ueberschrift": "Film",
+                "text": "In 1929 Luis Buñuel and Salvador Dalí made the short film “Un Chien Andalou” full of shocking dream images – still a classic of Surrealist film. Its most famous scene shows an eye apparently being sliced with a razor."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Who published the 1924 “Manifesto of Surrealism” in Paris that launched the movement?",
+              "antwort": "André Breton",
+              "falsch": [
+                "Louis Aragon",
+                "Paul Éluard",
+                "Philippe Soupault"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Which thinker influenced the Surrealists most strongly with his interpretation of dreams?",
+              "antwort": "Sigmund Freud",
+              "falsch": [
+                "Arthur Schopenhauer",
+                "Friedrich Nietzsche",
+                "Wilhelm Wundt"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "What is the writing without control by reason that the Surrealists practised called?",
+              "antwort": "Automatic writing",
+              "falsch": [
+                "The cut-up technique",
+                "The lipogram",
+                "Sound poetry"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "What is the game called in which several people draw in turn without seeing the others’ parts?",
+              "antwort": "Exquisite corpse",
+              "falsch": [
+                "Tableau vivant",
+                "Trompe-l’œil",
+                "Pas de deux"
+              ],
+              "erklaerung": "The name comes from the first sentence made this way: “Le cadavre exquis boira le vin nouveau.”"
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "What is Max Ernst’s technique of rubbing wood grain onto paper with a pencil called?",
+              "antwort": "Frottage",
+              "falsch": [
+                "Grattage",
+                "Decalcomania",
+                "Sgraffito"
+              ],
+              "erklaerung": "In grattage, by contrast, he scraped paint off the canvas."
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "What did Salvador Dalí call his method of deliberately using delusions for double images?",
+              "antwort": "Paranoiac-critical method",
+              "falsch": [
+                "Critical-realist method",
+                "Metaphysical method",
+                "Method of free association"
+              ]
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Which sentence did René Magritte write beneath a picture of a pipe?",
+              "antwort": "“Ceci n’est pas une pipe”",
+              "falsch": [
+                "“Ceci n’est pas un tableau”",
+                "“La pipe est un rêve”",
+                "“Rien n’est ce qu’il paraît”"
+              ],
+              "erklaerung": "“This is not a pipe” – it is only a picture of one."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Which object did Meret Oppenheim cover in fur in 1936?",
+              "antwort": "A cup with saucer and spoon",
+              "falsch": [
+                "A telephone with receiver",
+                "An iron with its handle",
+                "A typewriter with paper"
+              ]
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "Which Surrealist short film did Luis Buñuel and Salvador Dalí make in 1929?",
+              "antwort": "“Un Chien Andalou”",
+              "falsch": [
+                "“The Blood of a Poet”",
+                "“Anémic Cinéma”",
+                "“Entr’acte”"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Pop Art & Contemporary Art",
+      "haustyp": "cafe",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Where does the term “Pop Art” come from?",
+          "antwort": "From “popular art” – art drawing on the imagery of advertising, comics and consumer goods."
+        },
+        {
+          "frage": "What is a performance in art?",
+          "antwort": "An art action in which artists act live in front of an audience."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Pop Art",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Beginnings in Britain",
+                "text": "Pop Art emerged in Britain in the mid-1950s, where artists such as Richard Hamilton and Eduardo Paolozzi took up the imagery of advertising, comics and consumer goods. In 1957 Hamilton described Pop Art as “popular, transient, expendable, low-cost, mass-produced, young, witty …”. It became world-famous above all in the USA."
+              },
+              {
+                "ueberschrift": "Andy Warhol",
+                "text": "In his New York studio, the “Factory”, Andy Warhol and his assistants reproduced pictures by screen printing, such as portraits of Marilyn Monroe. He is credited with the saying, first printed in 1968, that in the future everyone will be world-famous for 15 minutes."
+              },
+              {
+                "ueberschrift": "Comics, flags, giant objects",
+                "text": "Roy Lichtenstein painted comic scenes in large format, imitating the Ben-Day dots of comic printing. From 1954 Jasper Johns painted the US flag again and again. In his “Combines” Robert Rauschenberg merged painting and objects, such as a stuffed goat with a car tyre in “Monogram”. Claes Oldenburg built giant everyday objects – for documenta 1982 he placed his “Pickaxe” on the bank of the river Fulda in Kassel."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "In which country did Pop Art emerge in the mid-1950s?",
+              "antwort": "In Britain",
+              "falsch": [
+                "In France",
+                "In Italy",
+                "In Canada"
+              ],
+              "erklaerung": "It then became world-famous above all in the USA."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Who described Pop Art in 1957 as “popular, transient, expendable, low-cost, mass-produced …”?",
+              "antwort": "Richard Hamilton",
+              "falsch": [
+                "David Hockney",
+                "Peter Blake",
+                "Eduardo Paolozzi"
+              ]
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "What was the name of Andy Warhol’s New York studio, where assistants worked with him?",
+              "antwort": "The Factory",
+              "falsch": [
+                "Studio 54",
+                "The Kitchen",
+                "The Warehouse"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Which printing process did Warhol use to reproduce his Marilyn portraits?",
+              "antwort": "Screen printing",
+              "falsch": [
+                "Etching",
+                "Woodcut",
+                "Lithography"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "According to a saying attributed to Warhol, for how long will everyone be famous?",
+              "antwort": "15 minutes",
+              "falsch": [
+                "5 minutes",
+                "30 minutes",
+                "60 minutes"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Which comic printing pattern did Roy Lichtenstein imitate in his paintings?",
+              "antwort": "Ben-Day dots",
+              "falsch": [
+                "The moiré pattern",
+                "The pixel grid",
+                "Cross-hatching"
+              ]
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Which motif did Jasper Johns paint again and again from 1954?",
+              "antwort": "The US flag",
+              "falsch": [
+                "The bald eagle",
+                "The Statue of Liberty",
+                "The White House"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "What did Robert Rauschenberg call his mixtures of painting and objects?",
+              "antwort": "Combines",
+              "falsch": [
+                "Readymades",
+                "Happenings",
+                "Merz pictures"
+              ],
+              "erklaerung": "In “Monogram” a stuffed goat has a car tyre around its middle."
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "Which Pop artist placed a giant pickaxe on the bank of the Fulda in Kassel in 1982?",
+              "antwort": "Claes Oldenburg",
+              "falsch": [
+                "Jeff Koons",
+                "Robert Indiana",
+                "Tom Wesselmann"
+              ],
+              "erklaerung": "He made it with Coosje van Bruggen for documenta 7."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "German art after 1945",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "documenta",
+                "text": "In 1955 the Kassel painter and art professor Arnold Bode founded documenta to show again the modern art that had been banned in the Nazi era. It usually takes place every five years in Kassel and is regarded as one of the most important exhibitions of contemporary art. The Venice Biennale, by contrast, is held every two years."
+              },
+              {
+                "ueberschrift": "Joseph Beuys",
+                "text": "Joseph Beuys expanded the idea of art into “social sculpture”: “Everyone is an artist”. Fat and felt became his main materials – according to his own legend, because Tatars had saved him with them after a wartime plane crash in Crimea. For documenta 7 in 1982 he began the action “7000 Oaks”: trees were planted all over Kassel, each with a basalt column beside it."
+              },
+              {
+                "ueberschrift": "Richter, Baselitz, Uecker",
+                "text": "In the 1960s Gerhard Richter painted pictures from photographs, blurring them so that they look out of focus. In 2007 he designed the south transept window of Cologne Cathedral from more than 11,000 coloured glass squares. Since 1969 the subjects in Georg Baselitz’s pictures have been upside down, and Günther Uecker of the Düsseldorf group ZERO became known for reliefs made of nails."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Who founded documenta in Kassel in 1955?",
+              "antwort": "Arnold Bode",
+              "falsch": [
+                "Harald Szeemann",
+                "Kasper König",
+                "Alfred Lichtwark"
+              ],
+              "erklaerung": "He wanted to show again the modern art banned in the Nazi era."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "How often does documenta usually take place?",
+              "antwort": "Every five years",
+              "falsch": [
+                "Every two years",
+                "Every three years",
+                "Every ten years"
+              ],
+              "erklaerung": "The Venice Biennale, by contrast, takes place every two years."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Which saying by Joseph Beuys belongs to his idea of “social sculpture”?",
+              "antwort": "“Everyone is an artist”",
+              "falsch": [
+                "“Art comes from skill”",
+                "“Art is whatever sells”",
+                "“The artist is a genius”"
+              ]
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Which action did Beuys begin for documenta 7 in Kassel in 1982?",
+              "antwort": "He had 7,000 oak trees planted",
+              "falsch": [
+                "He wrapped the Fridericianum museum",
+                "He set up 7,000 empty chairs",
+                "He put a corner of fat in every gallery"
+              ],
+              "erklaerung": "Each tree has a basalt column beside it."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Which materials did Beuys use again and again – supposedly after his rescue in Crimea?",
+              "antwort": "Fat and felt",
+              "falsch": [
+                "Neon and Plexiglas",
+                "Steel and concrete",
+                "Straw and clay"
+              ],
+              "erklaerung": "According to his legend, Tatars saved him with them after a crash."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "What is striking about Gerhard Richter’s photo paintings of the 1960s?",
+              "antwort": "They are blurred and look out of focus",
+              "falsch": [
+                "They are glued together from newspaper photos",
+                "They glow in loud neon colours",
+                "They consist of comic-style dots"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "What is Gerhard Richter’s 2007 window in Cologne Cathedral made of?",
+              "antwort": "More than 11,000 coloured glass squares",
+              "falsch": [
+                "Scenes from the life of Jesus",
+                "Portraits of the archbishops of Cologne",
+                "A single pane of blue glass"
+              ]
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "What has been the trademark of Georg Baselitz’s pictures since 1969?",
+              "antwort": "Their subjects are upside down",
+              "falsch": [
+                "They are painted on mirror glass",
+                "They consist of painted-over photos",
+                "They are kept entirely in black"
+              ]
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Which material did Günther Uecker use for his well-known reliefs?",
+              "antwort": "Nails",
+              "falsch": [
+                "Broken glass",
+                "Bottle caps",
+                "Wood shavings"
+              ],
+              "erklaerung": "He belonged to the Düsseldorf group ZERO."
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Art of our time",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "New York after 1945",
+                "text": "After the Second World War New York became the centre of the art world. Jackson Pollock laid the canvas on the floor and dripped and flung paint onto it (“drip painting”). Mark Rothko painted large, floating fields of colour; the Rothko Chapel in Houston was built for his paintings."
+              },
+              {
+                "ueberschrift": "Art in landscape and city",
+                "text": "In 1970 Robert Smithson built “Spiral Jetty” from rocks and earth in Utah’s Great Salt Lake – a key work of Land Art. In 1995 Christo and Jeanne-Claude wrapped the Reichstag in Berlin in silvery fabric. The anonymous street artist Banksy, who first became known for works in Bristol, mostly sprays his pictures using stencils."
+              },
+              {
+                "ueberschrift": "Bodies, dots, a shark",
+                "text": "In 2010, in the performance “The Artist Is Present” at New York’s MoMA, Marina Abramović sat silently facing visitors for almost three months. The Japanese artist Yayoi Kusama is known for dots and mirrored “Infinity Rooms”. In 1991 Damien Hirst placed a tiger shark in a glass tank of formaldehyde, and in 2010 Ai Weiwei filled the Turbine Hall of Tate Modern with millions of hand-painted porcelain sunflower seeds."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "How did Jackson Pollock apply paint in his “drip paintings”?",
+              "antwort": "He dripped and flung it onto a canvas on the floor",
+              "falsch": [
+                "He sprayed it onto walls with spray cans",
+                "He screen-printed it onto lengths of fabric",
+                "He applied it in thick layers with a palette knife"
+              ]
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Which painter of large, floating colour fields got his own chapel in Houston?",
+              "antwort": "Mark Rothko",
+              "falsch": [
+                "Barnett Newman",
+                "Willem de Kooning",
+                "Franz Kline"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "What is Robert Smithson’s 1970 Land Art work in the Great Salt Lake called?",
+              "antwort": "“Spiral Jetty”",
+              "falsch": [
+                "“The Lightning Field”",
+                "“Double Negative”",
+                "“Sun Tunnels”"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Which Berlin building did Christo and Jeanne-Claude wrap in 1995?",
+              "antwort": "The Reichstag",
+              "falsch": [
+                "The Brandenburg Gate",
+                "Berlin Cathedral",
+                "The Red City Hall"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Which technique does Banksy mostly use for his pictures?",
+              "antwort": "Stencils",
+              "falsch": [
+                "Freehand with a brush",
+                "Chalk on the pavement",
+                "Tile mosaics"
+              ]
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "What is the performance in which Marina Abramović sat silently facing visitors at MoMA in 2010 called?",
+              "antwort": "“The Artist Is Present”",
+              "falsch": [
+                "“Rhythm 0”",
+                "“Imponderabilia”",
+                "“The Lovers”"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Which Japanese artist is known for dots and mirrored “Infinity Rooms”?",
+              "antwort": "Yayoi Kusama",
+              "falsch": [
+                "Yoko Ono",
+                "Mariko Mori",
+                "Chiharu Shiota"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "What did Damien Hirst place in a glass tank of formaldehyde in 1991?",
+              "antwort": "A tiger shark",
+              "falsch": [
+                "A crocodile",
+                "A dolphin",
+                "A young elephant"
+              ]
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "What was Ai Weiwei’s installation “Sunflower Seeds” at Tate Modern made of?",
+              "antwort": "Millions of painted porcelain seeds",
+              "falsch": [
+                "Real dried sunflower seeds",
+                "Millions of bronze seeds",
+                "Painted glass beads"
+              ],
+              "erklaerung": "The seeds were hand-painted in the porcelain city of Jingdezhen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Techniques & Museums",
+      "haustyp": "bibliothek",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "What is the difference between conservation and restoration?",
+          "antwort": "Conservation preserves the current state; restoration carefully replaces what was lost."
+        },
+        {
+          "frage": "What are prints in art?",
+          "antwort": "Pictures pulled onto paper several times from a printing block or plate."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Painting & printmaking",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Paints and binders",
+                "text": "Every paint consists of pigments and a binder. Oil paint is usually bound with linseed oil, egg tempera with egg yolk, watercolour with gum arabic and acrylic paint with a plastic, an acrylic resin dispersion. Gouache is a water-based paint like watercolour, but it is opaque rather than transparent. In encaustic painting you paint with hot, coloured wax."
+              },
+              {
+                "ueberschrift": "Application and proportion",
+                "text": "When paint is applied thickly, standing out like a relief, it is called impasto. A popular proportion, considered harmonious, is the golden ratio: the longer side is about 1.618 times the shorter one. A picture 50 cm high would then be about 81 cm wide."
+              },
+              {
+                "ueberschrift": "Printmaking",
+                "text": "There are four groups: relief printing (such as woodcut), intaglio (such as engraving and etching), planographic printing (lithography) and stencil printing (screen printing). In etching an acid-resistant layer on the metal plate is scratched through and the lines are deepened by acid; in engraving they are cut with a burin. Lithography, printing from stone, was invented by Alois Senefelder in Munich between 1796 and 1798."
+              },
+              {
+                "ueberschrift": "Bronze casting",
+                "text": "Bronze sculptures are often made by the lost-wax process: a wax model is encased in a heat-resistant mould, the wax is melted out and the cavity is filled with molten bronze. Because the wax is lost and the mould is broken open afterwards, it is also called lost-mould casting."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Which binder holds the pigments together in acrylic paint?",
+              "antwort": "A plastic (acrylic resin dispersion)",
+              "falsch": [
+                "Linseed oil",
+                "Egg yolk",
+                "Gum arabic"
+              ],
+              "erklaerung": "Linseed oil binds oil paint, egg yolk tempera, gum arabic watercolour."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "What distinguishes gouache from watercolour?",
+              "antwort": "It is opaque rather than transparent",
+              "falsch": [
+                "It is thinned with oil instead of water",
+                "It takes weeks to dry",
+                "It can only be used on wood"
+              ]
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the painting technique using hot, coloured wax called?",
+              "antwort": "Encaustic",
+              "falsch": [
+                "Sgraffito",
+                "Marquetry",
+                "Tempera"
+              ]
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "What is a thick application of paint that stands out like a relief called?",
+              "antwort": "Impasto",
+              "falsch": [
+                "Glaze",
+                "Grisaille",
+                "Wash"
+              ]
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "rechnung",
+              "frage": "A picture is 50 cm high; its width is to be larger in the golden ratio (factor ≈ 1.618). About how wide will it be?",
+              "antwort": "50 cm × 1.618 ≈ 81 cm",
+              "ergebnis": 81,
+              "einheit": "cm",
+              "erklaerung": "More precisely, it is 80.9 cm."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Which group of printing processes does etching belong to?",
+              "antwort": "Intaglio",
+              "falsch": [
+                "Relief printing",
+                "Planographic printing",
+                "Stencil printing"
+              ],
+              "erklaerung": "The ink sits in the sunken lines and is pressed onto the paper."
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "In etching, what deepens the lines in the metal plate?",
+              "antwort": "Acid",
+              "falsch": [
+                "A burin",
+                "Laser light",
+                "Hammer and chisel"
+              ],
+              "erklaerung": "The burin is used for engraving."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Who invented lithography in Munich between 1796 and 1798?",
+              "antwort": "Alois Senefelder",
+              "falsch": [
+                "Johannes Gutenberg",
+                "Friedrich Koenig",
+                "Ottmar Mergenthaler"
+              ]
+            },
+            {
+              "id": "g10r1k9",
+              "typ": "karteikarte",
+              "frage": "What is the casting process in which a wax model is replaced by bronze called?",
+              "antwort": "Lost-wax casting",
+              "falsch": [
+                "Sand casting",
+                "Injection moulding",
+                "Electroforming"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Restoration & forgery",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Layers of a painting",
+                "text": "A painting is built up in layers: the ground, the paint layer and on top the varnish, a transparent protective layer. Over time a fine network of cracks forms in old paint, called craquelure. When a change that the painter himself painted over becomes visible, it is called a pentimento (Italian for “repentance”)."
+              },
+              {
+                "ueberschrift": "Looking beneath the surface",
+                "text": "Infrared reflectography makes underdrawings beneath the paint layer visible. Wooden panels of old paintings can be dated by their tree rings – using dendrochronology. Research into the origin and ownership history of a work is called provenance research."
+              },
+              {
+                "ueberschrift": "Forgers",
+                "text": "The Dutchman Han van Meegeren sold forged “Vermeers”, among others to Hermann Göring. The German forger Wolfgang Beltracchi invented “lost” paintings by artists such as Max Ernst and Heinrich Campendonk and was convicted in 2011; one thing that gave him away was titanium white in a picture supposedly painted in 1914."
+              },
+              {
+                "ueberschrift": "Looted art",
+                "text": "In 2013 the “Schwabing art trove” became public: well over a thousand works, including possible Nazi-looted art, had been kept in the Munich flat of Cornelius Gurlitt, son of an art dealer of the Nazi era. The case gave provenance research in Germany a major boost."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "What is the fine network of cracks in old paint called?",
+              "antwort": "Craquelure",
+              "falsch": [
+                "Patina",
+                "Sfumato",
+                "Grisaille"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "What is the transparent protective layer applied last to a painting called?",
+              "antwort": "Varnish",
+              "falsch": [
+                "Ground",
+                "Bole",
+                "Patina"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "What is a visible change that the painter himself had painted over called?",
+              "antwort": "Pentimento",
+              "falsch": [
+                "Palimpsest",
+                "Retouching",
+                "Trompe-l’œil"
+              ],
+              "erklaerung": "The Italian word means “repentance”."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Which method makes underdrawings beneath the paint layer visible?",
+              "antwort": "Infrared reflectography",
+              "falsch": [
+                "UV fluorescence",
+                "Radiocarbon dating",
+                "Thermoluminescence"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Which method dates the wooden panels of old paintings by their tree rings?",
+              "antwort": "Dendrochronology",
+              "falsch": [
+                "Radiocarbon dating",
+                "Thermoluminescence",
+                "Pollen analysis"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "What is research into the origin and ownership history of an artwork called?",
+              "antwort": "Provenance research",
+              "falsch": [
+                "Iconography",
+                "Stylistic analysis",
+                "Conservation"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Which Dutchman sold forged “Vermeers”, among others to Hermann Göring?",
+              "antwort": "Han van Meegeren",
+              "falsch": [
+                "Elmyr de Hory",
+                "Tom Keating",
+                "Eric Hebborn"
+              ]
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Which German forger invented “lost” paintings by Max Ernst and Campendonk?",
+              "antwort": "Wolfgang Beltracchi",
+              "falsch": [
+                "Konrad Kujau",
+                "Lothar Malskat",
+                "Edgar Mrugalla"
+              ],
+              "erklaerung": "Among other things, titanium white in a picture supposedly painted in 1914 gave him away."
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "What is the Munich collection with possible Nazi-looted art that became public in 2013 called?",
+              "antwort": "The Schwabing art trove",
+              "falsch": [
+                "The Guelph Treasure",
+                "The Hildesheim Treasure",
+                "The Merkers treasure"
+              ],
+              "erklaerung": "The works were kept in Cornelius Gurlitt’s flat."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Museums of the world",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Berlin",
+                "text": "Berlin’s Museum Island in the river Spree has been a UNESCO World Heritage Site since 1999. In 2009 the bust of Nefertiti returned to the rebuilt Neues Museum, where it had already been displayed before the war. The Neue Nationalgalerie, a glass-and-steel museum building of 1968, is Ludwig Mies van der Rohe’s only building in Germany after he emigrated. Contemporary art is also shown at the Hamburger Bahnhof, a former railway station."
+              },
+              {
+                "ueberschrift": "Paris",
+                "text": "Since 1989 the glass pyramid by the architect I. M. Pei has stood in the courtyard of the Louvre. In 1911 the Italian handyman Vincenzo Peruggia stole the “Mona Lisa” from the Louvre; it did not resurface until 1913, in Florence. The Centre Pompidou by Renzo Piano and Richard Rogers opened in 1977 and wears its colourful pipes on the outside."
+              },
+              {
+                "ueberschrift": "London and New York",
+                "text": "In 2000 Tate Modern in London moved into a former power station on the Thames. Frank Lloyd Wright’s Guggenheim Museum in New York (1959) is defined by a spiral ramp winding around an atrium."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Which Paris museum opened in 1977 with colourful pipes on the outside?",
+              "antwort": "The Centre Pompidou",
+              "falsch": [
+                "The Musée d’Orsay",
+                "The Fondation Louis Vuitton",
+                "The Palais de Tokyo"
+              ],
+              "erklaerung": "It was designed by Renzo Piano and Richard Rogers."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "What was the building of London’s Tate Modern originally?",
+              "antwort": "A power station",
+              "falsch": [
+                "A railway station",
+                "A brewery",
+                "A prison"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Which Berlin museum of contemporary art is housed in a former railway station?",
+              "antwort": "The Hamburger Bahnhof",
+              "falsch": [
+                "The Anhalter Bahnhof",
+                "The Martin-Gropius-Bau",
+                "The Alte Nationalgalerie"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Which Berlin museum of 1968 is Mies van der Rohe’s only building in Germany after he emigrated?",
+              "antwort": "The Neue Nationalgalerie",
+              "falsch": [
+                "The Berlinische Galerie",
+                "The Alte Nationalgalerie",
+                "The Bode Museum"
+              ],
+              "erklaerung": "The glass-and-steel building stands at the Kulturforum."
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Which Berlin museum complex on an island in the Spree is a UNESCO World Heritage Site?",
+              "antwort": "Museum Island",
+              "falsch": [
+                "The Kulturforum",
+                "The Museum Mile",
+                "The Museum Embankment"
+              ]
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Which famous bust returned to Berlin’s rebuilt Neues Museum in 2009?",
+              "antwort": "The bust of Nefertiti",
+              "falsch": [
+                "The bust of Cleopatra",
+                "The bust of Julius Caesar",
+                "The death mask of Tutankhamun"
+              ]
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Who designed the glass pyramid in the courtyard of the Louvre?",
+              "antwort": "I. M. Pei",
+              "falsch": [
+                "Renzo Piano",
+                "Jean Nouvel",
+                "Oscar Niemeyer"
+              ],
+              "erklaerung": "It opened in 1989."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Who stole the “Mona Lisa” from the Louvre in 1911?",
+              "antwort": "Vincenzo Peruggia",
+              "falsch": [
+                "Guillaume Apollinaire",
+                "Pablo Picasso",
+                "Ambroise Vollard"
+              ],
+              "erklaerung": "The poet Apollinaire was wrongly arrested at the time, and Picasso was questioned."
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "What defines Frank Lloyd Wright’s Guggenheim Museum in New York?",
+              "antwort": "A spiral ramp around an atrium",
+              "falsch": [
+                "A facade of shiny titanium panels",
+                "Colourful pipes on the outside",
+                "A glass pyramid as its entrance"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

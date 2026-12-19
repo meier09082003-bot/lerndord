@@ -1,0 +1,4093 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Pinselstadt",
+    "fach": "Kunst",
+    "kategorie": "kunst",
+    "beschreibung": "Von der Antike bis zur Gegenwart: Epochen, Künstler, berühmte Werke, Design, Architektur, Techniken und Museen.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Rahmen",
+      "rolle": "Hüter der Galerie",
+      "begruessung": "Willkommen in Pinselstadt! Hier hängt an jeder Ecke ein Meisterwerk.",
+      "sprueche": [
+        "Kunst kommt von Können – und Können von Üben.",
+        "Jedes Bild erzählt eine Geschichte.",
+        "Schau genau hin, dann bleibt es hängen."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "bibliothekarin",
+      "name": "Hildegard Pergament",
+      "rolle": "Hüterin der Handschriften",
+      "begruessung": "Willkommen! Zwischen Säulen, Ikonen und Kathedralen ist hier alles mindestens 500 Jahre alt – außer mir.",
+      "sprueche": [
+        "Ein Kontrapost am Morgen, und der Tag steht locker.",
+        "Rundbogen oder Spitzbogen? Das ist hier die Stilfrage.",
+        "Pssst – die Mönche sind noch beim Illuminieren."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "handwerker",
+      "name": "Federico Fluchtpunkt",
+      "rolle": "Meister der Zentralperspektive",
+      "begruessung": "Buongiorno! In meiner Werkstatt laufen alle Linien zusammen – im Fluchtpunkt.",
+      "sprueche": [
+        "Erst die Perspektive, dann der Espresso.",
+        "Michelangelo malte vier Jahre an seiner Decke – ich schaffe nicht mal mein Badezimmer.",
+        "Sfumato? So sieht die Welt aus, wenn meine Brille beschlägt."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "barista",
+      "name": "Rosalie Rocaille",
+      "rolle": "Barista mit Hang zum Schnörkel",
+      "begruessung": "Einen Cappuccino mit extra viel Goldstuck? Im Barock ist mehr immer mehr!",
+      "sprueche": [
+        "Hell-Dunkel? So sieht mein Espresso mit Milchschaum aus.",
+        "Bei mir gibt's keine gerade Linie – nicht mal in der Warteschlange.",
+        "Mein Trompe-l'œil-Keks sieht echt aus, ist aber nur gemalt."
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "maskottchen",
+      "name": "Caspar Nebelpfote",
+      "rolle": "Wanderkater über dem Nebelmeer",
+      "begruessung": "Miau. Ich sitze gern mit dem Rücken zu dir und schaue erhaben in die Ferne – das ist Romantik.",
+      "sprueche": [
+        "Edle Einfalt, stille Größe – so schlafe ich auch.",
+        "Das Erhabene? Draußen tobt der Sturm, und ich liege auf dem Kissen.",
+        "Meine Lieblingsfarbe: Nebelgrau mit etwas Mondlicht."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "gaertnerin",
+      "name": "Claudine Seerose",
+      "rolle": "Gärtnerin am Seerosenteich",
+      "begruessung": "Bonjour! Schnell, das Licht ändert sich gleich – malen wir den Moment, bevor er weg ist!",
+      "sprueche": [
+        "Meine Seerosen sehen morgens ganz anders aus als abends.",
+        "Schwarze Schatten? Gibt's bei uns nicht – nur violette.",
+        "Farbe in Tuben – und ab ging's ins Grüne!"
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "studentin",
+      "name": "Kiki Kubus",
+      "rolle": "Kunststudentin mit Hang zu Ecken",
+      "begruessung": "Hallo! Bei mir wird jede Form erst mal zerlegt – keine Sorge, du bleibst ganz.",
+      "sprueche": [
+        "Warum ein Gesicht nur von vorn malen, wenn man es von allen Seiten haben kann?",
+        "Mein Lieblingstier? Ein blaues Pferd natürlich.",
+        "Ecken sind auch nur Kurven mit Charakter."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "handwerker",
+      "name": "Otto Ornamentlos",
+      "rolle": "Tischlermeister aus der Bauhaus-Werkstatt",
+      "begruessung": "Tag! Hier wird nichts verziert – hier wird gestaltet.",
+      "sprueche": [
+        "Ein Schnörkel? Nur über meine Hobelbank.",
+        "Erst die Funktion, dann die Form – und dann ein Kaffee.",
+        "Mein Lieblingsstuhl hat keine Hinterbeine und fällt trotzdem nie um."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "erfinderin",
+      "name": "Dora Dada",
+      "rolle": "Erfinderin völlig nutzloser Maschinen",
+      "begruessung": "Willkommen im Labor! Bitte nichts aufräumen – hier forscht der Zufall.",
+      "sprueche": [
+        "Meine Kaffeemaschine kocht Tee. Absichtlich.",
+        "Ist das Kunst oder kann das weg? Beides!",
+        "Heute Nacht träumte ich von einer schmelzenden Uhr – sie ging trotzdem pünktlich."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "barista",
+      "name": "Polly Pop",
+      "rolle": "Barista mit Siebdruck-Tassen",
+      "begruessung": "Hi! Heute gibt’s Kunst zum Mitnehmen – in fünfzehn Minuten bist du berühmt.",
+      "sprueche": [
+        "Suppe aus der Dose? Nur als Siebdruck.",
+        "Mein Milchschaum ist Soziale Plastik.",
+        "Kunst oder Kaffee? Bei mir gibt’s beides in Serie."
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "maskottchen",
+      "name": "Kater Kustos",
+      "rolle": "Museumskater und Nachtwächter",
+      "begruessung": "Miau! Bitte nichts anfassen – außer deinen Lernkarten.",
+      "sprueche": [
+        "Ich schlafe nur auf echten Gemälden. Fälschungen kratzen.",
+        "Firnis riecht nach Abenteuer.",
+        "Die Mona Lisa lächelt – weil sie weiß, wo ich nachts schlafe."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Antike & Mittelalter",
+      "haustyp": "bibliothek",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist neu an den Statuen der griechischen Klassik?",
+          "antwort": "Sie stehen locker und natürlich da – statt starr und streng frontal."
+        },
+        {
+          "frage": "Warum ist mittelalterliche Kunst meist religiös?",
+          "antwort": "Die Kirche war der wichtigste Auftraggeber – Bilder erklärten den Glauben."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Griechenland & Rom",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Griechische Plastik",
+                "text": "Bildhauer der griechischen Klassik (5. Jh. v. Chr.) stellten ihre Figuren in den Kontrapost: Das Standbein trägt das Gewicht, das Spielbein ist entlastet – so wirkt der Körper lebendig. Polyklet schuf den „Doryphoros“ (Speerträger) und legte in seiner Schrift „Kanon“ ideale Proportionen fest. Phidias leitete den Skulpturenschmuck des Parthenon auf der Athener Akropolis."
+              },
+              {
+                "ueberschrift": "Säulen und Marmor",
+                "text": "Die dorische Ordnung ist die schlichteste: Ihre Säulen haben keine Basis und ein einfaches, wulstförmiges Kapitell. Die ionische erkennt man an schneckenförmigen Voluten, die korinthische an Akanthusblättern. Große Teile der Parthenon-Skulpturen ließ Lord Elgin Anfang des 19. Jahrhunderts nach London bringen; als „Elgin Marbles“ sind sie im British Museum."
+              },
+              {
+                "ueberschrift": "Hellenismus und Rom",
+                "text": "Die antike Laokoon-Gruppe zeigt einen trojanischen Priester und seine Söhne im Todeskampf mit Schlangen; ihre Wiederentdeckung 1506 in Rom begeisterte Michelangelo. In Pompeji, 79 n. Chr. vom Vesuv verschüttet, fand man das Alexandermosaik: Alexander der Große kämpft gegen den Perserkönig Dareios III. Die Römer bauten mit Beton – die Kuppel des Pantheons in Rom hat oben eine runde Öffnung, das Opaion."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Haltung mit Stand- und Spielbein, die griechische Statuen lebendig wirken lässt?",
+              "antwort": "Der Kontrapost",
+              "falsch": [
+                "Die Frontalität",
+                "Die Schrittstellung",
+                "Die Orantenhaltung"
+              ],
+              "erklaerung": "Das Gewicht ruht auf einem Bein – Hüfte und Schultern neigen sich gegenläufig."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Bildhauer schuf den „Doryphoros“ und beschrieb ideale Körperproportionen in seinem „Kanon“?",
+              "antwort": "Polyklet",
+              "falsch": [
+                "Praxiteles",
+                "Myron",
+                "Skopas"
+              ]
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Bildhauer leitete den Skulpturenschmuck des Parthenon?",
+              "antwort": "Phidias",
+              "falsch": [
+                "Praxiteles",
+                "Myron",
+                "Iktinos"
+              ],
+              "erklaerung": "Phidias schuf auch die riesige Goldelfenbein-Statue der Athena im Inneren des Tempels."
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche griechische Säulenordnung hat keine Basis und ein schlichtes, wulstförmiges Kapitell?",
+              "antwort": "Die dorische Ordnung",
+              "falsch": [
+                "Die ionische Ordnung",
+                "Die korinthische Ordnung",
+                "Die toskanische Ordnung"
+              ],
+              "erklaerung": "Merkhilfe: dorisch = derb, ionisch = Schnecken, korinthisch = Blätter."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Unter welchem Namen sind die Parthenon-Skulpturen im British Museum bekannt?",
+              "antwort": "Als „Elgin Marbles“",
+              "falsch": [
+                "Als „Arundel Marbles“",
+                "Als „Townley Marbles“",
+                "Als „Hamilton Marbles“"
+              ],
+              "erklaerung": "Griechenland fordert seit Jahrzehnten ihre Rückgabe nach Athen."
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche antike Marmorgruppe zeigt einen trojanischen Priester und seine Söhne im Kampf mit Schlangen?",
+              "antwort": "Die Laokoon-Gruppe",
+              "falsch": [
+                "Die Niobiden-Gruppe",
+                "Der Farnesische Stier",
+                "Der Sterbende Gallier"
+              ],
+              "erklaerung": "Laokoon hatte die Trojaner vor dem hölzernen Pferd gewarnt."
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "In welcher vom Vesuv verschütteten Stadt wurde das Alexandermosaik gefunden?",
+              "antwort": "Pompeji",
+              "falsch": [
+                "Herculaneum",
+                "Stabiae",
+                "Oplontis"
+              ]
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches römische Bauwerk hat eine Kuppel mit einer runden Öffnung im Scheitel, dem Opaion?",
+              "antwort": "Das Pantheon in Rom",
+              "falsch": [
+                "Die Hagia Sophia in Konstantinopel",
+                "Die Maxentiusbasilika in Rom",
+                "Das Grabmal Theoderichs in Ravenna"
+              ],
+              "erklaerung": "Die Kuppel misst innen gut 43 Meter – genauso hoch ist der Raum vom Boden bis zum Opaion: Eine Kugel dieser Größe fände genau Platz."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Byzanz & Romanik",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Byzanz",
+                "text": "Im Byzantinischen Reich verehrte man Ikonen – Heiligenbilder auf Goldgrund. In Ravenna zeigen die Mosaiken der Kirche San Vitale Kaiser Justinian und Kaiserin Theodora mit ihrem Gefolge. Im 8. und 9. Jahrhundert ließen Kaiser im Bilderstreit, dem Ikonoklasmus, viele Bilder zerstören."
+              },
+              {
+                "ueberschrift": "Romanik",
+                "text": "Romanische Kirchen (etwa 1000–1250) haben Rundbögen, dicke Mauern und kleine Fenster. Hauptwerke in Deutschland sind die Kaiserdome von Speyer, Worms und Mainz; der Dom zu Speyer gilt als größte erhaltene romanische Kirche der Welt. Um 1015 ließ Bischof Bernward in Hildesheim mächtige Bronzetüren mit Szenen aus der Bibel gießen."
+              },
+              {
+                "ueberschrift": "Bilder auf Stoff und Pergament",
+                "text": "Der rund 70 Meter lange Teppich von Bayeux erzählt die Eroberung Englands durch die Normannen 1066 – genau genommen ist er eine Stickerei. In Klöstern schmückten Mönche Handschriften mit Buchmalereien; das Wort „Miniatur“ kommt von „minium“, der roten Mennige. Die Äbtissin Hildegard von Bingen ließ ihre Visionen im 12. Jahrhundert in Buchmalereien festhalten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die Heiligenbilder auf Goldgrund, die in der Ostkirche verehrt werden?",
+              "antwort": "Ikonen",
+              "falsch": [
+                "Fresken",
+                "Votivtafeln",
+                "Altarretabel"
+              ],
+              "erklaerung": "Griechisch „eikón“ bedeutet einfach „Bild“."
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt zeigen Mosaiken der Kirche San Vitale Kaiser Justinian und Kaiserin Theodora?",
+              "antwort": "Ravenna",
+              "falsch": [
+                "Venedig",
+                "Palermo",
+                "Konstantinopel"
+              ]
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Bilderstreit, in dem im 8. und 9. Jahrhundert in Byzanz viele Bilder zerstört wurden?",
+              "antwort": "Der Ikonoklasmus",
+              "falsch": [
+                "Das Morgenländische Schisma",
+                "Der Investiturstreit",
+                "Der Arianische Streit"
+              ],
+              "erklaerung": "Ikonoklasten heißt wörtlich „Bilderzerbrecher“."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Merkmale sind typisch für romanische Kirchen?",
+              "antwort": "Rundbögen, dicke Mauern, kleine Fenster",
+              "falsch": [
+                "Spitzbögen, Strebewerk, große Fenster",
+                "Kuppeln, Säulenhallen, Dreiecksgiebel",
+                "Zwiebeltürme, Stuck, Deckenfresken"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche drei Kaiserdome am Rhein gelten als Hauptwerke der Romanik in Deutschland?",
+              "antwort": "Speyer, Worms und Mainz",
+              "falsch": [
+                "Köln, Aachen und Trier",
+                "Bamberg, Naumburg und Magdeburg",
+                "Freiburg, Ulm und Regensburg"
+              ],
+              "erklaerung": "Der Dom zu Speyer ist Grablege mehrerer Kaiser und UNESCO-Welterbe."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Bischof ließ um 1015 in Hildesheim Bronzetüren mit biblischen Szenen gießen?",
+              "antwort": "Bischof Bernward",
+              "falsch": [
+                "Bischof Godehard",
+                "Erzbischof Willigis",
+                "Bischof Meinwerk"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher rund 70 Meter lange Bildstreifen erzählt die Eroberung Englands 1066?",
+              "antwort": "Der Teppich von Bayeux",
+              "falsch": [
+                "Der Apokalypse-Teppich von Angers",
+                "Das Zittauer Fastentuch",
+                "Der Quedlinburger Knüpfteppich"
+              ],
+              "erklaerung": "Streng genommen ist er kein gewebter Teppich, sondern eine Stickerei auf Leinen."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die von Hand gemalten Bilder in mittelalterlichen Handschriften?",
+              "antwort": "Buchmalereien",
+              "falsch": [
+                "Holzschnitte",
+                "Kupferstiche",
+                "Radierungen"
+              ],
+              "erklaerung": "„Miniatur“ kommt von „minium“, der roten Mennige für Initialen – nicht von „klein“."
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "Welche Äbtissin ließ ihre Visionen im 12. Jahrhundert in Buchmalereien festhalten?",
+              "antwort": "Hildegard von Bingen",
+              "falsch": [
+                "Mechthild von Magdeburg",
+                "Elisabeth von Thüringen",
+                "Gertrud von Helfta"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Die Gotik",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Licht statt Mauer",
+                "text": "Die Gotik begann um 1140 mit dem neuen Chor der Abteikirche Saint-Denis bei Paris: Abt Suger wollte seine Kirche mit „göttlichem Licht“ füllen. Spitzbögen, Kreuzrippengewölbe sowie außen liegende Strebebögen und Strebepfeiler leiten die Last ab – so werden riesige Fenster möglich. Über den Portalen prangen große runde Fensterrosen mit Maßwerk."
+              },
+              {
+                "ueberschrift": "Glas und Stein",
+                "text": "Die Kathedrale von Chartres ist berühmt für ihre mittelalterlichen Glasfenster in leuchtendem Blau. Im Naumburger Dom stehen lebensgroße Stifterfiguren aus dem 13. Jahrhundert; Uta von Naumburg gilt vielen als schönste Frau des Mittelalters."
+              },
+              {
+                "ueberschrift": "Spätgotische Schnitzaltäre",
+                "text": "Um 1500 erreichte die Holzschnitzkunst in Deutschland einen Höhepunkt. Der Würzburger Tilman Riemenschneider ließ Altäre aus Lindenholz unbemalt, etwa den Marienaltar in Creglingen. Der Nürnberger Veit Stoß schuf den gewaltigen Marienaltar der Krakauer Marienkirche."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Welche Kirche gilt als Ausgangspunkt der gotischen Architektur?",
+              "antwort": "Die Abteikirche Saint-Denis",
+              "falsch": [
+                "Die Kathedrale Notre-Dame de Paris",
+                "Die Kathedrale von Reims",
+                "Die Sainte-Chapelle in Paris"
+              ],
+              "erklaerung": "In Saint-Denis wurden auch fast alle französischen Könige bestattet."
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Abt wollte seine Kirche um 1140 mit „göttlichem Licht“ füllen und förderte so die Gotik?",
+              "antwort": "Abt Suger",
+              "falsch": [
+                "Abt Bernhard von Clairvaux",
+                "Abt Hugo von Cluny",
+                "Abt Odo von Cluny"
+              ]
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Welche Bauteile leiten in der Gotik die Last der Gewölbe nach außen ab?",
+              "antwort": "Strebebögen und Strebepfeiler",
+              "falsch": [
+                "Rundbögen und Tonnengewölbe",
+                "Lisenen und Rundbogenfriese",
+                "Pilaster und Gesimse"
+              ],
+              "erklaerung": "Weil die Wände kaum noch tragen müssen, können sie fast ganz aus Glas bestehen."
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das große runde Maßwerkfenster an gotischen Fassaden?",
+              "antwort": "Die Fensterrose",
+              "falsch": [
+                "Die Lünette",
+                "Das Triforium",
+                "Der Lichtgaden"
+              ]
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Welche französische Kathedrale ist für ihre mittelalterlichen Glasfenster in leuchtendem Blau berühmt?",
+              "antwort": "Chartres",
+              "falsch": [
+                "Amiens",
+                "Beauvais",
+                "Reims"
+              ],
+              "erklaerung": "Das „Chartres-Blau“ ist sprichwörtlich geworden."
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche Stifterfigur im Naumburger Dom gilt als „schönste Frau des Mittelalters“?",
+              "antwort": "Uta von Naumburg",
+              "falsch": [
+                "Reglindis von Naumburg",
+                "Gisela von Schwaben",
+                "Kaiserin Theophanu"
+              ]
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Würzburger Bildschnitzer ließ seine Altäre aus Lindenholz unbemalt, etwa in Creglingen?",
+              "antwort": "Tilman Riemenschneider",
+              "falsch": [
+                "Michael Pacher",
+                "Hans Leinberger",
+                "Erasmus Grasser"
+              ],
+              "erklaerung": "Ohne Farbe wirken Licht und Schatten auf dem Holz besonders fein."
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Nürnberger Bildschnitzer schuf den Hochaltar der Krakauer Marienkirche?",
+              "antwort": "Veit Stoß",
+              "falsch": [
+                "Michael Pacher",
+                "Hans Leinberger",
+                "Bernt Notke"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Renaissance",
+      "haustyp": "studiohaus",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Was bedeutet „Renaissance“?",
+          "antwort": "„Wiedergeburt“ – gemeint ist die Wiedergeburt antiker Kunst und Bildung."
+        },
+        {
+          "frage": "Warum gilt Florenz als Wiege der Renaissance?",
+          "antwort": "Reiche Familien wie die Medici förderten dort Künstler, Gelehrte und Bauten."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Frührenaissance in Florenz",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Vorläufer Giotto",
+                "text": "Schon um 1305 malte Giotto di Bondone in der Arenakapelle (Scrovegni-Kapelle) in Padua Figuren mit Körpergewicht und echten Gefühlen. Damit löste er sich von der flachen, starren Bildsprache des Mittelalters."
+              },
+              {
+                "ueberschrift": "Perspektive und Kuppel",
+                "text": "Im frühen 15. Jahrhundert begründete man in Florenz die Zentralperspektive, bei der alle Fluchtlinien in einem Punkt zusammenlaufen: Filippo Brunelleschi führte sie vor, Leon Battista Alberti beschrieb sie 1435. Brunelleschi entwarf auch die gewaltige Kuppel des Florentiner Doms. Masaccio malte mit der „Dreifaltigkeit“ in Santa Maria Novella eines der ersten Bilder in korrekter Zentralperspektive – er starb mit nur 26 Jahren."
+              },
+              {
+                "ueberschrift": "Bronze und Mäzene",
+                "text": "Lorenzo Ghiberti schuf vergoldete Bronzetüren für das Baptisterium; das östliche Türpaar soll Michelangelo „Paradiestür“ genannt haben. Donatellos bronzener David gilt als erste freistehende Aktfigur seit der Antike. Die Bankiersfamilie Medici förderte Künstler wie Botticelli, der in „Der Frühling“ (Primavera) Venus, die drei Grazien und Flora in einem Orangenhain zeigt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler gab um 1305 in der Arenakapelle in Padua seinen Figuren Körpergewicht und echte Gefühle?",
+              "antwort": "Giotto di Bondone",
+              "falsch": [
+                "Cimabue",
+                "Duccio di Buoninsegna",
+                "Simone Martini"
+              ],
+              "erklaerung": "Cimabue soll Giotto als Hirtenjungen beim Zeichnen von Schafen entdeckt haben – eine Legende."
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die in Florenz begründete Darstellungsweise, bei der alle Fluchtlinien in einem Punkt zusammenlaufen?",
+              "antwort": "Die Zentralperspektive",
+              "falsch": [
+                "Die Bedeutungsperspektive",
+                "Die Luftperspektive",
+                "Die Froschperspektive"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Wer entwarf die riesige Kuppel des Doms von Florenz?",
+              "antwort": "Filippo Brunelleschi",
+              "falsch": [
+                "Leon Battista Alberti",
+                "Michelozzo",
+                "Donato Bramante"
+              ],
+              "erklaerung": "Er baute die Kuppel ohne stützendes Lehrgerüst – mit einer doppelten Schale und Ziegeln im Fischgrätmuster."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher früh verstorbene Maler schuf die „Dreifaltigkeit“ in Santa Maria Novella?",
+              "antwort": "Masaccio",
+              "falsch": [
+                "Masolino",
+                "Fra Angelico",
+                "Paolo Uccello"
+              ],
+              "erklaerung": "Sein Spitzname bedeutet etwa „der plumpe Tommaso“."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Wessen bronzener David gilt als erste freistehende Aktfigur seit der Antike?",
+              "antwort": "Donatello",
+              "falsch": [
+                "Andrea del Verrocchio",
+                "Luca della Robbia",
+                "Jacopo della Quercia"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer schuf die vergoldete „Paradiestür“ des Florentiner Baptisteriums?",
+              "antwort": "Lorenzo Ghiberti",
+              "falsch": [
+                "Filippo Brunelleschi",
+                "Antonio del Pollaiuolo",
+                "Benvenuto Cellini"
+              ],
+              "erklaerung": "Er arbeitete insgesamt rund 50 Jahre an zwei Türpaaren für das Baptisterium."
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "Welche Bankiersfamilie förderte in Florenz Künstler wie Botticelli und Michelangelo?",
+              "antwort": "Die Medici",
+              "falsch": [
+                "Die Fugger",
+                "Die Sforza",
+                "Die Este"
+              ]
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches Botticelli-Gemälde zeigt Venus, die drei Grazien und Flora in einem Orangenhain?",
+              "antwort": "„Der Frühling“ (Primavera)",
+              "falsch": [
+                "„Die Geburt der Venus“",
+                "„Venus und Mars“",
+                "„Pallas und der Kentaur“"
+              ],
+              "erklaerung": "Rechts verfolgt der Windgott Zephyr die Nymphe Chloris, die sich in Flora verwandelt."
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Hochrenaissance",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Leonardo",
+                "text": "Leonardo da Vinci entwickelte das Sfumato: weiche, rauchig verschwimmende Übergänge ohne harte Umrisse. Sein Wandbild „Das letzte Abendmahl“ malte er im Speisesaal eines Klosters in Mailand. Weil er nicht in den nassen Putz, sondern auf die trockene Wand malte, begann es schon bald zu zerfallen."
+              },
+              {
+                "ueberschrift": "Michelangelo",
+                "text": "Die Marmor-Pietà im Petersdom gilt als das einzige Werk, das Michelangelo signierte – auf dem Band über Marias Brust. An der Decke der Sixtinischen Kapelle zeigt „Die Erschaffung Adams“, wie sich die Finger Gottes und Adams fast berühren. Jahrzehnte später malte er an die Altarwand „Das Jüngste Gericht“."
+              },
+              {
+                "ueberschrift": "Raffael und Tizian",
+                "text": "Raffael malte in den Stanzen des Vatikans „Die Schule von Athen“ mit Platon und Aristoteles in der Mitte. Seine „Sixtinische Madonna“ mit den zwei aufschauenden Engelchen am unteren Bildrand hängt in Dresden. In Venedig war Tizian der Meister der leuchtenden Farbe; berühmt ist seine „Venus von Urbino“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Leonardos Maltechnik mit weichen, rauchig verschwimmenden Übergängen?",
+              "antwort": "Sfumato",
+              "falsch": [
+                "Impasto",
+                "Grisaille",
+                "Pentimento"
+              ],
+              "erklaerung": "Italienisch „fumo“ heißt Rauch."
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt befindet sich Leonardos Wandbild „Das letzte Abendmahl“?",
+              "antwort": "Mailand",
+              "falsch": [
+                "Florenz",
+                "Rom",
+                "Venedig"
+              ],
+              "erklaerung": "Es schmückt den Speisesaal des Klosters Santa Maria delle Grazie."
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Fresko Raffaels in den Vatikanischen Stanzen zeigt Platon und Aristoteles im Zentrum?",
+              "antwort": "„Die Schule von Athen“",
+              "falsch": [
+                "„Die Disputa“",
+                "„Der Parnass“",
+                "„Die Befreiung Petri“"
+              ],
+              "erklaerung": "Platon soll die Gesichtszüge Leonardos tragen."
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Marmorskulptur im Petersdom gilt als das einzige von Michelangelo signierte Werk?",
+              "antwort": "Die Pietà",
+              "falsch": [
+                "Der Moses",
+                "Die Madonna von Brügge",
+                "Der Bacchus"
+              ],
+              "erklaerung": "Er soll die Signatur eingemeißelt haben, nachdem Besucher das Werk einem anderen zuschrieben."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Szene der Sixtinischen Decke zeigt, wie sich die Finger Gottes und Adams fast berühren?",
+              "antwort": "„Die Erschaffung Adams“",
+              "falsch": [
+                "„Die Erschaffung Evas“",
+                "„Der Sündenfall“",
+                "„Die Trennung von Licht und Finsternis“"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches riesige Fresko malte Michelangelo später an die Altarwand der Sixtinischen Kapelle?",
+              "antwort": "„Das Jüngste Gericht“",
+              "falsch": [
+                "„Die Sintflut“",
+                "„Die Bekehrung des Paulus“",
+                "„Die Kreuzigung Petri“"
+              ],
+              "erklaerung": "Die vielen nackten Figuren wurden nach seinem Tod teilweise übermalt."
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Raffael-Gemälde mit zwei aufschauenden Engelchen am unteren Rand hängt in Dresden?",
+              "antwort": "„Die Sixtinische Madonna“",
+              "falsch": [
+                "„Die Madonna im Grünen“",
+                "„Die Madonna della Sedia“",
+                "„Die Madonna Conestabile“"
+              ],
+              "erklaerung": "Der Name stammt von der Kirche San Sisto in Piacenza, für die Raffael es malte."
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher venezianische Meister der leuchtenden Farbe malte die „Venus von Urbino“?",
+              "antwort": "Tizian",
+              "falsch": [
+                "Giorgione",
+                "Tintoretto",
+                "Paolo Veronese"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Renaissance im Norden",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Flämische Ölmalerei",
+                "text": "In Flandern perfektionierte Jan van Eyck die Ölmalerei mit feinsten Details. Den Genter Altar, laut Inschrift von seinem Bruder Hubert begonnen, vollendete er 1432. In seiner „Arnolfini-Hochzeit“ spiegelt sich das Paar in einem gewölbten Spiegel an der Rückwand."
+              },
+              {
+                "ueberschrift": "Dürer und Grünewald",
+                "text": "Albrecht Dürer aus Nürnberg brachte die Renaissance nach Deutschland. Sein Kupferstich „Melencolia I“ (1514) steckt voller rätselhafter Symbole, etwa einem magischen Quadrat. In seinem Selbstbildnis von 1500 stellt er sich frontal und Christus-ähnlich dar. Matthias Grünewald malte den Isenheimer Altar mit einem drastisch leidenden Christus."
+              },
+              {
+                "ueberschrift": "Cranach und Holbein",
+                "text": "Lucas Cranach der Ältere führte in Wittenberg eine große Werkstatt und porträtierte seinen Freund Martin Luther immer wieder. Hans Holbein der Jüngere wurde Hofmaler Heinrichs VIII. von England. In seinem Bild „Die Gesandten“ versteckt sich ein verzerrter Totenschädel, der nur von der Seite richtig erscheint – eine Anamorphose."
+              },
+              {
+                "ueberschrift": "Bosch und Bruegel",
+                "text": "Hieronymus Bosch bevölkerte seinen „Garten der Lüste“ mit fantastischen Mischwesen. Pieter Bruegel der Ältere zeigte das Leben der Bauern, etwa in „Die Jäger im Schnee“."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher flämische Maler vollendete 1432 den Genter Altar?",
+              "antwort": "Jan van Eyck",
+              "falsch": [
+                "Rogier van der Weyden",
+                "Hans Memling",
+                "Robert Campin"
+              ],
+              "erklaerung": "Laut Inschrift auf dem Rahmen hatte sein Bruder Hubert das Werk begonnen."
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Bild Jan van Eycks zeigt ein Paar, das sich in einem gewölbten Spiegel an der Rückwand spiegelt?",
+              "antwort": "„Die Arnolfini-Hochzeit“",
+              "falsch": [
+                "„Die Madonna des Kanzlers Rolin“",
+                "„Der Geldwechsler und seine Frau“",
+                "„Der Mann mit dem roten Turban“"
+              ]
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Künstler schuf den rätselhaften Kupferstich „Melencolia I“?",
+              "antwort": "Albrecht Dürer",
+              "falsch": [
+                "Martin Schongauer",
+                "Hans Baldung Grien",
+                "Albrecht Altdorfer"
+              ],
+              "erklaerung": "Im magischen Quadrat steht in der unteren Zeile das Entstehungsjahr 1514."
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie stellt sich Dürer in seinem Selbstbildnis von 1500 dar?",
+              "antwort": "Frontal und Christus-ähnlich",
+              "falsch": [
+                "Im Profil als Ritter in Rüstung",
+                "Als Greis mit weißem Bart",
+                "Als Bettler am Straßenrand"
+              ]
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler mit großer Werkstatt in Wittenberg porträtierte Martin Luther immer wieder?",
+              "antwort": "Lucas Cranach der Ältere",
+              "falsch": [
+                "Hans Burgkmair der Ältere",
+                "Albrecht Altdorfer",
+                "Hans Baldung Grien"
+              ],
+              "erklaerung": "Cranach war auch Apotheker, Verleger und Bürgermeister von Wittenberg."
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Wer malte den Isenheimer Altar mit seinem drastisch leidenden Christus?",
+              "antwort": "Matthias Grünewald",
+              "falsch": [
+                "Martin Schongauer",
+                "Hans Holbein der Ältere",
+                "Hans Baldung Grien"
+              ],
+              "erklaerung": "Er entstand für das Spital der Antoniter, die Kranke mit dem qualvollen „Antoniusfeuer“ pflegten."
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "In welchem Gemälde von Hans Holbein dem Jüngeren versteckt sich ein verzerrter Totenschädel?",
+              "antwort": "„Die Gesandten“",
+              "falsch": [
+                "„Der Kaufmann Georg Gisze“",
+                "„Der tote Christus im Grab“",
+                "„Bildnis Heinrichs VIII.“"
+              ],
+              "erklaerung": "Der Schädel erinnert an den Tod – mitten zwischen Prunk und Wissenschaft."
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher flämische Maler zeigte das Bauernleben, etwa in „Die Jäger im Schnee“?",
+              "antwort": "Pieter Bruegel der Ältere",
+              "falsch": [
+                "David Teniers der Jüngere",
+                "Joachim Patinir",
+                "Quentin Massys"
+              ]
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Welcher niederländische Maler bevölkerte den „Garten der Lüste“ mit fantastischen Mischwesen?",
+              "antwort": "Hieronymus Bosch",
+              "falsch": [
+                "Joachim Patinir",
+                "Jan Gossaert",
+                "Rogier van der Weyden"
+              ],
+              "erklaerung": "Die Surrealisten sahen in Bosch später einen Vorläufer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Barock & Rokoko",
+      "haustyp": "studiohaus",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Woher stammt vermutlich der Name „Barock“?",
+          "antwort": "Vom portugiesischen „barroco“ – einer unregelmäßig geformten Perle."
+        },
+        {
+          "frage": "Was sollte Barockkunst bei den Menschen bewirken?",
+          "antwort": "Sie sollte überwältigen und begeistern – im Dienst von Kirche und Fürsten."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Italien & Spanien",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Caravaggio und seine Folgen",
+                "text": "Um 1600 revolutionierte Caravaggio in Rom die Malerei: Seine Figuren treten aus fast schwarzem Grund ins grelle Licht – man nennt das Tenebrismus. Heilige malte er nach Modellen von der Straße, mit schmutzigen Füßen. Artemisia Gentileschi malte in seiner Nachfolge „Judith enthauptet Holofernes“ und wurde 1616 als erste Frau in die Florentiner Kunstakademie aufgenommen."
+              },
+              {
+                "ueberschrift": "Bernini und Borromini",
+                "text": "Gian Lorenzo Bernini gestaltete den Petersplatz mit seinen weit ausgreifenden Kolonnaden. Seine Skulpturengruppe „Die Verzückung der heiligen Teresa“ zeigt einen Engel, der mit einem goldenen Pfeil auf das Herz der Heiligen zielt. Sein Rivale Francesco Borromini baute Kirchen mit geschwungenen Fassaden wie San Carlo alle Quattro Fontane."
+              },
+              {
+                "ueberschrift": "Spanien und Augentäuschung",
+                "text": "Diego Velázquez malte in „Las Meninas“ die kleine Infantin Margarita mit ihren Hofdamen – und sich selbst an der Staffelei. Barocke Künstler liebten das Trompe-l'œil („Augentäuschung“): Malerei, die räumliche Wirklichkeit vortäuscht. Andrea Pozzo malte in der römischen Kirche Sant'Ignazio sogar eine flache Scheinkuppel."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler schockierte um 1600 in Rom mit grellem Licht und Heiligen mit schmutzigen Füßen?",
+              "antwort": "Caravaggio",
+              "falsch": [
+                "Annibale Carracci",
+                "Guido Reni",
+                "Guercino"
+              ],
+              "erklaerung": "Caravaggio lebte so wild, wie er malte: Nach einem Totschlag musste er aus Rom fliehen."
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man die Malweise, bei der Figuren aus fast schwarzem Grund ins grelle Licht treten?",
+              "antwort": "Der Tenebrismus",
+              "falsch": [
+                "Das Sfumato",
+                "Die Grisaille",
+                "Das Impasto"
+              ],
+              "erklaerung": "Von italienisch „tenebroso“ – düster, finster."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche Malerin wurde 1616 als erste Frau in die Florentiner Kunstakademie aufgenommen?",
+              "antwort": "Artemisia Gentileschi",
+              "falsch": [
+                "Sofonisba Anguissola",
+                "Lavinia Fontana",
+                "Elisabetta Sirani"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Künstler gestaltete den Petersplatz mit seinen weit ausgreifenden Kolonnaden?",
+              "antwort": "Gian Lorenzo Bernini",
+              "falsch": [
+                "Carlo Maderno",
+                "Pietro da Cortona",
+                "Carlo Rainaldi"
+              ],
+              "erklaerung": "Die Kolonnaden sollen wie zwei Arme wirken, die die Gläubigen umfangen."
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Welche Skulptur Berninis zeigt einen Engel, der mit einem goldenen Pfeil auf das Herz einer Heiligen zielt?",
+              "antwort": "„Die Verzückung der heiligen Teresa“",
+              "falsch": [
+                "„Apollo und Daphne“",
+                "„Der Raub der Proserpina“",
+                "„Die selige Ludovica Albertoni“"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Rivale Berninis baute die Kirche San Carlo alle Quattro Fontane mit ihrer geschwungenen Fassade?",
+              "antwort": "Francesco Borromini",
+              "falsch": [
+                "Carlo Maderno",
+                "Pietro da Cortona",
+                "Guarino Guarini"
+              ]
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Gemälde von Velázquez zeigt die kleine Infantin mit Hofdamen und den Maler selbst an der Staffelei?",
+              "antwort": "„Las Meninas“",
+              "falsch": [
+                "„Die Übergabe von Breda“",
+                "„Die Spinnerinnen“",
+                "„Die Venus vor dem Spiegel“"
+              ],
+              "erklaerung": "Im Spiegel an der Rückwand erscheinen König und Königin – stehen sie dort, wo wir stehen?"
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Was ist ein Trompe-l'œil?",
+              "antwort": "Malerei, die räumliche Wirklichkeit vortäuscht",
+              "falsch": [
+                "Malerei aus vielen kleinen Farbpunkten",
+                "Malerei auf frischem, feuchtem Kalkputz",
+                "Malerei mit heiß aufgetragenen Wachsfarben"
+              ],
+              "erklaerung": "Andrea Pozzo malte in Sant'Ignazio in Rom eine Kuppel auf eine flache Leinwand."
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Flandern & Holland",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Rubens und van Dyck",
+                "text": "Peter Paul Rubens führte in Antwerpen eine riesige Werkstatt und malte Bilder voller Bewegung, Farbe und üppiger Körper. Sein begabtester Mitarbeiter Anthonis van Dyck wurde Hofmaler Karls I. von England."
+              },
+              {
+                "ueberschrift": "Rembrandt und Hals",
+                "text": "Rembrandts „Nachtwache“ zeigt eine Amsterdamer Bürgerwehr im Aufbruch; ihren Namen bekam sie erst später, weil der Firnis stark nachgedunkelt war. Frans Hals aus Haarlem malte mit schnellen, lockeren Pinselstrichen lachende, lebendige Porträts."
+              },
+              {
+                "ueberschrift": "Vermeer",
+                "text": "Johannes Vermeer stammte aus Delft, das er in seiner „Ansicht von Delft“ festhielt. Ruhige Innenräume mit Licht vom Fenster sind sein Thema, etwa „Das Milchmädchen“, in dem eine Magd Milch aus einem Krug gießt."
+              },
+              {
+                "ueberschrift": "Bilder für Bürger",
+                "text": "Im reformierten Holland kauften Bürger statt der Kirche die Bilder. Beliebt war Genremalerei mit Alltagsszenen, etwa die turbulenten Stuben von Jan Steen, und Vanitas-Stillleben, die mit Totenschädeln und verlöschenden Kerzen an die Vergänglichkeit erinnern."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler führte in Antwerpen eine riesige Werkstatt und malte bewegte Bilder voller üppiger Körper?",
+              "antwort": "Peter Paul Rubens",
+              "falsch": [
+                "Jacob Jordaens",
+                "Frans Snyders",
+                "David Teniers der Jüngere"
+              ],
+              "erklaerung": "Rubens war nebenbei Diplomat und verhandelte für Spanien mit England."
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Mitarbeiter von Rubens wurde Hofmaler Karls I. von England?",
+              "antwort": "Anthonis van Dyck",
+              "falsch": [
+                "Jacob Jordaens",
+                "Peter Lely",
+                "Godfrey Kneller"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Rembrandts großes Gruppenbild einer Amsterdamer Bürgerwehr?",
+              "antwort": "„Die Nachtwache“",
+              "falsch": [
+                "„Die Anatomie des Dr. Tulp“",
+                "„Die Staalmeesters“",
+                "„Die Judenbraut“"
+              ],
+              "erklaerung": "Eine Nachtszene ist es nicht – erst der stark nachgedunkelte Firnis ließ das Bild so düster wirken."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Haarlemer Maler wurde für schnelle, lockere Pinselstriche und lachende Porträts berühmt?",
+              "antwort": "Frans Hals",
+              "falsch": [
+                "Jacob van Ruisdael",
+                "Pieter de Hooch",
+                "Gerard ter Borch"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Aus welcher Stadt stammte Johannes Vermeer?",
+              "antwort": "Delft",
+              "falsch": [
+                "Haarlem",
+                "Leiden",
+                "Utrecht"
+              ],
+              "erklaerung": "Von ihm sind nur rund 35 Gemälde erhalten."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Vermeer-Bild zeigt eine Magd, die in einer Küche Milch aus einem Krug gießt?",
+              "antwort": "„Das Milchmädchen“",
+              "falsch": [
+                "„Die Briefleserin am offenen Fenster“",
+                "„Die Spitzenklöpplerin“",
+                "„Die Malkunst“"
+              ]
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man Bilder mit Alltagsszenen, etwa aus Stuben und Wirtshäusern?",
+              "antwort": "Genremalerei",
+              "falsch": [
+                "Historienmalerei",
+                "Vedutenmalerei",
+                "Landschaftsmalerei"
+              ],
+              "erklaerung": "Bei Jan Steen geht es oft so chaotisch zu, dass „ein Jan-Steen-Haushalt“ in den Niederlanden sprichwörtlich wurde."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißen Stillleben, die mit Totenschädeln und verlöschenden Kerzen an die Vergänglichkeit erinnern?",
+              "antwort": "Vanitas-Stillleben",
+              "falsch": [
+                "Prunkstillleben",
+                "Jagdstillleben",
+                "Küchenstillleben"
+              ],
+              "erklaerung": "Lateinisch „vanitas“ bedeutet Nichtigkeit, Eitelkeit."
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Schlösser, Kirchen, Rokoko",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Versailles",
+                "text": "Ludwig XIV. ließ das Jagdschloss Versailles ab 1661 zur prunkvollen Residenz ausbauen – Vorbild für Schlösser in ganz Europa. Im Spiegelsaal wurde 1871 das Deutsche Kaiserreich ausgerufen."
+              },
+              {
+                "ueberschrift": "Barock in Deutschland",
+                "text": "Balthasar Neumann plante die Würzburger Residenz und die Wallfahrtskirche Vierzehnheiligen. Das riesige Deckenfresko über dem Treppenhaus der Residenz malte der Venezianer Giovanni Battista Tiepolo. In Dresden schuf Matthäus Daniel Pöppelmann für August den Starken den Zwinger."
+              },
+              {
+                "ueberschrift": "Rokoko",
+                "text": "Das Rokoko ist nach der Rocaille benannt, einem muschelartigen, oft asymmetrischen Ornament. Ein Meisterwerk ist die Wieskirche im bayerischen Pfaffenwinkel, erbaut von Dominikus Zimmermann und heute UNESCO-Welterbe."
+              },
+              {
+                "ueberschrift": "Galante Feste",
+                "text": "In Frankreich malte Antoine Watteau verträumte Liebesfeste im Freien, die „Fêtes galantes“, etwa „Die Einschiffung nach Kythera“. Jean-Honoré Fragonard zeigt in „Die Schaukel“ eine junge Frau, die übermütig ihren Schuh durch die Luft fliegen lässt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Welches Schloss ließ Ludwig XIV. ab 1661 zur prunkvollen Residenz ausbauen?",
+              "antwort": "Schloss Versailles",
+              "falsch": [
+                "Schloss Fontainebleau",
+                "Schloss Chambord",
+                "Schloss Vaux-le-Vicomte"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "In welchem Saal von Versailles wurde 1871 das Deutsche Kaiserreich ausgerufen?",
+              "antwort": "Im Spiegelsaal",
+              "falsch": [
+                "Im Herkulessalon",
+                "Im Kriegssalon",
+                "In der Schlosskapelle"
+              ],
+              "erklaerung": "1919 wurde im selben Saal der Versailler Vertrag unterzeichnet."
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Wer malte das riesige Deckenfresko über dem Treppenhaus der Würzburger Residenz?",
+              "antwort": "Giovanni Battista Tiepolo",
+              "falsch": [
+                "Cosmas Damian Asam",
+                "Johann Baptist Zimmermann",
+                "Andrea Pozzo"
+              ],
+              "erklaerung": "Das Fresko zeigt die vier damals bekannten Erdteile."
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Baumeister plante die Würzburger Residenz und die Wallfahrtskirche Vierzehnheiligen?",
+              "antwort": "Balthasar Neumann",
+              "falsch": [
+                "Johann Dientzenhofer",
+                "Johann Michael Fischer",
+                "François de Cuvilliés"
+              ],
+              "erklaerung": "Sein Porträt zierte den letzten 50-D-Mark-Schein."
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Baumeister schuf für August den Starken den Dresdner Zwinger?",
+              "antwort": "Matthäus Daniel Pöppelmann",
+              "falsch": [
+                "George Bähr",
+                "Andreas Schlüter",
+                "Johann Conrad Schlaun"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Nach welcher Schmuckform ist das Rokoko benannt?",
+              "antwort": "Nach der Rocaille, einem Muschelornament",
+              "falsch": [
+                "Nach der Volute, einem Schneckenornament",
+                "Nach der Palmette, einem Fächerblattornament",
+                "Nach dem Mäander, einem Bandornament"
+              ]
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche Wallfahrtskirche im bayerischen Pfaffenwinkel gilt als Meisterwerk des Rokoko?",
+              "antwort": "Die Wieskirche",
+              "falsch": [
+                "Die Basilika Vierzehnheiligen",
+                "Die Wallfahrtskirche Birnau",
+                "Die Basilika Ottobeuren"
+              ],
+              "erklaerung": "Erbaut hat sie Dominikus Zimmermann, die Fresken malte sein Bruder Johann Baptist."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler begründete mit „Die Einschiffung nach Kythera“ die Fête galante?",
+              "antwort": "Antoine Watteau",
+              "falsch": [
+                "François Boucher",
+                "Nicolas Lancret",
+                "Jean-Baptiste Pater"
+              ]
+            },
+            {
+              "id": "g3r3k9",
+              "typ": "karteikarte",
+              "frage": "Wer malte „Die Schaukel“, auf der eine junge Frau ihren Schuh durch die Luft fliegen lässt?",
+              "antwort": "Jean-Honoré Fragonard",
+              "falsch": [
+                "François Boucher",
+                "Jean-Baptiste Greuze",
+                "Jean-Siméon Chardin"
+              ],
+              "erklaerung": "Im Gebüsch versteckt sich ein Verehrer, der einen pikanten Blick unter ihren Rock erhascht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Klassizismus & Romantik",
+      "haustyp": "bibliothek",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Wogegen wandte sich der Klassizismus?",
+          "antwort": "Gegen den verspielten Prunk von Barock und Rokoko – Vorbild war die klare Antike."
+        },
+        {
+          "frage": "Was stellte die Romantik in den Mittelpunkt?",
+          "antwort": "Gefühl, Natur, Sehnsucht und das Geheimnisvolle statt kühler Vernunft."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Klassizismus",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Zurück zur Antike",
+                "text": "Ab etwa 1760 wandte sich der Klassizismus gegen den Schwung von Barock und Rokoko. Johann Joachim Winckelmann pries an der griechischen Kunst ihre „edle Einfalt und stille Größe“. In Frankreich malte Jacques-Louis David den „Schwur der Horatier“: Drei Brüder schwören ihrem Vater auf die Schwerter, für Rom zu kämpfen."
+              },
+              {
+                "ueberschrift": "Malerei der Revolution",
+                "text": "David malte auch den ermordeten Revolutionär Jean-Paul Marat in seiner Badewanne. Sein Schüler Jean-Auguste-Dominique Ingres verlängerte in der „Großen Odaliske“ den Rücken der Figur deutlich – zugunsten der eleganten Linie."
+              },
+              {
+                "ueberschrift": "Bildhauer und Tore",
+                "text": "Der Italiener Antonio Canova schuf die liegende Marmorfigur der Paolina Borghese als Venus. In Berlin entwarf Johann Gottfried Schadow die Quadriga auf dem Brandenburger Tor. Das Tor selbst baute Carl Gotthard Langhans nach dem Vorbild der Propyläen, des Torbaus der Athener Akropolis."
+              },
+              {
+                "ueberschrift": "Klassizistische Baukunst",
+                "text": "Karl Friedrich Schinkel prägte Berlin mit dem Alten Museum und dem Schauspielhaus am Gendarmenmarkt. In München baute Leo von Klenze die Glyptothek, bei Regensburg die Ruhmeshalle Walhalla."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher deutsche Gelehrte pries an der griechischen Kunst ihre „edle Einfalt und stille Größe“?",
+              "antwort": "Johann Joachim Winckelmann",
+              "falsch": [
+                "Gotthold Ephraim Lessing",
+                "Johann Gottfried Herder",
+                "Friedrich Schiller"
+              ],
+              "erklaerung": "Winckelmann gilt als Begründer der Kunstgeschichte und der klassischen Archäologie."
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Gemälde von Jacques-Louis David zeigt drei Brüder, die ihrem Vater auf die Schwerter einen Eid leisten?",
+              "antwort": "„Der Schwur der Horatier“",
+              "falsch": [
+                "„Die Sabinerinnen“",
+                "„Der Tod des Sokrates“",
+                "„Leonidas bei den Thermopylen“"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Revolutionär liegt auf einem berühmten Gemälde Davids ermordet in der Badewanne?",
+              "antwort": "Jean-Paul Marat",
+              "falsch": [
+                "Maximilien de Robespierre",
+                "Georges Danton",
+                "Camille Desmoulins"
+              ],
+              "erklaerung": "Erstochen hat ihn 1793 Charlotte Corday."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Schüler Davids malte die „Große Odaliske“ mit einem auffällig verlängerten Rücken?",
+              "antwort": "Jean-Auguste-Dominique Ingres",
+              "falsch": [
+                "Théodore Géricault",
+                "Antoine-Jean Gros",
+                "François Gérard"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Welcher italienische Bildhauer schuf die liegende Marmorfigur der Paolina Borghese als Venus?",
+              "antwort": "Antonio Canova",
+              "falsch": [
+                "Bertel Thorvaldsen",
+                "Jean-Antoine Houdon",
+                "Christian Daniel Rauch"
+              ],
+              "erklaerung": "Paolina war eine Schwester Napoleons."
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Berliner Bildhauer entwarf die Quadriga auf dem Brandenburger Tor?",
+              "antwort": "Johann Gottfried Schadow",
+              "falsch": [
+                "Reinhold Begas",
+                "Christian Friedrich Tieck",
+                "Andreas Schlüter"
+              ],
+              "erklaerung": "Napoleon ließ die Quadriga 1806 nach Paris bringen; 1814 kehrte sie zurück."
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher antike Bau war das Vorbild für das Brandenburger Tor?",
+              "antwort": "Die Propyläen der Akropolis",
+              "falsch": [
+                "Der Titusbogen in Rom",
+                "Das Löwentor von Mykene",
+                "Das Ischtar-Tor von Babylon"
+              ]
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Architekt prägte Berlin mit dem Alten Museum und dem Schauspielhaus am Gendarmenmarkt?",
+              "antwort": "Karl Friedrich Schinkel",
+              "falsch": [
+                "Carl Gotthard Langhans",
+                "Gottfried Semper",
+                "Friedrich Weinbrenner"
+              ],
+              "erklaerung": "Schinkel entwarf auch Bühnenbilder, etwa für Mozarts „Zauberflöte“."
+            },
+            {
+              "id": "g4r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Architekt baute in München die Glyptothek und bei Regensburg die Walhalla?",
+              "antwort": "Leo von Klenze",
+              "falsch": [
+                "Friedrich von Gärtner",
+                "Gottfried Semper",
+                "Friedrich Weinbrenner"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Romantik in Deutschland",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Caspar David Friedrich",
+                "text": "Der wichtigste Maler der deutschen Romantik wurde 1774 in Greifswald geboren, lebte und malte aber ab 1798 bis zu seinem Tod in Dresden. Im „Wanderer über dem Nebelmeer“ blickt ein Mann von einem Felsen auf Nebelschwaden. Solche Rückenfiguren laden den Betrachter ein, mit ihren Augen in die Landschaft zu schauen."
+              },
+              {
+                "ueberschrift": "Eis und Kreide",
+                "text": "„Das Eismeer“ zeigt ein Schiffswrack, fast verschluckt von aufgetürmten Eisschollen. Um 1818, im Jahr seiner Hochzeit, malte Friedrich die Kreidefelsen auf Rügen."
+              },
+              {
+                "ueberschrift": "Runge und die Nazarener",
+                "text": "Der in Hamburg tätige Philipp Otto Runge entwarf den symbolischen Bilderzyklus „Die Tageszeiten“. Ab 1810 lebten junge deutsche Maler um Friedrich Overbeck in Rom in einem leerstehenden Kloster; man nannte sie spöttisch „Nazarener“. Sie wollten die Kunst durch Frömmigkeit und das Vorbild alter Meister erneuern."
+              },
+              {
+                "ueberschrift": "Biedermeier",
+                "text": "Im Biedermeier (etwa 1815–1848) zogen sich viele Bürger ins Private und Gemütliche zurück. Carl Spitzweg malte humorvolle Bilder von Sonderlingen, etwa „Der arme Poet“ im Dachstübchen oder „Der Bücherwurm“ auf der Bibliotheksleiter."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Welches Gemälde von Caspar David Friedrich zeigt einen Mann auf einem Felsen über Nebelschwaden?",
+              "antwort": "„Der Wanderer über dem Nebelmeer“",
+              "falsch": [
+                "„Der Mönch am Meer“",
+                "„Zwei Männer in Betrachtung des Mondes“",
+                "„Frau vor der untergehenden Sonne“"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man Figuren, die dem Betrachter wie beim „Wanderer“ den Rücken zukehren?",
+              "antwort": "Rückenfiguren",
+              "falsch": [
+                "Stifterfiguren",
+                "Assistenzfiguren",
+                "Halbfiguren"
+              ],
+              "erklaerung": "Wir sehen nicht ihr Gesicht, sondern das, was sie sehen."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt lebte und malte Caspar David Friedrich ab 1798 bis zu seinem Tod?",
+              "antwort": "Dresden",
+              "falsch": [
+                "Greifswald",
+                "Weimar",
+                "Berlin"
+              ],
+              "erklaerung": "Geboren wurde er 1774 in Greifswald an der Ostsee."
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Was zeigt Friedrichs Gemälde „Das Eismeer“?",
+              "antwort": "Ein Schiffswrack zwischen Eisschollen",
+              "falsch": [
+                "Einen Walfänger im Nordlicht",
+                "Einen Leuchtturm im Schneesturm",
+                "Eine Eisbärin auf einer Scholle"
+              ],
+              "erklaerung": "Das Bild fand zu Friedrichs Lebzeiten keinen Käufer."
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Welches Küstenmotiv auf Rügen malte Friedrich um 1818?",
+              "antwort": "Die Kreidefelsen",
+              "falsch": [
+                "Die Basaltsäulen",
+                "Die Sandsteintürme",
+                "Die Granitklippen"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher in Hamburg tätige Maler der Romantik entwarf den Zyklus „Die Tageszeiten“?",
+              "antwort": "Philipp Otto Runge",
+              "falsch": [
+                "Georg Friedrich Kersting",
+                "Johan Christian Dahl",
+                "Carl Blechen"
+              ],
+              "erklaerung": "Runge starb schon mit 33 Jahren an Tuberkulose."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie nannte man die deutschen Maler, die ab 1810 in Rom in einem Kloster lebten und an alte Meister anknüpften?",
+              "antwort": "Die Nazarener",
+              "falsch": [
+                "Die Präraffaeliten",
+                "Die Münchner Schule",
+                "Die Düsseldorfer Malerschule"
+              ],
+              "erklaerung": "Der Spottname soll auf ihre langen, gescheitelten Haare „wie Jesus von Nazaret“ angespielt haben."
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler zeigte im „Armen Poeten“ und im „Bücherwurm“ liebenswerte Sonderlinge?",
+              "antwort": "Carl Spitzweg",
+              "falsch": [
+                "Moritz von Schwind",
+                "Ludwig Richter",
+                "Ferdinand Georg Waldmüller"
+              ],
+              "erklaerung": "Spitzweg war gelernter Apotheker und brachte sich das Malen selbst bei."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Romantik in Europa",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Frankreich",
+                "text": "Théodore Géricault malte im „Floß der Medusa“ die verzweifelten Überlebenden eines echten Schiffbruchs von 1816. Eugène Delacroix feierte in „Die Freiheit führt das Volk“ die Julirevolution von 1830: Eine Frau mit der Trikolore stürmt über eine Barrikade."
+              },
+              {
+                "ueberschrift": "Goya",
+                "text": "Francisco de Goya zeigt in „Der 3. Mai 1808“ die Erschießung spanischer Aufständischer durch französische Soldaten. Im Alter bemalte er die Wände seines Landhauses mit düsteren Szenen wie „Saturn verschlingt seinen Sohn“ – den „Schwarzen Gemälden“."
+              },
+              {
+                "ueberschrift": "England",
+                "text": "William Turner löste Stürme, Nebel und Dampf in Licht und Farbe auf, etwa in „Regen, Dampf und Geschwindigkeit“. John Constable malte dagegen genau beobachtete ländliche Szenen wie „Der Heuwagen“. 1848 gründeten Dante Gabriel Rossetti, John Everett Millais und William Holman Hunt die Präraffaeliten, die die Maler vor Raffael zum Vorbild nahmen."
+              },
+              {
+                "ueberschrift": "Das Erhabene",
+                "text": "Ein Schlüsselbegriff der Romantik ist das Erhabene: die Mischung aus Schrecken und Ehrfurcht angesichts übermächtiger Natur – Stürme, Gebirge, Abgründe. Turners Seestürme und Friedrichs „Eismeer“ führen es eindrucksvoll vor."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Welches Gemälde von Théodore Géricault zeigt die Überlebenden eines Schiffbruchs von 1816?",
+              "antwort": "„Das Floß der Medusa“",
+              "falsch": [
+                "„Die Dante-Barke“",
+                "„Das Massaker von Chios“",
+                "„Der Tod des Sardanapal“"
+              ],
+              "erklaerung": "Für das Bild studierte Géricault sogar Leichenteile in Krankenhäusern."
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Gemälde von Delacroix zeigt eine Frau mit der Trikolore auf einer Barrikade von 1830?",
+              "antwort": "„Die Freiheit führt das Volk“",
+              "falsch": [
+                "„Das Massaker von Chios“",
+                "„Der Tod des Sardanapal“",
+                "„Die Frauen von Algier“"
+              ],
+              "erklaerung": "Die Freiheit trägt eine phrygische Mütze – wie Marianne, die Symbolfigur Frankreichs."
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher spanische Maler zeigt in „Der 3. Mai 1808“ die Erschießung von Aufständischen?",
+              "antwort": "Francisco de Goya",
+              "falsch": [
+                "Diego Velázquez",
+                "Bartolomé Esteban Murillo",
+                "Francisco de Zurbarán"
+              ]
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißen Goyas düstere Wandbilder aus seinem Landhaus, etwa „Saturn verschlingt seinen Sohn“?",
+              "antwort": "Die „Schwarzen Gemälde“",
+              "falsch": [
+                "Die „Desastres de la Guerra“",
+                "Die „Caprichos“",
+                "Die „Tauromaquia“"
+              ],
+              "erklaerung": "Später wurden sie von den Wänden abgenommen und auf Leinwand übertragen."
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher englische Maler löste Stürme und Dampf in Licht auf, etwa in „Regen, Dampf und Geschwindigkeit“?",
+              "antwort": "William Turner",
+              "falsch": [
+                "Thomas Gainsborough",
+                "John Martin",
+                "Samuel Palmer"
+              ],
+              "erklaerung": "Nach ihm ist ein berühmter britischer Kunstpreis benannt: der Turner Prize."
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Welcher englische Landschaftsmaler malte „Der Heuwagen“?",
+              "antwort": "John Constable",
+              "falsch": [
+                "Thomas Gainsborough",
+                "Joseph Wright of Derby",
+                "John Crome"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Mischung aus Schrecken und Ehrfurcht vor übermächtiger Natur, ein Schlüsselbegriff der Romantik?",
+              "antwort": "Das Erhabene",
+              "falsch": [
+                "Das Pittoreske",
+                "Das Idyllische",
+                "Das Groteske"
+              ]
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie nannte sich die 1848 gegründete englische Künstlergruppe um Rossetti und Millais?",
+              "antwort": "Die Präraffaeliten",
+              "falsch": [
+                "Die Nazarener",
+                "Die Newlyn School",
+                "Die Camden Town Group"
+              ],
+              "erklaerung": "Ein berühmtes Bild der Gruppe ist Millais' „Ophelia“, die singend im Bach treibt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Impressionismus",
+      "haustyp": "gewaechshaus",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Was wollten die Impressionisten einfangen?",
+          "antwort": "Den flüchtigen Augenblick: Licht, Farbe und Stimmung."
+        },
+        {
+          "frage": "Warum wirken impressionistische Bilder aus der Nähe so unfertig?",
+          "antwort": "Sie bestehen aus schnellen, sichtbaren Pinselstrichen, die sich erst mit Abstand zum Bild fügen."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Aufbruch in Paris",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Skandale um den Salon",
+                "text": "Der offizielle Pariser Salon bestimmte, was als gute Kunst galt. Gustave Courbet, Wegbereiter des Realismus, malte einfache Leute in riesigen Formaten, etwa „Ein Begräbnis in Ornans“. 1863 ließ Kaiser Napoleon III. die abgelehnten Werke im „Salon des Refusés“ zeigen, dem Salon der Zurückgewiesenen – dort sorgte Édouard Manets „Frühstück im Grünen“ für einen Skandal."
+              },
+              {
+                "ueberschrift": "Olympia",
+                "text": "Noch mehr Empörung erregte Manets „Olympia“, ausgestellt 1865: eine nackte Kurtisane, die den Betrachter selbstbewusst anblickt – keine Göttin, sondern eine Frau aus dem Paris der Gegenwart. Als Vorbild diente Tizians „Venus von Urbino“."
+              },
+              {
+                "ueberschrift": "Die erste Ausstellung",
+                "text": "1874 stellte eine Gruppe junger Maler unabhängig vom Salon aus – im ehemaligen Atelier des Fotografen Nadar. Monets Bild „Impression, Sonnenaufgang“ brachte den Kritiker Louis Leroy auf den spöttischen Namen „Impressionisten“. Weil es Ölfarbe nun in Tuben gab, konnten die Maler bequem im Freien arbeiten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler sorgte 1863 mit „Das Frühstück im Grünen“ für einen Skandal?",
+              "antwort": "Édouard Manet",
+              "falsch": [
+                "Claude Monet",
+                "Edgar Degas",
+                "Gustave Caillebotte"
+              ],
+              "erklaerung": "Empörend war die nackte Frau zwischen zwei angezogenen Männern der Gegenwart."
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die Ausstellung von 1863 für die Werke, die der offizielle Salon abgelehnt hatte?",
+              "antwort": "Salon des Refusés",
+              "falsch": [
+                "Salon d'Automne",
+                "Salon des Indépendants",
+                "Salon de la Rose-Croix"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Welches Manet-Gemälde zeigt eine nackte Kurtisane, die den Betrachter selbstbewusst anblickt?",
+              "antwort": "„Olympia“",
+              "falsch": [
+                "„Der Pfeifer“",
+                "„Die Bar in den Folies-Bergère“",
+                "„Der Balkon“"
+              ],
+              "erklaerung": "Als Vorbild diente Tizians „Venus von Urbino“."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Wegbereiter des Realismus malte „Ein Begräbnis in Ornans“?",
+              "antwort": "Gustave Courbet",
+              "falsch": [
+                "Jean-François Millet",
+                "Honoré Daumier",
+                "Camille Corot"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Bild von Claude Monet gab dem Impressionismus seinen Namen?",
+              "antwort": "„Impression, Sonnenaufgang“",
+              "falsch": [
+                "„Mohnfeld bei Argenteuil“",
+                "„Die Elster“",
+                "„Frauen im Garten“"
+              ],
+              "erklaerung": "Es zeigt den Hafen von Le Havre im Morgendunst."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Wo fand 1874 die erste Ausstellung der Impressionisten statt?",
+              "antwort": "Im Atelier des Fotografen Nadar",
+              "falsch": [
+                "In der Galerie von Paul Durand-Ruel",
+                "Im Atelier von Frédéric Bazille",
+                "In der Wohnung von Émile Zola"
+              ]
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Kritiker verspottete die Gruppe 1874 als „Impressionisten“?",
+              "antwort": "Louis Leroy",
+              "falsch": [
+                "Émile Zola",
+                "Charles Baudelaire",
+                "Théophile Gautier"
+              ],
+              "erklaerung": "Sein Spott wurde zum stolzen Namen einer ganzen Epoche."
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Neuerung erleichterte den Impressionisten das Malen im Freien?",
+              "antwort": "Ölfarbe in Tuben",
+              "falsch": [
+                "Acrylfarbe in Dosen",
+                "Der Fotoapparat mit Rollfilm",
+                "Die elektrische Atelierlampe"
+              ],
+              "erklaerung": "Renoir soll gesagt haben: Ohne Farben in Tuben gäbe es keinen Impressionismus."
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Die Impressionisten",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Monet",
+                "text": "Claude Monet malte dasselbe Motiv in Serien bei wechselndem Licht – über 30 Mal etwa die Fassade der Kathedrale von Rouen. Ab 1883 lebte er in Giverny, wo er einen Garten mit Seerosenteich und japanischer Brücke anlegte, der ihn bis zu seinem Tod 1926 beschäftigte."
+              },
+              {
+                "ueberschrift": "Renoir und Degas",
+                "text": "Pierre-Auguste Renoir malte im „Bal du moulin de la Galette“ ein fröhliches Tanzfest unter Bäumen auf dem Montmartre. Edgar Degas, der das Etikett „Impressionist“ nicht mochte, malte vor allem Balletttänzerinnen. Seine Wachsfigur „Die kleine vierzehnjährige Tänzerin“ trug ein echtes Tüllröckchen und schockierte 1881 das Publikum."
+              },
+              {
+                "ueberschrift": "Frauen und Treue zur Gruppe",
+                "text": "Berthe Morisot, die Schwägerin Édouard Manets, stellte bei fast allen Impressionisten-Ausstellungen aus. Die Amerikanerin Mary Cassatt malte vor allem Mütter mit Kindern. Camille Pissarro war als Einziger bei allen acht Gruppenausstellungen von 1874 bis 1886 dabei."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "In welchem Ort lebte Monet ab 1883 und legte dort einen Garten mit Seerosenteich und japanischer Brücke an?",
+              "antwort": "In Giverny",
+              "falsch": [
+                "In Argenteuil",
+                "In Étretat",
+                "In Barbizon"
+              ],
+              "erklaerung": "Die Seerosen malte er in rund 250 Bildern."
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Bauwerk malte Monet über 30 Mal bei wechselndem Licht?",
+              "antwort": "Die Kathedrale von Rouen",
+              "falsch": [
+                "Die Kathedrale Notre-Dame de Paris",
+                "Die Kathedrale von Amiens",
+                "Die Abtei Mont-Saint-Michel"
+              ]
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Renoir-Gemälde zeigt ein fröhliches Tanzfest unter Bäumen auf dem Montmartre?",
+              "antwort": "„Bal du moulin de la Galette“",
+              "falsch": [
+                "„Das Frühstück der Ruderer“",
+                "„Die Loge“",
+                "„Die Regenschirme“"
+              ]
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Welches Motiv malte Edgar Degas besonders häufig?",
+              "antwort": "Balletttänzerinnen",
+              "falsch": [
+                "Seerosenteiche",
+                "Segelregatten",
+                "Pariser Bahnhöfe"
+              ],
+              "erklaerung": "Degas nannte sich lieber „Realist“ oder „Unabhängiger“ als „Impressionist“."
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Figur von Degas trug ein echtes Tüllröckchen und schockierte 1881 das Publikum?",
+              "antwort": "„Die kleine vierzehnjährige Tänzerin“",
+              "falsch": [
+                "„Die große Arabeske“",
+                "„Die Badende im Zuber“",
+                "„Die Tänzerin mit dem Tamburin“"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Malerin war Manets Schwägerin und stellte bei fast allen Impressionisten-Ausstellungen aus?",
+              "antwort": "Berthe Morisot",
+              "falsch": [
+                "Eva Gonzalès",
+                "Marie Bracquemond",
+                "Suzanne Valadon"
+              ],
+              "erklaerung": "Sie heiratete Manets Bruder Eugène."
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche Amerikanerin stellte mit den Impressionisten aus und malte vor allem Mütter mit Kindern?",
+              "antwort": "Mary Cassatt",
+              "falsch": [
+                "Cecilia Beaux",
+                "Lilla Cabot Perry",
+                "Georgia O'Keeffe"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler war als Einziger bei allen acht Impressionisten-Ausstellungen dabei?",
+              "antwort": "Camille Pissarro",
+              "falsch": [
+                "Alfred Sisley",
+                "Claude Monet",
+                "Gustave Caillebotte"
+              ],
+              "erklaerung": "Pissarro galt als väterlicher Freund der Gruppe – Cézanne nannte ihn einen „Vater“."
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Neue Wege & Deutschland",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Punkte und Formen",
+                "text": "Nach dem Impressionismus suchten Maler neue Wege. Georges Seurat setzte im Pointillismus Bilder aus unzähligen Farbpunkten zusammen, die sich erst im Auge mischen; sein Hauptwerk ist „Ein Sonntag auf La Grande Jatte“. Paul Cézanne baute Landschaften wie die Montagne Sainte-Victoire aus klaren Formen auf und gilt als „Vater der Moderne“."
+              },
+              {
+                "ueberschrift": "Fernweh und Nachtleben",
+                "text": "Paul Gauguin suchte auf Tahiti ein ursprüngliches Leben und malte dort in kräftigen, flächigen Farben. Henri de Toulouse-Lautrec zeichnete das Pariser Nachtleben und entwarf Plakate für das Moulin Rouge. Vincent van Gogh malte in Arles in Südfrankreich das „Gelbe Haus“ und seine „Sonnenblumen“."
+              },
+              {
+                "ueberschrift": "Japan als Vorbild",
+                "text": "Japanische Farbholzschnitte (Ukiyo-e), etwa von Hokusai und Hiroshige, begeisterten die Maler mit flächigen Farben und ungewöhnlichen Bildausschnitten. Man spricht vom Japonismus."
+              },
+              {
+                "ueberschrift": "Impressionismus in Deutschland",
+                "text": "In Deutschland gelten Max Liebermann, Lovis Corinth und Max Slevogt als „Dreigestirn“ des Impressionismus. Liebermann leitete ab 1898 die Berliner Secession und malte immer wieder seinen Garten am Wannsee. Corinth stammte aus Ostpreußen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Maltechnik, die Bilder aus vielen kleinen Farbpunkten aufbaut?",
+              "antwort": "Der Pointillismus",
+              "falsch": [
+                "Der Fauvismus",
+                "Der Expressionismus",
+                "Der Kubismus"
+              ],
+              "erklaerung": "Die Farben mischen sich erst im Auge des Betrachters."
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Gemälde gilt als Hauptwerk von Georges Seurat?",
+              "antwort": "„Ein Sonntag auf La Grande Jatte“",
+              "falsch": [
+                "„Der Hafen von Saint-Tropez“",
+                "„Die Kartenspieler“",
+                "„Das Frühstück der Ruderer“"
+              ],
+              "erklaerung": "Seurat arbeitete rund zwei Jahre an dem großen Bild."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler der Montagne Sainte-Victoire gilt als „Vater der Moderne“?",
+              "antwort": "Paul Cézanne",
+              "falsch": [
+                "Paul Signac",
+                "Pierre Bonnard",
+                "Émile Bernard"
+              ],
+              "erklaerung": "Er wollte die Natur durch Zylinder, Kugel und Kegel darstellen."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler suchte auf Tahiti ein ursprüngliches Leben und malte dort in kräftigen Farben?",
+              "antwort": "Paul Gauguin",
+              "falsch": [
+                "Émile Bernard",
+                "Paul Sérusier",
+                "Henri Rousseau"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler zeichnete das Pariser Nachtleben und entwarf Plakate für das Moulin Rouge?",
+              "antwort": "Henri de Toulouse-Lautrec",
+              "falsch": [
+                "Pierre Bonnard",
+                "Alfons Mucha",
+                "Félix Vallotton"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "In welcher südfranzösischen Stadt malte van Gogh das „Gelbe Haus“ und seine „Sonnenblumen“?",
+              "antwort": "Arles",
+              "falsch": [
+                "Saint-Rémy-de-Provence",
+                "Auvers-sur-Oise",
+                "Aix-en-Provence"
+              ],
+              "erklaerung": "Hier lebte 1888 auch Gauguin einige Wochen bei ihm – bis zum Streit, nach dem van Gogh sich ein Stück Ohr abschnitt."
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche japanische Kunst, etwa von Hokusai und Hiroshige, begeisterte die Maler des Japonismus?",
+              "antwort": "Farbholzschnitte (Ukiyo-e)",
+              "falsch": [
+                "Tuschmalereien (Sumi-e)",
+                "Lackarbeiten (Maki-e)",
+                "Stoffdrucke (Katazome)"
+              ],
+              "erklaerung": "Van Gogh kopierte sogar Holzschnitte von Hiroshige in Öl."
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler leitete ab 1898 die Berliner Secession und malte oft seinen Garten am Wannsee?",
+              "antwort": "Max Liebermann",
+              "falsch": [
+                "Max Slevogt",
+                "Fritz von Uhde",
+                "Leopold von Kalckreuth"
+              ],
+              "erklaerung": "Seine Villa am Wannsee ist heute ein Museum."
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler aus Ostpreußen bildet mit Liebermann und Slevogt das „Dreigestirn“ des deutschen Impressionismus?",
+              "antwort": "Lovis Corinth",
+              "falsch": [
+                "Fritz von Uhde",
+                "Wilhelm Leibl",
+                "Wilhelm Trübner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Expressionismus & Kubismus",
+      "haustyp": "studiohaus",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Was wollten die Expressionisten vor allem darstellen?",
+          "antwort": "Innere Gefühle statt der äußeren Wirklichkeit."
+        },
+        {
+          "frage": "Woher hat der Kubismus seinen Namen?",
+          "antwort": "Von einem spöttischen Vergleich seiner Bilder mit kleinen Würfeln (frz. cubes)."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Die Brücke",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gründung in Dresden",
+                "text": "Am 7. Juni 1905 gründeten Ernst Ludwig Kirchner, Erich Heckel, Karl Schmidt-Rottluff und Fritz Bleyl in Dresden die Künstlergruppe „Brücke“. Alle vier waren Architekturstudenten der Technischen Hochschule Dresden und als Maler Autodidakten. Später stießen unter anderem Max Pechstein, Emil Nolde und Otto Mueller dazu."
+              },
+              {
+                "ueberschrift": "Farbe, Holzschnitt, Natur",
+                "text": "Die Brücke-Maler setzten auf grelle, unvermischte Farben, kantige Formen und spontanen Ausdruck. Besonders erneuerten sie den Holzschnitt, eine alte Hochdrucktechnik mit groben, kantigen Flächen. In den Sommern 1909 bis 1911 malten sie an den Moritzburger Teichen bei Dresden Akte in freier Natur."
+              },
+              {
+                "ueberschrift": "Berlin, Streit und Ende",
+                "text": "Ab 1911 zogen die Künstler nach Berlin, wo Kirchner seine berühmten Straßenszenen malte. 1913 zerbrach die Gruppe am Streit über Kirchners „Chronik der Brücke“, in der er seine eigene Rolle überhöhte. Nach einem Zusammenbruch im Ersten Weltkrieg zog Kirchner 1917 nach Davos in der Schweiz, wo er 1938 starb."
+              },
+              {
+                "ueberschrift": "Verfemt als „entartet“",
+                "text": "1937 zeigten die Nationalsozialisten in München die Propagandaschau „Entartete Kunst“, die moderne Werke verhöhnte – darunter viele der Brücke. Gleichzeitig lief die „Große Deutsche Kunstausstellung“ mit erwünschter NS-Kunst. Emil Nolde war Antisemit und trat 1934 der nationalsozialistischen Partei der deutschen Minderheit in Nordschleswig (Dänemark) bei; trotzdem wurden 1937 mehr als 1000 seiner Werke aus deutschen Museen beschlagnahmt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt wurde 1905 die Künstlergruppe „Brücke“ gegründet?",
+              "antwort": "In Dresden",
+              "falsch": [
+                "In München",
+                "In Berlin",
+                "In Weimar"
+              ]
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Fach studierten die vier Gründer der „Brücke“?",
+              "antwort": "Architektur",
+              "falsch": [
+                "Bildhauerei",
+                "Medizin",
+                "Kunstgeschichte"
+              ],
+              "erklaerung": "Als Maler waren sie Autodidakten."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Wer gründete die „Brücke“ zusammen mit Kirchner, Heckel und Bleyl?",
+              "antwort": "Karl Schmidt-Rottluff",
+              "falsch": [
+                "Max Pechstein",
+                "Otto Mueller",
+                "Cuno Amiet"
+              ],
+              "erklaerung": "Pechstein und Mueller stießen erst später zur Gruppe."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche alte Hochdrucktechnik erneuerten die Brücke-Künstler besonders?",
+              "antwort": "Den Holzschnitt",
+              "falsch": [
+                "Den Kupferstich",
+                "Die Radierung",
+                "Die Lithografie"
+              ],
+              "erklaerung": "Kupferstich und Radierung sind Tiefdruck, die Lithografie ist Flachdruck."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Wo malten Brücke-Künstler in den Sommern 1909 bis 1911 Akte im Freien?",
+              "antwort": "An den Moritzburger Teichen",
+              "falsch": [
+                "Am Wannsee",
+                "Am Starnberger See",
+                "Am Chiemsee"
+              ],
+              "erklaerung": "Die Teiche liegen nördlich von Dresden."
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Woran zerbrach die „Brücke“ im Jahr 1913?",
+              "antwort": "Am Streit um Kirchners „Chronik der Brücke“",
+              "falsch": [
+                "Am Beginn des Ersten Weltkriegs",
+                "An einem Ausstellungsverbot der Behörden",
+                "Am Tod Erich Heckels"
+              ],
+              "erklaerung": "Kirchner stellte sich darin als führenden Kopf der Gruppe dar."
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Wohin zog Ernst Ludwig Kirchner 1917 nach seinem Zusammenbruch im Krieg?",
+              "antwort": "Nach Davos in der Schweiz",
+              "falsch": [
+                "Nach Paris",
+                "Nach Ascona am Lago Maggiore",
+                "Nach New York"
+              ]
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die NS-Propagandaschau von 1937 in München, die moderne Kunst verhöhnte?",
+              "antwort": "„Entartete Kunst“",
+              "falsch": [
+                "„Große Deutsche Kunstausstellung“",
+                "„Kunst und Rasse“",
+                "„Verfallskunst“"
+              ],
+              "erklaerung": "Die „Große Deutsche Kunstausstellung“ zeigte gleichzeitig die erwünschte NS-Kunst."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Expressionist war Mitglied einer NS-Partei und wurde dennoch als „entartet“ verfemt?",
+              "antwort": "Emil Nolde",
+              "falsch": [
+                "Ernst Barlach",
+                "Max Beckmann",
+                "Otto Dix"
+              ],
+              "erklaerung": "Er gehörte ab 1934 der NS-Partei der deutschen Minderheit in Nordschleswig an; 1937 wurden mehr als 1000 seiner Werke beschlagnahmt."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Blauer Reiter & Fauves",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die „Wilden“ in Paris",
+                "text": "1905 schockierten Henri Matisse, André Derain und andere im Pariser Herbstsalon mit grellen, unnatürlichen Farben. Der Kritiker Louis Vauxcelles nannte sie „Fauves“ – die Wilden. Der Fauvismus beeinflusste auch die deutschen Expressionisten."
+              },
+              {
+                "ueberschrift": "Der Blaue Reiter in München",
+                "text": "1911 gründeten Wassily Kandinsky und Franz Marc in München den „Blauen Reiter“. Kandinsky veröffentlichte im selben Jahr sein Buch „Über das Geistige in der Kunst“ und wurde zu einem Pionier der abstrakten Malerei. Gabriele Münter versteckte in ihrem Haus in Murnau während der NS-Zeit viele Werke Kandinskys und schenkte sie 1957 dem Münchner Lenbachhaus."
+              },
+              {
+                "ueberschrift": "Farben und Schicksale",
+                "text": "Franz Marc gab Farben eine Bedeutung: Blau stand für das männliche, geistige Prinzip, Gelb für das weibliche, sanfte, Rot für die schwere, brutale Materie. Paul Klee fand 1914 auf einer Reise nach Tunesien zur Farbe („Die Farbe hat mich“). August Macke fiel 1914, Franz Marc 1916 vor Verdun im Ersten Weltkrieg."
+              },
+              {
+                "ueberschrift": "Expressionismus in Wien",
+                "text": "In Wien malte Egon Schiele schonungslose, kantige Akte und Selbstbildnisse. Er starb 1918 mit nur 28 Jahren an der Spanischen Grippe. Auch Oskar Kokoschka zählt zu den großen Wiener Expressionisten."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie nannte ein Kritiker 1905 die Pariser Maler um Henri Matisse?",
+              "antwort": "„Fauves“ – die Wilden",
+              "falsch": [
+                "„Nabis“ – die Propheten",
+                "„Pompiers“ – die Feuerwehrleute",
+                "„Incohérents“ – die Zusammenhanglosen"
+              ],
+              "erklaerung": "Grund waren ihre grellen, unnatürlichen Farben."
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt entstand 1911 der „Blaue Reiter“?",
+              "antwort": "In München",
+              "falsch": [
+                "In Dresden",
+                "In Wien",
+                "In Berlin"
+              ]
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Wer gründete den „Blauen Reiter“ zusammen mit Franz Marc?",
+              "antwort": "Wassily Kandinsky",
+              "falsch": [
+                "Paul Klee",
+                "Alexej von Jawlensky",
+                "Lyonel Feininger"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Wofür stand die Farbe Blau in Franz Marcs Farbsymbolik?",
+              "antwort": "Für das männliche, geistige Prinzip",
+              "falsch": [
+                "Für das weibliche, sanfte Prinzip",
+                "Für die schwere, brutale Materie",
+                "Für Trauer und Tod"
+              ]
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Reise machte Paul Klee 1914 nach eigenen Worten zum Maler?",
+              "antwort": "Eine Reise nach Tunesien",
+              "falsch": [
+                "Eine Reise nach Italien",
+                "Eine Reise nach Ägypten",
+                "Eine Reise nach Marokko"
+              ],
+              "erklaerung": "„Die Farbe hat mich … Ich und die Farbe sind eins. Ich bin Maler.“"
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche beiden Maler des „Blauen Reiters“ fielen im Ersten Weltkrieg?",
+              "antwort": "August Macke und Franz Marc",
+              "falsch": [
+                "Paul Klee und Lyonel Feininger",
+                "Wassily Kandinsky und Alexej von Jawlensky",
+                "Marianne von Werefkin und Heinrich Campendonk"
+              ],
+              "erklaerung": "Macke fiel 1914, Marc 1916 vor Verdun."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Buch veröffentlichte Kandinsky 1911 als Programm einer abstrakten Kunst?",
+              "antwort": "„Über das Geistige in der Kunst“",
+              "falsch": [
+                "„Ornament und Verbrechen“",
+                "„Pädagogisches Skizzenbuch“",
+                "„Die Kunst des Sehens“"
+              ]
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Welche Malerin versteckte in Murnau viele Werke Kandinskys vor den Nationalsozialisten?",
+              "antwort": "Gabriele Münter",
+              "falsch": [
+                "Marianne von Werefkin",
+                "Paula Modersohn-Becker",
+                "Käthe Kollwitz"
+              ],
+              "erklaerung": "1957 schenkte sie die Bilder dem Lenbachhaus in München."
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Wiener Expressionist starb 1918 mit 28 Jahren an der Spanischen Grippe?",
+              "antwort": "Egon Schiele",
+              "falsch": [
+                "Oskar Kokoschka",
+                "Richard Gerstl",
+                "Koloman Moser"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Kubismus",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Weg zum Kubismus",
+                "text": "Paul Cézanne riet, die Natur durch Zylinder, Kugel und Kegel zu behandeln – deshalb gilt er als wichtiges Vorbild der Kubisten. 1907 malte Picasso „Les Demoiselles d’Avignon“, das als Wegbereiter des Kubismus gilt. 1908 spottete der Kritiker Louis Vauxcelles – derselbe, der die Fauves getauft hatte – über Braques Bilder aus „kleinen Würfeln“."
+              },
+              {
+                "ueberschrift": "Analytisch und synthetisch",
+                "text": "Im analytischen Kubismus (etwa 1909–1912) zerlegten Picasso und Braque Gegenstände in viele Facetten, meist in gedämpften Braun- und Grautönen. Im synthetischen Kubismus ab 1912 bauten sie Bilder aus flächigen, farbigen Formen und echten Materialien auf. Als dritter großer Kubist gilt der Spanier Juan Gris."
+              },
+              {
+                "ueberschrift": "Collage und Papier collé",
+                "text": "1912 klebte Picasso in sein „Stillleben mit Rohrstuhlgeflecht“ ein bedrucktes Wachstuch mit Rohrgeflechtmuster und rahmte das Bild mit einem Seil – das Bild gilt als erste Collage der modernen Kunst. Kurz danach erfand Braque das Papier collé, bei dem Papierstücke wie Tapetenreste aufgeklebt werden."
+              },
+              {
+                "ueberschrift": "Futurismus und „Guernica“",
+                "text": "In Italien feierte der Futurismus ab 1909 Geschwindigkeit, Maschinen und Großstadt und übernahm viel von der kubistischen Formzerlegung. 1937 malte Picasso „Guernica“ als Anklage gegen die Zerstörung der baskischen Stadt durch Luftangriffe der deutschen Legion Condor und italienischer Flieger."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Welches Bild Picassos von 1907 gilt als Wegbereiter des Kubismus?",
+              "antwort": "„Les Demoiselles d’Avignon“",
+              "falsch": [
+                "„Guernica“",
+                "„La Vie“",
+                "„Die Gaukler“"
+              ]
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler riet, die Natur durch Zylinder, Kugel und Kegel zu behandeln?",
+              "antwort": "Paul Cézanne",
+              "falsch": [
+                "Georges Seurat",
+                "Paul Gauguin",
+                "Édouard Manet"
+              ],
+              "erklaerung": "Deshalb gilt er als wichtiges Vorbild der Kubisten."
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Kritiker taufte die Fauves und verspottete Braques „kleine Würfel“?",
+              "antwort": "Louis Vauxcelles",
+              "falsch": [
+                "Guillaume Apollinaire",
+                "Ambroise Vollard",
+                "Clement Greenberg"
+              ]
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die frühe Phase des Kubismus mit zersplitterten Formen in Braun und Grau?",
+              "antwort": "Analytischer Kubismus",
+              "falsch": [
+                "Synthetischer Kubismus",
+                "Orphismus",
+                "Kubofuturismus"
+              ]
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Was klebte Picasso 1912 in sein „Stillleben mit Rohrstuhlgeflecht“?",
+              "antwort": "Ein bedrucktes Wachstuch mit Rohrgeflechtmuster",
+              "falsch": [
+                "Ein echtes Stück Rohrgeflecht",
+                "Eine ganze Seite aus einer Zeitung",
+                "Ein Stück Tapete mit Blümchenmuster"
+              ],
+              "erklaerung": "Das Bild gilt als erste Collage der modernen Kunst."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die von Braque 1912 erfundene Technik mit aufgeklebten Papierstücken?",
+              "antwort": "Papier collé",
+              "falsch": [
+                "Frottage",
+                "Décollage",
+                "Assemblage"
+              ]
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Spanier gilt neben Picasso und Braque als dritter großer Kubist?",
+              "antwort": "Juan Gris",
+              "falsch": [
+                "Joan Miró",
+                "Salvador Dalí",
+                "Antoni Tàpies"
+              ]
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "Welche italienische Bewegung feierte ab 1909 Geschwindigkeit, Maschinen und Großstadt?",
+              "antwort": "Der Futurismus",
+              "falsch": [
+                "Der Verismus",
+                "Die Pittura metafisica",
+                "Der Vortizismus"
+              ],
+              "erklaerung": "Der Vortizismus war eine britische Bewegung."
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "Welches Ereignis verarbeitete Picasso 1937 in seinem Bild „Guernica“?",
+              "antwort": "Die Zerstörung einer baskischen Stadt aus der Luft",
+              "falsch": [
+                "Die Hinrichtung von Aufständischen in Madrid",
+                "Ein schweres Erdbeben in Andalusien",
+                "Die lange Belagerung von Barcelona"
+              ],
+              "erklaerung": "Die Angreifer waren die deutsche Legion Condor und italienische Flieger."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Bauhaus, Design & Architektur",
+      "haustyp": "werkstatt",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Worauf spielt der Name „Bauhaus“ an?",
+          "antwort": "Auf die mittelalterliche Bauhütte, in der alle Handwerke zusammenarbeiteten."
+        },
+        {
+          "frage": "Was versteht man unter Industriedesign?",
+          "antwort": "Die Gestaltung von Serienprodukten, die Form, Funktion und Herstellung verbindet."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Bauhaus-Geschichte",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Gründung in Weimar",
+                "text": "1919 gründete Walter Gropius in Weimar das Staatliche Bauhaus. Das Gründungsmanifest zeigte einen Holzschnitt von Lyonel Feininger mit einer Kathedrale und rief: „Das Endziel aller bildnerischen Tätigkeit ist der Bau!“ Kunst und Handwerk sollten im gemeinsamen Bau vereint werden."
+              },
+              {
+                "ueberschrift": "Meister und Vorkurs",
+                "text": "Jeder Studierende begann mit dem Vorkurs, den Johannes Itten entwickelt hatte. Die Lehrer hießen Meister; zu ihnen zählten Paul Klee, Wassily Kandinsky und Oskar Schlemmer, der das „Triadische Ballett“ mit geometrischen Kostümen schuf."
+              },
+              {
+                "ueberschrift": "Dessau, Berlin, Ende",
+                "text": "Unter politischem Druck zog die Schule 1925 nach Dessau, wo Gropius das berühmte Bauhausgebäude errichtete. 1928 folgte ihm Hannes Meyer mit dem Motto „Volksbedarf statt Luxusbedarf“, 1930 Ludwig Mies van der Rohe als letzter Direktor. 1932 wich das Bauhaus als private Schule nach Berlin aus und löste sich 1933 unter dem Druck der Nationalsozialisten auf."
+              },
+              {
+                "ueberschrift": "Bauhaus in der Welt",
+                "text": "Viele Bauhäusler emigrierten. Gropius lehrte ab 1937 an der Harvard University, Mies van der Rohe ging 1938 nach Chicago an das spätere Illinois Institute of Technology. So verbreiteten sich die Bauhaus-Ideen weltweit."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Welches Motiv zeigte Feiningers Holzschnitt auf dem Bauhaus-Manifest von 1919?",
+              "antwort": "Eine Kathedrale",
+              "falsch": [
+                "Einen Fabrikschornstein",
+                "Einen Leuchtturm",
+                "Eine Brücke über einen Fluss"
+              ]
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Was nannte das Bauhaus-Manifest als Endziel aller Künste?",
+              "antwort": "Den Bau, in dem Kunst und Handwerk vereint sind",
+              "falsch": [
+                "Die reine Malerei, frei vom Handwerk",
+                "Die Kunst allein für Museen und Sammler",
+                "Die Rückkehr zur akademischen Malerei"
+              ],
+              "erklaerung": "„Das Endziel aller bildnerischen Tätigkeit ist der Bau!“"
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Wer entwickelte am Bauhaus den verpflichtenden Vorkurs?",
+              "antwort": "Johannes Itten",
+              "falsch": [
+                "Lyonel Feininger",
+                "Gerhard Marcks",
+                "Wassily Kandinsky"
+              ]
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Bauhaus-Meister schuf das „Triadische Ballett“ mit geometrischen Kostümen?",
+              "antwort": "Oskar Schlemmer",
+              "falsch": [
+                "László Moholy-Nagy",
+                "Paul Klee",
+                "Kurt Schwitters"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "In welche Stadt zog das Bauhaus 1925, nachdem es Weimar verlassen musste?",
+              "antwort": "Nach Dessau",
+              "falsch": [
+                "Nach Leipzig",
+                "Nach Erfurt",
+                "Nach Halle"
+              ],
+              "erklaerung": "Dort baute Gropius das berühmte Bauhausgebäude."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Bauhaus-Direktor prägte das Motto „Volksbedarf statt Luxusbedarf“?",
+              "antwort": "Hannes Meyer",
+              "falsch": [
+                "Walter Gropius",
+                "Josef Albers",
+                "Marcel Breuer"
+              ]
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Wer leitete das Bauhaus als letzter Direktor bis 1933?",
+              "antwort": "Ludwig Mies van der Rohe",
+              "falsch": [
+                "Walter Gropius",
+                "Josef Albers",
+                "Herbert Bayer"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt bestand das Bauhaus zuletzt als private Schule?",
+              "antwort": "In Berlin",
+              "falsch": [
+                "In Potsdam",
+                "In Hamburg",
+                "In Frankfurt am Main"
+              ],
+              "erklaerung": "1933 löste es sich unter dem Druck der Nationalsozialisten auf."
+            },
+            {
+              "id": "g7r1k9",
+              "typ": "karteikarte",
+              "frage": "An welcher Universität lehrte Walter Gropius ab 1937 im Exil?",
+              "antwort": "An der Harvard University",
+              "falsch": [
+                "An der Yale University",
+                "Am Massachusetts Institute of Technology",
+                "Am Illinois Institute of Technology"
+              ],
+              "erklaerung": "Mies van der Rohe ging dagegen 1938 nach Chicago an das spätere Illinois Institute of Technology."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Design-Klassiker",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vor dem Bauhaus",
+                "text": "Schon 1859 brachte Michael Thonet seinen Kaffeehausstuhl Nr. 14 heraus, gefertigt aus Holz, das unter Dampf gebogen wurde (Bugholz). 1907 gründeten Künstler, Architekten und Unternehmer in München den Deutschen Werkbund, um Industrie und gute Gestaltung zu verbinden. Im selben Jahr wurde Peter Behrens künstlerischer Berater der AEG und gestaltete Fabriken, Produkte und Logo – eines der ersten Corporate Designs."
+              },
+              {
+                "ueberschrift": "Stahlrohr und Metall",
+                "text": "1925 baute Marcel Breuer am Bauhaus einen Sessel aus Stahlrohr, nach eigener Aussage angeregt vom Lenker seines Fahrrads; heute heißt er „Wassily“. Mart Stam gilt mit seinem Entwurf von 1926 als Erfinder des Freischwingers, eines Stuhls ohne Hinterbeine; aus elastischem Stahlrohr gebaut, federt ein Freischwinger beim Sitzen. Marianne Brandt entwarf in der Metallwerkstatt Teekannen und Leuchten und leitete die Werkstatt zeitweise."
+              },
+              {
+                "ueberschrift": "Küche, Gerät, Zeichen",
+                "text": "Margarete Schütte-Lihotzky entwarf 1926 die „Frankfurter Küche“, ein Vorbild der modernen Einbauküche. Dieter Rams prägte das Design von Braun und fasste seine Haltung in zehn Thesen zusammen: „Weniger, aber besser“. Otl Aicher, Mitgründer der Hochschule für Gestaltung Ulm, schuf die Piktogramme der Olympischen Spiele 1972 in München."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie fertigte Michael Thonet seinen Kaffeehausstuhl Nr. 14?",
+              "antwort": "Aus Holz, das unter Dampf gebogen wurde",
+              "falsch": [
+                "Aus Holzspänen, die in Formen gepresst wurden",
+                "Aus verleimtem und gepresstem Sperrholz",
+                "Aus einem einzigen gedrechselten Holzblock"
+              ],
+              "erklaerung": "Man spricht von Bugholz."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Verband wurde 1907 gegründet, um Industrie und gute Gestaltung zu verbinden?",
+              "antwort": "Der Deutsche Werkbund",
+              "falsch": [
+                "Die Wiener Werkstätte",
+                "Der Deutsche Künstlerbund",
+                "Die Darmstädter Künstlerkolonie"
+              ],
+              "erklaerung": "Gegründet wurde er in München."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Architekt gestaltete ab 1907 für die AEG Fabriken, Produkte und Logo?",
+              "antwort": "Peter Behrens",
+              "falsch": [
+                "Henry van de Velde",
+                "Hermann Muthesius",
+                "Richard Riemerschmid"
+              ],
+              "erklaerung": "Das gilt als eines der ersten Corporate Designs."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Wer baute 1925 einen Stahlrohrsessel, nach eigener Aussage angeregt vom Fahrradlenker?",
+              "antwort": "Marcel Breuer",
+              "falsch": [
+                "Wilhelm Wagenfeld",
+                "Mart Stam",
+                "Josef Hartwig"
+              ],
+              "erklaerung": "Der Sessel heißt heute „Wassily“."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Was ist das Besondere an einem Freischwinger-Stuhl?",
+              "antwort": "Er hat keine Hinterbeine und federt",
+              "falsch": [
+                "Er lässt sich flach zusammenklappen",
+                "Er steht auf einem einzigen Mittelfuß",
+                "Er steht auf nur drei Beinen"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Bauhäuslerin entwarf Teekannen und Leuchten und leitete zeitweise die Metallwerkstatt?",
+              "antwort": "Marianne Brandt",
+              "falsch": [
+                "Gunta Stölzl",
+                "Anni Albers",
+                "Lilly Reich"
+              ]
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Wer entwarf 1926 die „Frankfurter Küche“, ein Vorbild der Einbauküche?",
+              "antwort": "Margarete Schütte-Lihotzky",
+              "falsch": [
+                "Charlotte Perriand",
+                "Eileen Gray",
+                "Lilly Reich"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Braun-Designer fasste gutes Design in zehn Thesen („Weniger, aber besser“)?",
+              "antwort": "Dieter Rams",
+              "falsch": [
+                "Hans Gugelot",
+                "Max Bill",
+                "Luigi Colani"
+              ]
+            },
+            {
+              "id": "g7r2k9",
+              "typ": "karteikarte",
+              "frage": "Wer gestaltete die Piktogramme der Olympischen Spiele 1972 in München?",
+              "antwort": "Otl Aicher",
+              "falsch": [
+                "Max Bill",
+                "Kurt Weidemann",
+                "Erik Spiekermann"
+              ],
+              "erklaerung": "Er war Mitgründer der Hochschule für Gestaltung Ulm."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Architektur der Moderne",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Leitsätze der Moderne",
+                "text": "Der Chicagoer Architekt Louis Sullivan prägte 1896 den Grundsatz „form follows function“ – die Form folgt der Funktion. Der Wiener Adolf Loos kämpfte mit seinem Aufsatz „Ornament und Verbrechen“ gegen überflüssigen Schmuck. Mies van der Rohes klare Bauten aus Stahl und Glas werden oft mit der Formel „Weniger ist mehr“ zusammengefasst."
+              },
+              {
+                "ueberschrift": "Le Corbusier und Weißenhof",
+                "text": "Le Corbusier nannte das Haus eine „Wohnmaschine“ und stellte fünf Punkte einer neuen Architektur auf; der erste sind die Pilotis, Stützen, auf denen das Haus über dem Boden schwebt. 1927 zeigte der Deutsche Werkbund in Stuttgart die Weißenhofsiedlung mit Bauten von Le Corbusier, Mies van der Rohe, Gropius und anderen."
+              },
+              {
+                "ueberschrift": "Ikonen bis heute",
+                "text": "Frank Lloyd Wright baute in den 1930er-Jahren das Haus Fallingwater direkt über einen Wasserfall. Frank Gehry verkleidete 1997 das Guggenheim-Museum in Bilbao mit Titan. In Deutschland setzte der Brite Norman Foster 1999 eine gläserne Kuppel auf das Reichstagsgebäude, und Herzog & de Meuron bauten die 2017 eröffnete Elbphilharmonie auf einen alten Hamburger Kaispeicher."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher US-Architekt prägte den Grundsatz „form follows function“?",
+              "antwort": "Louis Sullivan",
+              "falsch": [
+                "Frank Lloyd Wright",
+                "Philip Johnson",
+                "Daniel Burnham"
+              ],
+              "erklaerung": "Frank Lloyd Wright war sein Schüler."
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Wiener Architekt schrieb den Aufsatz „Ornament und Verbrechen“?",
+              "antwort": "Adolf Loos",
+              "falsch": [
+                "Otto Wagner",
+                "Josef Hoffmann",
+                "Joseph Maria Olbrich"
+              ]
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Formel wird Mies van der Rohes Architektur oft zusammengefasst?",
+              "antwort": "„Weniger ist mehr“",
+              "falsch": [
+                "„Weniger, aber besser“",
+                "„Das Haus ist eine Wohnmaschine“",
+                "„Form folgt Funktion“"
+              ]
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die Stützen, auf denen Le Corbusiers Häuser über dem Boden schweben?",
+              "antwort": "Pilotis",
+              "falsch": [
+                "Pergolen",
+                "Lisenen",
+                "Karyatiden"
+              ],
+              "erklaerung": "Sie sind der erste seiner „fünf Punkte einer neuen Architektur“."
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Welche Mustersiedlung entstand 1927 in Stuttgart mit Bauten von Le Corbusier und Mies?",
+              "antwort": "Die Weißenhofsiedlung",
+              "falsch": [
+                "Die Hufeisensiedlung",
+                "Die Gartenstadt Hellerau",
+                "Die Siedlung Dammerstock"
+              ]
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Frank Lloyd Wrights Haus, das direkt über einem Wasserfall steht?",
+              "antwort": "Fallingwater",
+              "falsch": [
+                "Villa Savoye",
+                "Farnsworth House",
+                "Glass House"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "Wer entwarf das mit Titan verkleidete Guggenheim-Museum in Bilbao?",
+              "antwort": "Frank Gehry",
+              "falsch": [
+                "Zaha Hadid",
+                "Renzo Piano",
+                "Daniel Libeskind"
+              ],
+              "erklaerung": "Es wurde 1997 eröffnet."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Büro baute die Hamburger Elbphilharmonie auf einen alten Kaispeicher?",
+              "antwort": "Herzog & de Meuron",
+              "falsch": [
+                "gmp (von Gerkan, Marg und Partner)",
+                "Snøhetta",
+                "Behnisch Architekten"
+              ]
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "Welcher britische Architekt entwarf die gläserne Kuppel des Reichstagsgebäudes?",
+              "antwort": "Norman Foster",
+              "falsch": [
+                "Richard Rogers",
+                "David Chipperfield",
+                "James Stirling"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Dada & Surrealismus",
+      "haustyp": "labor",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Woher stammt der Name „Dada“ der Legende nach?",
+          "antwort": "Zufällig aus einem Wörterbuch: Französisch „dada“ heißt Steckenpferd."
+        },
+        {
+          "frage": "Was bedeutet „Surrealismus“ wörtlich?",
+          "antwort": "„Überwirklichkeit“ – eine Wirklichkeit jenseits der sichtbaren."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Dada & Duchamp",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Cabaret Voltaire",
+                "text": "Mitten im Ersten Weltkrieg eröffneten Hugo Ball und Emmy Hennings im Februar 1916 in Zürich das Cabaret Voltaire. Dort entstand Dada, eine Anti-Kunst-Bewegung, die Krieg, Vernunftglauben und bürgerliche Kunst verspottete. Der rumänische Dichter Tristan Tzara wurde ihr Wortführer und brachte Dada nach Paris."
+              },
+              {
+                "ueberschrift": "Laut und Zufall",
+                "text": "Hugo Ball trug in einem Kostüm aus Pappe Lautgedichte wie „Karawane“ vor – Gedichte aus erfundenen Wörtern ohne Bedeutung. Hans Arp ließ nach eigener Schilderung für seine „Collagen nach den Gesetzen des Zufalls“ Papierstücke auf ein Blatt fallen und klebte sie dort fest, wo sie landeten."
+              },
+              {
+                "ueberschrift": "Marcel Duchamp",
+                "text": "Schon 1913 sorgte Duchamps Gemälde „Akt, eine Treppe herabsteigend Nr. 2“ auf der Armory Show in New York für einen Skandal. Alltagsgegenstände, die er kaum verändert zur Kunst erklärte, nannte er Readymades – das erste war 1913 ein Fahrrad-Rad auf einem Hocker. 1917 wurde unter dem Namen „R. Mutt“ ein umgedrehtes Porzellan-Urinal als Skulptur „Fountain“ eingereicht; das Readymade gilt als Werk Duchamps, manche Forscher schreiben die Idee aber der Dada-Künstlerin Elsa von Freytag-Loringhoven zu. 1919 zeichnete Duchamp einer Postkarte der Mona Lisa Schnurrbart und Kinnbart („L.H.O.O.Q.“)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "In welchem Zürcher Lokal entstand 1916 die Dada-Bewegung?",
+              "antwort": "Im Cabaret Voltaire",
+              "falsch": [
+                "Im Café Stefanie",
+                "Im Café des Westens",
+                "Im Chat Noir"
+              ]
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer eröffnete das Cabaret Voltaire zusammen mit Emmy Hennings?",
+              "antwort": "Hugo Ball",
+              "falsch": [
+                "Richard Huelsenbeck",
+                "Marcel Janco",
+                "Hans Richter"
+              ]
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher rumänische Dichter wurde Wortführer des Dada und brachte ihn nach Paris?",
+              "antwort": "Tristan Tzara",
+              "falsch": [
+                "Eugène Ionesco",
+                "Paul Celan",
+                "Emil Cioran"
+              ]
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Was ist ein Lautgedicht wie Hugo Balls „Karawane“?",
+              "antwort": "Ein Gedicht aus erfundenen Wörtern ohne Bedeutung",
+              "falsch": [
+                "Ein Gedicht, das nur gesungen werden darf",
+                "Ein Gedicht aus lauter Zeitungsschlagzeilen",
+                "Ein Gedicht ganz ohne Vokale"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie entstanden Hans Arps „Collagen nach den Gesetzen des Zufalls“?",
+              "antwort": "Er klebte Papierstücke dorthin, wo sie hinfielen",
+              "falsch": [
+                "Er würfelte die Farben der Papiere aus",
+                "Er zerschnitt Fotos mit verbundenen Augen",
+                "Er ließ das Publikum die Teile kleben"
+              ]
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches Duchamp-Gemälde sorgte 1913 auf der Armory Show in New York für einen Skandal?",
+              "antwort": "„Akt, eine Treppe herabsteigend Nr. 2“",
+              "falsch": [
+                "„Das Große Glas“",
+                "„Die Stadt erhebt sich“",
+                "„Die Zwitschermaschine“"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie nannte Duchamp Alltagsgegenstände, die er kaum verändert zur Kunst erklärte?",
+              "antwort": "Readymades",
+              "falsch": [
+                "Assemblagen",
+                "Merzbilder",
+                "Combines"
+              ],
+              "erklaerung": "Das erste war 1913 ein Fahrrad-Rad auf einem Hocker."
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Was wurde 1917 unter dem Namen „R. Mutt“ als Skulptur „Fountain“ eingereicht?",
+              "antwort": "Ein umgedrehtes Porzellan-Urinal",
+              "falsch": [
+                "Ein umgedrehtes Porzellan-Waschbecken",
+                "Ein Trinkbrunnen aus Gusseisen",
+                "Ein Fahrrad-Rad auf einem Hocker"
+              ],
+              "erklaerung": "Es gilt als Readymade Duchamps; manche schreiben die Idee Elsa von Freytag-Loringhoven zu."
+            },
+            {
+              "id": "g8r1k9",
+              "typ": "karteikarte",
+              "frage": "Was zeichnete Duchamp 1919 einer Postkarte der Mona Lisa ins Gesicht?",
+              "antwort": "Einen Schnurrbart und einen Kinnbart",
+              "falsch": [
+                "Eine Brille und eine Zigarette",
+                "Eine Krone und eine Narbe",
+                "Hasenohren und eine Clownsnase"
+              ],
+              "erklaerung": "Das Werk heißt „L.H.O.O.Q.“."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Dada in Deutschland",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Fotomontage in Berlin",
+                "text": "In Berlin wurde Dada politisch. Hannah Höch und Raoul Hausmann gehörten zu den Pionieren der Fotomontage aus ausgeschnittenen Pressefotos; auch George Grosz und John Heartfield beanspruchten die Erfindung für sich. Höchs großes Werk „Schnitt mit dem Küchenmesser Dada durch die letzte weimarer Bierbauchkulturepoche Deutschlands“ (1919/20) nimmt die junge Weimarer Republik aufs Korn."
+              },
+              {
+                "ueberschrift": "John Heartfield und die Dada-Messe",
+                "text": "Helmut Herzfeld nannte sich 1916 aus Protest gegen den Englandhass im Ersten Weltkrieg John Heartfield. Mit Fotomontagen in der „Arbeiter-Illustrierte-Zeitung“ (AIZ) bekämpfte er später die Nationalsozialisten. Auf der Ersten Internationalen Dada-Messe 1920 in Berlin hing eine Puppe in Offiziersuniform mit Schweinskopf von der Decke – es folgte ein Prozess wegen Beleidigung der Reichswehr."
+              },
+              {
+                "ueberschrift": "Köln und Hannover",
+                "text": "In Köln lag 1920 bei einer Dada-Ausstellung von Max Ernst und Johannes Baargeld eine Axt bereit, mit der das Publikum ein Kunstwerk zerstören durfte. In Hannover schuf Kurt Schwitters seine Ein-Mann-Variante „Merz“ – das Wort stammt aus dem Schnipsel „Commerz- und Privatbank“. Über Jahre baute er Räume seines Hannoveraner Wohnhauses zum „Merzbau“ aus, einer wuchernden Raumskulptur, die 1943 im Bombenkrieg zerstört wurde, und schrieb die Lautdichtung „Ursonate“, die wie ein Musikstück aufgebaut ist."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Technik aus ausgeschnittenen Pressefotos prägten Hannah Höch und Raoul Hausmann?",
+              "antwort": "Die Fotomontage",
+              "falsch": [
+                "Die Frottage",
+                "Die Décollage",
+                "Das Fotogramm"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie beginnt der Titel von Hannah Höchs großer Fotomontage über die Weimarer Republik?",
+              "antwort": "„Schnitt mit dem Küchenmesser …“",
+              "falsch": [
+                "„Der Geist unserer Zeit …“",
+                "„Die Stützen der Gesellschaft …“",
+                "„Deutschland, ein Wintermärchen …“"
+              ]
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Wer bekämpfte mit Fotomontagen in der „AIZ“ die Nationalsozialisten?",
+              "antwort": "John Heartfield",
+              "falsch": [
+                "George Grosz",
+                "Raoul Hausmann",
+                "Johannes Baader"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Warum nannte sich Helmut Herzfeld 1916 „John Heartfield“?",
+              "antwort": "Aus Protest gegen den Englandhass im Krieg",
+              "falsch": [
+                "Um in den USA Aufträge zu bekommen",
+                "Weil er nach London ausgewandert war",
+                "Um sich vor der NS-Zensur zu verstecken"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Was hing 1920 auf der Ersten Internationalen Dada-Messe in Berlin von der Decke?",
+              "antwort": "Eine Offizierspuppe mit Schweinskopf",
+              "falsch": [
+                "Ein ausgestopfter Reichsadler",
+                "Ein Fahrrad voller Kerzen",
+                "Ein Kaiserbild mit Narrenkappe"
+              ],
+              "erklaerung": "Es folgte ein Prozess wegen Beleidigung der Reichswehr."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Was lag 1920 bei der Kölner Dada-Ausstellung von Max Ernst und Johannes Baargeld für das Publikum bereit?",
+              "antwort": "Eine Axt, um ein Kunstwerk zu zerstören",
+              "falsch": [
+                "Farbe, um die Bilder zu übermalen",
+                "Eier, um die Künstler zu bewerfen",
+                "Ein Buch für Beschimpfungen"
+              ]
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie nannte Kurt Schwitters seine Ein-Mann-Spielart von Dada in Hannover?",
+              "antwort": "Merz",
+              "falsch": [
+                "Dadamax",
+                "Fluxus",
+                "Zaum"
+              ],
+              "erklaerung": "Das Wort stammt aus dem Schnipsel „Commerz- und Privatbank“."
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Was war Kurt Schwitters’ „Merzbau“?",
+              "antwort": "Eine Raumskulptur, die sich durch sein Haus ausbreitete",
+              "falsch": [
+                "Ein Theater für Lautgedichte",
+                "Eine Künstlersiedlung bei Hannover",
+                "Ein fahrbares Atelier aus Schrott"
+              ],
+              "erklaerung": "Er wurde 1943 bei einem Luftangriff zerstört."
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Schwitters’ lange Lautdichtung, die wie ein Musikstück aufgebaut ist?",
+              "antwort": "„Ursonate“",
+              "falsch": [
+                "„Karawane“",
+                "„An Anna Blume“",
+                "„Gadji beri bimba“"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Surrealismus",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Breton und Freud",
+                "text": "1924 veröffentlichte André Breton in Paris das „Manifest des Surrealismus“, mit dem die Bewegung begann. Die Surrealisten wollten das Unbewusste und den Traum in die Kunst holen; am stärksten beeinflusste sie Sigmund Freud mit seiner Traumdeutung. Den Begriff „Surrealismus“ hatte der Dichter Guillaume Apollinaire schon 1917 geprägt."
+              },
+              {
+                "ueberschrift": "Spiele und Techniken",
+                "text": "Beim automatischen Schreiben (Écriture automatique) schrieben die Surrealisten ohne Kontrolle durch den Verstand. Beim Spiel „Cadavre exquis“ zeichnen oder schreiben mehrere Personen nacheinander, ohne die Teile der anderen zu sehen. Max Ernst erfand 1925 die Frottage, bei der er Holzmaserungen mit Bleistift auf Papier durchrieb."
+              },
+              {
+                "ueberschrift": "Bilder und Dinge",
+                "text": "Salvador Dalí nutzte seine „paranoisch-kritische Methode“, um Wahnvorstellungen bewusst für Doppelbilder einzusetzen. René Magritte schrieb 1929 unter das Bild einer Pfeife „Ceci n’est pas une pipe“ – „Dies ist keine Pfeife“, denn es ist ja nur ein Bild. Meret Oppenheim überzog 1936 eine Tasse mit Untertasse und Löffel mit Pelz."
+              },
+              {
+                "ueberschrift": "Film",
+                "text": "1929 drehten Luis Buñuel und Salvador Dalí den Kurzfilm „Ein andalusischer Hund“ mit schockierenden Traumbildern – bis heute ein Klassiker des surrealistischen Films. Berühmt ist die Szene, in der scheinbar ein Auge mit einem Rasiermesser durchschnitten wird."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer veröffentlichte 1924 in Paris das „Manifest des Surrealismus“, mit dem die Bewegung begann?",
+              "antwort": "André Breton",
+              "falsch": [
+                "Louis Aragon",
+                "Paul Éluard",
+                "Philippe Soupault"
+              ]
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Denker beeinflusste die Surrealisten mit seiner Traumdeutung am stärksten?",
+              "antwort": "Sigmund Freud",
+              "falsch": [
+                "Arthur Schopenhauer",
+                "Friedrich Nietzsche",
+                "Wilhelm Wundt"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Schreiben ohne Kontrolle durch den Verstand, das die Surrealisten übten?",
+              "antwort": "Écriture automatique",
+              "falsch": [
+                "Cut-up-Technik",
+                "Lipogramm",
+                "Lautpoesie"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Spiel, bei dem mehrere nacheinander zeichnen, ohne die Teile der anderen zu sehen?",
+              "antwort": "Cadavre exquis",
+              "falsch": [
+                "Tableau vivant",
+                "Trompe-l’œil",
+                "Pas de deux"
+              ],
+              "erklaerung": "Der Name stammt vom ersten so entstandenen Satz: „Le cadavre exquis boira le vin nouveau.“"
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Max Ernsts Technik, Holzmaserungen mit Bleistift auf Papier durchzureiben?",
+              "antwort": "Frottage",
+              "falsch": [
+                "Grattage",
+                "Décalcomanie",
+                "Sgraffito"
+              ],
+              "erklaerung": "Bei der Grattage kratzte er dagegen Farbe von der Leinwand."
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie nannte Salvador Dalí seine Methode, Wahnbilder bewusst für Doppelbilder zu nutzen?",
+              "antwort": "Paranoisch-kritische Methode",
+              "falsch": [
+                "Kritisch-realistische Methode",
+                "Metaphysische Methode",
+                "Methode der freien Assoziation"
+              ]
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Welchen Satz schrieb René Magritte unter das Bild einer Pfeife?",
+              "antwort": "„Ceci n’est pas une pipe“",
+              "falsch": [
+                "„Ceci n’est pas un tableau“",
+                "„La pipe est un rêve“",
+                "„Rien n’est ce qu’il paraît“"
+              ],
+              "erklaerung": "„Dies ist keine Pfeife“ – es ist ja nur ein Bild davon."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Welchen Gegenstand überzog Meret Oppenheim 1936 mit Pelz?",
+              "antwort": "Eine Tasse mit Untertasse und Löffel",
+              "falsch": [
+                "Ein Telefon mit Hörer",
+                "Ein Bügeleisen mit Griff",
+                "Eine Schreibmaschine mit Papier"
+              ]
+            },
+            {
+              "id": "g8r3k9",
+              "typ": "karteikarte",
+              "frage": "Welchen surrealistischen Kurzfilm drehten Luis Buñuel und Salvador Dalí 1929?",
+              "antwort": "„Ein andalusischer Hund“",
+              "falsch": [
+                "„Das Blut eines Dichters“",
+                "„Anémic Cinéma“",
+                "„Entr’acte“"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Pop Art & Gegenwart",
+      "haustyp": "cafe",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "Woher stammt der Begriff „Pop Art“?",
+          "antwort": "Von „popular art“ – Kunst aus der Bilderwelt von Werbung, Comics und Konsum."
+        },
+        {
+          "frage": "Was ist eine Performance in der Kunst?",
+          "antwort": "Eine Kunstaktion, bei der Künstlerinnen oder Künstler live vor Publikum handeln."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Pop Art",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Start in Großbritannien",
+                "text": "Die Pop Art entstand Mitte der 1950er-Jahre in Großbritannien, wo Künstler wie Richard Hamilton und Eduardo Paolozzi die Bilderwelt von Werbung, Comics und Konsum aufgriffen. Hamilton beschrieb Pop Art 1957 als „populär, vergänglich, entbehrlich, billig, massenproduziert, jung, witzig …“. Weltberühmt wurde sie vor allem in den USA."
+              },
+              {
+                "ueberschrift": "Andy Warhol",
+                "text": "Andy Warhol ließ in seinem New Yorker Atelier, der „Factory“, Bilder mit Assistenten im Siebdruck vervielfältigen, etwa Porträts von Marilyn Monroe. Ihm wird der 1968 erstmals gedruckte Satz zugeschrieben, in Zukunft werde jeder Mensch für 15 Minuten weltberühmt sein."
+              },
+              {
+                "ueberschrift": "Comics, Flaggen, Riesendinge",
+                "text": "Roy Lichtenstein malte Comic-Szenen in großem Format und ahmte dabei die Ben-Day-Punkte des Comic-Drucks nach. Jasper Johns malte ab 1954 immer wieder die US-Flagge. Robert Rauschenberg verband in seinen „Combines“ Malerei und Gegenstände, etwa in „Monogram“ eine ausgestopfte Ziege mit Autoreifen. Claes Oldenburg baute riesige Alltagsdinge – zur documenta 1982 stellte er in Kassel seine „Spitzhacke“ ans Ufer der Fulda."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "In welchem Land entstand Mitte der 1950er-Jahre die Pop Art?",
+              "antwort": "In Großbritannien",
+              "falsch": [
+                "In Frankreich",
+                "In Italien",
+                "In Kanada"
+              ],
+              "erklaerung": "Weltberühmt wurde sie danach vor allem in den USA."
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer beschrieb Pop Art 1957 als „populär, vergänglich, entbehrlich, billig, massenproduziert …“?",
+              "antwort": "Richard Hamilton",
+              "falsch": [
+                "David Hockney",
+                "Peter Blake",
+                "Eduardo Paolozzi"
+              ]
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie hieß Andy Warhols New Yorker Atelier, in dem Assistenten mitarbeiteten?",
+              "antwort": "The Factory",
+              "falsch": [
+                "Studio 54",
+                "The Kitchen",
+                "The Warehouse"
+              ]
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Druckverfahren vervielfältigte Warhol seine Marilyn-Porträts?",
+              "antwort": "Mit dem Siebdruck",
+              "falsch": [
+                "Mit der Radierung",
+                "Mit dem Holzschnitt",
+                "Mit der Lithografie"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie lange wird laut einem Warhol zugeschriebenen Satz jeder einmal berühmt sein?",
+              "antwort": "15 Minuten",
+              "falsch": [
+                "5 Minuten",
+                "30 Minuten",
+                "60 Minuten"
+              ]
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Welches Druckraster aus Comics ahmte Roy Lichtenstein in seinen Gemälden nach?",
+              "antwort": "Die Ben-Day-Punkte",
+              "falsch": [
+                "Das Moiré-Muster",
+                "Das Pixelraster",
+                "Die Kreuzschraffur"
+              ]
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Motiv malte Jasper Johns ab 1954 immer wieder?",
+              "antwort": "Die US-Flagge",
+              "falsch": [
+                "Den Weißkopfseeadler",
+                "Die Freiheitsstatue",
+                "Das Weiße Haus"
+              ]
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie nannte Robert Rauschenberg seine Mischungen aus Malerei und Gegenständen?",
+              "antwort": "Combines",
+              "falsch": [
+                "Readymades",
+                "Happenings",
+                "Merzbilder"
+              ],
+              "erklaerung": "In „Monogram“ steckt eine ausgestopfte Ziege mitten in einem Autoreifen."
+            },
+            {
+              "id": "g9r1k9",
+              "typ": "karteikarte",
+              "frage": "Welcher Pop-Künstler stellte 1982 in Kassel eine riesige Spitzhacke ans Fuldaufer?",
+              "antwort": "Claes Oldenburg",
+              "falsch": [
+                "Jeff Koons",
+                "Robert Indiana",
+                "Tom Wesselmann"
+              ],
+              "erklaerung": "Er schuf sie mit Coosje van Bruggen zur documenta 7."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Deutsche Kunst nach 1945",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die documenta",
+                "text": "1955 gründete der Kasseler Maler und Kunstprofessor Arnold Bode die documenta, um die in der NS-Zeit verfemte moderne Kunst wieder zu zeigen. Sie findet meist alle fünf Jahre in Kassel statt und gilt als eine der wichtigsten Ausstellungen für Gegenwartskunst. Die Biennale in Venedig gibt es dagegen alle zwei Jahre."
+              },
+              {
+                "ueberschrift": "Joseph Beuys",
+                "text": "Joseph Beuys erweiterte den Kunstbegriff zur „Sozialen Plastik“: „Jeder Mensch ist ein Künstler“. Fett und Filz wurden zu seinen Hauptmaterialien – nach seiner eigenen Legende, weil Tataren ihn nach einem Flugzeugabsturz im Krieg auf der Krim damit gerettet hätten. Zur documenta 7 begann er 1982 die Aktion „7000 Eichen“: Überall in Kassel wurden Bäume gepflanzt, jeder mit einer Basaltsäule daneben."
+              },
+              {
+                "ueberschrift": "Richter, Baselitz, Uecker",
+                "text": "Gerhard Richter malte in den 1960er-Jahren Bilder nach Fotos, die er verwischte, sodass sie unscharf wirken. 2007 gestaltete er das Südquerhausfenster des Kölner Doms aus über 11.000 farbigen Glasquadraten. In den Bildern von Georg Baselitz stehen die Motive seit 1969 auf dem Kopf, und Günther Uecker von der Düsseldorfer Gruppe ZERO wurde mit Reliefs aus Nägeln bekannt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Wer gründete 1955 die documenta in Kassel?",
+              "antwort": "Arnold Bode",
+              "falsch": [
+                "Harald Szeemann",
+                "Kasper König",
+                "Alfred Lichtwark"
+              ],
+              "erklaerung": "Er wollte die in der NS-Zeit verfemte Moderne wieder zeigen."
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "In welchem Rhythmus findet die documenta meist statt?",
+              "antwort": "Alle fünf Jahre",
+              "falsch": [
+                "Alle zwei Jahre",
+                "Alle drei Jahre",
+                "Alle zehn Jahre"
+              ],
+              "erklaerung": "Die Biennale in Venedig findet dagegen alle zwei Jahre statt."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "karteikarte",
+              "frage": "Welcher Satz von Joseph Beuys gehört zu seiner Idee der „Sozialen Plastik“?",
+              "antwort": "„Jeder Mensch ist ein Künstler“",
+              "falsch": [
+                "„Kunst kommt von Können“",
+                "„Kunst ist, was sich verkauft“",
+                "„Der Künstler ist ein Genie“"
+              ]
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Aktion begann Beuys 1982 zur documenta 7 in Kassel?",
+              "antwort": "Er ließ 7000 Eichen pflanzen",
+              "falsch": [
+                "Er verhüllte das Museum Fridericianum",
+                "Er stellte 7000 leere Stühle auf",
+                "Er legte in jedem Saal eine Fettecke an"
+              ],
+              "erklaerung": "Neben jedem Baum steht eine Basaltsäule."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Welche Materialien setzte Beuys immer wieder ein – angeblich nach seiner Rettung auf der Krim?",
+              "antwort": "Fett und Filz",
+              "falsch": [
+                "Neon und Plexiglas",
+                "Stahl und Beton",
+                "Stroh und Lehm"
+              ],
+              "erklaerung": "Nach seiner Legende retteten ihn Tataren nach einem Absturz damit."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Wodurch fallen Gerhard Richters Fotobilder der 1960er-Jahre auf?",
+              "antwort": "Sie sind verwischt und wirken unscharf",
+              "falsch": [
+                "Sie sind aus Zeitungsfotos geklebt",
+                "Sie leuchten in grellen Neonfarben",
+                "Sie bestehen aus Comic-Rasterpunkten"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Woraus besteht Gerhard Richters Fenster im Kölner Dom von 2007?",
+              "antwort": "Aus über 11.000 farbigen Glasquadraten",
+              "falsch": [
+                "Aus Szenen aus dem Leben Jesu",
+                "Aus Porträts der Kölner Erzbischöfe",
+                "Aus einer einzigen blauen Glasfläche"
+              ]
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Was ist seit 1969 das Markenzeichen der Bilder von Georg Baselitz?",
+              "antwort": "Ihre Motive stehen auf dem Kopf",
+              "falsch": [
+                "Sie sind auf Spiegelglas gemalt",
+                "Sie bestehen aus übermalten Fotos",
+                "Sie sind ganz in Schwarz gehalten"
+              ]
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Material schuf Günther Uecker seine bekannten Reliefs?",
+              "antwort": "Mit Nägeln",
+              "falsch": [
+                "Mit Glasscherben",
+                "Mit Kronkorken",
+                "Mit Holzspänen"
+              ],
+              "erklaerung": "Er gehörte zur Düsseldorfer Gruppe ZERO."
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Kunst der Gegenwart",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "New York nach 1945",
+                "text": "Nach dem Zweiten Weltkrieg wurde New York zum Zentrum der Kunst. Jackson Pollock legte die Leinwand auf den Boden und tropfte und schleuderte die Farbe darauf („Drip Painting“). Mark Rothko malte große, schwebende Farbfelder; für seine Bilder wurde in Houston die Rothko Chapel gebaut."
+              },
+              {
+                "ueberschrift": "Kunst in Landschaft und Stadt",
+                "text": "Robert Smithson legte 1970 die „Spiral Jetty“ aus Steinen und Erde in den Großen Salzsee von Utah – ein Hauptwerk der Land Art. Christo und Jeanne-Claude verhüllten 1995 den Berliner Reichstag mit silbrigem Stoff. Der anonym arbeitende Street-Art-Künstler Banksy, der mit Werken in Bristol bekannt wurde, sprüht seine Bilder meist mit Schablonen."
+              },
+              {
+                "ueberschrift": "Körper, Punkte, Hai",
+                "text": "Marina Abramović saß 2010 in der Performance „The Artist Is Present“ im New Yorker MoMA fast drei Monate lang stumm Besuchern gegenüber. Die Japanerin Yayoi Kusama ist für Punkte und verspiegelte „Infinity Rooms“ bekannt. Damien Hirst legte 1991 einen Tigerhai in einen Glastank mit Formaldehyd, und Ai Weiwei füllte 2010 die Turbinenhalle der Tate Modern mit Millionen handbemalter Sonnenblumenkerne aus Porzellan."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Wie trug Jackson Pollock bei seinen „Drip Paintings“ die Farbe auf?",
+              "antwort": "Er tropfte und schleuderte sie auf die Leinwand am Boden",
+              "falsch": [
+                "Er sprühte sie mit Spraydosen auf Hauswände",
+                "Er druckte sie per Siebdruck auf Stoffbahnen",
+                "Er spachtelte sie in dicken Schichten auf"
+              ]
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Maler großer, schwebender Farbfelder bekam in Houston eine eigene Kapelle?",
+              "antwort": "Mark Rothko",
+              "falsch": [
+                "Barnett Newman",
+                "Willem de Kooning",
+                "Franz Kline"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Robert Smithsons Land-Art-Werk von 1970 im Großen Salzsee?",
+              "antwort": "„Spiral Jetty“",
+              "falsch": [
+                "„The Lightning Field“",
+                "„Double Negative“",
+                "„Sun Tunnels“"
+              ]
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Welches Berliner Gebäude verhüllten Christo und Jeanne-Claude 1995?",
+              "antwort": "Den Reichstag",
+              "falsch": [
+                "Das Brandenburger Tor",
+                "Den Berliner Dom",
+                "Das Rote Rathaus"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Technik sprüht Banksy seine Bilder meist?",
+              "antwort": "Mit Schablonen",
+              "falsch": [
+                "Freihand mit dem Pinsel",
+                "Mit Kreide auf dem Asphalt",
+                "Als Mosaik aus Fliesen"
+              ]
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Performance, in der Marina Abramović 2010 im MoMA Besuchern stumm gegenübersaß?",
+              "antwort": "„The Artist Is Present“",
+              "falsch": [
+                "„Rhythm 0“",
+                "„Imponderabilia“",
+                "„The Lovers“"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche japanische Künstlerin ist für Punkte und verspiegelte „Infinity Rooms“ bekannt?",
+              "antwort": "Yayoi Kusama",
+              "falsch": [
+                "Yoko Ono",
+                "Mariko Mori",
+                "Chiharu Shiota"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Was legte Damien Hirst 1991 in einen Glastank mit Formaldehyd?",
+              "antwort": "Einen Tigerhai",
+              "falsch": [
+                "Ein Krokodil",
+                "Einen Delfin",
+                "Einen jungen Elefanten"
+              ]
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "Woraus bestand Ai Weiweis Installation „Sunflower Seeds“ in der Tate Modern?",
+              "antwort": "Aus Millionen bemalter Porzellankerne",
+              "falsch": [
+                "Aus echten getrockneten Sonnenblumenkernen",
+                "Aus Millionen Kernen aus Bronze",
+                "Aus bemalten Glasperlen"
+              ],
+              "erklaerung": "Die Kerne wurden in der Porzellanstadt Jingdezhen von Hand bemalt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Techniken & Museen",
+      "haustyp": "bibliothek",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist der Unterschied zwischen Konservieren und Restaurieren?",
+          "antwort": "Konservieren erhält den Zustand, Restaurieren ergänzt Verlorenes behutsam."
+        },
+        {
+          "frage": "Was ist Druckgrafik?",
+          "antwort": "Bilder, die von einer Druckform mehrfach auf Papier abgezogen werden."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Mal- und Drucktechniken",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Farben und Bindemittel",
+                "text": "Jede Malfarbe besteht aus Pigmenten und einem Bindemittel. Ölfarbe bindet meist mit Leinöl, Eitempera mit Eigelb, Aquarellfarbe mit Gummi arabicum und Acrylfarbe mit einem Kunststoff, der Acrylharz-Dispersion. Gouache ist eine Wasserfarbe wie das Aquarell, deckt aber, statt durchzuscheinen. Bei der Enkaustik malt man mit heißem, gefärbtem Wachs."
+              },
+              {
+                "ueberschrift": "Farbauftrag und Proportion",
+                "text": "Wird Farbe dick und reliefartig aufgetragen, spricht man von Impasto. Ein beliebtes, als harmonisch geltendes Seitenverhältnis ist der Goldene Schnitt: Die längere Seite ist etwa 1,618-mal so lang wie die kürzere. Ein 50 cm hohes Bild wäre danach etwa 81 cm breit."
+              },
+              {
+                "ueberschrift": "Druckgrafik",
+                "text": "Man unterscheidet Hochdruck (etwa Holzschnitt), Tiefdruck (etwa Kupferstich und Radierung), Flachdruck (Lithografie) und Durchdruck (Siebdruck). Bei der Radierung ritzt man eine säurefeste Schicht auf der Metallplatte auf und lässt die Linien von Säure vertiefen; beim Kupferstich gräbt man sie mit dem Grabstichel. Die Lithografie, den Steindruck, erfand Alois Senefelder zwischen 1796 und 1798 in München."
+              },
+              {
+                "ueberschrift": "Bronzeguss",
+                "text": "Bronzeskulpturen entstehen oft im Wachsausschmelzverfahren: Ein Wachsmodell wird in eine feuerfeste Form gehüllt, das Wachs ausgeschmolzen und der Hohlraum mit flüssiger Bronze gefüllt. Weil das Wachs ausgeschmolzen und die Form danach zerschlagen wird, spricht man auch vom Guss in verlorener Form."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Welches Bindemittel hält die Pigmente in Acrylfarbe zusammen?",
+              "antwort": "Ein Kunststoff (Acrylharz-Dispersion)",
+              "falsch": [
+                "Leinöl",
+                "Eigelb",
+                "Gummi arabicum"
+              ],
+              "erklaerung": "Leinöl bindet Ölfarbe, Eigelb Tempera, Gummi arabicum Aquarell."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Was unterscheidet Gouache vom Aquarell?",
+              "antwort": "Sie deckt, statt durchzuscheinen",
+              "falsch": [
+                "Sie wird mit Öl statt Wasser vermalt",
+                "Sie trocknet erst nach Wochen",
+                "Sie lässt sich nur auf Holz malen"
+              ]
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Maltechnik mit heißem, gefärbtem Wachs?",
+              "antwort": "Enkaustik",
+              "falsch": [
+                "Sgraffito",
+                "Intarsie",
+                "Tempera"
+              ]
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man einen dicken, reliefartigen Farbauftrag?",
+              "antwort": "Impasto",
+              "falsch": [
+                "Lasur",
+                "Grisaille",
+                "Lavierung"
+              ]
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "rechnung",
+              "frage": "Ein Bild ist 50 cm hoch; seine Breite soll im Goldenen Schnitt (Faktor ≈ 1,618) größer sein. Wie breit wird es ungefähr?",
+              "antwort": "50 cm · 1,618 ≈ 81 cm",
+              "ergebnis": 81,
+              "einheit": "cm",
+              "erklaerung": "Genauer sind es 80,9 cm."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "Zu welcher Gruppe der Druckverfahren gehört die Radierung?",
+              "antwort": "Zum Tiefdruck",
+              "falsch": [
+                "Zum Hochdruck",
+                "Zum Flachdruck",
+                "Zum Durchdruck"
+              ],
+              "erklaerung": "Die Farbe sitzt in den vertieften Linien und wird aufs Papier gepresst."
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Womit werden bei der Radierung die Linien in die Metallplatte vertieft?",
+              "antwort": "Mit Säure",
+              "falsch": [
+                "Mit einem Grabstichel",
+                "Mit Laserlicht",
+                "Mit Hammer und Meißel"
+              ],
+              "erklaerung": "Den Grabstichel benutzt man beim Kupferstich."
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Wer erfand zwischen 1796 und 1798 in München die Lithografie?",
+              "antwort": "Alois Senefelder",
+              "falsch": [
+                "Johannes Gutenberg",
+                "Friedrich Koenig",
+                "Ottmar Mergenthaler"
+              ]
+            },
+            {
+              "id": "g10r1k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Gussverfahren, bei dem ein Wachsmodell durch Bronze ersetzt wird?",
+              "antwort": "Wachsausschmelzverfahren",
+              "falsch": [
+                "Sandgussverfahren",
+                "Spritzgussverfahren",
+                "Galvanoplastik"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Restaurieren & Fälschen",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schichten eines Gemäldes",
+                "text": "Ein Gemälde ist aus Schichten aufgebaut: Grundierung, Malschicht und darüber der Firnis, eine transparente Schutzschicht. Mit der Zeit entsteht in alter Malschicht ein feines Netz aus Rissen, das Craquelé. Wird eine Änderung sichtbar, die der Maler selbst übermalt hatte, spricht man von einem Pentimento (ital. „Reue“)."
+              },
+              {
+                "ueberschrift": "Blick unter die Oberfläche",
+                "text": "Mit der Infrarotreflektografie macht man Vorzeichnungen unter der Malschicht sichtbar. Holztafeln alter Gemälde lassen sich anhand ihrer Jahresringe datieren – mit der Dendrochronologie. Die Erforschung der Herkunft und Besitzergeschichte eines Werks heißt Provenienzforschung."
+              },
+              {
+                "ueberschrift": "Fälscher",
+                "text": "Der Niederländer Han van Meegeren verkaufte gefälschte „Vermeers“, unter anderem an Hermann Göring. Der deutsche Fälscher Wolfgang Beltracchi erfand „verschollene“ Bilder etwa von Max Ernst und Heinrich Campendonk und wurde 2011 verurteilt; verraten hatte ihn unter anderem Titanweiß in einem angeblich 1914 gemalten Bild."
+              },
+              {
+                "ueberschrift": "Raubkunst",
+                "text": "2013 wurde der „Schwabinger Kunstfund“ bekannt: In der Münchner Wohnung von Cornelius Gurlitt, Sohn eines Kunsthändlers der NS-Zeit, lagen weit über tausend Werke, darunter mögliche NS-Raubkunst. Der Fall gab der Provenienzforschung in Deutschland großen Auftrieb."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das feine Netz aus Rissen in alter Malschicht?",
+              "antwort": "Craquelé",
+              "falsch": [
+                "Patina",
+                "Sfumato",
+                "Grisaille"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die transparente Schutzschicht, die zuletzt auf ein Gemälde kommt?",
+              "antwort": "Firnis",
+              "falsch": [
+                "Grundierung",
+                "Bolus",
+                "Patina"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man eine sichtbar gewordene Änderung, die der Maler selbst übermalt hatte?",
+              "antwort": "Pentimento",
+              "falsch": [
+                "Palimpsest",
+                "Retusche",
+                "Trompe-l’œil"
+              ],
+              "erklaerung": "Das italienische Wort bedeutet „Reue“."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Welches Verfahren macht Vorzeichnungen unter der Malschicht sichtbar?",
+              "antwort": "Infrarotreflektografie",
+              "falsch": [
+                "UV-Fluoreszenz",
+                "Radiokarbondatierung",
+                "Thermolumineszenz"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Methode datiert man Holztafeln alter Gemälde anhand der Jahresringe?",
+              "antwort": "Dendrochronologie",
+              "falsch": [
+                "Radiokarbondatierung",
+                "Thermolumineszenz",
+                "Pollenanalyse"
+              ]
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Erforschung der Herkunft und Besitzergeschichte eines Kunstwerks?",
+              "antwort": "Provenienzforschung",
+              "falsch": [
+                "Ikonografie",
+                "Stilkritik",
+                "Konservierung"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Niederländer verkaufte gefälschte „Vermeers“, unter anderem an Hermann Göring?",
+              "antwort": "Han van Meegeren",
+              "falsch": [
+                "Elmyr de Hory",
+                "Tom Keating",
+                "Eric Hebborn"
+              ]
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher deutsche Fälscher erfand „verschollene“ Bilder von Max Ernst und Campendonk?",
+              "antwort": "Wolfgang Beltracchi",
+              "falsch": [
+                "Konrad Kujau",
+                "Lothar Malskat",
+                "Edgar Mrugalla"
+              ],
+              "erklaerung": "Verraten hat ihn unter anderem Titanweiß in einem angeblich 1914 gemalten Bild."
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die 2013 bekannt gewordene Münchner Sammlung mit möglicher NS-Raubkunst?",
+              "antwort": "Der Schwabinger Kunstfund",
+              "falsch": [
+                "Der Welfenschatz",
+                "Der Hildesheimer Silberfund",
+                "Der Schatz von Merkers"
+              ],
+              "erklaerung": "Die Werke lagen in der Wohnung von Cornelius Gurlitt."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Museen der Welt",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Berlin",
+                "text": "Die Berliner Museumsinsel in der Spree ist seit 1999 UNESCO-Welterbe. 2009 kehrte die Büste der Nofretete in das wiederaufgebaute Neue Museum zurück, wo sie schon vor dem Krieg ausgestellt war. Die Neue Nationalgalerie, ein Museumsbau aus Glas und Stahl von 1968, ist Ludwig Mies van der Rohes einziger Bau in Deutschland nach seiner Emigration. Gegenwartskunst zeigt auch der Hamburger Bahnhof, ein ehemaliger Bahnhof."
+              },
+              {
+                "ueberschrift": "Paris",
+                "text": "Im Hof des Louvre steht seit 1989 die Glaspyramide des Architekten I. M. Pei. 1911 stahl der italienische Handwerker Vincenzo Peruggia die „Mona Lisa“ aus dem Louvre; erst 1913 tauchte sie in Florenz wieder auf. Das Centre Pompidou von Renzo Piano und Richard Rogers wurde 1977 eröffnet und trägt seine bunten Rohre außen."
+              },
+              {
+                "ueberschrift": "London und New York",
+                "text": "Die Tate Modern in London zog im Jahr 2000 in ein ehemaliges Kraftwerk an der Themse. Frank Lloyd Wrights Guggenheim-Museum in New York (1959) wird von einer spiralförmigen Rampe um einen Lichthof geprägt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Welches Pariser Museum wurde 1977 mit außen liegenden bunten Rohren eröffnet?",
+              "antwort": "Das Centre Pompidou",
+              "falsch": [
+                "Das Musée d’Orsay",
+                "Die Fondation Louis Vuitton",
+                "Das Palais de Tokyo"
+              ],
+              "erklaerung": "Entworfen haben es Renzo Piano und Richard Rogers."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Was war das Gebäude der Londoner Tate Modern ursprünglich?",
+              "antwort": "Ein Kraftwerk",
+              "falsch": [
+                "Ein Bahnhof",
+                "Eine Brauerei",
+                "Ein Gefängnis"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Berliner Museum für Gegenwartskunst liegt in einem ehemaligen Bahnhof?",
+              "antwort": "Der Hamburger Bahnhof",
+              "falsch": [
+                "Der Anhalter Bahnhof",
+                "Der Martin-Gropius-Bau",
+                "Die Alte Nationalgalerie"
+              ]
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Welches Berliner Museum von 1968 ist Mies van der Rohes einziger Bau in Deutschland nach seiner Emigration?",
+              "antwort": "Die Neue Nationalgalerie",
+              "falsch": [
+                "Die Berlinische Galerie",
+                "Die Alte Nationalgalerie",
+                "Das Bode-Museum"
+              ],
+              "erklaerung": "Der Bau aus Glas und Stahl steht am Kulturforum."
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Welches Berliner Museumsensemble auf einer Spreeinsel ist UNESCO-Welterbe?",
+              "antwort": "Die Museumsinsel",
+              "falsch": [
+                "Das Kulturforum",
+                "Die Museumsmeile",
+                "Das Museumsufer"
+              ]
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche berühmte Büste kehrte 2009 ins wiederaufgebaute Neue Museum in Berlin zurück?",
+              "antwort": "Die Büste der Nofretete",
+              "falsch": [
+                "Die Büste der Kleopatra",
+                "Die Büste Julius Caesars",
+                "Die Totenmaske Tutanchamuns"
+              ]
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Wer entwarf die Glaspyramide im Hof des Louvre?",
+              "antwort": "I. M. Pei",
+              "falsch": [
+                "Renzo Piano",
+                "Jean Nouvel",
+                "Oscar Niemeyer"
+              ],
+              "erklaerung": "Sie wurde 1989 eröffnet."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Wer stahl 1911 die „Mona Lisa“ aus dem Louvre?",
+              "antwort": "Vincenzo Peruggia",
+              "falsch": [
+                "Guillaume Apollinaire",
+                "Pablo Picasso",
+                "Ambroise Vollard"
+              ],
+              "erklaerung": "Der Dichter Apollinaire wurde damals zu Unrecht verhaftet, Picasso verhört."
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "Was prägt Frank Lloyd Wrights Guggenheim-Museum in New York?",
+              "antwort": "Eine spiralförmige Rampe um einen Lichthof",
+              "falsch": [
+                "Eine Fassade aus glänzenden Titanplatten",
+                "Bunte Rohre an der Außenseite",
+                "Eine gläserne Pyramide als Eingang"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -195,7 +195,12 @@
         "de": "Epochen, Künstler, berühmte Werke und Stilrichtungen.",
         "en": "Periods, artists, famous works and styles."
       },
-      "bald": true
+      "gebaeude": 10,
+      "karten": 260,
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "gesetze",
