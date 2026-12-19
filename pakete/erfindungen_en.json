@@ -1,0 +1,4009 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Tinkerton",
+    "fach": "Inventions & Technology",
+    "kategorie": "technik",
+    "beschreibung": "From the wheel to the internet: the great inventions, who made them and how they changed the world.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Mayor Cogsworth",
+      "rolle": "Keeper of the workshops",
+      "begruessung": "Welcome to Tinkerton! Behind every door there's an invention.",
+      "sprueche": [
+        "Every great invention started with a small question.",
+        "Trial and error is good – review is even better.",
+        "No wheel, no wagon; no learning, no progress."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "handwerker",
+      "name": "Wheeler Flint",
+      "rolle": "Wheelwright and keeper of the first inventions",
+      "begruessung": "Welcome to my workshop – mind the wheels, some of them are over 5,000 years old!",
+      "sprueche": [
+        "No need to reinvent the wheel – just learn who got there first!",
+        "No spark, no progress.",
+        "Bronze is just copper with a good friend."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "bibliothekarin",
+      "name": "Dot Dashwood",
+      "rolle": "Librarian of print and messages",
+      "begruessung": "Shh – in here we read, print and tap out Morse!",
+      "sprueche": [
+        "Dot, dot, dash – nicely done!",
+        "Without Gutenberg these shelves would be empty.",
+        "Smile, please – the daguerreotype needs a few more minutes."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "ingenieurin",
+      "name": "Jenny Boilerworth",
+      "rolle": "Engineer of the Industrial Revolution",
+      "begruessung": "Full steam ahead – welcome to the engine hall!",
+      "sprueche": [
+        "One separate condenser, and everything runs better.",
+        "No dawdling here – we run on schedule!",
+        "More steam, less coal!"
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "erfinderin",
+      "name": "Ampera Sparks",
+      "rolle": "Inventor with high voltage",
+      "begruessung": "Careful, it crackles – welcome to my electricity lab!",
+      "sprueche": [
+        "Stay charged!",
+        "Direct or alternating – as long as it flows.",
+        "A bright idea a day keeps the darkness away."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "fahrradkurier",
+      "name": "Wilbur Spokes",
+      "rolle": "Courier with petrol in his veins",
+      "begruessung": "Hop on – today we ride from the running machine all the way to the jet engine!",
+      "sprueche": [
+        "Four strokes, one goal: keep moving!",
+        "Bertha Benz would be proud of you.",
+        "Headwind? I call that lift!"
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "professorin",
+      "name": "Dr. Penny Cillin",
+      "rolle": "Medical historian of the healing lab",
+      "begruessung": "Welcome to the lab! Knowledge comes in small doses here – no side effects guaranteed.",
+      "sprueche": [
+        "The right mould at the right time can save millions of lives.",
+        "X-ray vision? I have it – at least for good questions."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "ingenieurin",
+      "name": "Ada Bitwise",
+      "rolle": "Programmer and chip whisperer",
+      "begruessung": "Hello and welcome! Every bit counts here – and so does every right answer.",
+      "sprueche": [
+        "There are 10 kinds of people: those who understand binary and those who don’t.",
+        "Turning it off and on again works wonders – for learning, too."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "barista",
+      "name": "Velma Velcro",
+      "rolle": "Barista with an inventor’s spirit",
+      "begruessung": "Come on in! With every coffee I serve you an invention that makes everyday life easier.",
+      "sprueche": [
+        "Without a filter, my coffee would be half as good.",
+        "The best ideas stick – just like a Post-it.",
+        "Velcro, zip or button – I hold it all together."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "handwerker",
+      "name": "Max Wattage",
+      "rolle": "Power plant foreman and turbine fan",
+      "begruessung": "Hi there! Here we convert energy – straight into knowledge.",
+      "sprueche": [
+        "Energy is never lost, it just changes form.",
+        "My favourite word? Efficiency!"
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "maskottchen",
+      "name": "Cat Alyst",
+      "rolle": "Lab cat who speeds up every reaction",
+      "begruessung": "Meow! I speed up your learning – without getting used up myself.",
+      "sprueche": [
+        "Nylon for scratching? Wonderfully tough!",
+        "I always land on my paws – it’s all about the right material."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Early Inventions",
+      "haustyp": "werkstatt",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "What probably came first: the potter’s wheel or the cart wheel?",
+          "antwort": "The potter’s wheel."
+        },
+        {
+          "frage": "Which famous inventions came from ancient China?",
+          "antwort": "Paper, the compass, gunpowder and printing."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Fire, Farming & the Wheel",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Fire",
+                "text": "The controlled use of fire is usually credited to Homo erectus; early evidence, for example from Wonderwerk Cave in South Africa, is about a million years old. Fire gave warmth and protection and made food easier to digest by cooking it. To light it, people struck sparks onto tinder – around 3300 BC Ötzi the Iceman carried tinder fungus, a bracket fungus, for exactly this."
+              },
+              {
+                "ueberschrift": "Farming and the plough",
+                "text": "From about 10,000 BC people in the Fertile Crescent of the Middle East settled down and began farming – the Neolithic Revolution. The simple ard, or scratch plough, only scratched the soil instead of turning it over; turning the soil came later with the mouldboard plough."
+              },
+              {
+                "ueberschrift": "The wheel",
+                "text": "The wheel was probably first used as a potter’s wheel before it was put under carts. Cart wheels appear almost at the same time in Mesopotamia and Europe around 3500 BC; the Ljubljana Marshes Wheel from Slovenia is over 5,000 years old. Around 2000 BC the light spoked wheel made chariots fast."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Which early human is usually credited with the first controlled use of fire?",
+              "antwort": "Homo erectus",
+              "falsch": [
+                "Homo sapiens",
+                "Homo habilis",
+                "Australopithecus afarensis"
+              ],
+              "erklaerung": "Early evidence of deliberately used fire is about a million years old; how regularly it was used is debated."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Which bracket fungus did Ötzi the Iceman carry as tinder?",
+              "antwort": "Tinder fungus",
+              "falsch": [
+                "Honey fungus",
+                "Chicken of the woods",
+                "Oyster mushroom"
+              ],
+              "erklaerung": "The name gives it away: it was used to catch sparks."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "What is the shift from hunting and gathering to settled farming called?",
+              "antwort": "The Neolithic Revolution",
+              "falsch": [
+                "The Industrial Revolution",
+                "The Cognitive Revolution",
+                "The Urban Revolution"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "In which region of the Middle East did farming begin around 10,000 BC?",
+              "antwort": "The Fertile Crescent",
+              "falsch": [
+                "The Arabian Peninsula",
+                "The Sinai Peninsula",
+                "The Syrian Desert"
+              ],
+              "erklaerung": "The arc stretches from the Levant to Mesopotamia."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "What is the simple plough called that only scratches the soil instead of turning it?",
+              "antwort": "The ard (scratch plough)",
+              "falsch": [
+                "The mouldboard plough",
+                "The disc plough",
+                "The reversible plough"
+              ],
+              "erklaerung": "Only the later mouldboard plough turned the soil over."
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "What was the wheel probably first used for – even before carts?",
+              "antwort": "As a potter’s wheel",
+              "falsch": [
+                "As a millstone",
+                "As a water wheel",
+                "As a pulley"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Which find from Slovenia is among the oldest surviving wooden wheels?",
+              "antwort": "The Ljubljana Marshes Wheel",
+              "falsch": [
+                "The Lake Bled Wheel",
+                "The Piran Wheel",
+                "The Postojna Cave Wheel"
+              ],
+              "erklaerung": "It is over 5,000 years old."
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Which innovation made chariots light and fast around 2000 BC?",
+              "antwort": "The spoked wheel",
+              "falsch": [
+                "The solid disc wheel",
+                "The iron-tyred wheel",
+                "The ball bearing"
+              ],
+              "erklaerung": "Spokes save a lot of weight compared with solid disc wheels."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Writing & Metals",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Cuneiform",
+                "text": "Around 3200 BC the Sumerians in Mesopotamia developed cuneiform. Wedge-shaped signs were pressed into damp clay tablets with a reed stylus. At first writing was used mainly for administration and bookkeeping – grain, livestock and taxes."
+              },
+              {
+                "ueberschrift": "The alphabet",
+                "text": "The Phoenicians developed an alphabet with only a few signs, all of them consonants. The Greeks adopted it and added letters for vowels; the Latin alphabet later grew out of the Greek one."
+              },
+              {
+                "ueberschrift": "Copper and bronze",
+                "text": "Ötzi’s axe had a blade of almost pure copper – he lived in the Copper Age. Mixing copper with tin gives the harder bronze, which named a whole era."
+              },
+              {
+                "ueberschrift": "Iron",
+                "text": "Iron ore is more common than copper and tin, but smelting it needs more heat and skill – which is why the Iron Age came later. Early bloomery furnaces did not produce liquid iron but a spongy lump, the bloom, from which the smith hammered out the slag."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Which script emerged in Mesopotamia around 3200 BC?",
+              "antwort": "Cuneiform",
+              "falsch": [
+                "Hieroglyphs",
+                "Linear B",
+                "The Indus script"
+              ]
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "What did the Sumerians write their signs on?",
+              "antwort": "Damp clay tablets",
+              "falsch": [
+                "Papyrus scrolls",
+                "Bamboo strips",
+                "Parchment"
+              ],
+              "erklaerung": "A reed stylus left the typical wedge shapes."
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "What was writing in Mesopotamia mainly used for at first?",
+              "antwort": "Administration and bookkeeping",
+              "falsch": [
+                "Prayers and hymns",
+                "Heroic epics and myths",
+                "Letters between kings"
+              ],
+              "erklaerung": "Scribes counted grain, livestock and taxes."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Which people created the alphabet that the Greeks adopted?",
+              "antwort": "The Phoenicians",
+              "falsch": [
+                "The Sumerians",
+                "The Etruscans",
+                "The Persians"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "What did the Greeks add to the alphabet they adopted?",
+              "antwort": "Letters for vowels",
+              "falsch": [
+                "Signs for whole words",
+                "Signs for syllables",
+                "Picture signs for objects"
+              ],
+              "erklaerung": "Phoenician script recorded only consonants."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Which two metals make up bronze?",
+              "antwort": "Copper and tin",
+              "falsch": [
+                "Copper and zinc",
+                "Iron and tin",
+                "Copper and lead"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "What was the blade of Ötzi’s axe made of?",
+              "antwort": "Almost pure copper",
+              "falsch": [
+                "Bronze",
+                "Obsidian",
+                "Meteoric iron"
+              ],
+              "erklaerung": "Ötzi lived in the Copper Age, before the Bronze Age."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Why did the Iron Age only follow the Bronze Age, although iron ore is more common?",
+              "antwort": "Smelting iron needs more heat and skill",
+              "falsch": [
+                "Iron ore lay only deep underground",
+                "Iron ore was only discovered around 1200 BC",
+                "Only nobles were allowed to own iron"
+              ]
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "What is the spongy lump of iron from an early bloomery furnace called?",
+              "antwort": "The bloom",
+              "falsch": [
+                "The slag",
+                "The ingot",
+                "The billet"
+              ],
+              "erklaerung": "The smith hammered out the slag and compacted the iron."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Antiquity & China",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Archimedes",
+                "text": "Archimedes of Syracuse (3rd century BC) formulated the law of the lever. According to legend, he discovered the principle of buoyancy in his bath and cried “Eureka!”. The screw named after him lifts water by turning a spiral inside a tube."
+              },
+              {
+                "ueberschrift": "Rome",
+                "text": "Roman concrete (opus caementicium) was especially durable thanks to volcanic ash, called pozzolana, and even set under water. The Pantheon in Rome still has the largest dome of unreinforced concrete. Aqueducts carried water many kilometres into the cities – with no pumps, only a gentle, steady downhill slope."
+              },
+              {
+                "ueberschrift": "China",
+                "text": "Around AD 105 the court official Cai Lun improved the making of paper. The magnetic compass also comes from China. Gunpowder – a mixture of saltpetre, sulphur and charcoal – was discovered by Chinese alchemists, probably while searching for an elixir of life."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Which water-lifting device is named after a scholar from Syracuse?",
+              "antwort": "Archimedes’ screw",
+              "falsch": [
+                "The noria",
+                "Ctesibius’ pump",
+                "The shaduf"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Which principle did Archimedes, according to legend, discover in his bath?",
+              "antwort": "The principle of buoyancy",
+              "falsch": [
+                "The principle of inertia",
+                "The principle of refraction",
+                "The principle of friction"
+              ],
+              "erklaerung": "He is said to have shouted “Eureka!” – “I have found it!”"
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Which law for rods and balance beams did Archimedes formulate?",
+              "antwort": "The law of the lever",
+              "falsch": [
+                "The law of falling bodies",
+                "The law of reflection",
+                "The law of gravitation"
+              ],
+              "erklaerung": "“Give me a place to stand, and I will move the Earth.”"
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Which ingredient made Roman concrete especially durable?",
+              "antwort": "Volcanic ash (pozzolana)",
+              "falsch": [
+                "Burnt gypsum",
+                "Chopped straw",
+                "Ground marble"
+              ],
+              "erklaerung": "It even allowed the concrete to set under water."
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Which Roman building still has the largest unreinforced concrete dome?",
+              "antwort": "The Pantheon in Rome",
+              "falsch": [
+                "The Colosseum",
+                "The Baths of Caracalla",
+                "The Basilica of Maxentius"
+              ],
+              "erklaerung": "It is about 43 metres across."
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "What made water flow through Roman aqueducts?",
+              "antwort": "A gentle, steady downhill slope",
+              "falsch": [
+                "Bronze force pumps",
+                "Water wheels at every pier",
+                "Ox-driven capstans"
+              ],
+              "erklaerung": "No pumps were needed."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Which Chinese court official is credited with improving paper around AD 105?",
+              "antwort": "Cai Lun",
+              "falsch": [
+                "Bi Sheng",
+                "Zhang Heng",
+                "Shen Kuo"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Which navigation instrument with a magnetic needle originally comes from China?",
+              "antwort": "The compass",
+              "falsch": [
+                "The astrolabe",
+                "The sextant",
+                "The cross-staff"
+              ]
+            },
+            {
+              "id": "g1r3k9",
+              "typ": "karteikarte",
+              "frage": "Which three substances make up gunpowder?",
+              "antwort": "Saltpetre, sulphur and charcoal",
+              "falsch": [
+                "Saltpetre, sulphur and lime",
+                "Salt, sulphur and charcoal",
+                "Saltpetre, phosphorus and charcoal"
+              ],
+              "erklaerung": "It was probably discovered by Chinese alchemists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Printing & Communication",
+      "haustyp": "bibliothek",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "What does the distress signal SOS stand for?",
+          "antwort": "Nothing – it is just easy to send: three short, three long, three short."
+        },
+        {
+          "frage": "How long did people have to keep still for the first photos?",
+          "antwort": "At first hours or even days, for daguerreotypes still minutes."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Gutenberg’s Press",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Forerunners in Asia",
+                "text": "As early as about 1040 the Chinese printer Bi Sheng used movable type made of baked clay. In Korea the “Jikji” was printed in 1377 – the oldest surviving book printed with movable metal type; it is now kept in Paris."
+              },
+              {
+                "ueberschrift": "Gutenberg in Mainz",
+                "text": "Around 1450 Johannes Gutenberg developed printing with movable metal type in Mainz, casting the letters in large numbers with a hand mould. He used a lead alloy; classic type metal consists of lead, tin and antimony. His printing press is thought to have been modelled on the wine growers’ screw press."
+              },
+              {
+                "ueberschrift": "Consequences",
+                "text": "His most famous work is the 42-line Bible (about 1455), named after the usual 42 lines per column. Books printed in the early period up to 1500 are called incunabula. From 1517 the Reformation spread rapidly thanks to cheap printed pamphlets."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "What was Gutenberg’s decisive innovation around 1450?",
+              "antwort": "Movable metal type",
+              "falsch": [
+                "Woodcuts for whole pages",
+                "Movable clay type",
+                "The rotary press"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "In which city did Gutenberg develop his printing method?",
+              "antwort": "Mainz",
+              "falsch": [
+                "Cologne",
+                "Nuremberg",
+                "Basel"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Which work is Gutenberg’s most famous print?",
+              "antwort": "The 42-line Bible",
+              "falsch": [
+                "The Luther Bible",
+                "The Book of Kells",
+                "The Nuremberg Chronicle"
+              ],
+              "erklaerung": "The name comes from the usual 42 lines per column."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Which three metals make up classic type metal?",
+              "antwort": "Lead, tin and antimony",
+              "falsch": [
+                "Lead, zinc and bismuth",
+                "Copper, tin and zinc",
+                "Iron, tin and antimony"
+              ],
+              "erklaerung": "Gutenberg’s type was already cast from a lead alloy."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Which wine-making device is thought to have been the model for Gutenberg’s press?",
+              "antwort": "The screw press (wine press)",
+              "falsch": [
+                "The oil mill with a millstone",
+                "The roller press",
+                "The wedge press"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Who printed with movable clay type in China as early as about 1040?",
+              "antwort": "Bi Sheng",
+              "falsch": [
+                "Shen Kuo",
+                "Wang Zhen",
+                "Zhang Heng"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "In which country was the oldest surviving book printed with movable metal type produced in 1377?",
+              "antwort": "Korea",
+              "falsch": [
+                "Japan",
+                "China",
+                "Vietnam"
+              ],
+              "erklaerung": "It is called the “Jikji” and is now kept in Paris."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "What are books printed in the early period up to 1500 called?",
+              "antwort": "Incunabula",
+              "falsch": [
+                "Palimpsests",
+                "Facsimiles",
+                "Folios"
+              ],
+              "erklaerung": "Latin “incunabula” means swaddling clothes – printing was still in its cradle."
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "Which movement spread rapidly from 1517 thanks to printed pamphlets?",
+              "antwort": "The Reformation",
+              "falsch": [
+                "The Renaissance",
+                "The Enlightenment",
+                "The Counter-Reformation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Telegraph & Telephone",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The telegraph",
+                "text": "In 1833 Carl Friedrich Gauss and Wilhelm Weber built an electromagnetic telegraph in Göttingen. Samuel Morse and Alfred Vail developed a code of short and long signals – Morse code. In 1844 the first official Morse message went from Washington to Baltimore: “What hath God wrought”."
+              },
+              {
+                "ueberschrift": "Across the Atlantic",
+                "text": "In 1858 the first transatlantic telegraph cable linked Ireland and Newfoundland. However, it failed after only a few weeks; a lasting connection came only with the cable of 1866."
+              },
+              {
+                "ueberschrift": "The telephone",
+                "text": "In 1861 the teacher Philipp Reis presented his “Telephon” in Frankfurt; a famous test sentence attributed to him is “Das Pferd frisst keinen Gurkensalat” (“The horse eats no cucumber salad”). Alexander Graham Bell received the US patent for the telephone in 1876. On the same day that Bell’s application was filed, Elisha Gray filed a caveat for a similar device."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Which two Göttingen scientists built an electromagnetic telegraph in 1833?",
+              "antwort": "Gauss and Weber",
+              "falsch": [
+                "Siemens and Halske",
+                "Wheatstone and Cooke",
+                "Ohm and Kirchhoff"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "What is the telegraph code of short and long signals called?",
+              "antwort": "Morse code",
+              "falsch": [
+                "Baudot code",
+                "ASCII code",
+                "Braille"
+              ],
+              "erklaerung": "Developed by Samuel Morse and Alfred Vail."
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "What was the first official Morse message in 1844?",
+              "antwort": "“What hath God wrought”",
+              "falsch": [
+                "“Mr. Watson – come here”",
+                "“Glory to God in the highest”",
+                "“Are you there?”"
+              ],
+              "erklaerung": "It was sent from Washington to Baltimore."
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "What did the first transatlantic telegraph cable link in 1858?",
+              "antwort": "Ireland and Newfoundland",
+              "falsch": [
+                "England and Nova Scotia",
+                "Scotland and Newfoundland",
+                "Cornwall and Newfoundland"
+              ],
+              "erklaerung": "It failed after only a few weeks."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Which German teacher presented a “Telephon” in 1861?",
+              "antwort": "Philipp Reis",
+              "falsch": [
+                "Werner von Siemens",
+                "Wilhelm Weber",
+                "Georg Simon Ohm"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Which famous test sentence is attributed to Philipp Reis?",
+              "antwort": "“The horse eats no cucumber salad”",
+              "falsch": [
+                "“The cow drinks no coffee”",
+                "“The dog reads no newspaper”",
+                "“The cat eats no sauerkraut”"
+              ],
+              "erklaerung": "In German: “Das Pferd frisst keinen Gurkensalat” – a nonsense sentence cannot be guessed; whether exactly this one was sent is not certain."
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Who received the US patent for the telephone in 1876?",
+              "antwort": "Alexander Graham Bell",
+              "falsch": [
+                "Thomas Edison",
+                "Antonio Meucci",
+                "Samuel Morse"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Who filed a patent caveat for a telephone on the same day as Bell’s application?",
+              "antwort": "Elisha Gray",
+              "falsch": [
+                "Antonio Meucci",
+                "Thomas Edison",
+                "Emile Berliner"
+              ],
+              "erklaerung": "The dispute over who was first kept the courts busy for years."
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Radio, TV & Photography",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Photography",
+                "text": "Around 1826/27 Nicéphore Niépce made the oldest surviving photograph, a view from his window. In 1839 the daguerreotype was presented – each picture a one-off on a silvered copper plate. William Henry Fox Talbot invented the negative–positive process on paper, which allowed any number of prints."
+              },
+              {
+                "ueberschrift": "Radio",
+                "text": "Between 1886 and 1888 Heinrich Hertz demonstrated electromagnetic waves in Karlsruhe; the unit of frequency is named after him. In 1901 Guglielmo Marconi reported the first radio transmission across the Atlantic – the Morse letter “S”; whether the faint signal was really received is still disputed. Marconi and Ferdinand Braun shared the 1909 Nobel Prize in Physics for wireless telegraphy."
+              },
+              {
+                "ueberschrift": "Television",
+                "text": "In 1884 Paul Nipkow applied for a patent on a disc with a spiral of holes that scanned pictures line by line – the Nipkow disc. In 1897 Ferdinand Braun developed the cathode-ray tube with a fluorescent screen (Braun tube), which later showed TV pictures for decades. In 1926 John Logie Baird demonstrated a mechanical television in London."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Who made the oldest surviving photograph around 1826/27?",
+              "antwort": "Nicéphore Niépce",
+              "falsch": [
+                "Louis Daguerre",
+                "Hippolyte Bayard",
+                "Félix Nadar"
+              ],
+              "erklaerung": "It shows the view from his window."
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "What was the photographic process on silvered copper plates presented in 1839 called?",
+              "antwort": "The daguerreotype",
+              "falsch": [
+                "The calotype",
+                "The ambrotype",
+                "The heliograph"
+              ],
+              "erklaerung": "Every picture was a one-off."
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Who invented the negative–positive process on paper?",
+              "antwort": "William Henry Fox Talbot",
+              "falsch": [
+                "Louis Daguerre",
+                "George Eastman",
+                "Hippolyte Bayard"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Who demonstrated electromagnetic waves in Karlsruhe between 1886 and 1888?",
+              "antwort": "Heinrich Hertz",
+              "falsch": [
+                "James Clerk Maxwell",
+                "Ferdinand Braun",
+                "Gustav Kirchhoff"
+              ],
+              "erklaerung": "The unit of frequency is named after him."
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Who is credited with the first radio transmission across the Atlantic in 1901?",
+              "antwort": "Guglielmo Marconi",
+              "falsch": [
+                "Nikola Tesla",
+                "Ferdinand Braun",
+                "Reginald Fessenden"
+              ],
+              "erklaerung": "The signal was the Morse letter “S” – whether it really got through is disputed."
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "What did Marconi and Braun receive the 1909 Nobel Prize in Physics for?",
+              "antwort": "Wireless telegraphy",
+              "falsch": [
+                "The discovery of X-rays",
+                "The invention of the light bulb",
+                "The detection of radio waves"
+              ]
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "What is the 1884 disc with a spiral of holes that scanned pictures line by line called?",
+              "antwort": "The Nipkow disc",
+              "falsch": [
+                "The shadow mask",
+                "The zoetrope",
+                "The magic lantern"
+              ]
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Which component did Ferdinand Braun develop in 1897?",
+              "antwort": "The cathode-ray tube",
+              "falsch": [
+                "The triode",
+                "The neon lamp",
+                "The photoresistor"
+              ],
+              "erklaerung": "It is also called the Braun tube and showed TV pictures for decades."
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Who demonstrated a mechanical television in London in 1926?",
+              "antwort": "John Logie Baird",
+              "falsch": [
+                "Paul Nipkow",
+                "Vladimir Zworykin",
+                "Philo Farnsworth"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Steam & Industry",
+      "haustyp": "werkstatt",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Why is the unit of power called the “watt”?",
+          "antwort": "In honour of James Watt, who improved the steam engine."
+        },
+        {
+          "frage": "What powered the first factories before steam?",
+          "antwort": "Water wheels."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "The Steam Engine",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Forerunners",
+                "text": "In 1679 Denis Papin presented a steam digester – a pressure cooker with a safety valve. In 1698 Thomas Savery built a steam pump without a piston, “The Miner’s Friend”. From 1712 Thomas Newcomen’s piston steam engine was used mainly to pump water out of mines."
+              },
+              {
+                "ueberschrift": "James Watt",
+                "text": "In 1769 James Watt patented the separate condenser: the cylinder no longer had to be cooled down every stroke, which saved a lot of coal. With the entrepreneur Matthew Boulton he built engines in Birmingham. A sun-and-planet gear turned the piston’s motion into rotation – the simpler crank was protected by someone else’s patent. A centrifugal governor kept the speed constant."
+              },
+              {
+                "ueberschrift": "Horsepower",
+                "text": "To market his engines, Watt compared them with horses and coined horsepower as a measure of power. Today the SI unit of power, the watt, is named after him."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Who presented a steam pressure cooker with a safety valve in 1679?",
+              "antwort": "Denis Papin",
+              "falsch": [
+                "Robert Boyle",
+                "Christiaan Huygens",
+                "Otto von Guericke"
+              ]
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Who built the steam pump “The Miner’s Friend” in 1698?",
+              "antwort": "Thomas Savery",
+              "falsch": [
+                "Thomas Newcomen",
+                "John Smeaton",
+                "Matthew Murray"
+              ],
+              "erklaerung": "His pump worked without a piston."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "What was Newcomen’s steam engine mainly used for from 1712?",
+              "antwort": "Pumping water out of mines",
+              "falsch": [
+                "Powering looms",
+                "Hauling coal wagons",
+                "Grinding grain"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Which improvement did James Watt patent in 1769?",
+              "antwort": "The separate condenser",
+              "falsch": [
+                "The safety valve",
+                "The high-pressure boiler",
+                "The crankshaft"
+              ],
+              "erklaerung": "The cylinder stayed hot – which saved a lot of coal."
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "With which entrepreneur did Watt build steam engines in Birmingham?",
+              "antwort": "Matthew Boulton",
+              "falsch": [
+                "Josiah Wedgwood",
+                "Abraham Darby",
+                "Richard Arkwright"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Which gear did Watt use to turn the piston’s motion into rotation?",
+              "antwort": "The sun-and-planet gear",
+              "falsch": [
+                "The worm gear",
+                "The bevel gear",
+                "The chain drive"
+              ],
+              "erklaerung": "The simpler crank was protected by someone else’s patent."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Which device kept the speed of Watt’s engines constant?",
+              "antwort": "The centrifugal governor",
+              "falsch": [
+                "The safety valve",
+                "The water gauge",
+                "The pressure gauge"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Which measure of power did Watt coin to market his engines?",
+              "antwort": "Horsepower",
+              "falsch": [
+                "The kilowatt-hour",
+                "The foot-pound",
+                "The calorie"
+              ],
+              "erklaerung": "Customers could compare the engine with the horses it replaced."
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Textiles & Factories",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Textile machines",
+                "text": "The Industrial Revolution began in Great Britain around 1760, first in the textile industry. John Kay’s flying shuttle (1733) sped up weaving. Around 1764 James Hargreaves built the spinning jenny, which let one person spin many threads at once; in 1769 Richard Arkwright patented the water-powered water frame. In the early 19th century Joseph-Marie Jacquard controlled looms with punched cards."
+              },
+              {
+                "ueberschrift": "Factories",
+                "text": "Arkwright’s mill at Cromford in England is regarded as an early modern factory. Modelled on it, Johann Gottfried Brügelmann founded the Cromford textile mill in Ratingen in 1783/84; it is considered the first factory on the European continent."
+              },
+              {
+                "ueberschrift": "Resistance",
+                "text": "From 1811 the Luddites in England smashed machines that threatened their jobs. In Silesia starving weavers rose up in 1844; Gerhart Hauptmann made the revolt famous with his play “The Weavers” (“Die Weber”)."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "In which country did the Industrial Revolution begin around 1760?",
+              "antwort": "Great Britain",
+              "falsch": [
+                "France",
+                "The Netherlands",
+                "Prussia"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Which device did John Kay invent in 1733 to speed up weaving?",
+              "antwort": "The flying shuttle",
+              "falsch": [
+                "The power loom",
+                "The spinning mule",
+                "The carding machine"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "What was the spinning machine James Hargreaves built around 1764 called?",
+              "antwort": "The spinning jenny",
+              "falsch": [
+                "The spinning mule",
+                "The spinning wheel",
+                "The ring frame"
+              ],
+              "erklaerung": "It let one person spin many threads at once."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Which water-powered spinning machine did Richard Arkwright patent in 1769?",
+              "antwort": "The water frame",
+              "falsch": [
+                "The spinning mule",
+                "The power loom",
+                "The ring frame"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "What controlled Jacquard’s looms?",
+              "antwort": "Punched cards",
+              "falsch": [
+                "Pinned cylinders",
+                "Foot pedals",
+                "Steam valves"
+              ],
+              "erklaerung": "The idea later inspired early calculating machines."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Which spinning mill in Ratingen is considered the first factory on the European continent?",
+              "antwort": "The Cromford textile mill",
+              "falsch": [
+                "The Manchester textile mill",
+                "The New Lanark spinning mill",
+                "The Lancashire weaving mill"
+              ],
+              "erklaerung": "Its name recalls Arkwright’s English site at Cromford."
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "What were the workers called who smashed machines in England from 1811?",
+              "antwort": "The Luddites",
+              "falsch": [
+                "The Chartists",
+                "The Levellers",
+                "The Diggers"
+              ],
+              "erklaerung": "To this day opponents of technology are called Luddites."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Which play by Gerhart Hauptmann is about the Silesian weavers’ revolt of 1844?",
+              "antwort": "“The Weavers”",
+              "falsch": [
+                "“The Rats”",
+                "“Before Sunrise”",
+                "“The Beaver Coat”"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Rail, Steel & Assembly Line",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Railways",
+                "text": "In 1804 Richard Trevithick ran the first steam locomotive on rails in Wales. In 1829 George and Robert Stephenson’s “Rocket” won the Rainhill Trials. Germany’s first railway ran in 1835 between Nuremberg and Fürth, pulled by the locomotive “Adler” (Eagle), which had been built by Stephenson in England."
+              },
+              {
+                "ueberschrift": "Steel",
+                "text": "In 1856 Henry Bessemer patented a process in which air is blown through molten pig iron. The oxygen burns off the excess carbon – for the first time steel could be mass-produced cheaply."
+              },
+              {
+                "ueberschrift": "Assembly line",
+                "text": "Frederick W. Taylor broke work down into small, precisely timed steps – Taylorism. In 1913 Henry Ford introduced the moving assembly line for the Model T, the “Tin Lizzie”; assembling a chassis took about one and a half hours instead of over twelve."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Who ran the first steam locomotive on rails in 1804?",
+              "antwort": "Richard Trevithick",
+              "falsch": [
+                "George Stephenson",
+                "Matthew Murray",
+                "William Hedley"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Which locomotive won the Rainhill Trials in 1829?",
+              "antwort": "The Stephensons’ “Rocket”",
+              "falsch": [
+                "Braithwaite and Ericsson’s “Novelty”",
+                "Hackworth’s “Sans Pareil”",
+                "The Stephensons’ “Locomotion”"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Between which towns did Germany’s first railway run in 1835?",
+              "antwort": "Nuremberg and Fürth",
+              "falsch": [
+                "Leipzig and Dresden",
+                "Berlin and Potsdam",
+                "Cologne and Bonn"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "What was the locomotive of Germany’s first railway called?",
+              "antwort": "The “Adler” (Eagle)",
+              "falsch": [
+                "The “Saxonia”",
+                "The “Greif” (Griffin)",
+                "The “Kaiser” (Emperor)"
+              ],
+              "erklaerung": "It was built by Stephenson in England."
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Which process of 1856 first made cheap mass-produced steel possible?",
+              "antwort": "The Bessemer process",
+              "falsch": [
+                "The Siemens–Martin process",
+                "The Thomas process",
+                "The puddling process"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "What is blown through molten pig iron in the Bessemer process?",
+              "antwort": "Air",
+              "falsch": [
+                "Steam",
+                "Carbon dioxide",
+                "Natural gas"
+              ],
+              "erklaerung": "Its oxygen burns off the excess carbon."
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Which car model did Ford build on the assembly line from 1913?",
+              "antwort": "The Model T (“Tin Lizzie”)",
+              "falsch": [
+                "The Model A",
+                "The Model N",
+                "The Model S"
+              ],
+              "erklaerung": "Chassis assembly time fell from over twelve hours to about one and a half."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "What is the method of breaking work into small, precisely timed steps called?",
+              "antwort": "Taylorism",
+              "falsch": [
+                "Toyotism",
+                "Fayolism",
+                "Keynesianism"
+              ],
+              "erklaerung": "Named after the engineer Frederick W. Taylor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Electricity",
+      "haustyp": "labor",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Why does a wool jumper crackle when you take it off?",
+          "antwort": "Friction separates charges – static electricity builds up."
+        },
+        {
+          "frage": "What do almost all power stations owe to Michael Faraday?",
+          "antwort": "Their generators use the induction Faraday discovered."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Batteries & Magnetism",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Galvani and Volta",
+                "text": "Luigi Galvani noticed that frogs’ legs twitched when touched with metals. Alessandro Volta explained this differently and around 1800 built the voltaic pile, the first battery: stacked zinc and copper discs separated by card soaked in salt water."
+              },
+              {
+                "ueberschrift": "Current and magnetism",
+                "text": "In 1820 Hans Christian Ørsted discovered that a wire carrying current deflects a compass needle. In 1825 William Sturgeon built the first electromagnet with an iron core. In 1831 Michael Faraday discovered electromagnetic induction: a changing magnetic field produces a current – the basis of generators and transformers."
+              },
+              {
+                "ueberschrift": "Calculating with current",
+                "text": "In 1827 Georg Simon Ohm found that current is proportional to voltage: U = R · I, so I = U / R. Electrical power is P = U · I. Example: 230 V and 2 A give 460 W."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Whose experiments with twitching frogs’ legs inspired Volta?",
+              "antwort": "Luigi Galvani",
+              "falsch": [
+                "Benjamin Franklin",
+                "Lazzaro Spallanzani",
+                "Charles-Augustin de Coulomb"
+              ],
+              "erklaerung": "The word “galvanise” comes from his name."
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "What did Alessandro Volta build around 1800?",
+              "antwort": "The first battery (voltaic pile)",
+              "falsch": [
+                "The first electric motor",
+                "The first Leyden jar",
+                "The first lightning rod"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "What did Hans Christian Ørsted discover in 1820?",
+              "antwort": "A current deflects a compass needle",
+              "falsch": [
+                "A current heats a thin wire",
+                "Light deflects a compass needle",
+                "A current splits water into gases"
+              ],
+              "erklaerung": "It was the first sign that electricity and magnetism are linked."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Who built the first electromagnet with an iron core in 1825?",
+              "antwort": "William Sturgeon",
+              "falsch": [
+                "Joseph Henry",
+                "André-Marie Ampère",
+                "Charles Wheatstone"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Which phenomenon did Michael Faraday discover in 1831?",
+              "antwort": "Electromagnetic induction",
+              "falsch": [
+                "Superconductivity",
+                "Radioactivity",
+                "Thermoelectricity"
+              ],
+              "erklaerung": "Generators and transformers are based on it."
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Which physicist found in 1827 that current is proportional to voltage?",
+              "antwort": "Georg Simon Ohm",
+              "falsch": [
+                "Gustav Kirchhoff",
+                "André-Marie Ampère",
+                "Hermann von Helmholtz"
+              ]
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "rechnung",
+              "frage": "A kettle draws a current of 10 A at 230 V. What is its power?",
+              "antwort": "P = U · I = 230 V · 10 A = 2300 W",
+              "ergebnis": 2300,
+              "einheit": "W"
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "rechnung",
+              "frage": "What current flows through a 46 Ω resistor at 230 V?",
+              "antwort": "I = U / R = 230 V / 46 Ω = 5 A",
+              "ergebnis": 5,
+              "einheit": "A"
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Light & the Current War",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "The light bulb",
+                "text": "Around 1879 Joseph Swan in England and Thomas Edison in the USA independently developed practical incandescent lamps. From 1880 Edison’s lamps lasted over 1,000 hours with filaments of carbonised bamboo. Later tungsten became the standard filament because it has the highest melting point of all metals."
+              },
+              {
+                "ueberschrift": "The current war",
+                "text": "In the “war of the currents” of the late 1880s, Edison backed direct current, while Nikola Tesla and George Westinghouse backed alternating current. AC can easily be stepped up to high voltage with a transformer: high voltage means low current and therefore little loss on long lines. The AC power plant at Niagara Falls (from 1895) is seen as a major breakthrough for AC."
+              },
+              {
+                "ueberschrift": "Three-phase power in Germany",
+                "text": "In 1891 three-phase current was transmitted over a long distance for the first time: about 175 km from Lauffen am Neckar to the electrical exhibition in Frankfurt am Main."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Which British inventor developed a light bulb at about the same time as Edison?",
+              "antwort": "Joseph Swan",
+              "falsch": [
+                "Humphry Davy",
+                "Charles Wheatstone",
+                "Lord Kelvin"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Which carbonised material were Edison’s long-lasting filaments made of from 1880?",
+              "antwort": "Bamboo",
+              "falsch": [
+                "Silk",
+                "Horsehair",
+                "Reed"
+              ],
+              "erklaerung": "With it the lamps lasted over 1,000 hours."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Which metal later became the standard for filaments?",
+              "antwort": "Tungsten",
+              "falsch": [
+                "Platinum",
+                "Copper",
+                "Nickel"
+              ],
+              "erklaerung": "It has the highest melting point of all metals."
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Which kind of current did Edison champion in the “war of the currents”?",
+              "antwort": "Direct current (DC)",
+              "falsch": [
+                "Three-phase current",
+                "High-frequency current",
+                "Induced current"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Which kind of current did Tesla and Westinghouse back?",
+              "antwort": "Alternating current (AC)",
+              "falsch": [
+                "Battery current",
+                "Static electricity",
+                "Thermoelectric current"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Which device makes alternating current so practical over long distances?",
+              "antwort": "The transformer",
+              "falsch": [
+                "The rectifier",
+                "The capacitor",
+                "The accumulator"
+              ],
+              "erklaerung": "High voltage means low current and little loss on the lines."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Which power plant, from 1895, is seen as a major breakthrough for AC?",
+              "antwort": "The Niagara Falls power plant",
+              "falsch": [
+                "The Pearl Street Station",
+                "The Hoover Dam power plant",
+                "The Walchensee power plant"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Between which places was three-phase power first transmitted over a long distance in 1891?",
+              "antwort": "Lauffen am Neckar and Frankfurt",
+              "falsch": [
+                "Karlsruhe and Stuttgart",
+                "Mannheim and Frankfurt",
+                "Lauffen am Neckar and Stuttgart"
+              ],
+              "erklaerung": "The line was about 175 km long."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Motor, Generator & Chip",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Motor and generator",
+                "text": "An electric motor turns electrical energy into motion; a generator does the reverse. Moritz Hermann Jacobi built a practical electric motor in 1834 and in 1838 crossed the Neva in St Petersburg in an electric boat. In 1866 Werner von Siemens discovered the dynamo-electric principle: the generator produces its own magnetic field without permanent magnets – which made large power stations possible."
+              },
+              {
+                "ueberschrift": "The transistor",
+                "text": "In 1947 the transistor was invented at Bell Labs in the USA; John Bardeen, Walter Brattain and William Shockley received the 1956 Nobel Prize in Physics for it. It replaced the vacuum tube as amplifier and switch – smaller, more efficient and more robust. Silicon soon replaced germanium as the semiconductor."
+              },
+              {
+                "ueberschrift": "The chip",
+                "text": "In 1958/59 Jack Kilby and Robert Noyce independently developed the integrated circuit, which puts many components on a single chip."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "What does an electric motor convert?",
+              "antwort": "Electrical energy into motion",
+              "falsch": [
+                "Heat into electrical energy",
+                "Light into electrical energy",
+                "Electrical energy into light"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "What does a generator convert?",
+              "antwort": "Motion into electrical energy",
+              "falsch": [
+                "Electrical energy into heat",
+                "Light into motion",
+                "Heat into motion"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Who crossed the Neva in an electric boat in 1838?",
+              "antwort": "Moritz Hermann Jacobi",
+              "falsch": [
+                "Werner von Siemens",
+                "Thomas Davenport",
+                "Gustave Trouvé"
+              ],
+              "erklaerung": "He had already built a practical electric motor in 1834."
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Which principle did Werner von Siemens discover in 1866?",
+              "antwort": "The dynamo-electric principle",
+              "falsch": [
+                "The eddy-current principle",
+                "The thermoelectric principle",
+                "The piezoelectric principle"
+              ],
+              "erklaerung": "Without permanent magnets, large generators became possible."
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "In which research lab was the transistor invented in 1947?",
+              "antwort": "Bell Labs",
+              "falsch": [
+                "IBM",
+                "Texas Instruments",
+                "MIT"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Who received the 1956 Nobel Prize in Physics for the transistor?",
+              "antwort": "Bardeen, Brattain and Shockley",
+              "falsch": [
+                "Kilby, Noyce and Moore",
+                "Esaki, Giaever and Josephson",
+                "Townes, Basov and Prokhorov"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Which component did the transistor replace as amplifier and switch?",
+              "antwort": "The vacuum tube",
+              "falsch": [
+                "The capacitor",
+                "The light bulb",
+                "The resistor"
+              ],
+              "erklaerung": "Transistors are smaller, more efficient and more robust."
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Which semiconductor soon replaced germanium in transistors?",
+              "antwort": "Silicon",
+              "falsch": [
+                "Selenium",
+                "Gallium",
+                "Indium"
+              ]
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "Who independently developed the integrated circuit in 1958/59?",
+              "antwort": "Jack Kilby and Robert Noyce",
+              "falsch": [
+                "Gordon Moore and Andrew Grove",
+                "John Bardeen and Walter Brattain",
+                "William Shockley and Gordon Moore"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "On the Move: Cars, Trains, Flight",
+      "haustyp": "werkstatt",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Which came first: the bicycle or the car?",
+          "antwort": "The bicycle – the running machine came in 1817, the car in 1886."
+        },
+        {
+          "frage": "Why does an aeroplane fly?",
+          "antwort": "Air flowing around the wings creates lift."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Bicycle & Engine",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The bicycle",
+                "text": "In 1817 Karl Drais presented his steerable running machine in Mannheim, the draisine or “dandy horse” – without pedals, you pushed yourself along with your feet. In the 1870s the penny-farthing with its huge front wheel appeared. In 1888 John Boyd Dunlop developed the pneumatic tyre, which made cycling far more comfortable; an earlier patent by Robert William Thomson (1845) had long been forgotten."
+              },
+              {
+                "ueberschrift": "The Otto engine",
+                "text": "In 1876 Nicolaus August Otto built the first working engine on the four-stroke cycle. The four strokes are intake, compression, power and exhaust."
+              },
+              {
+                "ueberschrift": "The diesel engine",
+                "text": "Rudolf Diesel’s first working engine ran in 1897 in Augsburg, at the engineering works that later became MAN. In a diesel engine the fuel ignites by itself in the highly compressed, hot air – no spark plug is needed. In 1913 Diesel vanished while crossing the English Channel."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "What was the steerable running machine of 1817 from Mannheim called?",
+              "antwort": "The draisine (dandy horse)",
+              "falsch": [
+                "The boneshaker",
+                "The safety bicycle",
+                "The tricycle"
+              ],
+              "erklaerung": "It had no pedals – riders pushed off with their feet."
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "What is the 1870s bicycle with a huge front wheel called?",
+              "antwort": "The penny-farthing",
+              "falsch": [
+                "The safety bicycle",
+                "The boneshaker",
+                "The tandem"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Which invention by John Boyd Dunlop made cycling more comfortable from 1888?",
+              "antwort": "The pneumatic tyre",
+              "falsch": [
+                "The chain drive",
+                "The rim brake",
+                "The freewheel"
+              ],
+              "erklaerung": "Robert William Thomson had patented an air-filled tyre as early as 1845 – but it had been forgotten."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Which working cycle did Nicolaus August Otto put into an engine in 1876?",
+              "antwort": "The four-stroke cycle",
+              "falsch": [
+                "The two-stroke cycle",
+                "The Wankel principle",
+                "The diesel cycle"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "What are the four strokes of a four-stroke engine?",
+              "antwort": "Intake, compression, power, exhaust",
+              "falsch": [
+                "Intake, ignition, cooling, exhaust",
+                "Injection, compression, ignition, cooling",
+                "Intake, preheating, power, scavenging"
+              ],
+              "erklaerung": "Memory hook: suck, squeeze, bang, blow."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "How does the fuel ignite in a diesel engine?",
+              "antwort": "By itself in hot, compressed air",
+              "falsch": [
+                "By a spark from a spark plug",
+                "By an open pilot flame",
+                "By a magneto spark"
+              ],
+              "erklaerung": "That is why it needs no spark plug."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "In which city did Rudolf Diesel’s first working engine run in 1897?",
+              "antwort": "Augsburg",
+              "falsch": [
+                "Munich",
+                "Stuttgart",
+                "Mannheim"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "What happened to Rudolf Diesel in 1913?",
+              "antwort": "He vanished crossing the English Channel",
+              "falsch": [
+                "He won the Nobel Prize in Physics",
+                "He founded the company MAN",
+                "He was raised to the nobility"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "The Motor Car",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Benz and Daimler",
+                "text": "In 1886 Carl Benz received the patent for his three-wheeled Benz Patent-Motorwagen, regarded as the first modern car. As early as 1885 Gottlieb Daimler and Wilhelm Maybach had built the “Reitwagen” (riding car) in Cannstatt, an early motorcycle. The brand name Mercedes comes from the daughter of the businessman and Daimler dealer Emil Jellinek."
+              },
+              {
+                "ueberschrift": "Bertha Benz",
+                "text": "In 1888 Bertha Benz and her two sons made the first long-distance journey by car, about 100 km from Mannheim to Pforzheim. She bought the fuel, ligroin, on the way at a pharmacy in Wiesloch – which is why that pharmacy is called the “world’s first filling station”."
+              },
+              {
+                "ueberschrift": "Electric cars around 1900",
+                "text": "Around 1900 electric cars were common. In 1899 “La Jamais Contente” (“The Never Satisfied”) became the first car to go faster than 100 km/h, and Ferdinand Porsche designed the Lohner-Porsche with electric hub motors. Afterwards cheap petrol and longer range helped the petrol car win."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Which vehicle, patented in 1886, is regarded as the first modern car?",
+              "antwort": "The Benz Patent-Motorwagen",
+              "falsch": [
+                "The Daimler Reitwagen",
+                "The Lohner-Porsche",
+                "The Ford Model T"
+              ],
+              "erklaerung": "It had three wheels and less than one horsepower."
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Who made the first long-distance journey by car in 1888?",
+              "antwort": "Bertha Benz",
+              "falsch": [
+                "Clärenore Stinnes",
+                "Emma Daimler",
+                "Louise Sarazin"
+              ],
+              "erklaerung": "She drove with her sons from Mannheim to Pforzheim."
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Where did Bertha Benz buy fuel on her journey?",
+              "antwort": "At a pharmacy in Wiesloch",
+              "falsch": [
+                "At a pharmacy in Karlsruhe",
+                "At an inn in Speyer",
+                "At a hardware shop in Stuttgart"
+              ],
+              "erklaerung": "That is why the pharmacy is called the “world’s first filling station”."
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Who built the “Reitwagen” (riding car) in Cannstatt in 1885?",
+              "antwort": "Gottlieb Daimler and Wilhelm Maybach",
+              "falsch": [
+                "Carl Benz and August Horch",
+                "Nicolaus Otto and Eugen Langen",
+                "Rudolf Diesel and Robert Bosch"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Who is the brand name Mercedes named after?",
+              "antwort": "The daughter of Emil Jellinek",
+              "falsch": [
+                "The wife of Gottlieb Daimler",
+                "The daughter of Carl Benz",
+                "A Spanish queen"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Which electric car became the first car to exceed 100 km/h in 1899?",
+              "antwort": "“La Jamais Contente”",
+              "falsch": [
+                "“L’Obéissante”",
+                "“La Mancelle”",
+                "“La Rapide”"
+              ],
+              "erklaerung": "The name means “the never satisfied”."
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Who designed an electric car with hub motors around 1900?",
+              "antwort": "Ferdinand Porsche",
+              "falsch": [
+                "Camille Jenatzy",
+                "Carl Benz",
+                "Gottlieb Daimler"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Why did petrol cars later win out over the early electric cars?",
+              "antwort": "Cheap petrol and longer range",
+              "falsch": [
+                "A ban on electric cars",
+                "Quieter and cleaner engines",
+                "Cheap electricity and quick charging"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Flight & Airships",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "The first flights",
+                "text": "From 1891 Otto Lilienthal made numerous glider flights. On 17 December 1903 the brothers Orville and Wilbur Wright achieved the first controlled powered flight near Kitty Hawk, North Carolina; it lasted only about twelve seconds. They controlled roll by wing warping: cables twisted the wings – a forerunner of ailerons."
+              },
+              {
+                "ueberschrift": "Airships",
+                "text": "In 1900 Count Ferdinand von Zeppelin launched his first rigid airship, LZ 1, over Lake Constance. German Zeppelins were filled with flammable hydrogen. The burning of the “Hindenburg” at Lakehurst (USA) in 1937 ended the era of passenger airships."
+              },
+              {
+                "ueberschrift": "The jet engine",
+                "text": "In 1930 the Briton Frank Whittle applied for a patent on a jet engine. However, the first jet-powered aircraft flew in Germany in 1939: the Heinkel He 178, whose engine was developed by Hans von Ohain."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Which German aviation pioneer made numerous glider flights from 1891?",
+              "antwort": "Otto Lilienthal",
+              "falsch": [
+                "Hans Grade",
+                "August Euler",
+                "Karl Jatho"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Where did the Wright brothers make the first controlled powered flight in 1903?",
+              "antwort": "Near Kitty Hawk, North Carolina",
+              "falsch": [
+                "Near Dayton, Ohio",
+                "Near Le Mans, France",
+                "At Fort Myer, Virginia"
+              ],
+              "erklaerung": "The first flight lasted only about twelve seconds."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Which technique did the Wrights use to control their aircraft’s roll?",
+              "antwort": "Wing warping",
+              "falsch": [
+                "Ailerons",
+                "Spoilers",
+                "Leading-edge slats"
+              ],
+              "erklaerung": "Cables twisted the wings – a forerunner of ailerons."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Who launched the rigid airship LZ 1 over Lake Constance in 1900?",
+              "antwort": "Count Ferdinand von Zeppelin",
+              "falsch": [
+                "Hugo Eckener",
+                "August von Parseval",
+                "David Schwarz"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Which gas were the German Zeppelins filled with?",
+              "antwort": "Hydrogen",
+              "falsch": [
+                "Helium",
+                "Coal gas",
+                "Hot air"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Which disaster of 1937 ended the era of passenger airships?",
+              "antwort": "The burning of the “Hindenburg”",
+              "falsch": [
+                "The crash of the “R101”",
+                "The burning of the “Graf Zeppelin”",
+                "The crash of the “Italia”"
+              ],
+              "erklaerung": "It caught fire while landing at Lakehurst (USA)."
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Which Briton applied for a patent on a jet engine in 1930?",
+              "antwort": "Frank Whittle",
+              "falsch": [
+                "Geoffrey de Havilland",
+                "Barnes Wallis",
+                "Alan Arnold Griffith"
+              ]
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Which aircraft was the first to fly with a jet engine, in 1939?",
+              "antwort": "The Heinkel He 178",
+              "falsch": [
+                "The Messerschmitt Me 262",
+                "The Gloster E.28/39",
+                "The Heinkel He 111"
+              ]
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "Who developed the engine of the Heinkel He 178?",
+              "antwort": "Hans von Ohain",
+              "falsch": [
+                "Anselm Franz",
+                "Ernst Heinkel",
+                "Willy Messerschmitt"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Medical Inventions",
+      "haustyp": "labor",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Who discovered penicillin in 1928?",
+          "antwort": "Alexander Fleming"
+        },
+        {
+          "frage": "What does the abbreviation MRI stand for?",
+          "antwort": "Magnetic resonance imaging"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Looking Inside the Body",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Microscope & stethoscope",
+                "text": "In the 17th century the Delft draper Antoni van Leeuwenhoek became the first person to see bacteria, using single-lens microscopes he built himself. Robert Hooke coined the term “cell” in 1665 after looking at cork under a microscope. In 1816 the French physician René Laennec invented the stethoscope – his first version was simply a rolled-up sheet of paper."
+              },
+              {
+                "ueberschrift": "X-rays",
+                "text": "In 1895 in Würzburg, Wilhelm Conrad Röntgen discovered an unknown type of radiation, which he called X-rays. The most famous early X-ray image shows the hand of his wife Anna Bertha, wedding ring included. In 1901 Röntgen received the very first Nobel Prize in Physics for this discovery."
+              },
+              {
+                "ueberschrift": "ECG, CT & MRI",
+                "text": "In the early 20th century Willem Einthoven developed a string galvanometer that could record the heart’s electrical activity – the ECG; he received the Nobel Prize for it in 1924. The British engineer Godfrey Hounsfield built the first CT scanner, which examined its first patient in 1971. Magnetic resonance imaging (MRI) needs no X-rays: it uses strong magnetic fields and radio waves that mainly excite hydrogen nuclei in the tissue."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Which Delft draper was the first to see bacteria through a microscope in the 17th century?",
+              "antwort": "Antoni van Leeuwenhoek",
+              "falsch": [
+                "Christiaan Huygens",
+                "Jan Swammerdam",
+                "Zacharias Janssen"
+              ],
+              "erklaerung": "His “little animals” became known in English as “animalcules”."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Who coined the term “cell” in 1665 after examining cork under a microscope?",
+              "antwort": "Robert Hooke",
+              "falsch": [
+                "Isaac Newton",
+                "Robert Boyle",
+                "Marcello Malpighi"
+              ],
+              "erklaerung": "The word comes from the Latin cella, a small room."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Which French physician invented the stethoscope in 1816?",
+              "antwort": "René Laennec",
+              "falsch": [
+                "Claude Bernard",
+                "Ambroise Paré",
+                "Jean-Martin Charcot"
+              ],
+              "erklaerung": "His first stethoscope was a rolled-up sheet of paper."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Who discovered X-rays in Würzburg in 1895?",
+              "antwort": "Wilhelm Conrad Röntgen",
+              "falsch": [
+                "Heinrich Hertz",
+                "Philipp Lenard",
+                "Max Planck"
+              ],
+              "erklaerung": "In German they are still called “Röntgen rays” in his honour."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "What does the most famous early X-ray image from 1895 show?",
+              "antwort": "The hand of Röntgen’s wife, with her ring",
+              "falsch": [
+                "The chest of Röntgen’s wife",
+                "Röntgen’s own skull",
+                "The foot of a lab assistant"
+              ]
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Which award did Röntgen receive in 1901 as its very first winner?",
+              "antwort": "The Nobel Prize in Physics",
+              "falsch": [
+                "The Nobel Prize in Chemistry",
+                "The Nobel Prize in Medicine",
+                "The Nobel Peace Prize"
+              ]
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Who developed the ECG machine and received the Nobel Prize for it in 1924?",
+              "antwort": "Willem Einthoven",
+              "falsch": [
+                "Hans Berger",
+                "Werner Forssmann",
+                "Ferdinand Sauerbruch"
+              ],
+              "erklaerung": "He recorded the heart’s electrical activity with a string galvanometer."
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Who built the first CT scanner, which examined a patient in 1971?",
+              "antwort": "Godfrey Hounsfield",
+              "falsch": [
+                "Peter Mansfield",
+                "Paul Lauterbur",
+                "John Logie Baird"
+              ],
+              "erklaerung": "In 1979 he shared the Nobel Prize with Allan Cormack."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "What does MRI use instead of X-rays to create its images?",
+              "antwort": "Magnetic fields and radio waves",
+              "falsch": [
+                "Ultrasound waves and echoes",
+                "Gamma rays from radioactive tracers",
+                "Infrared light and thermal imaging"
+              ],
+              "erklaerung": "It mainly excites the hydrogen nuclei in the tissue."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Vaccines & Antibiotics",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "The first vaccination",
+                "text": "In 1796 the English country doctor Edward Jenner inoculated a boy with material from cowpox and thus protected him against deadly smallpox. The word “vaccine” comes from the Latin vacca, meaning cow. In 1885 Louis Pasteur successfully treated a boy with his new vaccine against rabies. In 1980 the World Health Organization (WHO) declared smallpox eradicated worldwide – the first human disease ever to be wiped out."
+              },
+              {
+                "ueberschrift": "Penicillin",
+                "text": "In 1928 Alexander Fleming noticed in London that a mould (Penicillium) on a forgotten bacterial culture had killed the bacteria around it. It was only Howard Florey and Ernst Chain, around 1940, who turned penicillin into a usable drug. All three received the Nobel Prize in 1945."
+              },
+              {
+                "ueberschrift": "More drugs",
+                "text": "In 1910 Paul Ehrlich introduced Salvarsan, the first targeted drug against syphilis – he spoke of a “magic bullet” against pathogens. Gerhard Domagk discovered that sulphonamides work against bacteria; he was awarded the Nobel Prize in 1939 but the Nazi regime forced him to decline it. Antibiotics do not work against viruses, for example in a common cold."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Against which disease did Edward Jenner’s 1796 vaccination protect?",
+              "antwort": "Smallpox",
+              "falsch": [
+                "Plague",
+                "Cholera",
+                "Measles"
+              ]
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "What material did Jenner use for his vaccination?",
+              "antwort": "Material from cowpox",
+              "falsch": [
+                "Blood from a recovered cow",
+                "Killed smallpox viruses",
+                "An extract of cattle liver"
+              ],
+              "erklaerung": "Hence “vaccine”, from the Latin vacca = cow."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Against which disease did Louis Pasteur develop a vaccine in 1885?",
+              "antwort": "Rabies",
+              "falsch": [
+                "Diphtheria",
+                "Tuberculosis",
+                "Polio"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "What did the WHO declare about smallpox in 1980?",
+              "antwort": "That it had been eradicated worldwide",
+              "falsch": [
+                "That it had become curable",
+                "That it only occurred in Africa",
+                "That vaccines no longer worked"
+              ],
+              "erklaerung": "It was the first human disease ever to be eradicated."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "What did Alexander Fleming notice on a forgotten culture plate in 1928?",
+              "antwort": "A mould had killed the bacteria",
+              "falsch": [
+                "A virus had dissolved the bacteria",
+                "Bacteria had killed the mould",
+                "A yeast had fermented sugar"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Who turned penicillin into a usable drug around 1940?",
+              "antwort": "Howard Florey and Ernst Chain",
+              "falsch": [
+                "Paul Ehrlich and Robert Koch",
+                "Selman Waksman and Albert Schatz",
+                "Emil von Behring and Shibasaburō Kitasato"
+              ],
+              "erklaerung": "Together with Fleming they received the 1945 Nobel Prize."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Which drug against syphilis did Paul Ehrlich introduce in 1910?",
+              "antwort": "Salvarsan",
+              "falsch": [
+                "Prontosil",
+                "Quinine",
+                "Morphine"
+              ],
+              "erklaerung": "Ehrlich spoke of a “magic bullet” that hits pathogens precisely."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "For which group of drugs was Gerhard Domagk awarded the 1939 Nobel Prize?",
+              "antwort": "Sulphonamides",
+              "falsch": [
+                "Penicillins",
+                "Tetracyclines",
+                "Barbiturates"
+              ],
+              "erklaerung": "The Nazi regime forced him to decline the prize."
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "karteikarte",
+              "frage": "Against which type of pathogen are antibiotics ineffective?",
+              "antwort": "Viruses",
+              "falsch": [
+                "Bacteria",
+                "Syphilis bacteria",
+                "Tuberculosis bacteria"
+              ],
+              "erklaerung": "That is why they do not help with a common cold."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Anaesthesia, Insulin & More",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Pain-free surgery",
+                "text": "On 16 October 1846 the dentist William Morton gave the first successful public demonstration of ether anaesthesia during an operation at Massachusetts General Hospital in Boston; the operating theatre is still called the “Ether Dome”. Dentists had already experimented with laughing gas, chemically known as nitrous oxide. In 1847 the Scottish physician James Young Simpson introduced chloroform as an anaesthetic; it became popular after Queen Victoria was given it during childbirth in 1853."
+              },
+              {
+                "ueberschrift": "Insulin",
+                "text": "In 1921 Frederick Banting and Charles Best isolated the hormone insulin in Toronto. In January 1922 a boy with diabetes became the first patient to be treated with it – before that, type 1 diabetes was practically a death sentence. At first insulin was extracted from the pancreases of cattle and pigs; since the 1980s, genetically modified bacteria have produced human insulin."
+              },
+              {
+                "ueberschrift": "Heart medicine",
+                "text": "In 1958 doctors in Sweden fully implanted a pacemaker in a human for the first time. In 1967 Christiaan Barnard performed the first human-to-human heart transplant in Cape Town."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Which anaesthetic did William Morton use in Boston in 1846 for the first successful public demonstration of anaesthesia?",
+              "antwort": "Ether",
+              "falsch": [
+                "Cocaine",
+                "Morphine",
+                "Opium"
+              ],
+              "erklaerung": "The operating theatre is still called the “Ether Dome”."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "What was the profession of William Morton, who publicly demonstrated anaesthesia in 1846?",
+              "antwort": "Dentist",
+              "falsch": [
+                "Surgeon",
+                "Pharmacist",
+                "Chemist"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Which anaesthetic did James Young Simpson introduce in 1847?",
+              "antwort": "Chloroform",
+              "falsch": [
+                "Cocaine",
+                "Ethanol",
+                "Morphine"
+              ],
+              "erklaerung": "Queen Victoria was given it during childbirth in 1853, which made it popular."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "What is laughing gas called chemically?",
+              "antwort": "Nitrous oxide",
+              "falsch": [
+                "Nitric oxide",
+                "Nitrogen dioxide",
+                "Carbon monoxide"
+              ],
+              "erklaerung": "Dentists were already experimenting with it in the 1840s."
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Who isolated insulin in Toronto in 1921?",
+              "antwort": "Frederick Banting and Charles Best",
+              "falsch": [
+                "Joseph von Mering and Oskar Minkowski",
+                "Paul Ehrlich and Emil von Behring",
+                "Robert Koch and Paul Langerhans"
+              ],
+              "erklaerung": "Banting shared the 1923 Nobel Prize with John Macleod."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Which disease was practically a death sentence before insulin was discovered?",
+              "antwort": "Type 1 diabetes",
+              "falsch": [
+                "Type 2 diabetes",
+                "Underactive thyroid",
+                "Gout"
+              ]
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "How has human insulin been produced since the 1980s?",
+              "antwort": "By genetically modified bacteria",
+              "falsch": [
+                "By purely chemical synthesis",
+                "From the blood of human donors",
+                "From sugar beet extracts"
+              ],
+              "erklaerung": "Before that it was extracted from the pancreases of cattle and pigs."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "In which country was the first pacemaker fully implanted in 1958?",
+              "antwort": "Sweden",
+              "falsch": [
+                "Switzerland",
+                "The USA",
+                "The United Kingdom"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "Who performed the first heart transplant in Cape Town in 1967?",
+              "antwort": "Christiaan Barnard",
+              "falsch": [
+                "Michael DeBakey",
+                "Denton Cooley",
+                "Norman Shumway"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Computers & the Internet",
+      "haustyp": "studiohaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "What is a bit?",
+          "antwort": "The smallest unit of information: 0 or 1"
+        },
+        {
+          "frage": "What is a group of 8 bits called?",
+          "antwort": "A byte"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "The First Computers",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Pioneers",
+                "text": "In the 19th century Charles Babbage designed the mechanical Analytical Engine, which was never completed. In 1843 Ada Lovelace wrote an algorithm for it to calculate Bernoulli numbers – it is regarded as the first published computer program. In 1936 the British mathematician Alan Turing described the “Turing machine”, a theoretical model of a universal computer."
+              },
+              {
+                "ueberschrift": "Z3 and ENIAC",
+                "text": "In 1941 Konrad Zuse completed the Z3 in Berlin, the first working program-controlled digital computer. It calculated in binary and used more than 2,000 electromechanical relays taken from telephone technology. The American ENIAC of 1945/46 is regarded as the first electronic general-purpose computer: it used about 18,000 vacuum tubes and weighed about 27 tonnes."
+              },
+              {
+                "ueberschrift": "Turing and Enigma",
+                "text": "During the Second World War Turing helped to break German radio messages encrypted with the Enigma machine at Bletchley Park. In 1950 he proposed a test: a machine counts as intelligent if, in conversation, its answers cannot be told apart from a human’s."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Who completed the Z3 computer in Berlin in 1941?",
+              "antwort": "Konrad Zuse",
+              "falsch": [
+                "Heinz Nixdorf",
+                "Howard Aiken",
+                "John von Neumann"
+              ],
+              "erklaerung": "The Z3 is regarded as the first working program-controlled digital computer."
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "Which number system did the Z3 calculate in?",
+              "antwort": "The binary system",
+              "falsch": [
+                "The decimal system",
+                "The hexadecimal system",
+                "The octal system"
+              ]
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "What switching elements did the Z3 use?",
+              "antwort": "Electromechanical relays",
+              "falsch": [
+                "Transistors",
+                "Mechanical gear wheels",
+                "Integrated circuits"
+              ],
+              "erklaerung": "More than 2,000 of them, taken from telephone technology."
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Which US machine, completed in 1945/46, is regarded as the first electronic general-purpose computer?",
+              "antwort": "ENIAC",
+              "falsch": [
+                "UNIVAC I",
+                "Harvard Mark I",
+                "IBM 701"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "What did ENIAC use for switching instead of relays?",
+              "antwort": "Vacuum tubes",
+              "falsch": [
+                "Transistors",
+                "Gear wheels",
+                "Magnetic cores"
+              ],
+              "erklaerung": "About 18,000 tubes – the machine weighed about 27 tonnes."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Whose algorithm of 1843 is regarded as the first published computer program?",
+              "antwort": "Ada Lovelace",
+              "falsch": [
+                "Mary Somerville",
+                "Grace Hopper",
+                "Emmy Noether"
+              ],
+              "erklaerung": "It was written for Charles Babbage’s never-built Analytical Engine."
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Which British mathematician described a theoretical model of a universal computer in 1936?",
+              "antwort": "Alan Turing",
+              "falsch": [
+                "Bertrand Russell",
+                "John von Neumann",
+                "Kurt Gödel"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "What did Turing help to crack at Bletchley Park?",
+              "antwort": "German Enigma-encrypted messages",
+              "falsch": [
+                "Japanese Purple-encrypted messages",
+                "American Navajo-coded messages",
+                "Soviet Venona-encrypted messages"
+              ]
+            },
+            {
+              "id": "g7r1k9",
+              "typ": "karteikarte",
+              "frage": "What does the Turing test check?",
+              "antwort": "Whether a machine answers like a human",
+              "falsch": [
+                "Whether a machine calculates without errors",
+                "Whether a program ever halts",
+                "Whether a code is securely encrypted"
+              ],
+              "erklaerung": "Turing proposed the test in 1950."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "From Punch Cards to PCs",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Punch cards & programmers",
+                "text": "In 1890 Herman Hollerith had the US census evaluated for the first time with punch cards and electric tabulating machines – far faster than by hand. In the 1950s the programmer Grace Hopper developed one of the first compilers and played a major part in shaping the business programming language COBOL. Her anecdote from 1947 is also famous: her team found a moth in a relay of the Mark II computer and taped it into the logbook as the first “actual bug”."
+              },
+              {
+                "ueberschrift": "Moore’s law",
+                "text": "In 1965 Gordon Moore predicted that the number of transistors on a chip would keep doubling; in 1975 he revised this to about every two years. In 1971 the Intel 4004 became the first commercially available microprocessor – a whole processor on a single chip."
+              },
+              {
+                "ueberschrift": "The computer comes home",
+                "text": "In 1968 Douglas Engelbart presented the computer mouse in a legendary demonstration. In 1981 IBM launched its “Personal Computer”, which became the standard for PCs. In 1984 the Apple Macintosh brought the graphical user interface with windows and a mouse to the mass market; many of its ideas came from the Xerox PARC research centre."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "What did Herman Hollerith first use punch-card machines for on a large scale in 1890?",
+              "antwort": "The US census",
+              "falsch": [
+                "Railway payroll",
+                "Tax collection in Prussia",
+                "The US presidential election"
+              ],
+              "erklaerung": "The evaluation was far faster than by hand."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "What did Grace Hopper’s team find in the Mark II computer in 1947 as the first “actual bug”?",
+              "antwort": "A moth in a relay",
+              "falsch": [
+                "A beetle in a vacuum tube",
+                "A fly in the paper tape",
+                "A spider in a cable"
+              ],
+              "erklaerung": "The word “bug” for a technical fault was, however, already older."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Which programming language for business applications did Grace Hopper help to shape?",
+              "antwort": "COBOL",
+              "falsch": [
+                "FORTRAN",
+                "BASIC",
+                "Pascal"
+              ],
+              "erklaerung": "Hopper also developed one of the first compilers."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "What does Moore’s law state?",
+              "antwort": "Transistor counts double about every two years",
+              "falsch": [
+                "Clock speeds double every year",
+                "Chip sizes halve every ten years",
+                "Power consumption doubles every two years"
+              ],
+              "erklaerung": "Gordon Moore stated it in 1965 and revised it in 1975."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "What was the Intel 4004 of 1971?",
+              "antwort": "The first commercial microprocessor",
+              "falsch": [
+                "The first home computer",
+                "The first memory chip",
+                "The first games console"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Who publicly presented the computer mouse in 1968?",
+              "antwort": "Douglas Engelbart",
+              "falsch": [
+                "Steve Wozniak",
+                "Alan Kay",
+                "Bill Gates"
+              ],
+              "erklaerung": "The presentation went down in history as the “Mother of All Demos”."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Which company launched the 1981 “Personal Computer” that became the PC standard?",
+              "antwort": "IBM",
+              "falsch": [
+                "Apple",
+                "Commodore",
+                "Atari"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Which computer brought the graphical interface with a mouse to the mass market in 1984?",
+              "antwort": "The Apple Macintosh",
+              "falsch": [
+                "The Commodore 64",
+                "The Sinclair ZX Spectrum",
+                "The Amstrad CPC 464"
+              ],
+              "erklaerung": "Many of the ideas came from the Xerox PARC research centre."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Internet & Smartphones",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "From ARPANET to the internet",
+                "text": "In 1969 the ARPANET went into operation, a research network funded by an agency of the US Department of Defense. In 1971 Ray Tomlinson sent the first email between networked computers, introducing the @ sign. Since 1 January 1983 the network has used the TCP/IP protocol suite developed by Vint Cerf and Bob Kahn."
+              },
+              {
+                "ueberschrift": "The World Wide Web",
+                "text": "In 1989 Tim Berners-Lee proposed the World Wide Web at the CERN research centre near Geneva. For it he developed the markup language HTML (Hypertext Markup Language), the transfer protocol HTTP (Hypertext Transfer Protocol) and the first web browser. The web is just one service on the internet – like email."
+              },
+              {
+                "ueberschrift": "MP3 & smartphones",
+                "text": "The MP3 format was largely developed at the Fraunhofer Institute in Erlangen, Germany, among others by Karlheinz Brandenburg. It makes music files small by leaving out parts of the sound that the human ear barely perceives – the field behind this is called psychoacoustics. In 2007 Apple presented the iPhone and made the touchscreen smartphone popular."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Which research network, launched in 1969, is regarded as the forerunner of the internet?",
+              "antwort": "ARPANET",
+              "falsch": [
+                "Usenet",
+                "Minitel",
+                "BITNET"
+              ]
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Which protocol suite has been the basis of the internet since 1983?",
+              "antwort": "TCP/IP",
+              "falsch": [
+                "X.25",
+                "NetBIOS",
+                "AppleTalk"
+              ],
+              "erklaerung": "It was developed by Vint Cerf and Bob Kahn."
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Who sent the first email between networked computers in 1971?",
+              "antwort": "Ray Tomlinson",
+              "falsch": [
+                "Vint Cerf",
+                "Bob Kahn",
+                "Leonard Kleinrock"
+              ],
+              "erklaerung": "He chose the @ sign to separate the user from the computer."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Who proposed the World Wide Web at CERN in 1989?",
+              "antwort": "Tim Berners-Lee",
+              "falsch": [
+                "Marc Andreessen",
+                "Ted Nelson",
+                "Vint Cerf"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Which language did Berners-Lee create to describe web pages?",
+              "antwort": "HTML",
+              "falsch": [
+                "XML",
+                "JavaScript",
+                "CSS"
+              ],
+              "erklaerung": "HTML stands for Hypertext Markup Language."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "What does the abbreviation HTTP stand for?",
+              "antwort": "Hypertext Transfer Protocol",
+              "falsch": [
+                "Hypertext Transmission Program",
+                "Hyperlink Text Transfer Process",
+                "High Throughput Transfer Protocol"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "At which German institute was the MP3 format largely developed?",
+              "antwort": "The Fraunhofer Institute in Erlangen",
+              "falsch": [
+                "The Max Planck Institute in Stuttgart",
+                "The Jülich Research Centre",
+                "The Karlsruhe Institute of Technology"
+              ],
+              "erklaerung": "One of its fathers is Karlheinz Brandenburg."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "How does MP3 make music files so small?",
+              "antwort": "It drops sounds the ear barely perceives",
+              "falsch": [
+                "It lowers the volume of all sounds",
+                "It always converts stereo to mono",
+                "It stores only every second note"
+              ],
+              "erklaerung": "The science behind it is called psychoacoustics."
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "Which device made the touchscreen smartphone popular in 2007?",
+              "antwort": "Apple’s iPhone",
+              "falsch": [
+                "RIM’s BlackBerry",
+                "Nokia’s Communicator",
+                "Motorola’s Razr"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Everyday Inventions",
+      "haustyp": "cafe",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "What fabric are classic jeans made of?",
+          "antwort": "Denim, a cotton fabric"
+        },
+        {
+          "frage": "Which kitchen appliance heats food with electromagnetic waves?",
+          "antwort": "The microwave oven"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Kitchen & Coffee",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "The coffee filter",
+                "text": "In 1908 the Dresden housewife Melitta Bentz registered a coffee filter with the patent office as a utility model. According to the familiar story, for her first attempt she punched holes in a brass pot and lined it with blotting paper from her son’s school exercise book. At last the bitter grounds stayed out of the cup – and her idea grew into the company Melitta."
+              },
+              {
+                "ueberschrift": "Canned food",
+                "text": "The Frenchman Nicolas Appert discovered that food keeps if it is sealed airtight and heated; he first used glass bottles and received a prize from the French government in 1810. In the same year the Briton Peter Durand received a patent that covered the tin can. The can opener was only invented decades later – at first, cans were opened with a hammer and chisel."
+              },
+              {
+                "ueberschrift": "Cooling & heating",
+                "text": "In the 1870s Carl von Linde developed a compression refrigeration machine. In a fridge, a refrigerant evaporates and absorbs heat from the inside. In 1945 the US engineer Percy Spencer noticed that a chocolate bar in his pocket had melted next to a magnetron – the start of the microwave oven. Microwaves mainly set the water molecules in food moving rapidly, which heats it."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Who invented the paper coffee filter in Dresden in 1908?",
+              "antwort": "Melitta Bentz",
+              "falsch": [
+                "Margarete Steiff",
+                "Bertha Benz",
+                "Käthe Kruse"
+              ],
+              "erklaerung": "Her idea grew into the company Melitta."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "According to the familiar story, what paper did Melitta Bentz use for her first filter?",
+              "antwort": "Blotting paper from a school exercise book",
+              "falsch": [
+                "Newspaper from the daily paper",
+                "Baking parchment from the kitchen",
+                "Wrapping paper from a parcel"
+              ]
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Who discovered that food keeps if it is heated and sealed airtight?",
+              "antwort": "Nicolas Appert",
+              "falsch": [
+                "Justus von Liebig",
+                "Antoine Lavoisier",
+                "Antoine Parmentier"
+              ],
+              "erklaerung": "He first worked with glass bottles."
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Which Briton received a patent covering the tin can in 1810?",
+              "antwort": "Peter Durand",
+              "falsch": [
+                "Henry Bessemer",
+                "Richard Arkwright",
+                "Humphry Davy"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "What were the first tin cans opened with?",
+              "antwort": "A hammer and chisel",
+              "falsch": [
+                "A crank-handled can opener",
+                "Pliers and a screwdriver",
+                "A bottle opener"
+              ],
+              "erklaerung": "The can opener was only invented decades later."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Which German engineer developed a compression refrigeration machine in the 1870s?",
+              "antwort": "Carl von Linde",
+              "falsch": [
+                "Rudolf Diesel",
+                "Werner von Siemens",
+                "Gottlieb Daimler"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "How does a fridge remove heat from its inside?",
+              "antwort": "A refrigerant evaporates and absorbs heat",
+              "falsch": [
+                "A refrigerant condenses and absorbs heat",
+                "A fan blows the heat outside",
+                "Ice in the back wall cools the inside"
+              ]
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Which mishap led Percy Spencer to the microwave oven in 1945?",
+              "antwort": "A chocolate bar melted in his pocket",
+              "falsch": [
+                "His coffee suddenly boiled over",
+                "His glasses fogged up in the workshop",
+                "A spark set his lab coat on fire"
+              ],
+              "erklaerung": "He was standing next to a magnetron, which produces microwaves."
+            },
+            {
+              "id": "g8r1k9",
+              "typ": "karteikarte",
+              "frage": "Which molecules in food do microwaves mainly set in motion?",
+              "antwort": "Water molecules",
+              "falsch": [
+                "Nitrogen molecules",
+                "Carbon dioxide molecules",
+                "Oxygen molecules"
+              ],
+              "erklaerung": "Their rapid movement heats the food."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Clothes & Fasteners",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Jeans",
+                "text": "Levi Strauss, who came from the village of Buttenheim in Franconia (Bavaria), received a patent in 1873 together with the tailor Jacob Davis for work trousers with copper rivets. The rivets reinforced the pockets, which tended to tear during hard work. Jeans owe their typical blue to the dye indigo."
+              },
+              {
+                "ueberschrift": "Zip & safety pin",
+                "text": "In 1849 the American Walter Hunt patented the safety pin and sold the patent for just 400 dollars to pay off a debt. The modern zip was developed in 1913 by the Swedish-American engineer Gideon Sundback, building on older, unreliable predecessors."
+              },
+              {
+                "ueberschrift": "Velcro",
+                "text": "After a walk, the Swiss engineer George de Mestral wondered about the burrs stuck in his dog’s fur. Under the microscope he discovered tiny hooks – and from this he developed the hook-and-loop fastener, Velcro. It is a textbook example of biomimicry (bionics), learning from nature."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Who received the 1873 patent for riveted work trousers with Jacob Davis?",
+              "antwort": "Levi Strauss",
+              "falsch": [
+                "Henry David Lee",
+                "Elias Howe",
+                "Isaac Singer"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Which village in Franconia (Bavaria) did Levi Strauss come from?",
+              "antwort": "Buttenheim",
+              "falsch": [
+                "Bamberg",
+                "Herzogenaurach",
+                "Fürth"
+              ],
+              "erklaerung": "His birthplace is now a museum."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "What reinforced the pockets of the first jeans?",
+              "antwort": "Copper rivets",
+              "falsch": [
+                "Leather patches",
+                "Brass buckles",
+                "Iron clips"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Which dye gives classic jeans their blue colour?",
+              "antwort": "Indigo",
+              "falsch": [
+                "Prussian blue",
+                "Ultramarine",
+                "Cobalt blue"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Who developed the modern zip in 1913?",
+              "antwort": "Gideon Sundback",
+              "falsch": [
+                "Gustaf de Laval",
+                "John Ericsson",
+                "Isaac Singer"
+              ],
+              "erklaerung": "Earlier versions often jammed or burst open."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Who patented the safety pin in 1849?",
+              "antwort": "Walter Hunt",
+              "falsch": [
+                "Elias Howe",
+                "Samuel Colt",
+                "Charles Goodyear"
+              ],
+              "erklaerung": "He sold the patent for just 400 dollars to pay off a debt."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "What gave George de Mestral the idea for Velcro?",
+              "antwort": "Burrs stuck in his dog’s fur",
+              "falsch": [
+                "Cobwebs on his jacket",
+                "The suckers of an octopus",
+                "The sticky feet of a gecko"
+              ]
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "What two parts make up a hook-and-loop fastener?",
+              "antwort": "Hooks and loops",
+              "falsch": [
+                "Buttons and eyelets",
+                "Magnets and metal plates",
+                "Teeth and a slider"
+              ]
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "Which principle is Velcro a textbook example of?",
+              "antwort": "Biomimicry – learning from nature",
+              "falsch": [
+                "Ergonomics – fitting the body",
+                "Recycling – reusing materials",
+                "Miniaturisation – shrinking technology"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Desk & Bathroom",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Ballpoint pen",
+                "text": "In 1938 the Hungarian journalist László Bíró and his brother György patented a ballpoint pen. A tiny ball in the tip rotates as you write and transfers the thick ink onto the paper. In Britain a ballpoint pen is still often simply called a “biro”."
+              },
+              {
+                "ueberschrift": "Post-it",
+                "text": "In 1968 the 3M chemist Spencer Silver developed an adhesive that stuck only weakly and could be removed without leaving a trace – at first it was considered a failure. His colleague Art Fry used it for bookmarks in his church choir hymn book that would no longer fall out. In 1980 3M launched the sticky notes across the USA as the Post-it."
+              },
+              {
+                "ueberschrift": "Tube & toilet",
+                "text": "The collapsible metal tube was invented in 1841 by the American painter John Goffe Rand – for oil paints. The US dentist Washington Sheffield is credited with being the first to put toothpaste into tubes, in the late 19th century; before that it was usually sold in jars or tins. As early as 1775 the Scot Alexander Cumming patented a flush toilet with an S-shaped pipe in which standing water keeps smells out."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Who patented the ballpoint pen with his brother in 1938?",
+              "antwort": "László Bíró",
+              "falsch": [
+                "Marcel Bich",
+                "Lewis Waterman",
+                "George Parker"
+              ],
+              "erklaerung": "In Britain a ballpoint is still often simply called a “biro”."
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "What transfers the ink to the paper in a ballpoint pen?",
+              "antwort": "A small rotating ball in the tip",
+              "falsch": [
+                "A fine felt in the tip",
+                "A split metal nib",
+                "A thin tube with a wick"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Which company launched Post-it notes?",
+              "antwort": "3M",
+              "falsch": [
+                "Henkel",
+                "Pelikan",
+                "Johnson & Johnson"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Why was Spencer Silver’s 1968 adhesive first considered a failure?",
+              "antwort": "It only stuck weakly",
+              "falsch": [
+                "It dried out too quickly",
+                "It smelled strongly of solvent",
+                "It turned the paper yellow"
+              ],
+              "erklaerung": "Precisely this weakness later became its selling point."
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "What did Art Fry first want to use the sticky notes for?",
+              "antwort": "As bookmarks in his hymn book",
+              "falsch": [
+                "As notes on the fridge",
+                "As labels for lab samples",
+                "As price tags in a shop"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Which product was the collapsible metal tube invented for in 1841?",
+              "antwort": "Artists’ oil paints",
+              "falsch": [
+                "Toothpaste",
+                "Shoe polish",
+                "Mustard"
+              ],
+              "erklaerung": "Its inventor was the American painter John Goffe Rand."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Which US dentist is credited with first putting toothpaste into tubes?",
+              "antwort": "Washington Sheffield",
+              "falsch": [
+                "Greene Vardiman Black",
+                "Horace Wells",
+                "Edward Angle"
+              ],
+              "erklaerung": "Before that, toothpaste was usually sold in jars or tins."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "What keeps smells out in Alexander Cumming’s flush toilet (1775)?",
+              "antwort": "Water in an S-shaped pipe",
+              "falsch": [
+                "A lid with a rubber seal",
+                "An activated carbon filter in the pipe",
+                "A fan in the drain"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Energy & Power Plants",
+      "haustyp": "werkstatt",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "What unit is electrical power measured in?",
+          "antwort": "Watts"
+        },
+        {
+          "frage": "Which energy sources are called renewable?",
+          "antwort": "Sun, wind, water, biomass and geothermal heat"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Water & Wind",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Water wheels & turbines",
+                "text": "As early as the Middle Ages, water wheels drove grain mills, forge hammers and saws. Modern hydropower plants use turbines: the Francis turbine, developed by James B. Francis in 1849, is the most widely used type. The Kaplan turbine with adjustable propeller blades (Viktor Kaplan, around 1913) suits rivers with a low head, while the Pelton turbine with cup-shaped buckets suits very high heads in the mountains."
+              },
+              {
+                "ueberschrift": "Pumped storage",
+                "text": "A pumped-storage power plant stores energy by pumping water up into a higher reservoir when there is surplus electricity. When power is needed, the water flows back down through turbines."
+              },
+              {
+                "ueberschrift": "Wind power",
+                "text": "As far as we know, the oldest windmills stood in Persia, where they were grinding grain by the 9th century at the latest. Around 1920 Albert Betz showed that a wind turbine can extract at most about 59 per cent of the wind’s energy (the Betz limit). The power in the wind grows with the cube of the wind speed (P ∝ v³) – which is why every metre per second counts."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "What did water wheels mainly drive in the Middle Ages?",
+              "antwort": "Mills, forge hammers and saws",
+              "falsch": [
+                "Printing presses, clocks and looms",
+                "Lifts, escalators and conveyor belts",
+                "Locomotives, steamships and carriages"
+              ]
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Which type of turbine is the most widely used in hydropower plants?",
+              "antwort": "The Francis turbine",
+              "falsch": [
+                "The Tesla turbine",
+                "The cross-flow turbine",
+                "The Parsons turbine"
+              ],
+              "erklaerung": "James B. Francis developed it in the USA in 1849."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Which turbine with adjustable blades suits rivers with a low head?",
+              "antwort": "The Kaplan turbine",
+              "falsch": [
+                "The Parsons turbine",
+                "The de Laval turbine",
+                "The Tesla turbine"
+              ],
+              "erklaerung": "It was invented by the Austrian Viktor Kaplan around 1913."
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Which turbine with cup-shaped buckets is used for very high heads?",
+              "antwort": "The Pelton turbine",
+              "falsch": [
+                "The Parsons turbine",
+                "The Tesla turbine",
+                "The Wells turbine"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "How does a pumped-storage plant store energy?",
+              "antwort": "It pumps water up into a higher reservoir",
+              "falsch": [
+                "It charges large batteries in the dam",
+                "It heats water in a storage tank",
+                "It pumps air into underground caverns"
+              ],
+              "erklaerung": "When needed, the water flows back down through turbines."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "As far as we know, where did the oldest windmills stand?",
+              "antwort": "In Persia",
+              "falsch": [
+                "In the Netherlands",
+                "In Spain",
+                "In Denmark"
+              ],
+              "erklaerung": "They were grinding grain there by the 9th century at the latest."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "What is the limit called that says a wind turbine can extract at most about 59% of the wind’s energy?",
+              "antwort": "The Betz limit",
+              "falsch": [
+                "The Carnot limit",
+                "The Bernoulli limit",
+                "The Joule limit"
+              ],
+              "erklaerung": "Albert Betz derived it in Göttingen around 1920."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "rechnung",
+              "frage": "The wind speed doubles. By what factor does the power in the wind increase?",
+              "antwort": "P ∝ v³ → 2³ = 8; the power becomes 8 times as high.",
+              "ergebnis": 8,
+              "einheit": "",
+              "erklaerung": "Power grows with the cube of the wind speed."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Coal & Nuclear Power",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "The thermal power station",
+                "text": "In a coal-fired power station, burning coal produces steam that drives a turbine, which in turn spins a generator. In Germany it is mainly lignite (brown coal) that is mined, in open-cast pits such as those in the Rhineland and Lusatia. Efficiency tells you what share of the heat input becomes electricity: if a plant turns 500 MW of heat into 200 MW of electricity, that is 40 per cent."
+              },
+              {
+                "ueberschrift": "Cooling towers",
+                "text": "A large part of the heat cannot be turned into electricity and has to be got rid of. In wet cooling towers the cooling water is cooled by evaporation. The white cloud above the towers is not smoke but condensed water vapour."
+              },
+              {
+                "ueberschrift": "Nuclear power",
+                "text": "In 1938 Otto Hahn and Fritz Strassmann discovered nuclear fission in Berlin; Lise Meitner and Otto Frisch provided the physical explanation. In 1942 a team led by Enrico Fermi achieved the first controlled chain reaction in Chicago. Nuclear power plants mostly split uranium-235; a moderator – water in most reactors – slows the neutrons down so that they can split further nuclei. In Germany the last three nuclear power plants were taken off the grid on 15 April 2023."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "What does the steam drive in a coal-fired power station?",
+              "antwort": "A turbine that spins a generator",
+              "falsch": [
+                "A piston that drives a pump",
+                "A water wheel that turns a mill",
+                "A compressor that squeezes air"
+              ]
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Which type of coal is mainly mined in open-cast pits in Germany?",
+              "antwort": "Lignite (brown coal)",
+              "falsch": [
+                "Hard coal",
+                "Anthracite",
+                "Peat"
+              ],
+              "erklaerung": "Large mining areas lie in the Rhineland and Lusatia."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "rechnung",
+              "frage": "A power plant turns 500 MW of heat into 200 MW of electricity. What is its efficiency?",
+              "antwort": "200 MW ÷ 500 MW = 0.4 = 40%",
+              "ergebnis": 40,
+              "einheit": "%",
+              "erklaerung": "The rest is lost as waste heat."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "What rises as a white cloud from power station cooling towers?",
+              "antwort": "Condensed water vapour",
+              "falsch": [
+                "Smoke from burning coal",
+                "Carbon dioxide from the boiler",
+                "Fine dust from the chimney"
+              ],
+              "erklaerung": "The towers cool the cooling water by evaporation."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Who discovered nuclear fission in Berlin in 1938?",
+              "antwort": "Otto Hahn and Fritz Strassmann",
+              "falsch": [
+                "Max Planck and Werner Heisenberg",
+                "Ernest Rutherford and Frederick Soddy",
+                "Pierre and Marie Curie"
+              ],
+              "erklaerung": "Lise Meitner and Otto Frisch explained the process physically."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Which physicist led the first controlled chain reaction in Chicago in 1942?",
+              "antwort": "Enrico Fermi",
+              "falsch": [
+                "Robert Oppenheimer",
+                "Niels Bohr",
+                "Werner Heisenberg"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Which isotope is most commonly split in nuclear power plants?",
+              "antwort": "Uranium-235",
+              "falsch": [
+                "Uranium-238",
+                "Thorium-232",
+                "Radium-226"
+              ]
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "What does the moderator do in a nuclear reactor?",
+              "antwort": "It slows the neutrons down",
+              "falsch": [
+                "It speeds the neutrons up",
+                "It absorbs all the neutrons",
+                "It produces extra neutrons"
+              ],
+              "erklaerung": "In most reactors, water does this job."
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "What happened in Germany’s power supply on 15 April 2023?",
+              "antwort": "The last three nuclear plants were shut down",
+              "falsch": [
+                "The last coal-fired plant was shut down",
+                "The first offshore wind farm went online",
+                "The last three gas-fired plants were shut down"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Sun, Batteries & Hydrogen",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Solar cells",
+                "text": "In 1839 Edmond Becquerel discovered the photovoltaic effect, in which light directly creates an electrical voltage. The first practical silicon solar cell was presented at Bell Labs in the USA in 1954. Energy produced is calculated as power times time: 1 kilowatt over 3 hours gives 3 kilowatt-hours."
+              },
+              {
+                "ueberschrift": "Batteries",
+                "text": "A simple battery is discharged once, whereas a rechargeable battery can be charged again and again. The first rechargeable battery, the lead-acid battery, was invented by Gaston Planté in 1859 – it is still used as the starter battery in many cars. Sony brought the first lithium-ion battery to market in 1991; John Goodenough, Stanley Whittingham and Akira Yoshino received the 2019 Nobel Prize in Chemistry for developing it."
+              },
+              {
+                "ueberschrift": "Fuel cells",
+                "text": "In 1839 William Grove built the first fuel cell, which he later called a “gas battery”; Christian Friedrich Schönbein had described the principle shortly before. In it, hydrogen and oxygen react with each other in a controlled way, producing electricity, heat and, as the only exhaust, water."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Which effect converts light directly into electricity in a solar cell?",
+              "antwort": "The photovoltaic effect",
+              "falsch": [
+                "The thermoelectric effect",
+                "The piezoelectric effect",
+                "The greenhouse effect"
+              ],
+              "erklaerung": "Edmond Becquerel discovered it in 1839."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Where was the first practical silicon solar cell presented in 1954?",
+              "antwort": "At Bell Labs in the USA",
+              "falsch": [
+                "At Siemens in Munich",
+                "At IBM in New York",
+                "At General Electric in Schenectady"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "rechnung",
+              "frage": "A solar panel delivers 400 watts for 5 hours. How many kilowatt-hours does it produce?",
+              "antwort": "400 W × 5 h = 2,000 Wh = 2 kWh",
+              "ergebnis": 2,
+              "einheit": "kWh",
+              "erklaerung": "Energy = power × time."
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "What distinguishes a rechargeable battery from a simple one?",
+              "antwort": "It can be recharged",
+              "falsch": [
+                "It stores more energy than any battery",
+                "It needs no chemical reaction",
+                "It supplies alternating instead of direct current"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Which rechargeable battery did Gaston Planté invent in 1859?",
+              "antwort": "The lead-acid battery",
+              "falsch": [
+                "The nickel-cadmium battery",
+                "The nickel-iron battery",
+                "The zinc-air battery"
+              ],
+              "erklaerung": "It is still the starter battery in many cars."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Which company brought the first lithium-ion battery to market in 1991?",
+              "antwort": "Sony",
+              "falsch": [
+                "Panasonic",
+                "Samsung",
+                "Varta"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "What did Goodenough, Whittingham and Yoshino receive the 2019 Nobel Prize in Chemistry for?",
+              "antwort": "The lithium-ion battery",
+              "falsch": [
+                "The fuel cell",
+                "The silicon solar cell",
+                "The nickel-metal hydride battery"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Who is credited with building the first fuel cell in 1839?",
+              "antwort": "William Grove",
+              "falsch": [
+                "Alessandro Volta",
+                "Michael Faraday",
+                "James Prescott Joule"
+              ],
+              "erklaerung": "He later called it a “gas battery”."
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "What is the only exhaust produced by a hydrogen fuel cell?",
+              "antwort": "Water",
+              "falsch": [
+                "Carbon dioxide",
+                "Methane",
+                "Nitrogen oxides"
+              ],
+              "erklaerung": "Hydrogen and oxygen react with each other in a controlled way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Materials & Chemistry",
+      "haustyp": "labor",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "What are most plastics made from?",
+          "antwort": "Crude oil"
+        },
+        {
+          "frage": "What does a catalyst do?",
+          "antwort": "It speeds up a reaction without being used up"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Glass, Porcelain & Rubber",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Glass",
+                "text": "Glass consists mainly of quartz sand (silicon dioxide), with soda and lime added. Around the 1st century BC, glassblowing emerged in the eastern Mediterranean and made glass vessels affordable. From 1291 Venice’s glassmakers had to move to the island of Murano because of the fire risk. In the float glass process, developed by Alastair Pilkington in the 1950s, molten glass floats on molten tin and becomes perfectly flat."
+              },
+              {
+                "ueberschrift": "Porcelain",
+                "text": "Around 1708 hard-paste porcelain was made in Europe for the first time, in Saxony. The achievement is usually credited to the alchemist Johann Friedrich Böttger, who was actually supposed to make gold for Augustus the Strong; Ehrenfried Walther von Tschirnhaus was also involved, though how large his share was is disputed. In 1710 the first European porcelain manufactory was founded in Meissen. Porcelain is fired from kaolin, feldspar and quartz."
+              },
+              {
+                "ueberschrift": "Rubber",
+                "text": "Natural rubber is obtained from the milky sap (latex) of the rubber tree, Hevea brasiliensis. Raw rubber becomes sticky when hot and brittle when cold. In 1839 Charles Goodyear discovered that heating it with sulphur makes it permanently elastic – vulcanisation, named after Vulcan, the Roman god of fire."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Which raw material is the main component of glass?",
+              "antwort": "Quartz sand (silicon dioxide)",
+              "falsch": [
+                "Clay (aluminium silicate)",
+                "Gypsum (calcium sulphate)",
+                "Bauxite (aluminium ore)"
+              ],
+              "erklaerung": "Soda and lime are added."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Which technique made glass vessels affordable around the 1st century BC?",
+              "antwort": "Glassblowing",
+              "falsch": [
+                "Machine glass pressing",
+                "Glass cutting",
+                "The float glass process"
+              ]
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Which island did Venice’s glassmakers have to move to from 1291?",
+              "antwort": "Murano",
+              "falsch": [
+                "Burano",
+                "Torcello",
+                "Giudecca"
+              ],
+              "erklaerung": "The reason was the fire risk from the furnaces in the city."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "What does molten glass float on in the float glass process?",
+              "antwort": "Molten tin",
+              "falsch": [
+                "Molten lead",
+                "Liquid mercury",
+                "Hot salt water"
+              ],
+              "erklaerung": "This produces perfectly flat window panes."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Which alchemist is usually credited with first making hard-paste porcelain in Europe, around 1708?",
+              "antwort": "Johann Friedrich Böttger",
+              "falsch": [
+                "Johann Kunckel",
+                "Johann Joachim Kändler",
+                "Josiah Wedgwood"
+              ],
+              "erklaerung": "He was actually supposed to make gold for Augustus the Strong."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "In which town was the first European porcelain manufactory founded in 1710?",
+              "antwort": "Meissen",
+              "falsch": [
+                "Vienna",
+                "Munich",
+                "Berlin"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Which three raw materials is porcelain fired from?",
+              "antwort": "Kaolin, feldspar and quartz",
+              "falsch": [
+                "Chalk, soda and potash",
+                "Gypsum, lime and wood ash",
+                "Slate, graphite and ash"
+              ]
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "What is natural rubber obtained from?",
+              "antwort": "The milky sap of the rubber tree",
+              "falsch": [
+                "The resin of pine trees",
+                "The bark of the cork oak",
+                "The sap of the maple tree"
+              ]
+            },
+            {
+              "id": "g10r1k9",
+              "typ": "karteikarte",
+              "frage": "What did Charles Goodyear heat rubber with in 1839 to make it permanently elastic?",
+              "antwort": "Sulphur",
+              "falsch": [
+                "Phosphorus",
+                "Chlorine",
+                "Table salt"
+              ],
+              "erklaerung": "The process is called vulcanisation – after Vulcan, the god of fire."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Plastics",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Bakelite",
+                "text": "In 1907 the Belgian-American chemist Leo Baekeland developed Bakelite, the first fully synthetic plastic. It is made from phenol and formaldehyde. As a thermoset, Bakelite no longer melts once it has hardened but decomposes under strong heat – ideal for telephones, switches and radio cases."
+              },
+              {
+                "ueberschrift": "Nylon & Perlon",
+                "text": "In 1935 Wallace Carothers and his team at DuPont invented nylon. It became famous from 1939/40 through women’s stockings, which were soon simply called “nylons”. In Germany, Paul Schlack developed a related polyamide fibre in 1938: Perlon."
+              },
+              {
+                "ueberschrift": "Teflon & Kevlar",
+                "text": "In 1938 Roy Plunkett at DuPont accidentally discovered PTFE, better known as Teflon: he found a white powder in a gas cylinder that seemed empty. PTFE consists of carbon and fluorine; almost nothing sticks to it. In 1965 Stephanie Kwolek, also at DuPont, invented the extremely tough fibre Kevlar, used for example in protective vests."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "What is the first fully synthetic plastic, developed by Leo Baekeland in 1907, called?",
+              "antwort": "Bakelite",
+              "falsch": [
+                "Celluloid",
+                "Polyethylene",
+                "Galalith"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Which two substances is Bakelite made from?",
+              "antwort": "Phenol and formaldehyde",
+              "falsch": [
+                "Ethylene and chlorine",
+                "Cellulose and camphor",
+                "Styrene and butadiene"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "What happens to hardened Bakelite under strong heat?",
+              "antwort": "It decomposes instead of melting",
+              "falsch": [
+                "It melts and can be reshaped",
+                "It turns soft and flexible again",
+                "It evaporates without residue"
+              ],
+              "erklaerung": "Plastics like this are called thermosets."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Who invented nylon at DuPont in 1935?",
+              "antwort": "Wallace Carothers",
+              "falsch": [
+                "Hermann Staudinger",
+                "Paul Schlack",
+                "Leo Baekeland"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Which product made nylon famous from 1939/40?",
+              "antwort": "Women’s stockings",
+              "falsch": [
+                "Raincoats",
+                "Swimsuits",
+                "Neckties"
+              ],
+              "erklaerung": "They were soon simply called “nylons”."
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Which polyamide fibre did Paul Schlack develop in Germany in 1938?",
+              "antwort": "Perlon",
+              "falsch": [
+                "Dralon",
+                "Trevira",
+                "Diolen"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Who accidentally discovered PTFE (Teflon) in 1938?",
+              "antwort": "Roy Plunkett",
+              "falsch": [
+                "Stephanie Kwolek",
+                "Hermann Staudinger",
+                "Karl Ziegler"
+              ],
+              "erklaerung": "He found the white powder in a gas cylinder that seemed empty."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Which element besides carbon makes up PTFE?",
+              "antwort": "Fluorine",
+              "falsch": [
+                "Chlorine",
+                "Nitrogen",
+                "Silicon"
+              ],
+              "erklaerung": "That is why almost nothing sticks to Teflon."
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Which tough fibre did Stephanie Kwolek invent in 1965?",
+              "antwort": "Kevlar",
+              "falsch": [
+                "Lycra",
+                "Gore-Tex",
+                "Dyneema"
+              ],
+              "erklaerung": "It is used, for example, in protective vests."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Fertiliser, Dynamite & Co.",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "The Haber-Bosch process",
+                "text": "In 1909 in Karlsruhe, Fritz Haber succeeded in synthesising ammonia from nitrogen and hydrogen. Carl Bosch turned this into a large-scale industrial process at BASF; the first plant started up in Oppau in 1913. The catalyst is based mainly on iron. Most of the ammonia is processed into synthetic fertiliser, which today feeds a large part of humanity."
+              },
+              {
+                "ueberschrift": "Dynamite",
+                "text": "Nitroglycerine is a powerful but dangerously shock-sensitive explosive. In 1867 Alfred Nobel soaked it into kieselguhr (diatomaceous earth), creating dynamite, which could be handled safely. His fortune funds the Nobel Prizes."
+              },
+              {
+                "ueberschrift": "Aspirin & carbon fibre",
+                "text": "Willow bark has been used against pain and fever since antiquity; it contains salicylate compounds. In 1897 pure acetylsalicylic acid was produced at Bayer – the synthesis is usually credited to Felix Hoffmann – and in 1899 it was launched as Aspirin. Carbon-fibre-reinforced plastic (CFRP) is very strong and at the same time very light; that is why it is used in aircraft, racing cars and bicycles."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Which substance does the Haber-Bosch process produce?",
+              "antwort": "Ammonia",
+              "falsch": [
+                "Nitric acid",
+                "Urea",
+                "Methanol"
+              ],
+              "erklaerung": "It is made from nitrogen and hydrogen."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "What is ammonia from the Haber-Bosch process mainly used for?",
+              "antwort": "Synthetic fertiliser",
+              "falsch": [
+                "Car fuel",
+                "Food colouring",
+                "Glassmaking"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Which company started up the first Haber-Bosch plant in 1913?",
+              "antwort": "BASF",
+              "falsch": [
+                "Hoechst",
+                "Krupp",
+                "Siemens"
+              ],
+              "erklaerung": "The plant was in Oppau, today part of Ludwigshafen."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Which metal forms the basis of the catalyst in the Haber-Bosch process?",
+              "antwort": "Iron",
+              "falsch": [
+                "Platinum",
+                "Nickel",
+                "Copper"
+              ]
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Who invented dynamite in 1867?",
+              "antwort": "Alfred Nobel",
+              "falsch": [
+                "Ascanio Sobrero",
+                "Christian Friedrich Schönbein",
+                "Joseph Wilbrand"
+              ],
+              "erklaerung": "His fortune funds the Nobel Prizes."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "How did Nobel make dangerous nitroglycerine safe to handle?",
+              "antwort": "He soaked it into kieselguhr",
+              "falsch": [
+                "He diluted it with water",
+                "He kept it permanently cooled with ice",
+                "He cast it into blocks of wax"
+              ]
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Which tree bark is regarded as the forerunner of aspirin?",
+              "antwort": "Willow bark",
+              "falsch": [
+                "Oak bark",
+                "Cinchona bark",
+                "Cinnamon bark"
+              ],
+              "erklaerung": "It contains salicylate compounds."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Which company launched Aspirin in 1899?",
+              "antwort": "Bayer",
+              "falsch": [
+                "Hoechst",
+                "Merck",
+                "Schering"
+              ]
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "Why is carbon-fibre-reinforced plastic (CFRP) used in aircraft construction?",
+              "antwort": "It is very strong yet light",
+              "falsch": [
+                "It is very cheap and easy to recycle",
+                "It is transparent and fireproof",
+                "It conducts electricity better than copper"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -95,7 +95,12 @@
         "de": "Vom Rad bis zum Internet: große Erfindungen, ihre Erfinder und ihre Folgen.",
         "en": "From the wheel to the internet: great inventions, their inventors and their impact."
       },
-      "bald": true
+      "gebaeude": 10,
+      "karten": 258,
+      "sprachen": [
+        "de",
+        "en"
+      ]
     },
     {
       "id": "geschichte",

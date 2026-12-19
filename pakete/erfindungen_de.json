@@ -1,0 +1,4009 @@
+{
+  "format": "meinelernstadt/v1",
+  "stadt": {
+    "name": "Tüftelstadt",
+    "fach": "Erfindungen & Technik",
+    "kategorie": "technik",
+    "beschreibung": "Vom Rad bis zum Internet: die großen Erfindungen, wer sie gemacht hat und wie sie die Welt verändert haben.",
+    "klausurtermin": null
+  },
+  "bewohner": [
+    {
+      "id": "b1",
+      "typ": "buergermeister",
+      "name": "Bürgermeister Zahnrad",
+      "rolle": "Hüter der Werkstätten",
+      "begruessung": "Willkommen in Tüftelstadt! Hier steckt hinter jeder Tür eine Erfindung.",
+      "sprueche": [
+        "Jede große Erfindung begann mit einer kleinen Frage.",
+        "Probieren geht über Studieren – aber Wiederholen geht über beides.",
+        "Ohne Rad kein Wagen, ohne Lernen kein Fortschritt."
+      ]
+    },
+    {
+      "id": "b2",
+      "typ": "handwerker",
+      "name": "Rudi Radmacher",
+      "rolle": "Radmacher und Hüter der Urerfindungen",
+      "begruessung": "Willkommen in meiner Werkstatt – Vorsicht, manche Räder hier sind über 5000 Jahre alt!",
+      "sprueche": [
+        "Das Rad musst du nicht neu erfinden – nur wissen, wer’s war!",
+        "Ohne Funken kein Fortschritt.",
+        "Bronze ist bloß Kupfer mit einem guten Freund."
+      ]
+    },
+    {
+      "id": "b3",
+      "typ": "bibliothekarin",
+      "name": "Mona Morse",
+      "rolle": "Bibliothekarin für Druck und Nachrichten",
+      "begruessung": "Psst – hier wird gelesen, gedruckt und gemorst!",
+      "sprueche": [
+        "Kurz, kurz, lang – sehr ordentlich!",
+        "Ohne Gutenberg wären diese Regale leer.",
+        "Bitte lächeln – die Daguerreotypie braucht noch ein paar Minuten."
+      ]
+    },
+    {
+      "id": "b4",
+      "typ": "ingenieurin",
+      "name": "Jenny Dampfkessel",
+      "rolle": "Ingenieurin der Industriellen Revolution",
+      "begruessung": "Volldampf voraus – willkommen in der Maschinenhalle!",
+      "sprueche": [
+        "Ein getrennter Kondensator, und schon läuft’s effizienter.",
+        "Hier wird nicht gebummelt, hier wird getaktet!",
+        "Mehr Dampf, weniger Kohle!"
+      ]
+    },
+    {
+      "id": "b5",
+      "typ": "erfinderin",
+      "name": "Volta Funkenschlag",
+      "rolle": "Erfinderin mit Hochspannung",
+      "begruessung": "Vorsicht, es knistert – willkommen in meinem Elektrolabor!",
+      "sprueche": [
+        "Bleib geladen!",
+        "Gleich oder wechselnd – Hauptsache, es fließt.",
+        "Ein Geistesblitz am Tag hält die Dunkelheit fern."
+      ]
+    },
+    {
+      "id": "b6",
+      "typ": "fahrradkurier",
+      "name": "Otto Draisberger",
+      "rolle": "Kurier mit Benzin im Blut und Kette am Rad",
+      "begruessung": "Aufsteigen, bitte – heute geht’s von der Laufmaschine bis zum Düsenjet!",
+      "sprueche": [
+        "Vier Takte, ein Ziel: weiterkommen!",
+        "Bertha Benz wäre stolz auf dich.",
+        "Gegenwind? Das nenn ich Auftrieb!"
+      ]
+    },
+    {
+      "id": "b7",
+      "typ": "professorin",
+      "name": "Dr. Penny Cillin",
+      "rolle": "Medizinhistorikerin im Labor der Heilkunst",
+      "begruessung": "Willkommen im Labor! Hier gibt’s Wissen in kleinen Dosen – garantiert ohne Nebenwirkungen.",
+      "sprueche": [
+        "Ein Schimmelpilz zur rechten Zeit kann Millionen Leben retten.",
+        "Röntgenblick? Hab ich – zumindest für gute Fragen."
+      ]
+    },
+    {
+      "id": "b8",
+      "typ": "ingenieurin",
+      "name": "Ada Bitwitz",
+      "rolle": "Programmiererin und Chip-Flüsterin",
+      "begruessung": "Hallo und willkommen! Bei mir zählt jedes Bit – und jede richtige Antwort.",
+      "sprueche": [
+        "Es gibt 10 Arten von Menschen: die, die binär verstehen, und die anderen.",
+        "Aus- und wieder einschalten hilft fast immer – auch beim Lernen."
+      ]
+    },
+    {
+      "id": "b9",
+      "typ": "barista",
+      "name": "Melli Filterle",
+      "rolle": "Barista mit Erfindergeist",
+      "begruessung": "Komm rein! Zu jedem Kaffee serviere ich dir eine Erfindung, die den Alltag leichter macht.",
+      "sprueche": [
+        "Ohne Filter wäre mein Kaffee nur halb so gut.",
+        "Die besten Ideen bleiben hängen – wie ein Post-it.",
+        "Klett, Reißverschluss, Knopf – ich halte alles zusammen."
+      ]
+    },
+    {
+      "id": "b10",
+      "typ": "handwerker",
+      "name": "Volker Watt",
+      "rolle": "Kraftwerksmeister und Turbinenfreund",
+      "begruessung": "Moin! Hier wird Energie umgewandelt – und zwar direkt in Wissen.",
+      "sprueche": [
+        "Energie geht nie verloren, sie wechselt nur die Form.",
+        "Mein Lieblingswort? Wirkungsgrad!"
+      ]
+    },
+    {
+      "id": "b11",
+      "typ": "maskottchen",
+      "name": "Kater Katalysator",
+      "rolle": "Laborkater, der jede Reaktion beschleunigt",
+      "begruessung": "Miau! Ich beschleunige dein Lernen – und werde dabei selbst nicht verbraucht.",
+      "sprueche": [
+        "Nylon zum Krallenwetzen? Herrlich reißfest!",
+        "Ich lande immer auf den Pfoten – alles eine Frage des Materials."
+      ]
+    }
+  ],
+  "gebaeude": [
+    {
+      "id": "g1",
+      "titel": "Frühe Erfindungen",
+      "haustyp": "werkstatt",
+      "bewohner": "b2",
+      "einstiegsfragen": [
+        {
+          "frage": "Was war vermutlich zuerst da: Töpferscheibe oder Wagenrad?",
+          "antwort": "Die Töpferscheibe."
+        },
+        {
+          "frage": "Welche bekannten Erfindungen stammen aus dem alten China?",
+          "antwort": "Papier, Kompass, Schießpulver und Buchdruck."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g1r1",
+          "titel": "Feuer, Ackerbau & Rad",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Feuer",
+                "text": "Die kontrollierte Nutzung des Feuers wird meist dem Homo erectus zugeschrieben; frühe Belege, etwa aus der Wonderwerk-Höhle in Südafrika, sind rund eine Million Jahre alt. Feuer spendete Wärme und Schutz und machte Nahrung durch Kochen bekömmlicher. Zum Entzünden schlug man Funken auf Zunder – Ötzi trug dafür um 3300 v. Chr. den Baumpilz Zunderschwamm bei sich."
+              },
+              {
+                "ueberschrift": "Ackerbau und Pflug",
+                "text": "Ab etwa 10.000 v. Chr. wurden Menschen im Fruchtbaren Halbmond im Nahen Osten sesshaft und begannen mit dem Ackerbau – die Neolithische Revolution. Der einfache Hakenpflug (Ard) ritzte den Boden nur auf, statt die Scholle zu wenden; erst der spätere Wendepflug drehte sie um."
+              },
+              {
+                "ueberschrift": "Das Rad",
+                "text": "Das Rad diente vermutlich zuerst als Töpferscheibe, bevor es unter Wagen kam. Wagenräder tauchen um 3500 v. Chr. fast gleichzeitig in Mesopotamien und Europa auf; das Holzrad aus dem Laibacher Moor in Slowenien ist über 5000 Jahre alt. Um 2000 v. Chr. machte das leichte Speichenrad Streitwagen schnell."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r1k1",
+              "typ": "karteikarte",
+              "frage": "Welchem Frühmenschen wird meist die erste kontrollierte Nutzung des Feuers zugeschrieben?",
+              "antwort": "Homo erectus",
+              "falsch": [
+                "Homo sapiens",
+                "Homo habilis",
+                "Australopithecus afarensis"
+              ],
+              "erklaerung": "Frühe Belege für gezielt genutztes Feuer sind rund eine Million Jahre alt; wie regelmäßig es genutzt wurde, ist umstritten."
+            },
+            {
+              "id": "g1r1k2",
+              "typ": "karteikarte",
+              "frage": "Welchen Baumpilz trug schon Ötzi als Zunder bei sich?",
+              "antwort": "Den Zunderschwamm",
+              "falsch": [
+                "Den Hallimasch",
+                "Den Schwefelporling",
+                "Den Austernseitling"
+              ],
+              "erklaerung": "Der Name verrät es: Aus ihm machte man Zunder zum Feuermachen."
+            },
+            {
+              "id": "g1r1k3",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man den Übergang vom Jagen und Sammeln zu Ackerbau und Sesshaftigkeit?",
+              "antwort": "Neolithische Revolution",
+              "falsch": [
+                "Industrielle Revolution",
+                "Kognitive Revolution",
+                "Urbane Revolution"
+              ]
+            },
+            {
+              "id": "g1r1k4",
+              "typ": "karteikarte",
+              "frage": "In welcher Region des Nahen Ostens begann um 10.000 v. Chr. der Ackerbau?",
+              "antwort": "Im Fruchtbaren Halbmond",
+              "falsch": [
+                "Auf der Arabischen Halbinsel",
+                "Auf der Sinai-Halbinsel",
+                "In der Syrischen Wüste"
+              ],
+              "erklaerung": "Der Bogen reicht von der Levante bis nach Mesopotamien."
+            },
+            {
+              "id": "g1r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der einfache Pflug, der den Boden nur aufritzt statt ihn zu wenden?",
+              "antwort": "Der Hakenpflug (Ard)",
+              "falsch": [
+                "Der Wendepflug",
+                "Der Scheibenpflug",
+                "Der Drehpflug"
+              ],
+              "erklaerung": "Erst der spätere Wendepflug drehte die Scholle um."
+            },
+            {
+              "id": "g1r1k6",
+              "typ": "karteikarte",
+              "frage": "Wofür wurde das Rad vermutlich zuerst genutzt – noch vor dem Wagen?",
+              "antwort": "Als Töpferscheibe",
+              "falsch": [
+                "Als Mühlstein",
+                "Als Wasserschöpfrad",
+                "Als Seilrolle"
+              ]
+            },
+            {
+              "id": "g1r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Fund aus Slowenien zählt zu den ältesten erhaltenen Holzrädern?",
+              "antwort": "Das Rad aus dem Laibacher Moor",
+              "falsch": [
+                "Das Rad vom Bleder See",
+                "Das Rad von Piran",
+                "Das Rad aus der Höhle von Postojna"
+              ],
+              "erklaerung": "Es ist über 5000 Jahre alt."
+            },
+            {
+              "id": "g1r1k8",
+              "typ": "karteikarte",
+              "frage": "Welche Neuerung machte Streitwagen um 2000 v. Chr. leicht und schnell?",
+              "antwort": "Das Speichenrad",
+              "falsch": [
+                "Das Scheibenrad",
+                "Das eisenbereifte Rad",
+                "Das Kugellager"
+              ],
+              "erklaerung": "Speichen sparen viel Gewicht gegenüber massiven Scheibenrädern."
+            }
+          ]
+        },
+        {
+          "id": "g1r2",
+          "titel": "Schrift & Metalle",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Keilschrift",
+                "text": "Um 3200 v. Chr. entstand in Mesopotamien die Keilschrift der Sumerer. Man drückte keilförmige Zeichen mit einem Schilfgriffel in feuchte Tontafeln. Zuerst diente die Schrift vor allem der Verwaltung und Buchhaltung, etwa für Getreide, Vieh und Abgaben."
+              },
+              {
+                "ueberschrift": "Das Alphabet",
+                "text": "Die Phönizier entwickelten ein Alphabet mit wenigen Zeichen, das nur Konsonanten notierte. Die Griechen übernahmen es und ergänzten Zeichen für Vokale; daraus ging später auch das lateinische Alphabet hervor."
+              },
+              {
+                "ueberschrift": "Kupfer und Bronze",
+                "text": "Ötzis Beil hatte eine Klinge aus fast reinem Kupfer – er lebte in der Kupfersteinzeit. Mischt man Kupfer mit Zinn, entsteht die härtere Bronze, die einer ganzen Epoche den Namen gab."
+              },
+              {
+                "ueberschrift": "Eisen",
+                "text": "Eisenerz ist zwar häufiger als Kupfer und Zinn, doch seine Verhüttung braucht mehr Hitze und Können – deshalb folgte die Eisenzeit erst später. Frühe Rennöfen lieferten kein flüssiges Eisen, sondern einen schwammigen Klumpen, die Luppe, aus der der Schmied die Schlacke heraushämmerte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche Schrift entstand um 3200 v. Chr. in Mesopotamien?",
+              "antwort": "Die Keilschrift",
+              "falsch": [
+                "Die Hieroglyphenschrift",
+                "Die Linear-B-Schrift",
+                "Die Indus-Schrift"
+              ]
+            },
+            {
+              "id": "g1r2k2",
+              "typ": "karteikarte",
+              "frage": "Worauf schrieben die Sumerer ihre Zeichen?",
+              "antwort": "Auf feuchte Tontafeln",
+              "falsch": [
+                "Auf Papyrusrollen",
+                "Auf Bambusstreifen",
+                "Auf Pergament"
+              ],
+              "erklaerung": "Ein Schilfgriffel hinterließ die typischen Keile."
+            },
+            {
+              "id": "g1r2k3",
+              "typ": "karteikarte",
+              "frage": "Wofür nutzte man die Schrift in Mesopotamien zuerst vor allem?",
+              "antwort": "Für Verwaltung und Buchhaltung",
+              "falsch": [
+                "Für Gebete und Hymnen",
+                "Für Heldenepen und Mythen",
+                "Für Briefe zwischen Königen"
+              ],
+              "erklaerung": "Gezählt wurden etwa Getreide, Vieh und Abgaben."
+            },
+            {
+              "id": "g1r2k4",
+              "typ": "karteikarte",
+              "frage": "Auf welches Volk geht das Alphabet zurück, das die Griechen übernahmen?",
+              "antwort": "Auf die Phönizier",
+              "falsch": [
+                "Auf die Sumerer",
+                "Auf die Etrusker",
+                "Auf die Perser"
+              ]
+            },
+            {
+              "id": "g1r2k5",
+              "typ": "karteikarte",
+              "frage": "Was ergänzten die Griechen an dem übernommenen Alphabet?",
+              "antwort": "Zeichen für Vokale",
+              "falsch": [
+                "Zeichen für ganze Wörter",
+                "Zeichen für Silben",
+                "Bildzeichen für Gegenstände"
+              ],
+              "erklaerung": "Die phönizische Schrift notierte nur Konsonanten."
+            },
+            {
+              "id": "g1r2k6",
+              "typ": "karteikarte",
+              "frage": "Aus welchen zwei Metallen besteht Bronze?",
+              "antwort": "Aus Kupfer und Zinn",
+              "falsch": [
+                "Aus Kupfer und Zink",
+                "Aus Eisen und Zinn",
+                "Aus Kupfer und Blei"
+              ]
+            },
+            {
+              "id": "g1r2k7",
+              "typ": "karteikarte",
+              "frage": "Woraus bestand die Klinge von Ötzis Beil?",
+              "antwort": "Aus fast reinem Kupfer",
+              "falsch": [
+                "Aus Bronze",
+                "Aus Obsidian",
+                "Aus Meteoreisen"
+              ],
+              "erklaerung": "Ötzi lebte in der Kupfersteinzeit, noch vor der Bronzezeit."
+            },
+            {
+              "id": "g1r2k8",
+              "typ": "karteikarte",
+              "frage": "Warum begann die Eisenzeit erst nach der Bronzezeit, obwohl Eisenerz häufiger ist?",
+              "antwort": "Eisenverhüttung braucht mehr Hitze und Können",
+              "falsch": [
+                "Eisenerz lag nur tief unter der Erde",
+                "Eisenerz wurde erst um 1200 v. Chr. entdeckt",
+                "Eisen durfte nur der Adel besitzen"
+              ]
+            },
+            {
+              "id": "g1r2k9",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der schwammige Eisenklumpen aus einem frühen Rennofen?",
+              "antwort": "Die Luppe",
+              "falsch": [
+                "Die Schlacke",
+                "Der Barren",
+                "Der Knüppel"
+              ],
+              "erklaerung": "Der Schmied hämmerte die Schlacke heraus und verdichtete das Eisen."
+            }
+          ]
+        },
+        {
+          "id": "g1r3",
+          "titel": "Antike & China",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Archimedes",
+                "text": "Archimedes von Syrakus (3. Jh. v. Chr.) formulierte das Hebelgesetz. Der Legende nach erkannte er in der Badewanne das Prinzip des Auftriebs und rief „Heureka!“. Die nach ihm benannte archimedische Schraube hebt Wasser, indem sich eine Spirale in einem Rohr dreht."
+              },
+              {
+                "ueberschrift": "Rom",
+                "text": "Römischer Beton (opus caementicium) war dank Vulkanasche, dem Puzzolan, besonders haltbar und band sogar unter Wasser ab. Das Pantheon in Rom besitzt bis heute die größte Kuppel aus unbewehrtem Beton. Aquädukte führten Wasser über viele Kilometer in die Städte – ohne Pumpen, allein durch ein leichtes, gleichmäßiges Gefälle."
+              },
+              {
+                "ueberschrift": "China",
+                "text": "Um 105 n. Chr. verbesserte der Hofbeamte Cai Lun die Herstellung von Papier. Auch der Magnetkompass stammt aus China. Schwarzpulver – eine Mischung aus Salpeter, Schwefel und Holzkohle – entdeckten chinesische Alchemisten, vermutlich auf der Suche nach einem Lebenselixier."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g1r3k1",
+              "typ": "karteikarte",
+              "frage": "Welches Gerät zum Wasserheben ist nach einem Gelehrten aus Syrakus benannt?",
+              "antwort": "Die archimedische Schraube",
+              "falsch": [
+                "Das Schöpfrad",
+                "Die Ktesibios-Pumpe",
+                "Der Schaduf"
+              ]
+            },
+            {
+              "id": "g1r3k2",
+              "typ": "karteikarte",
+              "frage": "Welches Prinzip erkannte Archimedes der Legende nach in der Badewanne?",
+              "antwort": "Das Prinzip des Auftriebs",
+              "falsch": [
+                "Das Prinzip der Trägheit",
+                "Das Prinzip der Lichtbrechung",
+                "Das Prinzip der Reibung"
+              ],
+              "erklaerung": "Dabei soll er „Heureka!“ – „Ich hab’s gefunden!“ – gerufen haben."
+            },
+            {
+              "id": "g1r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Gesetz für Stangen und Waagebalken formulierte Archimedes?",
+              "antwort": "Das Hebelgesetz",
+              "falsch": [
+                "Das Fallgesetz",
+                "Das Reflexionsgesetz",
+                "Das Gravitationsgesetz"
+              ],
+              "erklaerung": "„Gebt mir einen festen Punkt, und ich hebe die Welt aus den Angeln.“"
+            },
+            {
+              "id": "g1r3k4",
+              "typ": "karteikarte",
+              "frage": "Welche Zutat machte römischen Beton besonders haltbar?",
+              "antwort": "Vulkanasche (Puzzolan)",
+              "falsch": [
+                "Gebrannter Gips",
+                "Gehacktes Stroh",
+                "Gemahlener Marmor"
+              ],
+              "erklaerung": "Damit band der Beton sogar unter Wasser ab."
+            },
+            {
+              "id": "g1r3k5",
+              "typ": "karteikarte",
+              "frage": "Welcher römische Bau hat bis heute die größte unbewehrte Betonkuppel?",
+              "antwort": "Das Pantheon in Rom",
+              "falsch": [
+                "Das Kolosseum",
+                "Die Caracalla-Thermen",
+                "Die Maxentiusbasilika"
+              ],
+              "erklaerung": "Ihr Durchmesser beträgt rund 43 Meter."
+            },
+            {
+              "id": "g1r3k6",
+              "typ": "karteikarte",
+              "frage": "Wodurch floss das Wasser in römischen Aquädukten?",
+              "antwort": "Allein durch leichtes Gefälle",
+              "falsch": [
+                "Durch bronzene Druckpumpen",
+                "Durch Schöpfräder an jedem Pfeiler",
+                "Durch Göpelwerke mit Ochsen"
+              ],
+              "erklaerung": "Pumpen waren dafür nicht nötig."
+            },
+            {
+              "id": "g1r3k7",
+              "typ": "karteikarte",
+              "frage": "Welchem chinesischen Hofbeamten schreibt man um 105 n. Chr. die Verbesserung des Papiers zu?",
+              "antwort": "Cai Lun",
+              "falsch": [
+                "Bi Sheng",
+                "Zhang Heng",
+                "Shen Kuo"
+              ]
+            },
+            {
+              "id": "g1r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Navigationsgerät mit Magnetnadel stammt ursprünglich aus China?",
+              "antwort": "Der Kompass",
+              "falsch": [
+                "Das Astrolabium",
+                "Der Sextant",
+                "Der Jakobsstab"
+              ]
+            },
+            {
+              "id": "g1r3k9",
+              "typ": "karteikarte",
+              "frage": "Aus welchen drei Stoffen besteht Schwarzpulver?",
+              "antwort": "Salpeter, Schwefel und Holzkohle",
+              "falsch": [
+                "Salpeter, Schwefel und Kalk",
+                "Salz, Schwefel und Holzkohle",
+                "Salpeter, Phosphor und Holzkohle"
+              ],
+              "erklaerung": "Entdeckt wurde es vermutlich von chinesischen Alchemisten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "titel": "Druck & Kommunikation",
+      "haustyp": "bibliothek",
+      "bewohner": "b3",
+      "einstiegsfragen": [
+        {
+          "frage": "Wofür steht das Notsignal SOS?",
+          "antwort": "Für nichts – es ist nur leicht zu morsen: dreimal kurz, dreimal lang, dreimal kurz."
+        },
+        {
+          "frage": "Wie lange musste man für die ersten Fotos stillhalten?",
+          "antwort": "Anfangs Stunden bis Tage, bei Daguerreotypien noch Minuten."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g2r1",
+          "titel": "Gutenbergs Presse",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vorläufer in Asien",
+                "text": "Schon um 1040 druckte der Chinese Bi Sheng mit beweglichen Lettern aus gebranntem Ton. In Korea entstand 1377 das „Jikji“, das älteste erhaltene Buch aus beweglichen Metalllettern; es liegt heute in Paris."
+              },
+              {
+                "ueberschrift": "Gutenberg in Mainz",
+                "text": "Johannes Gutenberg entwickelte um 1450 in Mainz den Druck mit beweglichen Lettern aus Metall, die er mit einem Handgießinstrument in großer Zahl goss. Er verwendete dafür eine Bleilegierung; das klassische Letternmetall besteht aus Blei, Zinn und Antimon. Als Vorbild für seine Druckerpresse gilt die Spindelpresse der Weinbauern."
+              },
+              {
+                "ueberschrift": "Folgen",
+                "text": "Sein berühmtestes Werk ist die 42-zeilige Bibel (um 1455), benannt nach den meist 42 Zeilen pro Spalte. Drucke aus der Frühzeit bis zum Jahr 1500 heißen Inkunabeln oder Wiegendrucke. Ab 1517 verbreitete sich die Reformation dank billiger gedruckter Flugschriften rasant."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r1k1",
+              "typ": "karteikarte",
+              "frage": "Was war Gutenbergs entscheidende Neuerung um 1450?",
+              "antwort": "Bewegliche Lettern aus Metall",
+              "falsch": [
+                "Holzschnitte für ganze Seiten",
+                "Bewegliche Lettern aus Ton",
+                "Die Rotationspresse"
+              ]
+            },
+            {
+              "id": "g2r1k2",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt entwickelte Gutenberg seinen Buchdruck?",
+              "antwort": "In Mainz",
+              "falsch": [
+                "In Köln",
+                "In Nürnberg",
+                "In Basel"
+              ]
+            },
+            {
+              "id": "g2r1k3",
+              "typ": "karteikarte",
+              "frage": "Welches Werk gilt als Gutenbergs berühmtester Druck?",
+              "antwort": "Die 42-zeilige Bibel",
+              "falsch": [
+                "Die Lutherbibel",
+                "Das Book of Kells",
+                "Die Schedelsche Weltchronik"
+              ],
+              "erklaerung": "Der Name kommt von den meist 42 Zeilen pro Spalte."
+            },
+            {
+              "id": "g2r1k4",
+              "typ": "karteikarte",
+              "frage": "Aus welchen drei Metallen besteht das klassische Letternmetall?",
+              "antwort": "Aus Blei, Zinn und Antimon",
+              "falsch": [
+                "Aus Blei, Zink und Wismut",
+                "Aus Kupfer, Zinn und Zink",
+                "Aus Eisen, Zinn und Antimon"
+              ],
+              "erklaerung": "Schon Gutenbergs Lettern bestanden aus einer Bleilegierung."
+            },
+            {
+              "id": "g2r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Gerät aus dem Weinbau gilt als Vorbild für Gutenbergs Druckerpresse?",
+              "antwort": "Die Spindelpresse (Weinpresse)",
+              "falsch": [
+                "Die Ölmühle mit Mahlstein",
+                "Die Walzenpresse",
+                "Die Keilpresse"
+              ]
+            },
+            {
+              "id": "g2r1k6",
+              "typ": "karteikarte",
+              "frage": "Wer druckte in China schon um 1040 mit beweglichen Lettern aus Ton?",
+              "antwort": "Bi Sheng",
+              "falsch": [
+                "Shen Kuo",
+                "Wang Zhen",
+                "Zhang Heng"
+              ]
+            },
+            {
+              "id": "g2r1k7",
+              "typ": "karteikarte",
+              "frage": "In welchem Land entstand 1377 das älteste erhaltene mit Metalllettern gedruckte Buch?",
+              "antwort": "In Korea",
+              "falsch": [
+                "In Japan",
+                "In China",
+                "In Vietnam"
+              ],
+              "erklaerung": "Es heißt „Jikji“ und liegt heute in Paris."
+            },
+            {
+              "id": "g2r1k8",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man Drucke aus der Frühzeit bis zum Jahr 1500?",
+              "antwort": "Inkunabeln (Wiegendrucke)",
+              "falsch": [
+                "Palimpseste",
+                "Faksimiles",
+                "Folianten"
+              ],
+              "erklaerung": "Lateinisch „incunabula“ heißt Windeln – der Buchdruck lag noch in der Wiege."
+            },
+            {
+              "id": "g2r1k9",
+              "typ": "karteikarte",
+              "frage": "Welche Bewegung verbreitete sich ab 1517 dank gedruckter Flugschriften rasant?",
+              "antwort": "Die Reformation",
+              "falsch": [
+                "Die Renaissance",
+                "Die Aufklärung",
+                "Die Gegenreformation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g2r2",
+          "titel": "Telegraf & Telefon",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Telegraf",
+                "text": "1833 bauten Carl Friedrich Gauß und Wilhelm Weber in Göttingen einen elektromagnetischen Telegrafen. Samuel Morse entwickelte mit Alfred Vail einen Code aus kurzen und langen Signalen, den Morsecode. 1844 lief die erste offizielle Morse-Nachricht von Washington nach Baltimore: „What hath God wrought“ („Was hat Gott gewirkt“)."
+              },
+              {
+                "ueberschrift": "Über den Atlantik",
+                "text": "1858 verband das erste Transatlantik-Telegrafenkabel Irland und Neufundland. Es fiel allerdings schon nach wenigen Wochen aus; dauerhaft funktionierte erst das Kabel von 1866."
+              },
+              {
+                "ueberschrift": "Das Telefon",
+                "text": "Der Lehrer Philipp Reis stellte 1861 in Frankfurt sein „Telephon“ vor; als berühmter Testsatz wird ihm „Das Pferd frisst keinen Gurkensalat“ zugeschrieben. Alexander Graham Bell erhielt 1876 das US-Patent für das Telefon. Am selben Tag, an dem Bells Antrag einging, reichte Elisha Gray eine Patentvormerkung für ein ähnliches Gerät ein."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r2k1",
+              "typ": "karteikarte",
+              "frage": "Welche zwei Göttinger Forscher bauten 1833 einen elektromagnetischen Telegrafen?",
+              "antwort": "Gauß und Weber",
+              "falsch": [
+                "Siemens und Halske",
+                "Wheatstone und Cooke",
+                "Ohm und Kirchhoff"
+              ]
+            },
+            {
+              "id": "g2r2k2",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der Code aus kurzen und langen Signalen für die Telegrafie?",
+              "antwort": "Der Morsecode",
+              "falsch": [
+                "Der Baudot-Code",
+                "Der ASCII-Code",
+                "Die Brailleschrift"
+              ],
+              "erklaerung": "Entwickelt von Samuel Morse und Alfred Vail."
+            },
+            {
+              "id": "g2r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie lautete 1844 die erste offizielle Morse-Nachricht?",
+              "antwort": "„What hath God wrought“",
+              "falsch": [
+                "„Mr. Watson – come here“",
+                "„Glory to God in the highest“",
+                "„Are you there?“"
+              ],
+              "erklaerung": "Sie lief von Washington nach Baltimore."
+            },
+            {
+              "id": "g2r2k4",
+              "typ": "karteikarte",
+              "frage": "Was verband 1858 das erste Transatlantik-Telegrafenkabel?",
+              "antwort": "Irland und Neufundland",
+              "falsch": [
+                "England und Neuschottland",
+                "Schottland und Neufundland",
+                "Cornwall und Neufundland"
+              ],
+              "erklaerung": "Es fiel schon nach wenigen Wochen aus."
+            },
+            {
+              "id": "g2r2k5",
+              "typ": "karteikarte",
+              "frage": "Welcher deutsche Lehrer stellte 1861 ein „Telephon“ vor?",
+              "antwort": "Philipp Reis",
+              "falsch": [
+                "Werner von Siemens",
+                "Wilhelm Weber",
+                "Georg Simon Ohm"
+              ]
+            },
+            {
+              "id": "g2r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher berühmte Testsatz wird Philipp Reis zugeschrieben?",
+              "antwort": "„Das Pferd frisst keinen Gurkensalat“",
+              "falsch": [
+                "„Die Kuh trinkt keinen Kaffee“",
+                "„Der Hund liest keine Zeitung“",
+                "„Die Katze isst kein Sauerkraut“"
+              ],
+              "erklaerung": "Unsinnige Sätze ließen sich nicht erraten – ob genau dieser übertragen wurde, ist nicht ganz sicher."
+            },
+            {
+              "id": "g2r2k7",
+              "typ": "karteikarte",
+              "frage": "Wer erhielt 1876 das US-Patent für das Telefon?",
+              "antwort": "Alexander Graham Bell",
+              "falsch": [
+                "Thomas Edison",
+                "Antonio Meucci",
+                "Samuel Morse"
+              ]
+            },
+            {
+              "id": "g2r2k8",
+              "typ": "karteikarte",
+              "frage": "Wer reichte am selben Tag wie Bell eine Patentvormerkung für ein Telefon ein?",
+              "antwort": "Elisha Gray",
+              "falsch": [
+                "Antonio Meucci",
+                "Thomas Edison",
+                "Emile Berliner"
+              ],
+              "erklaerung": "Der Streit um die Priorität beschäftigte jahrelang die Gerichte."
+            }
+          ]
+        },
+        {
+          "id": "g2r3",
+          "titel": "Funk, Fernsehen & Foto",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Fotografie",
+                "text": "Nicéphore Niépce schuf um 1826/27 die älteste erhaltene Fotografie, einen Blick aus seinem Fenster. 1839 wurde die Daguerreotypie vorgestellt – jedes Bild ein Unikat auf einer versilberten Kupferplatte. William Henry Fox Talbot erfand das Negativ-Positiv-Verfahren auf Papier, mit dem man Bilder beliebig oft abziehen konnte."
+              },
+              {
+                "ueberschrift": "Funk",
+                "text": "Heinrich Hertz wies 1886–1888 in Karlsruhe elektromagnetische Wellen nach; nach ihm ist die Einheit der Frequenz benannt. Guglielmo Marconi meldete 1901 die erste Funkübertragung über den Atlantik – gesendet wurde der Morsebuchstabe „S“; ob das schwache Signal wirklich empfangen wurde, ist bis heute umstritten. Für die drahtlose Telegrafie erhielten Marconi und Ferdinand Braun 1909 den Physik-Nobelpreis."
+              },
+              {
+                "ueberschrift": "Fernsehen",
+                "text": "Paul Nipkow meldete 1884 eine gelochte Spiralscheibe zum Patent an, die Bilder zeilenweise abtastete – die Nipkow-Scheibe. Ferdinand Braun entwickelte 1897 die Kathodenstrahlröhre mit Leuchtschirm (Braunsche Röhre), die später jahrzehntelang Fernsehbilder zeigte. John Logie Baird führte 1926 in London ein mechanisches Fernsehen vor."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g2r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer schuf um 1826/27 die älteste erhaltene Fotografie?",
+              "antwort": "Nicéphore Niépce",
+              "falsch": [
+                "Louis Daguerre",
+                "Hippolyte Bayard",
+                "Félix Nadar"
+              ],
+              "erklaerung": "Sie zeigt den Blick aus seinem Fenster."
+            },
+            {
+              "id": "g2r3k2",
+              "typ": "karteikarte",
+              "frage": "Wie hieß das 1839 vorgestellte Fotoverfahren auf versilberten Kupferplatten?",
+              "antwort": "Die Daguerreotypie",
+              "falsch": [
+                "Die Kalotypie",
+                "Die Ambrotypie",
+                "Die Heliografie"
+              ],
+              "erklaerung": "Jedes Bild war ein Unikat."
+            },
+            {
+              "id": "g2r3k3",
+              "typ": "karteikarte",
+              "frage": "Wer erfand das Negativ-Positiv-Verfahren auf Papier?",
+              "antwort": "William Henry Fox Talbot",
+              "falsch": [
+                "Louis Daguerre",
+                "George Eastman",
+                "Hippolyte Bayard"
+              ]
+            },
+            {
+              "id": "g2r3k4",
+              "typ": "karteikarte",
+              "frage": "Wer wies 1886–1888 in Karlsruhe elektromagnetische Wellen nach?",
+              "antwort": "Heinrich Hertz",
+              "falsch": [
+                "James Clerk Maxwell",
+                "Ferdinand Braun",
+                "Gustav Kirchhoff"
+              ],
+              "erklaerung": "Nach ihm ist die Einheit der Frequenz benannt."
+            },
+            {
+              "id": "g2r3k5",
+              "typ": "karteikarte",
+              "frage": "Wem wird die erste Funkübertragung über den Atlantik 1901 zugeschrieben?",
+              "antwort": "Guglielmo Marconi",
+              "falsch": [
+                "Nikola Tesla",
+                "Ferdinand Braun",
+                "Reginald Fessenden"
+              ],
+              "erklaerung": "Gesendet wurde der Morsebuchstabe „S“ – ob er wirklich ankam, ist umstritten."
+            },
+            {
+              "id": "g2r3k6",
+              "typ": "karteikarte",
+              "frage": "Wofür erhielten Marconi und Braun 1909 den Physik-Nobelpreis?",
+              "antwort": "Für die drahtlose Telegrafie",
+              "falsch": [
+                "Für die Entdeckung der Röntgenstrahlen",
+                "Für die Erfindung der Glühlampe",
+                "Für den Nachweis der Funkwellen"
+              ]
+            },
+            {
+              "id": "g2r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die gelochte Spiralscheibe von 1884, die Bilder zeilenweise abtastete?",
+              "antwort": "Die Nipkow-Scheibe",
+              "falsch": [
+                "Die Lochmaske",
+                "Das Zoetrop",
+                "Die Laterna magica"
+              ]
+            },
+            {
+              "id": "g2r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Bauteil entwickelte Ferdinand Braun 1897?",
+              "antwort": "Die Kathodenstrahlröhre",
+              "falsch": [
+                "Die Triode",
+                "Die Glimmlampe",
+                "Der Fotowiderstand"
+              ],
+              "erklaerung": "Sie heißt auch Braunsche Röhre und zeigte jahrzehntelang Fernsehbilder."
+            },
+            {
+              "id": "g2r3k9",
+              "typ": "karteikarte",
+              "frage": "Wer führte 1926 in London ein mechanisches Fernsehen vor?",
+              "antwort": "John Logie Baird",
+              "falsch": [
+                "Paul Nipkow",
+                "Vladimir Zworykin",
+                "Philo Farnsworth"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "titel": "Dampf & Industrie",
+      "haustyp": "werkstatt",
+      "bewohner": "b4",
+      "einstiegsfragen": [
+        {
+          "frage": "Warum heißt die Einheit der Leistung „Watt“?",
+          "antwort": "Zu Ehren von James Watt, der die Dampfmaschine verbesserte."
+        },
+        {
+          "frage": "Was trieb die ersten Fabriken an, bevor Dampf kam?",
+          "antwort": "Wasserräder."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g3r1",
+          "titel": "Die Dampfmaschine",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vorläufer",
+                "text": "Denis Papin stellte 1679 einen Dampfdrucktopf mit Sicherheitsventil vor. Thomas Savery baute 1698 eine kolbenlose Dampfpumpe, „The Miner’s Friend“. Ab 1712 pumpte Thomas Newcomens Kolben-Dampfmaschine vor allem Grubenwasser aus Bergwerken."
+              },
+              {
+                "ueberschrift": "James Watt",
+                "text": "James Watt ließ 1769 den getrennten Kondensator patentieren: Der Zylinder musste nicht mehr ständig abgekühlt werden, das sparte viel Kohle. Mit dem Unternehmer Matthew Boulton baute er in Birmingham Maschinen. Ein Planetengetriebe (Sonne-und-Planet) wandelte die Kolbenbewegung in eine Drehung um – die einfachere Kurbel war durch ein fremdes Patent geschützt. Ein Fliehkraftregler hielt die Drehzahl konstant."
+              },
+              {
+                "ueberschrift": "Pferdestärke",
+                "text": "Um seine Maschinen zu vermarkten, verglich Watt sie mit Pferden und prägte die Pferdestärke als Leistungsmaß. Heute ist die SI-Einheit der Leistung, das Watt, nach ihm benannt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer stellte 1679 einen Dampfdrucktopf mit Sicherheitsventil vor?",
+              "antwort": "Denis Papin",
+              "falsch": [
+                "Robert Boyle",
+                "Christiaan Huygens",
+                "Otto von Guericke"
+              ]
+            },
+            {
+              "id": "g3r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer baute 1698 die Dampfpumpe „The Miner’s Friend“?",
+              "antwort": "Thomas Savery",
+              "falsch": [
+                "Thomas Newcomen",
+                "John Smeaton",
+                "Matthew Murray"
+              ],
+              "erklaerung": "Seine Pumpe kam noch ohne Kolben aus."
+            },
+            {
+              "id": "g3r1k3",
+              "typ": "karteikarte",
+              "frage": "Wofür setzte man Newcomens Dampfmaschine ab 1712 vor allem ein?",
+              "antwort": "Zum Abpumpen von Grubenwasser",
+              "falsch": [
+                "Zum Antrieb von Webstühlen",
+                "Zum Ziehen von Kohlewagen",
+                "Zum Mahlen von Getreide"
+              ]
+            },
+            {
+              "id": "g3r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Verbesserung ließ James Watt 1769 patentieren?",
+              "antwort": "Den getrennten Kondensator",
+              "falsch": [
+                "Das Sicherheitsventil",
+                "Den Hochdruckkessel",
+                "Die Kurbelwelle"
+              ],
+              "erklaerung": "Der Zylinder blieb heiß – das sparte viel Kohle."
+            },
+            {
+              "id": "g3r1k5",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Unternehmer baute Watt in Birmingham Dampfmaschinen?",
+              "antwort": "Matthew Boulton",
+              "falsch": [
+                "Josiah Wedgwood",
+                "Abraham Darby",
+                "Richard Arkwright"
+              ]
+            },
+            {
+              "id": "g3r1k6",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Getriebe wandelte Watt die Kolbenbewegung in eine Drehung um?",
+              "antwort": "Mit dem Planetengetriebe",
+              "falsch": [
+                "Mit dem Schneckengetriebe",
+                "Mit dem Kegelradgetriebe",
+                "Mit dem Kettengetriebe"
+              ],
+              "erklaerung": "Die einfachere Kurbel war durch ein fremdes Patent geschützt."
+            },
+            {
+              "id": "g3r1k7",
+              "typ": "karteikarte",
+              "frage": "Welches Bauteil hielt die Drehzahl von Watts Maschinen konstant?",
+              "antwort": "Der Fliehkraftregler",
+              "falsch": [
+                "Das Sicherheitsventil",
+                "Der Wasserstandsanzeiger",
+                "Das Manometer"
+              ]
+            },
+            {
+              "id": "g3r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches Leistungsmaß prägte Watt, um seine Maschinen zu vermarkten?",
+              "antwort": "Die Pferdestärke",
+              "falsch": [
+                "Die Kilowattstunde",
+                "Das Fußpfund",
+                "Die Kalorie"
+              ],
+              "erklaerung": "Kunden konnten so ihre Pferde mit der Maschine vergleichen."
+            }
+          ]
+        },
+        {
+          "id": "g3r2",
+          "titel": "Textil & Fabrik",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Textilmaschinen",
+                "text": "Die Industrielle Revolution begann um 1760 in Großbritannien, zuerst in der Textilindustrie. John Kays Schnellschützen (1733) beschleunigte das Weben. James Hargreaves baute um 1764 die Spinning Jenny, mit der eine Person viele Fäden zugleich spann; Richard Arkwright ließ 1769 die wassergetriebene Water Frame patentieren. Anfang des 19. Jahrhunderts steuerte Joseph-Marie Jacquard Webstühle mit Lochkarten."
+              },
+              {
+                "ueberschrift": "Fabriken",
+                "text": "Arkwrights Spinnerei im englischen Cromford gilt als frühe moderne Fabrik. Nach ihrem Vorbild gründete Johann Gottfried Brügelmann 1783/84 in Ratingen die Textilfabrik Cromford, die als erste Fabrik auf dem europäischen Festland gilt."
+              },
+              {
+                "ueberschrift": "Widerstand",
+                "text": "Ab 1811 zerstörten in England die Ludditen Maschinen, die ihre Arbeit bedrohten. In Schlesien erhoben sich 1844 hungernde Weber; Gerhart Hauptmann machte den Aufstand mit seinem Drama „Die Weber“ bekannt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r2k1",
+              "typ": "karteikarte",
+              "frage": "In welchem Land begann um 1760 die Industrielle Revolution?",
+              "antwort": "In Großbritannien",
+              "falsch": [
+                "In Frankreich",
+                "In den Niederlanden",
+                "In Preußen"
+              ]
+            },
+            {
+              "id": "g3r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Gerät erfand John Kay 1733, um das Weben zu beschleunigen?",
+              "antwort": "Den Schnellschützen",
+              "falsch": [
+                "Den mechanischen Webstuhl",
+                "Die Spinning Mule",
+                "Die Krempelmaschine"
+              ]
+            },
+            {
+              "id": "g3r2k3",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die Spinnmaschine, die James Hargreaves um 1764 baute?",
+              "antwort": "Die Spinning Jenny",
+              "falsch": [
+                "Die Spinning Mule",
+                "Das Spinnrad",
+                "Die Ringspinnmaschine"
+              ],
+              "erklaerung": "Eine Person konnte damit viele Fäden zugleich spinnen."
+            },
+            {
+              "id": "g3r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche wassergetriebene Spinnmaschine ließ Richard Arkwright 1769 patentieren?",
+              "antwort": "Die Water Frame",
+              "falsch": [
+                "Die Spinning Mule",
+                "Der mechanische Webstuhl",
+                "Die Ringspinnmaschine"
+              ]
+            },
+            {
+              "id": "g3r2k5",
+              "typ": "karteikarte",
+              "frage": "Womit wurden Jacquards Webstühle gesteuert?",
+              "antwort": "Mit Lochkarten",
+              "falsch": [
+                "Mit Stiftwalzen",
+                "Mit Fußpedalen",
+                "Mit Dampfventilen"
+              ],
+              "erklaerung": "Die Idee inspirierte später frühe Rechenmaschinen."
+            },
+            {
+              "id": "g3r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Spinnerei in Ratingen gilt als erste Fabrik auf dem europäischen Festland?",
+              "antwort": "Die Textilfabrik Cromford",
+              "falsch": [
+                "Die Textilfabrik Manchester",
+                "Die Spinnerei New Lanark",
+                "Die Weberei Lancashire"
+              ],
+              "erklaerung": "Ihr Name erinnert an Arkwrights englischen Standort Cromford."
+            },
+            {
+              "id": "g3r2k7",
+              "typ": "karteikarte",
+              "frage": "Wie nannte man die Arbeiter, die ab 1811 in England Maschinen zerstörten?",
+              "antwort": "Die Ludditen",
+              "falsch": [
+                "Die Chartisten",
+                "Die Levellers",
+                "Die Diggers"
+              ],
+              "erklaerung": "Bis heute nennt man Technikgegner im Englischen „Luddites“."
+            },
+            {
+              "id": "g3r2k8",
+              "typ": "karteikarte",
+              "frage": "Welches Drama Gerhart Hauptmanns handelt vom Aufstand schlesischer Weber 1844?",
+              "antwort": "„Die Weber“",
+              "falsch": [
+                "„Die Ratten“",
+                "„Vor Sonnenaufgang“",
+                "„Der Biberpelz“"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g3r3",
+          "titel": "Bahn, Stahl & Fließband",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Eisenbahn",
+                "text": "Richard Trevithick ließ 1804 in Wales die erste Dampflokomotive auf Schienen fahren. 1829 gewann die „Rocket“ von George und Robert Stephenson das Rennen von Rainhill. In Deutschland fuhr 1835 die erste Eisenbahn zwischen Nürnberg und Fürth, gezogen von der Lokomotive „Adler“, die in England bei Stephenson gebaut worden war."
+              },
+              {
+                "ueberschrift": "Stahl",
+                "text": "Henry Bessemer ließ 1856 ein Verfahren patentieren, bei dem Luft durch flüssiges Roheisen geblasen wird. Der Sauerstoff verbrennt den überschüssigen Kohlenstoff – so wurde Stahl erstmals billig in Massen herstellbar."
+              },
+              {
+                "ueberschrift": "Fließband",
+                "text": "Frederick W. Taylor zerlegte Arbeit in kleine, genau gemessene Schritte – der Taylorismus. Henry Ford führte 1913 das Fließband für das Model T, die „Tin Lizzie“, ein; die Montagezeit eines Fahrgestells sank von über zwölf Stunden auf rund anderthalb."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g3r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer ließ 1804 die erste Dampflokomotive auf Schienen fahren?",
+              "antwort": "Richard Trevithick",
+              "falsch": [
+                "George Stephenson",
+                "Matthew Murray",
+                "William Hedley"
+              ]
+            },
+            {
+              "id": "g3r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche Lokomotive gewann 1829 das Rennen von Rainhill?",
+              "antwort": "Die „Rocket“ der Stephensons",
+              "falsch": [
+                "Die „Novelty“ von Braithwaite und Ericsson",
+                "Die „Sans Pareil“ von Hackworth",
+                "Die „Locomotion“ der Stephensons"
+              ]
+            },
+            {
+              "id": "g3r3k3",
+              "typ": "karteikarte",
+              "frage": "Zwischen welchen Städten fuhr 1835 die erste deutsche Eisenbahn?",
+              "antwort": "Nürnberg und Fürth",
+              "falsch": [
+                "Leipzig und Dresden",
+                "Berlin und Potsdam",
+                "Köln und Bonn"
+              ]
+            },
+            {
+              "id": "g3r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die Lokomotive der ersten deutschen Eisenbahn?",
+              "antwort": "Der „Adler“",
+              "falsch": [
+                "Die „Saxonia“",
+                "Der „Greif“",
+                "Der „Kaiser“"
+              ],
+              "erklaerung": "Sie wurde in England bei Stephenson gebaut."
+            },
+            {
+              "id": "g3r3k5",
+              "typ": "karteikarte",
+              "frage": "Welches Verfahren von 1856 machte Stahl erstmals billig in Massen herstellbar?",
+              "antwort": "Das Bessemer-Verfahren",
+              "falsch": [
+                "Das Siemens-Martin-Verfahren",
+                "Das Thomas-Verfahren",
+                "Das Puddelverfahren"
+              ]
+            },
+            {
+              "id": "g3r3k6",
+              "typ": "karteikarte",
+              "frage": "Was wird beim Bessemer-Verfahren durch flüssiges Roheisen geblasen?",
+              "antwort": "Luft",
+              "falsch": [
+                "Wasserdampf",
+                "Kohlendioxid",
+                "Erdgas"
+              ],
+              "erklaerung": "Ihr Sauerstoff verbrennt den überschüssigen Kohlenstoff."
+            },
+            {
+              "id": "g3r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Automodell baute Ford ab 1913 am Fließband?",
+              "antwort": "Das Model T („Tin Lizzie“)",
+              "falsch": [
+                "Das Model A",
+                "Das Model N",
+                "Das Model S"
+              ],
+              "erklaerung": "Die Montagezeit eines Fahrgestells sank von über zwölf auf rund anderthalb Stunden."
+            },
+            {
+              "id": "g3r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie heißt die Lehre, Arbeit in kleine, genau gemessene Schritte zu zerlegen?",
+              "antwort": "Der Taylorismus",
+              "falsch": [
+                "Der Toyotismus",
+                "Der Fayolismus",
+                "Der Keynesianismus"
+              ],
+              "erklaerung": "Benannt nach dem Ingenieur Frederick W. Taylor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "titel": "Elektrizität",
+      "haustyp": "labor",
+      "bewohner": "b5",
+      "einstiegsfragen": [
+        {
+          "frage": "Warum knistert ein Wollpullover beim Ausziehen?",
+          "antwort": "Reibung trennt Ladungen – es entsteht statische Elektrizität."
+        },
+        {
+          "frage": "Was haben fast alle Kraftwerke mit Michael Faraday zu tun?",
+          "antwort": "Ihre Generatoren nutzen die von Faraday entdeckte Induktion."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g4r1",
+          "titel": "Batterie & Magnetismus",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Galvani und Volta",
+                "text": "Luigi Galvani beobachtete, dass Froschschenkel bei Berührung mit Metallen zuckten. Alessandro Volta deutete das anders und baute um 1800 die Voltasäule, die erste Batterie: gestapelte Zink- und Kupferscheiben mit salzwassergetränkter Pappe dazwischen."
+              },
+              {
+                "ueberschrift": "Strom und Magnet",
+                "text": "1820 entdeckte Hans Christian Ørsted, dass ein stromdurchflossener Draht eine Kompassnadel ablenkt. William Sturgeon baute 1825 den ersten Elektromagneten mit Eisenkern. Michael Faraday entdeckte 1831 die elektromagnetische Induktion: Ein sich änderndes Magnetfeld erzeugt Strom – darauf beruhen Generator und Transformator."
+              },
+              {
+                "ueberschrift": "Rechnen mit Strom",
+                "text": "Georg Simon Ohm fand 1827 heraus, dass der Strom proportional zur Spannung ist: U = R · I, also I = U : R. Die elektrische Leistung berechnet man mit P = U · I. Beispiel: 230 V und 2 A ergeben 460 W."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r1k1",
+              "typ": "karteikarte",
+              "frage": "Wessen Versuche mit zuckenden Froschschenkeln regten Volta an?",
+              "antwort": "Luigi Galvani",
+              "falsch": [
+                "Benjamin Franklin",
+                "Lazzaro Spallanzani",
+                "Charles-Augustin de Coulomb"
+              ],
+              "erklaerung": "Auf ihn geht das Wort „galvanisch“ zurück."
+            },
+            {
+              "id": "g4r1k2",
+              "typ": "karteikarte",
+              "frage": "Was baute Alessandro Volta um 1800?",
+              "antwort": "Die erste Batterie (Voltasäule)",
+              "falsch": [
+                "Den ersten Elektromotor",
+                "Die erste Leidener Flasche",
+                "Den ersten Blitzableiter"
+              ]
+            },
+            {
+              "id": "g4r1k3",
+              "typ": "karteikarte",
+              "frage": "Was entdeckte Hans Christian Ørsted 1820?",
+              "antwort": "Strom lenkt eine Kompassnadel ab",
+              "falsch": [
+                "Strom erhitzt einen dünnen Draht",
+                "Licht lenkt eine Kompassnadel ab",
+                "Strom zersetzt Wasser in Gase"
+              ],
+              "erklaerung": "Erstmals zeigte sich, dass Elektrizität und Magnetismus zusammenhängen."
+            },
+            {
+              "id": "g4r1k4",
+              "typ": "karteikarte",
+              "frage": "Wer baute 1825 den ersten Elektromagneten mit Eisenkern?",
+              "antwort": "William Sturgeon",
+              "falsch": [
+                "Joseph Henry",
+                "André-Marie Ampère",
+                "Charles Wheatstone"
+              ]
+            },
+            {
+              "id": "g4r1k5",
+              "typ": "karteikarte",
+              "frage": "Welches Phänomen entdeckte Michael Faraday 1831?",
+              "antwort": "Die elektromagnetische Induktion",
+              "falsch": [
+                "Die Supraleitung",
+                "Die Radioaktivität",
+                "Die Thermoelektrizität"
+              ],
+              "erklaerung": "Darauf beruhen Generator und Transformator."
+            },
+            {
+              "id": "g4r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Physiker fand 1827, dass der Strom proportional zur Spannung ist?",
+              "antwort": "Georg Simon Ohm",
+              "falsch": [
+                "Gustav Kirchhoff",
+                "André-Marie Ampère",
+                "Hermann von Helmholtz"
+              ]
+            },
+            {
+              "id": "g4r1k7",
+              "typ": "rechnung",
+              "frage": "Ein Wasserkocher zieht an 230 V einen Strom von 10 A. Welche Leistung hat er?",
+              "antwort": "P = U · I = 230 V · 10 A = 2300 W",
+              "ergebnis": 2300,
+              "einheit": "W"
+            },
+            {
+              "id": "g4r1k8",
+              "typ": "rechnung",
+              "frage": "Welcher Strom fließt durch einen Widerstand von 46 Ω an 230 V?",
+              "antwort": "I = U : R = 230 V : 46 Ω = 5 A",
+              "ergebnis": 5,
+              "einheit": "A"
+            }
+          ]
+        },
+        {
+          "id": "g4r2",
+          "titel": "Licht & Stromkrieg",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die Glühlampe",
+                "text": "Joseph Swan in England und Thomas Edison in den USA entwickelten um 1879 unabhängig voneinander brauchbare Glühlampen. Edisons Lampen hielten ab 1880 mit Fäden aus verkohltem Bambus über 1000 Stunden. Später setzte sich Wolfram als Glühfaden durch, weil es den höchsten Schmelzpunkt aller Metalle hat."
+              },
+              {
+                "ueberschrift": "Der Stromkrieg",
+                "text": "Im „Stromkrieg“ Ende der 1880er-Jahre setzte Edison auf Gleichstrom, Nikola Tesla und George Westinghouse auf Wechselstrom. Wechselstrom lässt sich mit dem Transformator leicht auf hohe Spannung bringen: Hohe Spannung bedeutet geringen Strom und damit wenig Verlust auf langen Leitungen. Das Wechselstrom-Kraftwerk an den Niagarafällen (ab 1895) gilt als großer Durchbruch des Wechselstroms."
+              },
+              {
+                "ueberschrift": "Drehstrom in Deutschland",
+                "text": "1891 gelang die erste Fernübertragung von Drehstrom: rund 175 km von Lauffen am Neckar zur Elektrotechnischen Ausstellung in Frankfurt am Main."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r2k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Brite entwickelte etwa zeitgleich mit Edison eine Glühlampe?",
+              "antwort": "Joseph Swan",
+              "falsch": [
+                "Humphry Davy",
+                "Charles Wheatstone",
+                "Lord Kelvin"
+              ]
+            },
+            {
+              "id": "g4r2k2",
+              "typ": "karteikarte",
+              "frage": "Aus welchem verkohlten Material bestanden Edisons langlebige Glühfäden ab 1880?",
+              "antwort": "Aus Bambus",
+              "falsch": [
+                "Aus Seide",
+                "Aus Rosshaar",
+                "Aus Schilfrohr"
+              ],
+              "erklaerung": "Damit hielten die Lampen über 1000 Stunden."
+            },
+            {
+              "id": "g4r2k3",
+              "typ": "karteikarte",
+              "frage": "Welches Metall setzte sich später für Glühfäden durch?",
+              "antwort": "Wolfram",
+              "falsch": [
+                "Platin",
+                "Kupfer",
+                "Nickel"
+              ],
+              "erklaerung": "Es hat den höchsten Schmelzpunkt aller Metalle."
+            },
+            {
+              "id": "g4r2k4",
+              "typ": "karteikarte",
+              "frage": "Welche Stromart verfocht Edison im „Stromkrieg“?",
+              "antwort": "Gleichstrom",
+              "falsch": [
+                "Drehstrom",
+                "Hochfrequenzstrom",
+                "Induktionsstrom"
+              ]
+            },
+            {
+              "id": "g4r2k5",
+              "typ": "karteikarte",
+              "frage": "Auf welche Stromart setzten Tesla und Westinghouse?",
+              "antwort": "Wechselstrom",
+              "falsch": [
+                "Batteriestrom",
+                "Statische Elektrizität",
+                "Thermoelektrischer Strom"
+              ]
+            },
+            {
+              "id": "g4r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Gerät macht Wechselstrom für weite Strecken so praktisch?",
+              "antwort": "Der Transformator",
+              "falsch": [
+                "Der Gleichrichter",
+                "Der Kondensator",
+                "Der Akkumulator"
+              ],
+              "erklaerung": "Hohe Spannung bedeutet geringen Strom und wenig Leitungsverlust."
+            },
+            {
+              "id": "g4r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Kraftwerk gilt ab 1895 als großer Durchbruch des Wechselstroms?",
+              "antwort": "Das Kraftwerk an den Niagarafällen",
+              "falsch": [
+                "Das Kraftwerk an der Pearl Street",
+                "Das Kraftwerk am Hoover-Damm",
+                "Das Walchenseekraftwerk"
+              ]
+            },
+            {
+              "id": "g4r2k8",
+              "typ": "karteikarte",
+              "frage": "Zwischen welchen Orten gelang 1891 die erste Drehstrom-Fernübertragung?",
+              "antwort": "Lauffen am Neckar und Frankfurt",
+              "falsch": [
+                "Karlsruhe und Stuttgart",
+                "Mannheim und Frankfurt",
+                "Lauffen am Neckar und Stuttgart"
+              ],
+              "erklaerung": "Die Strecke war rund 175 km lang."
+            }
+          ]
+        },
+        {
+          "id": "g4r3",
+          "titel": "Motor, Generator & Chip",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Motor und Generator",
+                "text": "Ein Elektromotor wandelt elektrische Energie in Bewegung um, ein Generator macht es umgekehrt. Moritz Hermann Jacobi baute 1834 einen praxistauglichen Elektromotor und fuhr 1838 mit einem Elektroboot über die Newa in Sankt Petersburg. Werner von Siemens entdeckte 1866 das dynamoelektrische Prinzip: Der Generator erzeugt sein Magnetfeld selbst, ohne Dauermagnete – das machte große Kraftwerke möglich."
+              },
+              {
+                "ueberschrift": "Der Transistor",
+                "text": "1947 wurde in den Bell Labs in den USA der Transistor erfunden; John Bardeen, Walter Brattain und William Shockley erhielten dafür 1956 den Physik-Nobelpreis. Er ersetzte die Elektronenröhre als Verstärker und Schalter – kleiner, sparsamer und robuster. Statt Germanium setzte sich bald Silizium als Halbleiter durch."
+              },
+              {
+                "ueberschrift": "Der Chip",
+                "text": "1958/59 entwickelten Jack Kilby und Robert Noyce unabhängig voneinander den integrierten Schaltkreis, bei dem viele Bauteile auf einem einzigen Chip sitzen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g4r3k1",
+              "typ": "karteikarte",
+              "frage": "Was wandelt ein Elektromotor um?",
+              "antwort": "Elektrische Energie in Bewegung",
+              "falsch": [
+                "Wärme in elektrische Energie",
+                "Licht in elektrische Energie",
+                "Elektrische Energie in Licht"
+              ]
+            },
+            {
+              "id": "g4r3k2",
+              "typ": "karteikarte",
+              "frage": "Was wandelt ein Generator um?",
+              "antwort": "Bewegung in elektrische Energie",
+              "falsch": [
+                "Elektrische Energie in Wärme",
+                "Licht in Bewegung",
+                "Wärme in Bewegung"
+              ]
+            },
+            {
+              "id": "g4r3k3",
+              "typ": "karteikarte",
+              "frage": "Wer fuhr 1838 mit einem Elektroboot über die Newa?",
+              "antwort": "Moritz Hermann Jacobi",
+              "falsch": [
+                "Werner von Siemens",
+                "Thomas Davenport",
+                "Gustave Trouvé"
+              ],
+              "erklaerung": "Schon 1834 hatte er einen praxistauglichen Elektromotor gebaut."
+            },
+            {
+              "id": "g4r3k4",
+              "typ": "karteikarte",
+              "frage": "Welches Prinzip entdeckte Werner von Siemens 1866?",
+              "antwort": "Das dynamoelektrische Prinzip",
+              "falsch": [
+                "Das Prinzip der Wirbelströme",
+                "Das thermoelektrische Prinzip",
+                "Das piezoelektrische Prinzip"
+              ],
+              "erklaerung": "Ohne Dauermagnete wurden große Generatoren möglich."
+            },
+            {
+              "id": "g4r3k5",
+              "typ": "karteikarte",
+              "frage": "In welchem Forschungslabor wurde 1947 der Transistor erfunden?",
+              "antwort": "In den Bell Labs",
+              "falsch": [
+                "Bei IBM",
+                "Bei Texas Instruments",
+                "Am MIT"
+              ]
+            },
+            {
+              "id": "g4r3k6",
+              "typ": "karteikarte",
+              "frage": "Wer erhielt 1956 den Physik-Nobelpreis für den Transistor?",
+              "antwort": "Bardeen, Brattain und Shockley",
+              "falsch": [
+                "Kilby, Noyce und Moore",
+                "Esaki, Giaever und Josephson",
+                "Townes, Basow und Prochorow"
+              ]
+            },
+            {
+              "id": "g4r3k7",
+              "typ": "karteikarte",
+              "frage": "Welches Bauteil ersetzte der Transistor als Verstärker und Schalter?",
+              "antwort": "Die Elektronenröhre",
+              "falsch": [
+                "Den Kondensator",
+                "Die Glühlampe",
+                "Den Widerstand"
+              ],
+              "erklaerung": "Transistoren sind kleiner, sparsamer und robuster."
+            },
+            {
+              "id": "g4r3k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Halbleiter verdrängte in Transistoren bald das Germanium?",
+              "antwort": "Silizium",
+              "falsch": [
+                "Selen",
+                "Gallium",
+                "Indium"
+              ]
+            },
+            {
+              "id": "g4r3k9",
+              "typ": "karteikarte",
+              "frage": "Wer entwickelte 1958/59 unabhängig voneinander den integrierten Schaltkreis?",
+              "antwort": "Jack Kilby und Robert Noyce",
+              "falsch": [
+                "Gordon Moore und Andrew Grove",
+                "John Bardeen und Walter Brattain",
+                "William Shockley und Gordon Moore"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "titel": "Unterwegs: Auto, Bahn, Flug",
+      "haustyp": "werkstatt",
+      "bewohner": "b6",
+      "einstiegsfragen": [
+        {
+          "frage": "Was war zuerst da: Fahrrad oder Auto?",
+          "antwort": "Das Fahrrad – die Laufmaschine kam 1817, das Auto 1886."
+        },
+        {
+          "frage": "Warum fliegt ein Flugzeug?",
+          "antwort": "Die umströmten Tragflächen erzeugen Auftrieb."
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g5r1",
+          "titel": "Rad & Motor",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Fahrrad",
+                "text": "Karl Drais stellte 1817 in Mannheim seine lenkbare Laufmaschine vor, die Draisine – ohne Pedale, man stieß sich mit den Füßen ab. In den 1870er-Jahren kam das Hochrad mit riesigem Vorderrad auf. John Boyd Dunlop entwickelte 1888 den Luftreifen, der das Radfahren viel bequemer machte; ein älteres Patent von Robert William Thomson (1845) war da längst vergessen."
+              },
+              {
+                "ueberschrift": "Der Ottomotor",
+                "text": "Nicolaus August Otto baute 1876 den ersten funktionsfähigen Motor nach dem Viertaktprinzip. Die vier Takte heißen Ansaugen, Verdichten, Arbeiten und Ausstoßen."
+              },
+              {
+                "ueberschrift": "Der Dieselmotor",
+                "text": "Rudolf Diesels erster funktionsfähiger Motor lief 1897 in Augsburg, in der Maschinenfabrik, aus der später MAN hervorging. Im Dieselmotor entzündet sich der Kraftstoff von selbst in der stark verdichteten, heißen Luft – eine Zündkerze ist nicht nötig. 1913 verschwand Diesel während einer Überfahrt über den Ärmelkanal."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r1k1",
+              "typ": "karteikarte",
+              "frage": "Wie hieß die lenkbare Laufmaschine von 1817 aus Mannheim?",
+              "antwort": "Die Draisine",
+              "falsch": [
+                "Die Michauline",
+                "Das Niederrad",
+                "Das Dreirad"
+              ],
+              "erklaerung": "Pedale gab es noch nicht – man stieß sich mit den Füßen ab."
+            },
+            {
+              "id": "g5r1k2",
+              "typ": "karteikarte",
+              "frage": "Wie nennt man das Fahrrad der 1870er-Jahre mit riesigem Vorderrad?",
+              "antwort": "Das Hochrad",
+              "falsch": [
+                "Das Niederrad",
+                "Die Michauline",
+                "Das Tandem"
+              ]
+            },
+            {
+              "id": "g5r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche Erfindung von John Boyd Dunlop machte Radfahren ab 1888 bequemer?",
+              "antwort": "Der Luftreifen",
+              "falsch": [
+                "Der Kettenantrieb",
+                "Die Felgenbremse",
+                "Der Freilauf"
+              ],
+              "erklaerung": "Robert William Thomson hatte schon 1845 einen Luftreifen patentiert – doch das war vergessen."
+            },
+            {
+              "id": "g5r1k4",
+              "typ": "karteikarte",
+              "frage": "Welches Arbeitsprinzip setzte Nicolaus August Otto 1876 in einem Motor um?",
+              "antwort": "Das Viertaktprinzip",
+              "falsch": [
+                "Das Zweitaktprinzip",
+                "Das Wankelprinzip",
+                "Das Dieselprinzip"
+              ]
+            },
+            {
+              "id": "g5r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie heißen die vier Takte eines Viertaktmotors?",
+              "antwort": "Ansaugen, Verdichten, Arbeiten, Ausstoßen",
+              "falsch": [
+                "Ansaugen, Zünden, Kühlen, Ausstoßen",
+                "Einspritzen, Verdichten, Zünden, Kühlen",
+                "Ansaugen, Vorwärmen, Arbeiten, Spülen"
+              ],
+              "erklaerung": "Englische Eselsbrücke: „suck, squeeze, bang, blow“."
+            },
+            {
+              "id": "g5r1k6",
+              "typ": "karteikarte",
+              "frage": "Wie entzündet sich der Kraftstoff im Dieselmotor?",
+              "antwort": "Von selbst in heißer, verdichteter Luft",
+              "falsch": [
+                "Durch den Funken einer Zündkerze",
+                "Durch eine offene Zündflamme",
+                "Durch einen Magnetzünder"
+              ],
+              "erklaerung": "Darum braucht er keine Zündkerze."
+            },
+            {
+              "id": "g5r1k7",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt lief 1897 Rudolf Diesels erster funktionsfähiger Motor?",
+              "antwort": "In Augsburg",
+              "falsch": [
+                "In München",
+                "In Stuttgart",
+                "In Mannheim"
+              ]
+            },
+            {
+              "id": "g5r1k8",
+              "typ": "karteikarte",
+              "frage": "Was geschah 1913 mit Rudolf Diesel?",
+              "antwort": "Er verschwand auf dem Ärmelkanal",
+              "falsch": [
+                "Er erhielt den Physik-Nobelpreis",
+                "Er gründete die Firma MAN",
+                "Er wurde in den Adelsstand erhoben"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r2",
+          "titel": "Das Automobil",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Benz und Daimler",
+                "text": "Carl Benz erhielt 1886 das Patent für seinen dreirädrigen Benz Patent-Motorwagen, der als erstes modernes Automobil gilt. Schon 1885 hatten Gottlieb Daimler und Wilhelm Maybach in Cannstatt den „Reitwagen“ gebaut, ein frühes Motorrad. Der Markenname Mercedes geht auf die Tochter des Geschäftsmanns und Daimler-Händlers Emil Jellinek zurück."
+              },
+              {
+                "ueberschrift": "Bertha Benz",
+                "text": "1888 unternahm Bertha Benz mit ihren beiden Söhnen die erste Fernfahrt mit einem Automobil, rund 100 km von Mannheim nach Pforzheim. Den Treibstoff Ligroin kaufte sie unterwegs in einer Apotheke in Wiesloch – diese gilt deshalb als „erste Tankstelle der Welt“."
+              },
+              {
+                "ueberschrift": "Elektroautos um 1900",
+                "text": "Um 1900 waren Elektroautos weit verbreitet. „La Jamais Contente“ („Die nie Zufriedene“) fuhr 1899 als erstes Auto schneller als 100 km/h, und Ferdinand Porsche konstruierte den Lohner-Porsche mit Radnabenmotoren. Billiges Benzin und größere Reichweite verhalfen danach dem Benziner zum Sieg."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r2k1",
+              "typ": "karteikarte",
+              "frage": "Welches Fahrzeug gilt dank eines Patents von 1886 als erstes modernes Auto?",
+              "antwort": "Der Benz Patent-Motorwagen",
+              "falsch": [
+                "Der Daimler-Reitwagen",
+                "Der Lohner-Porsche",
+                "Das Ford Model T"
+              ],
+              "erklaerung": "Er hatte drei Räder und weniger als ein PS."
+            },
+            {
+              "id": "g5r2k2",
+              "typ": "karteikarte",
+              "frage": "Wer unternahm 1888 die erste Fernfahrt mit einem Automobil?",
+              "antwort": "Bertha Benz",
+              "falsch": [
+                "Clärenore Stinnes",
+                "Emma Daimler",
+                "Louise Sarazin"
+              ],
+              "erklaerung": "Sie fuhr mit ihren Söhnen von Mannheim nach Pforzheim."
+            },
+            {
+              "id": "g5r2k3",
+              "typ": "karteikarte",
+              "frage": "Wo kaufte Bertha Benz auf ihrer Fahrt Treibstoff?",
+              "antwort": "In einer Apotheke in Wiesloch",
+              "falsch": [
+                "In einer Apotheke in Karlsruhe",
+                "In einem Gasthaus in Speyer",
+                "In einem Eisenwarenladen in Stuttgart"
+              ],
+              "erklaerung": "Die Apotheke gilt deshalb als „erste Tankstelle der Welt“."
+            },
+            {
+              "id": "g5r2k4",
+              "typ": "karteikarte",
+              "frage": "Wer baute 1885 in Cannstatt den „Reitwagen“?",
+              "antwort": "Gottlieb Daimler und Wilhelm Maybach",
+              "falsch": [
+                "Carl Benz und August Horch",
+                "Nicolaus Otto und Eugen Langen",
+                "Rudolf Diesel und Robert Bosch"
+              ]
+            },
+            {
+              "id": "g5r2k5",
+              "typ": "karteikarte",
+              "frage": "Auf wen geht der Markenname Mercedes zurück?",
+              "antwort": "Auf die Tochter von Emil Jellinek",
+              "falsch": [
+                "Auf die Ehefrau von Gottlieb Daimler",
+                "Auf die Tochter von Carl Benz",
+                "Auf eine spanische Königin"
+              ]
+            },
+            {
+              "id": "g5r2k6",
+              "typ": "karteikarte",
+              "frage": "Welches Elektroauto fuhr 1899 als erstes Auto schneller als 100 km/h?",
+              "antwort": "„La Jamais Contente“",
+              "falsch": [
+                "„L’Obéissante“",
+                "„La Mancelle“",
+                "„La Rapide“"
+              ],
+              "erklaerung": "Der Name bedeutet „die nie Zufriedene“."
+            },
+            {
+              "id": "g5r2k7",
+              "typ": "karteikarte",
+              "frage": "Wer konstruierte um 1900 ein Elektroauto mit Radnabenmotoren?",
+              "antwort": "Ferdinand Porsche",
+              "falsch": [
+                "Camille Jenatzy",
+                "Carl Benz",
+                "Gottlieb Daimler"
+              ]
+            },
+            {
+              "id": "g5r2k8",
+              "typ": "karteikarte",
+              "frage": "Warum setzten sich später Benziner gegen die frühen Elektroautos durch?",
+              "antwort": "Billiges Benzin und mehr Reichweite",
+              "falsch": [
+                "Ein Verbot von Elektroautos",
+                "Leisere und sauberere Motoren",
+                "Billiger Strom und kurze Ladezeiten"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g5r3",
+          "titel": "Flug & Luftschiff",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die ersten Flüge",
+                "text": "Otto Lilienthal unternahm ab 1891 zahlreiche Gleitflüge. Den Brüdern Orville und Wilbur Wright gelang am 17. Dezember 1903 bei Kitty Hawk in North Carolina der erste gesteuerte Motorflug; er dauerte nur rund zwölf Sekunden. Um die Längsachse steuerten sie ihr Flugzeug mit Flügelverwindung: Seilzüge verdrehten die Tragflächen – ein Vorläufer der Querruder."
+              },
+              {
+                "ueberschrift": "Luftschiffe",
+                "text": "Ferdinand Graf von Zeppelin ließ 1900 über dem Bodensee sein erstes starres Luftschiff LZ 1 aufsteigen. Die deutschen Zeppeline waren mit brennbarem Wasserstoff gefüllt. Der Brand der „Hindenburg“ 1937 in Lakehurst (USA) beendete die Ära der Passagier-Luftschiffe."
+              },
+              {
+                "ueberschrift": "Das Strahltriebwerk",
+                "text": "Der Brite Frank Whittle meldete 1930 ein Patent auf ein Strahltriebwerk an. Das erste Flugzeug mit Strahlantrieb flog jedoch 1939 in Deutschland: die Heinkel He 178, deren Triebwerk Hans von Ohain entwickelt hatte."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g5r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher deutsche Flugpionier unternahm ab 1891 zahlreiche Gleitflüge?",
+              "antwort": "Otto Lilienthal",
+              "falsch": [
+                "Hans Grade",
+                "August Euler",
+                "Karl Jatho"
+              ]
+            },
+            {
+              "id": "g5r3k2",
+              "typ": "karteikarte",
+              "frage": "Wo gelang den Brüdern Wright 1903 der erste gesteuerte Motorflug?",
+              "antwort": "Bei Kitty Hawk, North Carolina",
+              "falsch": [
+                "Bei Dayton, Ohio",
+                "Bei Le Mans, Frankreich",
+                "Bei Fort Myer, Virginia"
+              ],
+              "erklaerung": "Der erste Flug dauerte nur rund zwölf Sekunden."
+            },
+            {
+              "id": "g5r3k3",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Technik steuerten die Wrights ihr Flugzeug um die Längsachse?",
+              "antwort": "Mit Flügelverwindung",
+              "falsch": [
+                "Mit Querrudern",
+                "Mit Spoilern",
+                "Mit Vorflügeln"
+              ],
+              "erklaerung": "Seilzüge verdrehten die Tragflächen – ein Vorläufer der Querruder."
+            },
+            {
+              "id": "g5r3k4",
+              "typ": "karteikarte",
+              "frage": "Wer ließ 1900 über dem Bodensee das starre Luftschiff LZ 1 aufsteigen?",
+              "antwort": "Ferdinand Graf von Zeppelin",
+              "falsch": [
+                "Hugo Eckener",
+                "August von Parseval",
+                "David Schwarz"
+              ]
+            },
+            {
+              "id": "g5r3k5",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Gas waren die deutschen Zeppeline gefüllt?",
+              "antwort": "Mit Wasserstoff",
+              "falsch": [
+                "Mit Helium",
+                "Mit Stadtgas",
+                "Mit Heißluft"
+              ]
+            },
+            {
+              "id": "g5r3k6",
+              "typ": "karteikarte",
+              "frage": "Welches Unglück von 1937 beendete die Ära der Passagier-Luftschiffe?",
+              "antwort": "Der Brand der „Hindenburg“",
+              "falsch": [
+                "Der Absturz der „R101“",
+                "Der Brand der „Graf Zeppelin“",
+                "Der Absturz der „Italia“"
+              ],
+              "erklaerung": "Sie fing beim Landen in Lakehurst (USA) Feuer."
+            },
+            {
+              "id": "g5r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher Brite meldete 1930 ein Patent auf ein Strahltriebwerk an?",
+              "antwort": "Frank Whittle",
+              "falsch": [
+                "Geoffrey de Havilland",
+                "Barnes Wallis",
+                "Alan Arnold Griffith"
+              ]
+            },
+            {
+              "id": "g5r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Flugzeug flog 1939 als erstes mit Strahltriebwerk?",
+              "antwort": "Die Heinkel He 178",
+              "falsch": [
+                "Die Messerschmitt Me 262",
+                "Die Gloster E.28/39",
+                "Die Heinkel He 111"
+              ]
+            },
+            {
+              "id": "g5r3k9",
+              "typ": "karteikarte",
+              "frage": "Wer entwickelte das Triebwerk der Heinkel He 178?",
+              "antwort": "Hans von Ohain",
+              "falsch": [
+                "Anselm Franz",
+                "Ernst Heinkel",
+                "Willy Messerschmitt"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "titel": "Medizin-Erfindungen",
+      "haustyp": "labor",
+      "bewohner": "b7",
+      "einstiegsfragen": [
+        {
+          "frage": "Wer entdeckte 1928 das Penicillin?",
+          "antwort": "Alexander Fleming"
+        },
+        {
+          "frage": "Wofür steht die Abkürzung MRT?",
+          "antwort": "Magnetresonanztomografie"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g6r1",
+          "titel": "Blick in den Körper",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Mikroskop & Stethoskop",
+                "text": "Der Delfter Tuchhändler Antoni van Leeuwenhoek beobachtete im 17. Jahrhundert mit selbst gebauten Einlinsen-Mikroskopen als Erster Bakterien. Robert Hooke prägte 1665 den Begriff „Zelle“, nachdem er Kork unter dem Mikroskop betrachtet hatte. 1816 erfand der französische Arzt René Laennec das Stethoskop – sein erstes Modell war ein zusammengerolltes Blatt Papier."
+              },
+              {
+                "ueberschrift": "Röntgenstrahlen",
+                "text": "Wilhelm Conrad Röntgen entdeckte 1895 in Würzburg eine unbekannte Strahlung, die er X-Strahlen nannte. Das berühmteste frühe Röntgenbild zeigt die Hand seiner Frau Anna Bertha mit ihrem Ehering. 1901 erhielt Röntgen dafür den allerersten Nobelpreis für Physik."
+              },
+              {
+                "ueberschrift": "EKG, CT & MRT",
+                "text": "Willem Einthoven entwickelte Anfang des 20. Jahrhunderts ein Saitengalvanometer, mit dem sich die Herzströme aufzeichnen ließen – das EKG; 1924 erhielt er dafür den Nobelpreis. Der Brite Godfrey Hounsfield baute den ersten Computertomografen, der 1971 erstmals einen Patienten untersuchte. Die Magnetresonanztomografie (MRT) kommt ohne Röntgenstrahlen aus: Sie nutzt starke Magnetfelder und Radiowellen, die vor allem Wasserstoffkerne im Gewebe anregen."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Delfter Tuchhändler sah im 17. Jahrhundert als Erster Bakterien durchs Mikroskop?",
+              "antwort": "Antoni van Leeuwenhoek",
+              "falsch": [
+                "Christiaan Huygens",
+                "Jan Swammerdam",
+                "Zacharias Janssen"
+              ],
+              "erklaerung": "Seine „kleinen Tierchen“ wurden auf Englisch als „animalcules“ bekannt."
+            },
+            {
+              "id": "g6r1k2",
+              "typ": "karteikarte",
+              "frage": "Wer prägte 1665 den Begriff „Zelle“, nachdem er Kork mikroskopiert hatte?",
+              "antwort": "Robert Hooke",
+              "falsch": [
+                "Isaac Newton",
+                "Robert Boyle",
+                "Marcello Malpighi"
+              ],
+              "erklaerung": "Das Wort kommt vom lateinischen cella – kleine Kammer."
+            },
+            {
+              "id": "g6r1k3",
+              "typ": "karteikarte",
+              "frage": "Welcher französische Arzt erfand 1816 das Stethoskop?",
+              "antwort": "René Laennec",
+              "falsch": [
+                "Claude Bernard",
+                "Ambroise Paré",
+                "Jean-Martin Charcot"
+              ],
+              "erklaerung": "Sein erstes Stethoskop war ein zusammengerolltes Blatt Papier."
+            },
+            {
+              "id": "g6r1k4",
+              "typ": "karteikarte",
+              "frage": "Wer entdeckte 1895 in Würzburg die X-Strahlen?",
+              "antwort": "Wilhelm Conrad Röntgen",
+              "falsch": [
+                "Heinrich Hertz",
+                "Philipp Lenard",
+                "Max Planck"
+              ],
+              "erklaerung": "Im Deutschen heißen sie ihm zu Ehren Röntgenstrahlen."
+            },
+            {
+              "id": "g6r1k5",
+              "typ": "karteikarte",
+              "frage": "Was zeigt das berühmteste frühe Röntgenbild von 1895?",
+              "antwort": "Die Hand von Röntgens Frau mit Ring",
+              "falsch": [
+                "Den Brustkorb von Röntgens Frau",
+                "Röntgens eigenen Schädel",
+                "Den Fuß eines Laborgehilfen"
+              ]
+            },
+            {
+              "id": "g6r1k6",
+              "typ": "karteikarte",
+              "frage": "Welche Auszeichnung erhielt Röntgen 1901 als Allererster?",
+              "antwort": "Den Nobelpreis für Physik",
+              "falsch": [
+                "Den Nobelpreis für Chemie",
+                "Den Nobelpreis für Medizin",
+                "Den Friedensnobelpreis"
+              ]
+            },
+            {
+              "id": "g6r1k7",
+              "typ": "karteikarte",
+              "frage": "Wer entwickelte das EKG-Gerät und erhielt dafür 1924 den Nobelpreis?",
+              "antwort": "Willem Einthoven",
+              "falsch": [
+                "Hans Berger",
+                "Werner Forßmann",
+                "Ferdinand Sauerbruch"
+              ],
+              "erklaerung": "Er zeichnete die Herzströme mit einem Saitengalvanometer auf."
+            },
+            {
+              "id": "g6r1k8",
+              "typ": "karteikarte",
+              "frage": "Wer baute den ersten Computertomografen, der 1971 einen Patienten untersuchte?",
+              "antwort": "Godfrey Hounsfield",
+              "falsch": [
+                "Peter Mansfield",
+                "Paul Lauterbur",
+                "John Logie Baird"
+              ],
+              "erklaerung": "1979 teilte er sich den Nobelpreis mit Allan Cormack."
+            },
+            {
+              "id": "g6r1k9",
+              "typ": "karteikarte",
+              "frage": "Womit erzeugt die MRT ihre Bilder statt mit Röntgenstrahlen?",
+              "antwort": "Mit Magnetfeldern und Radiowellen",
+              "falsch": [
+                "Mit Ultraschallwellen und Echos",
+                "Mit Gammastrahlen radioaktiver Stoffe",
+                "Mit Infrarotlicht und Wärmebildern"
+              ],
+              "erklaerung": "Angeregt werden vor allem die Wasserstoffkerne im Gewebe."
+            }
+          ]
+        },
+        {
+          "id": "g6r2",
+          "titel": "Impfen & Antibiotika",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Die erste Impfung",
+                "text": "1796 impfte der englische Landarzt Edward Jenner einen Jungen mit Material aus Kuhpocken und schützte ihn so vor den gefährlichen Pocken. Das Wort „Vakzine“ kommt vom lateinischen vacca, die Kuh. 1885 behandelte Louis Pasteur einen Jungen erfolgreich mit seinem neuen Impfstoff gegen Tollwut. 1980 erklärte die Weltgesundheitsorganisation (WHO) die Pocken für weltweit ausgerottet – die erste Krankheit des Menschen, die vollständig besiegt wurde."
+              },
+              {
+                "ueberschrift": "Penicillin",
+                "text": "1928 bemerkte Alexander Fleming in London, dass ein Schimmelpilz (Penicillium) auf einer vergessenen Bakterienkultur die Bakterien abgetötet hatte. Zum einsetzbaren Medikament machten Penicillin aber erst Howard Florey und Ernst Chain um 1940. Alle drei erhielten 1945 den Nobelpreis."
+              },
+              {
+                "ueberschrift": "Weitere Wirkstoffe",
+                "text": "Paul Ehrlich brachte 1910 mit Salvarsan das erste gezielt wirkende Mittel gegen Syphilis heraus – er sprach von einer „Zauberkugel“ gegen Erreger. Gerhard Domagk entdeckte die Wirkung der Sulfonamide gegen Bakterien; 1939 wurde ihm der Nobelpreis zuerkannt, den er auf Druck der Nationalsozialisten ablehnen musste. Gegen Viren, etwa bei einer Erkältung, helfen Antibiotika nicht."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r2k1",
+              "typ": "karteikarte",
+              "frage": "Vor welcher Krankheit schützte Edward Jenners Impfung von 1796?",
+              "antwort": "Vor den Pocken",
+              "falsch": [
+                "Vor der Pest",
+                "Vor der Cholera",
+                "Vor den Masern"
+              ]
+            },
+            {
+              "id": "g6r2k2",
+              "typ": "karteikarte",
+              "frage": "Welches Material verwendete Jenner für seine Impfung?",
+              "antwort": "Material aus Kuhpocken",
+              "falsch": [
+                "Blut einer genesenen Kuh",
+                "Abgetötete Pockenviren",
+                "Ein Extrakt aus Rinderleber"
+              ],
+              "erklaerung": "Daher stammt „Vakzine“ von lateinisch vacca = Kuh."
+            },
+            {
+              "id": "g6r2k3",
+              "typ": "karteikarte",
+              "frage": "Gegen welche Krankheit entwickelte Louis Pasteur 1885 einen Impfstoff?",
+              "antwort": "Gegen Tollwut",
+              "falsch": [
+                "Gegen Diphtherie",
+                "Gegen Tuberkulose",
+                "Gegen Kinderlähmung"
+              ]
+            },
+            {
+              "id": "g6r2k4",
+              "typ": "karteikarte",
+              "frage": "Was erklärte die WHO im Jahr 1980 über die Pocken?",
+              "antwort": "Dass sie weltweit ausgerottet sind",
+              "falsch": [
+                "Dass sie heilbar geworden sind",
+                "Dass sie nur noch in Afrika vorkommen",
+                "Dass Impfungen nicht mehr wirken"
+              ],
+              "erklaerung": "Sie waren die erste Krankheit des Menschen, die ausgerottet wurde."
+            },
+            {
+              "id": "g6r2k5",
+              "typ": "karteikarte",
+              "frage": "Was beobachtete Alexander Fleming 1928 auf einer vergessenen Kulturschale?",
+              "antwort": "Ein Schimmelpilz hatte Bakterien abgetötet",
+              "falsch": [
+                "Ein Virus hatte Bakterien aufgelöst",
+                "Bakterien hatten den Schimmel abgetötet",
+                "Ein Hefepilz hatte Zucker vergoren"
+              ]
+            },
+            {
+              "id": "g6r2k6",
+              "typ": "karteikarte",
+              "frage": "Wer machte Penicillin um 1940 zum einsetzbaren Medikament?",
+              "antwort": "Howard Florey und Ernst Chain",
+              "falsch": [
+                "Paul Ehrlich und Robert Koch",
+                "Selman Waksman und Albert Schatz",
+                "Emil von Behring und Shibasaburō Kitasato"
+              ],
+              "erklaerung": "Gemeinsam mit Fleming erhielten sie 1945 den Nobelpreis."
+            },
+            {
+              "id": "g6r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Mittel gegen Syphilis brachte Paul Ehrlich 1910 heraus?",
+              "antwort": "Salvarsan",
+              "falsch": [
+                "Prontosil",
+                "Chinin",
+                "Morphin"
+              ],
+              "erklaerung": "Ehrlich sprach von einer „Zauberkugel“, die gezielt Erreger trifft."
+            },
+            {
+              "id": "g6r2k8",
+              "typ": "karteikarte",
+              "frage": "Für welche Wirkstoffgruppe wurde Gerhard Domagk 1939 der Nobelpreis zuerkannt?",
+              "antwort": "Für die Sulfonamide",
+              "falsch": [
+                "Für die Penicilline",
+                "Für die Tetracycline",
+                "Für die Barbiturate"
+              ],
+              "erklaerung": "Die Nationalsozialisten zwangen ihn, den Preis abzulehnen."
+            },
+            {
+              "id": "g6r2k9",
+              "typ": "karteikarte",
+              "frage": "Gegen welche Art von Erregern sind Antibiotika wirkungslos?",
+              "antwort": "Gegen Viren",
+              "falsch": [
+                "Gegen Bakterien",
+                "Gegen Syphilis-Erreger",
+                "Gegen Tuberkulose-Erreger"
+              ],
+              "erklaerung": "Deshalb helfen sie bei einer gewöhnlichen Erkältung nicht."
+            }
+          ]
+        },
+        {
+          "id": "g6r3",
+          "titel": "Narkose, Insulin & mehr",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Schmerzfrei operieren",
+                "text": "Am 16. Oktober 1846 demonstrierte der Zahnarzt William Morton im Massachusetts General Hospital in Boston erstmals erfolgreich öffentlich eine Äthernarkose bei einer Operation; der Operationssaal heißt bis heute „Ether Dome“. Schon zuvor hatten Zahnärzte mit Lachgas experimentiert, chemisch Distickstoffmonoxid. 1847 führte der schottische Arzt James Young Simpson Chloroform als Narkosemittel ein; populär wurde es, als Königin Victoria es 1853 bei einer Geburt erhielt."
+              },
+              {
+                "ueberschrift": "Insulin",
+                "text": "1921 isolierten Frederick Banting und Charles Best in Toronto das Hormon Insulin. Schon im Januar 1922 wurde erstmals ein an Diabetes erkrankter Junge damit behandelt – zuvor war Typ-1-Diabetes praktisch ein Todesurteil. Anfangs gewann man Insulin aus Bauchspeicheldrüsen von Rindern und Schweinen; seit den 1980er-Jahren stellen gentechnisch veränderte Bakterien menschliches Insulin her."
+              },
+              {
+                "ueberschrift": "Herzmedizin",
+                "text": "1958 setzten Ärzte in Schweden erstmals einen Herzschrittmacher vollständig in einen Menschen ein. 1967 gelang Christiaan Barnard in Kapstadt die erste Herztransplantation von Mensch zu Mensch."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g6r3k1",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Mittel führte William Morton 1846 in Boston erstmals erfolgreich öffentlich eine Narkose vor?",
+              "antwort": "Äther",
+              "falsch": [
+                "Kokain",
+                "Morphium",
+                "Opium"
+              ],
+              "erklaerung": "Der Operationssaal heißt bis heute „Ether Dome“."
+            },
+            {
+              "id": "g6r3k2",
+              "typ": "karteikarte",
+              "frage": "Welchen Beruf hatte William Morton, der 1846 die Narkose öffentlich vorführte?",
+              "antwort": "Zahnarzt",
+              "falsch": [
+                "Chirurg",
+                "Apotheker",
+                "Chemiker"
+              ]
+            },
+            {
+              "id": "g6r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Narkosemittel führte James Young Simpson 1847 ein?",
+              "antwort": "Chloroform",
+              "falsch": [
+                "Kokain",
+                "Ethanol",
+                "Morphium"
+              ],
+              "erklaerung": "Königin Victoria erhielt es 1853 bei einer Geburt – das machte es populär."
+            },
+            {
+              "id": "g6r3k4",
+              "typ": "karteikarte",
+              "frage": "Wie heißt Lachgas chemisch?",
+              "antwort": "Distickstoffmonoxid",
+              "falsch": [
+                "Stickstoffmonoxid",
+                "Stickstoffdioxid",
+                "Kohlenmonoxid"
+              ],
+              "erklaerung": "Zahnärzte experimentierten schon in den 1840er-Jahren damit."
+            },
+            {
+              "id": "g6r3k5",
+              "typ": "karteikarte",
+              "frage": "Wer isolierte 1921 in Toronto das Insulin?",
+              "antwort": "Frederick Banting und Charles Best",
+              "falsch": [
+                "Joseph von Mering und Oskar Minkowski",
+                "Paul Ehrlich und Emil von Behring",
+                "Robert Koch und Paul Langerhans"
+              ],
+              "erklaerung": "Banting erhielt 1923 zusammen mit John Macleod den Nobelpreis."
+            },
+            {
+              "id": "g6r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche Krankheit war vor der Entdeckung des Insulins praktisch ein Todesurteil?",
+              "antwort": "Typ-1-Diabetes",
+              "falsch": [
+                "Typ-2-Diabetes",
+                "Schilddrüsenunterfunktion",
+                "Gicht"
+              ]
+            },
+            {
+              "id": "g6r3k7",
+              "typ": "karteikarte",
+              "frage": "Wie wird menschliches Insulin seit den 1980er-Jahren hergestellt?",
+              "antwort": "Von gentechnisch veränderten Bakterien",
+              "falsch": [
+                "Durch rein chemische Synthese",
+                "Aus dem Blut menschlicher Spender",
+                "Aus Extrakten von Zuckerrüben"
+              ],
+              "erklaerung": "Vorher gewann man es aus Bauchspeicheldrüsen von Rindern und Schweinen."
+            },
+            {
+              "id": "g6r3k8",
+              "typ": "karteikarte",
+              "frage": "In welchem Land wurde 1958 der erste Herzschrittmacher vollständig implantiert?",
+              "antwort": "In Schweden",
+              "falsch": [
+                "In der Schweiz",
+                "In den USA",
+                "In Großbritannien"
+              ]
+            },
+            {
+              "id": "g6r3k9",
+              "typ": "karteikarte",
+              "frage": "Wem gelang 1967 in Kapstadt die erste Herztransplantation?",
+              "antwort": "Christiaan Barnard",
+              "falsch": [
+                "Michael DeBakey",
+                "Denton Cooley",
+                "Norman Shumway"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "titel": "Computer & Internet",
+      "haustyp": "studiohaus",
+      "bewohner": "b8",
+      "einstiegsfragen": [
+        {
+          "frage": "Was ist ein Bit?",
+          "antwort": "Die kleinste Informationseinheit: 0 oder 1"
+        },
+        {
+          "frage": "Wie heißt eine Gruppe von 8 Bit?",
+          "antwort": "Ein Byte"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g7r1",
+          "titel": "Die ersten Rechner",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vordenker",
+                "text": "Charles Babbage entwarf im 19. Jahrhundert die mechanische Analytical Engine, die nie fertig gebaut wurde. Ada Lovelace schrieb 1843 dafür einen Algorithmus zur Berechnung der Bernoulli-Zahlen – er gilt als erstes veröffentlichtes Computerprogramm. Der britische Mathematiker Alan Turing beschrieb 1936 mit der „Turingmaschine“ ein theoretisches Modell eines universellen Rechners."
+              },
+              {
+                "ueberschrift": "Z3 und ENIAC",
+                "text": "Konrad Zuse stellte 1941 in Berlin die Z3 fertig, den ersten funktionsfähigen programmgesteuerten Digitalrechner. Sie rechnete im Binärsystem und nutzte über 2.000 elektromechanische Relais aus der Telefontechnik. Der amerikanische ENIAC von 1945/46 gilt als erster elektronischer Universalrechner: Er arbeitete mit rund 18.000 Elektronenröhren und wog etwa 27 Tonnen."
+              },
+              {
+                "ueberschrift": "Turing und die Enigma",
+                "text": "Im Zweiten Weltkrieg half Turing in Bletchley Park, die mit der Enigma verschlüsselten deutschen Funksprüche zu knacken. 1950 schlug er einen Test vor: Eine Maschine gilt als intelligent, wenn man ihre Antworten im Gespräch nicht von denen eines Menschen unterscheiden kann."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer stellte 1941 in Berlin den Rechner Z3 fertig?",
+              "antwort": "Konrad Zuse",
+              "falsch": [
+                "Heinz Nixdorf",
+                "Howard Aiken",
+                "John von Neumann"
+              ],
+              "erklaerung": "Die Z3 gilt als erster funktionsfähiger programmgesteuerter Digitalrechner."
+            },
+            {
+              "id": "g7r1k2",
+              "typ": "karteikarte",
+              "frage": "In welchem Zahlensystem rechnete die Z3?",
+              "antwort": "Im Binärsystem",
+              "falsch": [
+                "Im Dezimalsystem",
+                "Im Hexadezimalsystem",
+                "Im Oktalsystem"
+              ]
+            },
+            {
+              "id": "g7r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche Schaltelemente nutzte die Z3?",
+              "antwort": "Elektromechanische Relais",
+              "falsch": [
+                "Transistoren",
+                "Mechanische Zahnräder",
+                "Integrierte Schaltkreise"
+              ],
+              "erklaerung": "Über 2.000 Stück – aus der Telefontechnik."
+            },
+            {
+              "id": "g7r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher 1945/46 fertiggestellte US-Rechner gilt als erster elektronischer Universalrechner?",
+              "antwort": "Der ENIAC",
+              "falsch": [
+                "Der UNIVAC I",
+                "Der Harvard Mark I",
+                "Der IBM 701"
+              ]
+            },
+            {
+              "id": "g7r1k5",
+              "typ": "karteikarte",
+              "frage": "Womit schaltete der ENIAC statt mit Relais?",
+              "antwort": "Mit Elektronenröhren",
+              "falsch": [
+                "Mit Transistoren",
+                "Mit Zahnrädern",
+                "Mit Magnetkernen"
+              ],
+              "erklaerung": "Rund 18.000 Röhren – der Rechner wog etwa 27 Tonnen."
+            },
+            {
+              "id": "g7r1k6",
+              "typ": "karteikarte",
+              "frage": "Wessen Algorithmus von 1843 gilt als erstes veröffentlichtes Computerprogramm?",
+              "antwort": "Ada Lovelace",
+              "falsch": [
+                "Mary Somerville",
+                "Grace Hopper",
+                "Emmy Noether"
+              ],
+              "erklaerung": "Er war für Charles Babbages nie gebaute Analytical Engine gedacht."
+            },
+            {
+              "id": "g7r1k7",
+              "typ": "karteikarte",
+              "frage": "Welcher britische Mathematiker beschrieb 1936 ein theoretisches Modell eines Universalrechners?",
+              "antwort": "Alan Turing",
+              "falsch": [
+                "Bertrand Russell",
+                "John von Neumann",
+                "Kurt Gödel"
+              ]
+            },
+            {
+              "id": "g7r1k8",
+              "typ": "karteikarte",
+              "frage": "Was half Turing in Bletchley Park zu knacken?",
+              "antwort": "Die deutsche Enigma-Verschlüsselung",
+              "falsch": [
+                "Die japanische Purple-Verschlüsselung",
+                "Den amerikanischen Navajo-Code",
+                "Die sowjetische Venona-Verschlüsselung"
+              ]
+            },
+            {
+              "id": "g7r1k9",
+              "typ": "karteikarte",
+              "frage": "Was prüft der Turing-Test?",
+              "antwort": "Ob eine Maschine wie ein Mensch antwortet",
+              "falsch": [
+                "Ob eine Maschine fehlerfrei rechnet",
+                "Ob ein Programm jemals anhält",
+                "Ob ein Code sicher verschlüsselt ist"
+              ],
+              "erklaerung": "Turing schlug den Test 1950 vor."
+            }
+          ]
+        },
+        {
+          "id": "g7r2",
+          "titel": "Von der Lochkarte zum PC",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Lochkarten & Programmierer",
+                "text": "Herman Hollerith ließ 1890 die US-Volkszählung erstmals mit Lochkarten und elektrischen Zählmaschinen auswerten – viel schneller als von Hand. Die Programmiererin Grace Hopper entwickelte in den 1950er-Jahren einen der ersten Compiler und prägte die Wirtschafts-Programmiersprache COBOL maßgeblich mit. Berühmt ist auch ihre Anekdote von 1947: Ihr Team fand im Rechner Mark II eine Motte in einem Relais und klebte sie als ersten „echten Bug“ ins Logbuch."
+              },
+              {
+                "ueberschrift": "Mooresches Gesetz",
+                "text": "Gordon Moore sagte 1965 voraus, dass sich die Zahl der Transistoren auf einem Chip regelmäßig verdoppelt; 1975 präzisierte er: etwa alle zwei Jahre. 1971 kam mit dem Intel 4004 der erste kommerziell erhältliche Mikroprozessor auf den Markt – ein ganzer Prozessor auf einem einzigen Chip."
+              },
+              {
+                "ueberschrift": "Der Computer kommt nach Hause",
+                "text": "Douglas Engelbart stellte 1968 in einer legendären Vorführung die Computermaus vor. 1981 brachte IBM seinen „Personal Computer“ heraus, der zum Standard für PCs wurde. Der Apple Macintosh machte 1984 die grafische Benutzeroberfläche mit Fenstern und Maus massentauglich; viele Ideen dazu stammten aus dem Forschungszentrum Xerox PARC."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r2k1",
+              "typ": "karteikarte",
+              "frage": "Wofür setzte Herman Hollerith 1890 erstmals Lochkartenmaschinen im großen Stil ein?",
+              "antwort": "Für die US-Volkszählung",
+              "falsch": [
+                "Für die Lohnabrechnung der Eisenbahn",
+                "Für die Steuererhebung in Preußen",
+                "Für die US-Präsidentschaftswahl"
+              ],
+              "erklaerung": "Die Auswertung ging viel schneller als von Hand."
+            },
+            {
+              "id": "g7r2k2",
+              "typ": "karteikarte",
+              "frage": "Was fand das Team um Grace Hopper 1947 als ersten „echten Bug“ im Rechner Mark II?",
+              "antwort": "Eine Motte in einem Relais",
+              "falsch": [
+                "Ein Käfer in einer Röhre",
+                "Eine Fliege im Lochstreifen",
+                "Eine Spinne in einem Kabel"
+              ],
+              "erklaerung": "Das Wort „Bug“ für technische Fehler war allerdings schon älter."
+            },
+            {
+              "id": "g7r2k3",
+              "typ": "karteikarte",
+              "frage": "Welche Programmiersprache für Wirtschaftsanwendungen prägte Grace Hopper maßgeblich mit?",
+              "antwort": "COBOL",
+              "falsch": [
+                "FORTRAN",
+                "BASIC",
+                "Pascal"
+              ],
+              "erklaerung": "Hopper entwickelte auch einen der ersten Compiler."
+            },
+            {
+              "id": "g7r2k4",
+              "typ": "karteikarte",
+              "frage": "Was besagt das Mooresche Gesetz?",
+              "antwort": "Die Transistorzahl verdoppelt sich etwa alle zwei Jahre",
+              "falsch": [
+                "Die Taktfrequenz verdoppelt sich jedes Jahr",
+                "Die Chipgröße halbiert sich alle zehn Jahre",
+                "Der Stromverbrauch verdoppelt sich alle zwei Jahre"
+              ],
+              "erklaerung": "Gordon Moore formulierte es 1965 und präzisierte es 1975."
+            },
+            {
+              "id": "g7r2k5",
+              "typ": "karteikarte",
+              "frage": "Was war der Intel 4004 von 1971?",
+              "antwort": "Der erste kommerzielle Mikroprozessor",
+              "falsch": [
+                "Der erste Heimcomputer",
+                "Der erste Speicherchip",
+                "Die erste Spielkonsole"
+              ]
+            },
+            {
+              "id": "g7r2k6",
+              "typ": "karteikarte",
+              "frage": "Wer stellte 1968 die Computermaus öffentlich vor?",
+              "antwort": "Douglas Engelbart",
+              "falsch": [
+                "Steve Wozniak",
+                "Alan Kay",
+                "Bill Gates"
+              ],
+              "erklaerung": "Die Vorführung ging als „Mother of All Demos“ in die Geschichte ein."
+            },
+            {
+              "id": "g7r2k7",
+              "typ": "karteikarte",
+              "frage": "Welche Firma brachte 1981 den „Personal Computer“ heraus, der zum PC-Standard wurde?",
+              "antwort": "IBM",
+              "falsch": [
+                "Apple",
+                "Commodore",
+                "Atari"
+              ]
+            },
+            {
+              "id": "g7r2k8",
+              "typ": "karteikarte",
+              "frage": "Welcher Computer machte 1984 die grafische Oberfläche mit Maus massentauglich?",
+              "antwort": "Der Apple Macintosh",
+              "falsch": [
+                "Der Commodore 64",
+                "Der Sinclair ZX Spectrum",
+                "Der Amstrad CPC 464"
+              ],
+              "erklaerung": "Viele Ideen stammten aus dem Forschungszentrum Xerox PARC."
+            }
+          ]
+        },
+        {
+          "id": "g7r3",
+          "titel": "Internet & Smartphone",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Vom ARPANET zum Internet",
+                "text": "1969 ging das ARPANET in Betrieb, ein Forschungsnetz, das eine Behörde des US-Verteidigungsministeriums finanzierte. 1971 verschickte Ray Tomlinson die erste E-Mail zwischen vernetzten Computern und führte dabei das @-Zeichen ein. Seit dem 1. Januar 1983 nutzt das Netz die Protokollfamilie TCP/IP, die Vint Cerf und Bob Kahn entwickelt hatten."
+              },
+              {
+                "ueberschrift": "Das World Wide Web",
+                "text": "Tim Berners-Lee schlug 1989 am Forschungszentrum CERN bei Genf das World Wide Web vor. Dafür entwickelte er die Auszeichnungssprache HTML (Hypertext Markup Language), das Übertragungsprotokoll HTTP (Hypertext Transfer Protocol) und den ersten Browser. Das Web ist nur ein Dienst im Internet – so wie die E-Mail."
+              },
+              {
+                "ueberschrift": "MP3 & Smartphone",
+                "text": "Das MP3-Format wurde maßgeblich am Fraunhofer-Institut in Erlangen entwickelt, unter anderem von Karlheinz Brandenburg. Es macht Musikdateien klein, indem es Klanganteile weglässt, die das menschliche Ohr kaum wahrnimmt – das Fachgebiet dahinter heißt Psychoakustik. 2007 stellte Apple das iPhone vor und machte damit das Smartphone mit Touchscreen populär."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g7r3k1",
+              "typ": "karteikarte",
+              "frage": "Welches 1969 gestartete Forschungsnetz gilt als Vorläufer des Internets?",
+              "antwort": "Das ARPANET",
+              "falsch": [
+                "Das Usenet",
+                "Das Minitel",
+                "Das BITNET"
+              ]
+            },
+            {
+              "id": "g7r3k2",
+              "typ": "karteikarte",
+              "frage": "Welche Protokollfamilie ist seit 1983 die Grundlage des Internets?",
+              "antwort": "TCP/IP",
+              "falsch": [
+                "X.25",
+                "NetBIOS",
+                "AppleTalk"
+              ],
+              "erklaerung": "Entwickelt haben sie Vint Cerf und Bob Kahn."
+            },
+            {
+              "id": "g7r3k3",
+              "typ": "karteikarte",
+              "frage": "Wer verschickte 1971 die erste E-Mail zwischen vernetzten Computern?",
+              "antwort": "Ray Tomlinson",
+              "falsch": [
+                "Vint Cerf",
+                "Bob Kahn",
+                "Leonard Kleinrock"
+              ],
+              "erklaerung": "Er wählte das @-Zeichen, um Nutzer und Rechner zu trennen."
+            },
+            {
+              "id": "g7r3k4",
+              "typ": "karteikarte",
+              "frage": "Wer schlug 1989 am CERN das World Wide Web vor?",
+              "antwort": "Tim Berners-Lee",
+              "falsch": [
+                "Marc Andreessen",
+                "Ted Nelson",
+                "Vint Cerf"
+              ]
+            },
+            {
+              "id": "g7r3k5",
+              "typ": "karteikarte",
+              "frage": "Mit welcher Sprache beschrieb Berners-Lee den Aufbau von Webseiten?",
+              "antwort": "HTML",
+              "falsch": [
+                "XML",
+                "JavaScript",
+                "CSS"
+              ],
+              "erklaerung": "HTML steht für Hypertext Markup Language."
+            },
+            {
+              "id": "g7r3k6",
+              "typ": "karteikarte",
+              "frage": "Wofür steht die Abkürzung HTTP?",
+              "antwort": "Hypertext Transfer Protocol",
+              "falsch": [
+                "Hypertext Transmission Program",
+                "Hyperlink Text Transfer Process",
+                "High Throughput Transfer Protocol"
+              ]
+            },
+            {
+              "id": "g7r3k7",
+              "typ": "karteikarte",
+              "frage": "An welchem deutschen Institut wurde das MP3-Format maßgeblich entwickelt?",
+              "antwort": "Am Fraunhofer-Institut in Erlangen",
+              "falsch": [
+                "Am Max-Planck-Institut in Stuttgart",
+                "Am Forschungszentrum Jülich",
+                "Am Karlsruher Institut für Technologie"
+              ],
+              "erklaerung": "Einer seiner Väter ist Karlheinz Brandenburg."
+            },
+            {
+              "id": "g7r3k8",
+              "typ": "karteikarte",
+              "frage": "Wie macht MP3 Musikdateien so klein?",
+              "antwort": "Es lässt kaum hörbare Klanganteile weg",
+              "falsch": [
+                "Es senkt die Lautstärke aller Töne",
+                "Es wandelt Stereo immer in Mono um",
+                "Es speichert nur jeden zweiten Ton"
+              ],
+              "erklaerung": "Das Wissen dahinter heißt Psychoakustik."
+            },
+            {
+              "id": "g7r3k9",
+              "typ": "karteikarte",
+              "frage": "Welches Gerät machte 2007 das Smartphone mit Touchscreen populär?",
+              "antwort": "Das iPhone von Apple",
+              "falsch": [
+                "Der BlackBerry von RIM",
+                "Der Communicator von Nokia",
+                "Das Razr von Motorola"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "titel": "Alltagserfindungen",
+      "haustyp": "cafe",
+      "bewohner": "b9",
+      "einstiegsfragen": [
+        {
+          "frage": "Aus welchem Stoff sind klassische Jeans?",
+          "antwort": "Aus Denim, einem Baumwollstoff"
+        },
+        {
+          "frage": "Welches Küchengerät erwärmt Essen mit elektromagnetischen Wellen?",
+          "antwort": "Der Mikrowellenherd"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g8r1",
+          "titel": "Küche & Kaffee",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Der Kaffeefilter",
+                "text": "1908 ließ die Dresdner Hausfrau Melitta Bentz einen Kaffeefilter beim Patentamt als Gebrauchsmuster schützen. Der Überlieferung nach durchlöcherte sie für den ersten Versuch einen Messingtopf und legte Löschpapier aus einem Schulheft ihres Sohnes hinein. So blieb der bittere Kaffeesatz endlich aus der Tasse – und aus ihrer Idee entstand das Unternehmen Melitta."
+              },
+              {
+                "ueberschrift": "Konserven",
+                "text": "Der Franzose Nicolas Appert fand heraus, dass Lebensmittel haltbar werden, wenn man sie luftdicht verschließt und erhitzt; er arbeitete zunächst mit Glasflaschen und erhielt 1810 einen Preis der französischen Regierung. Im selben Jahr erhielt der Brite Peter Durand ein Patent, das die Konservendose aus Weißblech einschloss. Einen Dosenöffner gab es erst Jahrzehnte später – anfangs öffnete man Dosen mit Hammer und Meißel."
+              },
+              {
+                "ueberschrift": "Kühlen & Erwärmen",
+                "text": "Carl von Linde entwickelte in den 1870er-Jahren eine Kompressions-Kältemaschine. Im Kühlschrank verdampft ein Kältemittel und nimmt dabei Wärme aus dem Innenraum auf. 1945 bemerkte der US-Ingenieur Percy Spencer, dass ein Schokoriegel in seiner Tasche neben einem Magnetron geschmolzen war – der Anfang des Mikrowellenherds. Mikrowellen versetzen vor allem die Wassermoleküle im Essen in schnelle Bewegung und erwärmen es so."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r1k1",
+              "typ": "karteikarte",
+              "frage": "Wer erfand 1908 in Dresden den Kaffeefilter aus Papier?",
+              "antwort": "Melitta Bentz",
+              "falsch": [
+                "Margarete Steiff",
+                "Bertha Benz",
+                "Käthe Kruse"
+              ],
+              "erklaerung": "Aus ihrer Idee entstand das Unternehmen Melitta."
+            },
+            {
+              "id": "g8r1k2",
+              "typ": "karteikarte",
+              "frage": "Welches Papier nutzte Melitta Bentz der Überlieferung nach für ihren ersten Filter?",
+              "antwort": "Löschpapier aus einem Schulheft",
+              "falsch": [
+                "Zeitungspapier aus der Tageszeitung",
+                "Pergamentpapier aus der Küche",
+                "Packpapier aus einem Paket"
+              ]
+            },
+            {
+              "id": "g8r1k3",
+              "typ": "karteikarte",
+              "frage": "Wer fand heraus, dass Lebensmittel durch Erhitzen und luftdichtes Verschließen haltbar werden?",
+              "antwort": "Nicolas Appert",
+              "falsch": [
+                "Justus von Liebig",
+                "Antoine Lavoisier",
+                "Antoine Parmentier"
+              ],
+              "erklaerung": "Er arbeitete zunächst mit Glasflaschen."
+            },
+            {
+              "id": "g8r1k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Brite erhielt 1810 ein Patent auf die Konservendose aus Weißblech?",
+              "antwort": "Peter Durand",
+              "falsch": [
+                "Henry Bessemer",
+                "Richard Arkwright",
+                "Humphry Davy"
+              ]
+            },
+            {
+              "id": "g8r1k5",
+              "typ": "karteikarte",
+              "frage": "Womit öffnete man die ersten Konservendosen?",
+              "antwort": "Mit Hammer und Meißel",
+              "falsch": [
+                "Mit einem Kurbel-Dosenöffner",
+                "Mit Zange und Schraubenzieher",
+                "Mit einem Flaschenöffner"
+              ],
+              "erklaerung": "Der Dosenöffner wurde erst Jahrzehnte später erfunden."
+            },
+            {
+              "id": "g8r1k6",
+              "typ": "karteikarte",
+              "frage": "Welcher deutsche Ingenieur entwickelte in den 1870er-Jahren eine Kompressions-Kältemaschine?",
+              "antwort": "Carl von Linde",
+              "falsch": [
+                "Rudolf Diesel",
+                "Werner von Siemens",
+                "Gottlieb Daimler"
+              ]
+            },
+            {
+              "id": "g8r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie entzieht ein Kühlschrank seinem Innenraum Wärme?",
+              "antwort": "Ein Kältemittel verdampft und nimmt Wärme auf",
+              "falsch": [
+                "Ein Kältemittel kondensiert und nimmt Wärme auf",
+                "Ein Ventilator bläst die Wärme nach draußen",
+                "Eis in der Rückwand kühlt den Innenraum"
+              ]
+            },
+            {
+              "id": "g8r1k8",
+              "typ": "karteikarte",
+              "frage": "Welches Missgeschick führte Percy Spencer 1945 zum Mikrowellenherd?",
+              "antwort": "Ein Schokoriegel schmolz in seiner Tasche",
+              "falsch": [
+                "Sein Kaffee kochte plötzlich über",
+                "Seine Brille beschlug in der Werkstatt",
+                "Ein Funke setzte seinen Kittel in Brand"
+              ],
+              "erklaerung": "Er stand neben einem Magnetron, das Mikrowellen erzeugt."
+            },
+            {
+              "id": "g8r1k9",
+              "typ": "karteikarte",
+              "frage": "Welche Moleküle bringen Mikrowellen im Essen vor allem in Bewegung?",
+              "antwort": "Wassermoleküle",
+              "falsch": [
+                "Stickstoffmoleküle",
+                "Kohlendioxidmoleküle",
+                "Sauerstoffmoleküle"
+              ],
+              "erklaerung": "Ihre schnelle Bewegung erwärmt das Essen."
+            }
+          ]
+        },
+        {
+          "id": "g8r2",
+          "titel": "Kleidung & Verschlüsse",
+          "raumtyp": "schlafzimmer",
+          "zusammenfassung": {
+            "darstellung": "karte",
+            "abschnitte": [
+              {
+                "ueberschrift": "Jeans",
+                "text": "Der aus dem fränkischen Buttenheim stammende Levi Strauss erhielt 1873 zusammen mit dem Schneider Jacob Davis ein Patent auf Arbeitshosen mit Kupfernieten. Die Nieten verstärkten die Taschen, die bei harter Arbeit schnell ausrissen. Ihr typisches Blau verdanken Jeans dem Farbstoff Indigo."
+              },
+              {
+                "ueberschrift": "Reißverschluss & Sicherheitsnadel",
+                "text": "Der Amerikaner Walter Hunt ließ sich 1849 die Sicherheitsnadel patentieren und verkaufte das Patent für nur 400 Dollar, um Schulden zu begleichen. Den modernen Reißverschluss entwickelte der schwedisch-amerikanische Ingenieur Gideon Sundback 1913 – auf Grundlage älterer, unzuverlässiger Vorläufer."
+              },
+              {
+                "ueberschrift": "Klettverschluss",
+                "text": "Der Schweizer Ingenieur George de Mestral wunderte sich nach einem Spaziergang über die Kletten im Fell seines Hundes. Unter dem Mikroskop entdeckte er winzige Häkchen – und entwickelte daraus den Klettverschluss aus Häkchen und Schlaufen. Er ist ein Paradebeispiel für Bionik, also das Lernen von der Natur."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r2k1",
+              "typ": "karteikarte",
+              "frage": "Wer erhielt 1873 mit Jacob Davis das Patent auf genietete Arbeitshosen?",
+              "antwort": "Levi Strauss",
+              "falsch": [
+                "Henry David Lee",
+                "Elias Howe",
+                "Isaac Singer"
+              ]
+            },
+            {
+              "id": "g8r2k2",
+              "typ": "karteikarte",
+              "frage": "Aus welchem fränkischen Ort stammte Levi Strauss?",
+              "antwort": "Aus Buttenheim",
+              "falsch": [
+                "Aus Bamberg",
+                "Aus Herzogenaurach",
+                "Aus Fürth"
+              ],
+              "erklaerung": "Sein Geburtshaus ist heute ein Museum."
+            },
+            {
+              "id": "g8r2k3",
+              "typ": "karteikarte",
+              "frage": "Was verstärkte bei den ersten Jeans die Taschen?",
+              "antwort": "Kupfernieten",
+              "falsch": [
+                "Lederflicken",
+                "Messingschnallen",
+                "Eisenklammern"
+              ]
+            },
+            {
+              "id": "g8r2k4",
+              "typ": "karteikarte",
+              "frage": "Welcher Farbstoff gibt klassischen Jeans ihr Blau?",
+              "antwort": "Indigo",
+              "falsch": [
+                "Berliner Blau",
+                "Ultramarin",
+                "Kobaltblau"
+              ]
+            },
+            {
+              "id": "g8r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer entwickelte 1913 den modernen Reißverschluss?",
+              "antwort": "Gideon Sundback",
+              "falsch": [
+                "Gustaf de Laval",
+                "John Ericsson",
+                "Isaac Singer"
+              ],
+              "erklaerung": "Ältere Vorläufer verhakten sich oft oder sprangen auf."
+            },
+            {
+              "id": "g8r2k6",
+              "typ": "karteikarte",
+              "frage": "Wer ließ sich 1849 die Sicherheitsnadel patentieren?",
+              "antwort": "Walter Hunt",
+              "falsch": [
+                "Elias Howe",
+                "Samuel Colt",
+                "Charles Goodyear"
+              ],
+              "erklaerung": "Er verkaufte das Patent für nur 400 Dollar, um Schulden zu begleichen."
+            },
+            {
+              "id": "g8r2k7",
+              "typ": "karteikarte",
+              "frage": "Was brachte George de Mestral auf die Idee des Klettverschlusses?",
+              "antwort": "Kletten im Fell seines Hundes",
+              "falsch": [
+                "Spinnweben an seiner Jacke",
+                "Saugnäpfe eines Kraken",
+                "Haftfüße eines Geckos"
+              ]
+            },
+            {
+              "id": "g8r2k8",
+              "typ": "karteikarte",
+              "frage": "Aus welchen zwei Teilen besteht ein Klettverschluss?",
+              "antwort": "Aus Häkchen und Schlaufen",
+              "falsch": [
+                "Aus Knöpfen und Ösen",
+                "Aus Magneten und Metallplatten",
+                "Aus Zähnchen und einem Schieber"
+              ]
+            },
+            {
+              "id": "g8r2k9",
+              "typ": "karteikarte",
+              "frage": "Für welches Prinzip ist der Klettverschluss ein Paradebeispiel?",
+              "antwort": "Bionik – Lernen von der Natur",
+              "falsch": [
+                "Ergonomie – Anpassung an den Körper",
+                "Recycling – Wiederverwertung von Stoffen",
+                "Miniaturisierung – Verkleinerung von Technik"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g8r3",
+          "titel": "Schreibtisch & Bad",
+          "raumtyp": "arbeitszimmer",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Kugelschreiber",
+                "text": "Der ungarische Journalist László Bíró ließ sich 1938 zusammen mit seinem Bruder György einen Kugelschreiber patentieren. Eine winzige Kugel in der Spitze dreht sich beim Schreiben und überträgt die zähflüssige Tinte aufs Papier. In Großbritannien heißt der Kuli bis heute oft einfach „Biro“."
+              },
+              {
+                "ueberschrift": "Post-it",
+                "text": "1968 entwickelte der 3M-Chemiker Spencer Silver einen Klebstoff, der nur schwach haftete und sich rückstandslos lösen ließ – zunächst galt er als Fehlschlag. Sein Kollege Art Fry nutzte ihn für Lesezeichen in seinem Gesangbuch im Kirchenchor, die nicht mehr herausfallen sollten. 1980 brachte 3M die Haftnotizen als Post-it landesweit in den USA auf den Markt."
+              },
+              {
+                "ueberschrift": "Tube & Toilette",
+                "text": "Die zusammendrückbare Metalltube erfand 1841 der amerikanische Maler John Goffe Rand – für Ölfarben. Der US-Zahnarzt Washington Sheffield gilt als Erster, der gegen Ende des 19. Jahrhunderts Zahnpasta in Tuben abfüllte; vorher wurde sie meist in Gläsern oder Dosen verkauft. Schon 1775 ließ sich der Schotte Alexander Cumming ein Wasserklosett mit S-förmigem Rohr patentieren, in dem stehendes Wasser die Gerüche zurückhält."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g8r3k1",
+              "typ": "karteikarte",
+              "frage": "Wer ließ sich 1938 mit seinem Bruder den Kugelschreiber patentieren?",
+              "antwort": "László Bíró",
+              "falsch": [
+                "Marcel Bich",
+                "Lewis Waterman",
+                "George Parker"
+              ],
+              "erklaerung": "In Großbritannien heißt der Kuli bis heute oft einfach „Biro“."
+            },
+            {
+              "id": "g8r3k2",
+              "typ": "karteikarte",
+              "frage": "Was überträgt beim Kugelschreiber die Tinte aufs Papier?",
+              "antwort": "Eine kleine drehbare Kugel in der Spitze",
+              "falsch": [
+                "Ein feiner Filz in der Spitze",
+                "Eine gespaltene Metallfeder",
+                "Ein dünnes Röhrchen mit Docht"
+              ]
+            },
+            {
+              "id": "g8r3k3",
+              "typ": "karteikarte",
+              "frage": "Welche Firma brachte die Post-it-Haftnotizen heraus?",
+              "antwort": "3M",
+              "falsch": [
+                "Henkel",
+                "Pelikan",
+                "Johnson & Johnson"
+              ]
+            },
+            {
+              "id": "g8r3k4",
+              "typ": "karteikarte",
+              "frage": "Warum galt Spencer Silvers Klebstoff von 1968 zunächst als Fehlschlag?",
+              "antwort": "Er haftete nur schwach",
+              "falsch": [
+                "Er trocknete zu schnell aus",
+                "Er roch stark nach Lösungsmittel",
+                "Er verfärbte das Papier gelb"
+              ],
+              "erklaerung": "Gerade diese Schwäche wurde später zum Verkaufsargument."
+            },
+            {
+              "id": "g8r3k5",
+              "typ": "karteikarte",
+              "frage": "Wofür wollte Art Fry die Haftzettel zuerst nutzen?",
+              "antwort": "Als Lesezeichen im Gesangbuch",
+              "falsch": [
+                "Als Notizzettel am Kühlschrank",
+                "Als Etiketten für Laborproben",
+                "Als Preisschilder im Laden"
+              ]
+            },
+            {
+              "id": "g8r3k6",
+              "typ": "karteikarte",
+              "frage": "Für welches Produkt wurde die zusammendrückbare Metalltube 1841 erfunden?",
+              "antwort": "Für Ölfarben von Malern",
+              "falsch": [
+                "Für Zahnpasta",
+                "Für Schuhcreme",
+                "Für Senf"
+              ],
+              "erklaerung": "Erfinder war der amerikanische Maler John Goffe Rand."
+            },
+            {
+              "id": "g8r3k7",
+              "typ": "karteikarte",
+              "frage": "Welcher US-Zahnarzt gilt als Erster, der Zahnpasta in Tuben abfüllte?",
+              "antwort": "Washington Sheffield",
+              "falsch": [
+                "Greene Vardiman Black",
+                "Horace Wells",
+                "Edward Angle"
+              ],
+              "erklaerung": "Vorher wurde Zahnpasta meist in Gläsern oder Dosen verkauft."
+            },
+            {
+              "id": "g8r3k8",
+              "typ": "karteikarte",
+              "frage": "Was hält beim Wasserklosett von Alexander Cumming (1775) Gerüche zurück?",
+              "antwort": "Wasser in einem S-förmigen Rohr",
+              "falsch": [
+                "Ein Deckel mit Gummidichtung",
+                "Ein Aktivkohlefilter im Rohr",
+                "Ein Ventilator im Abfluss"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "titel": "Energie & Kraftwerke",
+      "haustyp": "werkstatt",
+      "bewohner": "b10",
+      "einstiegsfragen": [
+        {
+          "frage": "In welcher Einheit misst man elektrische Leistung?",
+          "antwort": "In Watt"
+        },
+        {
+          "frage": "Welche Energiequellen nennt man erneuerbar?",
+          "antwort": "Sonne, Wind, Wasser, Biomasse und Erdwärme"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g9r1",
+          "titel": "Wasser & Wind",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Wasserräder & Turbinen",
+                "text": "Schon im Mittelalter trieben Wasserräder Getreidemühlen, Hammerwerke und Sägen an. Moderne Wasserkraftwerke nutzen Turbinen: Die Francis-Turbine, 1849 von James B. Francis entwickelt, ist der am weitesten verbreitete Typ. Die Kaplan-Turbine mit verstellbaren Propellerschaufeln (Viktor Kaplan, um 1913) eignet sich für Flüsse mit geringer Fallhöhe, die Pelton-Turbine mit becherförmigen Schaufeln für sehr große Fallhöhen im Gebirge."
+              },
+              {
+                "ueberschrift": "Pumpspeicher",
+                "text": "Ein Pumpspeicherkraftwerk speichert Energie, indem es bei Stromüberschuss Wasser in ein höher gelegenes Becken pumpt. Wird Strom gebraucht, fließt das Wasser durch Turbinen zurück nach unten."
+              },
+              {
+                "ueberschrift": "Windkraft",
+                "text": "Die ältesten bekannten Windmühlen standen nach heutigem Wissen in Persien, wo sie spätestens im 9. Jahrhundert Getreide mahlten. Albert Betz zeigte um 1920, dass eine Windturbine höchstens etwa 59 Prozent der Energie des Windes nutzen kann (Betz-Gesetz). Die Leistung im Wind wächst mit der dritten Potenz der Windgeschwindigkeit (P ∝ v³) – darum zählt jeder Meter pro Sekunde."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r1k1",
+              "typ": "karteikarte",
+              "frage": "Was trieben Wasserräder im Mittelalter vor allem an?",
+              "antwort": "Mühlen, Hammerwerke und Sägen",
+              "falsch": [
+                "Druckerpressen, Uhren und Webstühle",
+                "Fahrstühle, Rolltreppen und Förderbänder",
+                "Lokomotiven, Dampfschiffe und Kutschen"
+              ]
+            },
+            {
+              "id": "g9r1k2",
+              "typ": "karteikarte",
+              "frage": "Welcher Turbinentyp ist in Wasserkraftwerken am weitesten verbreitet?",
+              "antwort": "Die Francis-Turbine",
+              "falsch": [
+                "Die Tesla-Turbine",
+                "Die Durchströmturbine",
+                "Die Parsons-Turbine"
+              ],
+              "erklaerung": "James B. Francis entwickelte sie 1849 in den USA."
+            },
+            {
+              "id": "g9r1k3",
+              "typ": "karteikarte",
+              "frage": "Welche Turbine mit verstellbaren Schaufeln passt zu Flüssen mit geringer Fallhöhe?",
+              "antwort": "Die Kaplan-Turbine",
+              "falsch": [
+                "Die Parsons-Turbine",
+                "Die Laval-Turbine",
+                "Die Tesla-Turbine"
+              ],
+              "erklaerung": "Erfunden hat sie der Österreicher Viktor Kaplan um 1913."
+            },
+            {
+              "id": "g9r1k4",
+              "typ": "karteikarte",
+              "frage": "Welche Turbine mit becherförmigen Schaufeln nutzt sehr große Fallhöhen?",
+              "antwort": "Die Pelton-Turbine",
+              "falsch": [
+                "Die Parsons-Turbine",
+                "Die Tesla-Turbine",
+                "Die Wells-Turbine"
+              ]
+            },
+            {
+              "id": "g9r1k5",
+              "typ": "karteikarte",
+              "frage": "Wie speichert ein Pumpspeicherkraftwerk Energie?",
+              "antwort": "Es pumpt Wasser in ein höheres Becken",
+              "falsch": [
+                "Es lädt große Batterien im Damm auf",
+                "Es erhitzt Wasser in einem Speichertank",
+                "Es presst Luft in unterirdische Höhlen"
+              ],
+              "erklaerung": "Bei Bedarf fließt das Wasser durch Turbinen zurück."
+            },
+            {
+              "id": "g9r1k6",
+              "typ": "karteikarte",
+              "frage": "Wo standen nach heutigem Wissen die ältesten bekannten Windmühlen?",
+              "antwort": "In Persien",
+              "falsch": [
+                "In den Niederlanden",
+                "In Spanien",
+                "In Dänemark"
+              ],
+              "erklaerung": "Dort mahlten sie spätestens im 9. Jahrhundert Getreide."
+            },
+            {
+              "id": "g9r1k7",
+              "typ": "karteikarte",
+              "frage": "Wie heißt das Gesetz, nach dem ein Windrad höchstens etwa 59 % der Windenergie nutzen kann?",
+              "antwort": "Das Betz-Gesetz",
+              "falsch": [
+                "Das Carnot-Gesetz",
+                "Das Bernoulli-Gesetz",
+                "Das Joule-Gesetz"
+              ],
+              "erklaerung": "Albert Betz leitete es um 1920 in Göttingen her."
+            },
+            {
+              "id": "g9r1k8",
+              "typ": "rechnung",
+              "frage": "Die Windgeschwindigkeit verdoppelt sich. Um welchen Faktor steigt die Leistung im Wind?",
+              "antwort": "P ∝ v³ → 2³ = 8; die Leistung steigt auf das 8-Fache.",
+              "ergebnis": 8,
+              "einheit": "",
+              "erklaerung": "Die Leistung wächst mit der dritten Potenz der Windgeschwindigkeit."
+            }
+          ]
+        },
+        {
+          "id": "g9r2",
+          "titel": "Kohle & Kernkraft",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "tablet",
+            "abschnitte": [
+              {
+                "ueberschrift": "Das Wärmekraftwerk",
+                "text": "In einem Kohlekraftwerk erzeugt die Verbrennung Dampf, der eine Turbine antreibt; diese dreht einen Generator. In Deutschland wird vor allem Braunkohle im Tagebau gefördert, etwa im Rheinischen Revier und in der Lausitz. Der Wirkungsgrad gibt an, welcher Anteil der eingesetzten Wärme zu Strom wird: Liefert ein Kraftwerk aus 500 MW Wärme 200 MW Strom, sind das 40 Prozent."
+              },
+              {
+                "ueberschrift": "Kühltürme",
+                "text": "Ein großer Teil der Wärme lässt sich nicht in Strom umwandeln und muss abgeführt werden. In Nasskühltürmen wird das Kühlwasser durch Verdunstung gekühlt. Die weiße Wolke über den Türmen ist kein Rauch, sondern kondensierter Wasserdampf."
+              },
+              {
+                "ueberschrift": "Kernenergie",
+                "text": "Otto Hahn und Fritz Straßmann entdeckten 1938 in Berlin die Kernspaltung; Lise Meitner und Otto Frisch lieferten die physikalische Erklärung. 1942 gelang einem Team um Enrico Fermi in Chicago die erste kontrollierte Kettenreaktion. Kernkraftwerke spalten meist Uran-235; ein Moderator – in den meisten Reaktoren Wasser – bremst die Neutronen ab, damit sie weitere Kerne spalten können. In Deutschland gingen am 15. April 2023 die letzten drei Kernkraftwerke vom Netz."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r2k1",
+              "typ": "karteikarte",
+              "frage": "Was treibt der Dampf in einem Kohlekraftwerk an?",
+              "antwort": "Eine Turbine, die einen Generator dreht",
+              "falsch": [
+                "Einen Kolben, der eine Pumpe bewegt",
+                "Ein Wasserrad, das eine Mühle dreht",
+                "Einen Kompressor, der Luft verdichtet"
+              ]
+            },
+            {
+              "id": "g9r2k2",
+              "typ": "karteikarte",
+              "frage": "Welche Kohleart wird in Deutschland vor allem im Tagebau gefördert?",
+              "antwort": "Braunkohle",
+              "falsch": [
+                "Steinkohle",
+                "Anthrazit",
+                "Torf"
+              ],
+              "erklaerung": "Große Reviere liegen im Rheinland und in der Lausitz."
+            },
+            {
+              "id": "g9r2k3",
+              "typ": "rechnung",
+              "frage": "Ein Kraftwerk erzeugt aus 500 MW Wärmeleistung 200 MW Strom. Wie hoch ist sein Wirkungsgrad?",
+              "antwort": "200 MW : 500 MW = 0,4 = 40 %",
+              "ergebnis": 40,
+              "einheit": "%",
+              "erklaerung": "Der Rest geht als Abwärme verloren."
+            },
+            {
+              "id": "g9r2k4",
+              "typ": "karteikarte",
+              "frage": "Was steigt als weiße Wolke aus den Kühltürmen von Kraftwerken auf?",
+              "antwort": "Kondensierter Wasserdampf",
+              "falsch": [
+                "Rauch aus der Kohleverbrennung",
+                "Kohlendioxid aus dem Kessel",
+                "Feinstaub aus dem Schornstein"
+              ],
+              "erklaerung": "Die Türme kühlen das Kühlwasser durch Verdunstung."
+            },
+            {
+              "id": "g9r2k5",
+              "typ": "karteikarte",
+              "frage": "Wer entdeckte 1938 in Berlin die Kernspaltung?",
+              "antwort": "Otto Hahn und Fritz Straßmann",
+              "falsch": [
+                "Max Planck und Werner Heisenberg",
+                "Ernest Rutherford und Frederick Soddy",
+                "Pierre und Marie Curie"
+              ],
+              "erklaerung": "Lise Meitner und Otto Frisch erklärten den Vorgang physikalisch."
+            },
+            {
+              "id": "g9r2k6",
+              "typ": "karteikarte",
+              "frage": "Welcher Physiker leitete 1942 in Chicago die erste kontrollierte Kettenreaktion?",
+              "antwort": "Enrico Fermi",
+              "falsch": [
+                "Robert Oppenheimer",
+                "Niels Bohr",
+                "Werner Heisenberg"
+              ]
+            },
+            {
+              "id": "g9r2k7",
+              "typ": "karteikarte",
+              "frage": "Welches Isotop wird in Kernkraftwerken meist gespalten?",
+              "antwort": "Uran-235",
+              "falsch": [
+                "Uran-238",
+                "Thorium-232",
+                "Radium-226"
+              ]
+            },
+            {
+              "id": "g9r2k8",
+              "typ": "karteikarte",
+              "frage": "Wozu dient der Moderator in einem Kernreaktor?",
+              "antwort": "Er bremst die Neutronen ab",
+              "falsch": [
+                "Er beschleunigt die Neutronen",
+                "Er fängt alle Neutronen ein",
+                "Er erzeugt zusätzliche Neutronen"
+              ],
+              "erklaerung": "In den meisten Reaktoren übernimmt Wasser diese Aufgabe."
+            },
+            {
+              "id": "g9r2k9",
+              "typ": "karteikarte",
+              "frage": "Was geschah am 15. April 2023 in der deutschen Stromversorgung?",
+              "antwort": "Die letzten drei Kernkraftwerke gingen vom Netz",
+              "falsch": [
+                "Das letzte Kohlekraftwerk ging vom Netz",
+                "Der erste Offshore-Windpark ging ans Netz",
+                "Die letzten drei Gaskraftwerke gingen vom Netz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g9r3",
+          "titel": "Sonne, Akku & Wasserstoff",
+          "raumtyp": "wohnzimmer",
+          "zusammenfassung": {
+            "darstellung": "laptop",
+            "abschnitte": [
+              {
+                "ueberschrift": "Solarzellen",
+                "text": "Edmond Becquerel entdeckte 1839 den photovoltaischen Effekt, bei dem Licht direkt elektrische Spannung erzeugt. Die erste praxistaugliche Silizium-Solarzelle wurde 1954 an den Bell Labs in den USA vorgestellt. Die erzeugte Energie berechnet man als Leistung mal Zeit: 1 Kilowatt über 3 Stunden ergibt 3 Kilowattstunden."
+              },
+              {
+                "ueberschrift": "Batterien & Akkus",
+                "text": "Eine einfache Batterie wird einmal entladen, ein Akku dagegen lässt sich immer wieder aufladen. Den ersten wiederaufladbaren Akku, den Bleiakku, erfand Gaston Planté 1859 – er steckt bis heute als Starterbatterie in vielen Autos. Den ersten Lithium-Ionen-Akku brachte Sony 1991 auf den Markt; für seine Entwicklung erhielten John Goodenough, Stanley Whittingham und Akira Yoshino 2019 den Nobelpreis für Chemie."
+              },
+              {
+                "ueberschrift": "Brennstoffzelle",
+                "text": "William Grove baute 1839 die erste Brennstoffzelle, die er später „Gasbatterie“ nannte; das Prinzip hatte kurz zuvor Christian Friedrich Schönbein beschrieben. Darin reagieren Wasserstoff und Sauerstoff kontrolliert miteinander; dabei entstehen Strom, Wärme und als einziges Abgas Wasser."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g9r3k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Effekt wandelt in einer Solarzelle Licht direkt in Strom um?",
+              "antwort": "Der photovoltaische Effekt",
+              "falsch": [
+                "Der thermoelektrische Effekt",
+                "Der piezoelektrische Effekt",
+                "Der Treibhauseffekt"
+              ],
+              "erklaerung": "Edmond Becquerel entdeckte ihn 1839."
+            },
+            {
+              "id": "g9r3k2",
+              "typ": "karteikarte",
+              "frage": "Wo wurde 1954 die erste praxistaugliche Silizium-Solarzelle vorgestellt?",
+              "antwort": "An den Bell Labs in den USA",
+              "falsch": [
+                "Bei Siemens in München",
+                "Bei IBM in New York",
+                "Bei General Electric in Schenectady"
+              ]
+            },
+            {
+              "id": "g9r3k3",
+              "typ": "rechnung",
+              "frage": "Ein Solarmodul liefert 5 Stunden lang 400 Watt. Wie viele Kilowattstunden erzeugt es?",
+              "antwort": "400 W × 5 h = 2.000 Wh = 2 kWh",
+              "ergebnis": 2,
+              "einheit": "kWh",
+              "erklaerung": "Energie = Leistung × Zeit."
+            },
+            {
+              "id": "g9r3k4",
+              "typ": "karteikarte",
+              "frage": "Was unterscheidet einen Akku von einer einfachen Batterie?",
+              "antwort": "Er lässt sich wieder aufladen",
+              "falsch": [
+                "Er speichert mehr Energie als jede Batterie",
+                "Er braucht keine chemische Reaktion",
+                "Er liefert Wechselstrom statt Gleichstrom"
+              ]
+            },
+            {
+              "id": "g9r3k5",
+              "typ": "karteikarte",
+              "frage": "Welchen wiederaufladbaren Akku erfand Gaston Planté 1859?",
+              "antwort": "Den Bleiakku",
+              "falsch": [
+                "Den Nickel-Cadmium-Akku",
+                "Den Nickel-Eisen-Akku",
+                "Den Zink-Luft-Akku"
+              ],
+              "erklaerung": "Er steckt bis heute als Starterbatterie in vielen Autos."
+            },
+            {
+              "id": "g9r3k6",
+              "typ": "karteikarte",
+              "frage": "Welche Firma brachte 1991 den ersten Lithium-Ionen-Akku auf den Markt?",
+              "antwort": "Sony",
+              "falsch": [
+                "Panasonic",
+                "Samsung",
+                "Varta"
+              ]
+            },
+            {
+              "id": "g9r3k7",
+              "typ": "karteikarte",
+              "frage": "Wofür erhielten Goodenough, Whittingham und Yoshino 2019 den Chemie-Nobelpreis?",
+              "antwort": "Für den Lithium-Ionen-Akku",
+              "falsch": [
+                "Für die Brennstoffzelle",
+                "Für die Silizium-Solarzelle",
+                "Für den Nickel-Metallhydrid-Akku"
+              ]
+            },
+            {
+              "id": "g9r3k8",
+              "typ": "karteikarte",
+              "frage": "Wer gilt als Erbauer der ersten Brennstoffzelle von 1839?",
+              "antwort": "William Grove",
+              "falsch": [
+                "Alessandro Volta",
+                "Michael Faraday",
+                "James Prescott Joule"
+              ],
+              "erklaerung": "Er nannte sie später „Gasbatterie“."
+            },
+            {
+              "id": "g9r3k9",
+              "typ": "karteikarte",
+              "frage": "Was entsteht in einer Wasserstoff-Brennstoffzelle als einziges Abgas?",
+              "antwort": "Wasser",
+              "falsch": [
+                "Kohlendioxid",
+                "Methan",
+                "Stickoxide"
+              ],
+              "erklaerung": "Wasserstoff und Sauerstoff reagieren dabei kontrolliert miteinander."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "titel": "Materialien & Chemie",
+      "haustyp": "labor",
+      "bewohner": "b11",
+      "einstiegsfragen": [
+        {
+          "frage": "Woraus werden die meisten Kunststoffe hergestellt?",
+          "antwort": "Aus Erdöl"
+        },
+        {
+          "frage": "Was macht ein Katalysator?",
+          "antwort": "Er beschleunigt eine Reaktion, ohne verbraucht zu werden"
+        }
+      ],
+      "raeume": [
+        {
+          "id": "g10r1",
+          "titel": "Glas, Porzellan & Gummi",
+          "raumtyp": "werkraum",
+          "zusammenfassung": {
+            "darstellung": "notizblock",
+            "abschnitte": [
+              {
+                "ueberschrift": "Glas",
+                "text": "Glas besteht hauptsächlich aus Quarzsand (Siliziumdioxid), dazu kommen Soda und Kalk. Um das 1. Jahrhundert v. Chr. entstand im östlichen Mittelmeerraum das Glasblasen, das Glasgefäße erschwinglich machte. Ab 1291 mussten Venedigs Glasmacher wegen der Brandgefahr auf die Insel Murano ziehen. Beim Floatglasverfahren, das Alastair Pilkington in den 1950er-Jahren entwickelte, schwimmt flüssiges Glas auf geschmolzenem Zinn und wird so völlig eben."
+              },
+              {
+                "ueberschrift": "Porzellan",
+                "text": "Um 1708 gelang in Sachsen erstmals in Europa die Herstellung von Hartporzellan. Zugeschrieben wird sie meist dem Alchemisten Johann Friedrich Böttger, der eigentlich für August den Starken Gold machen sollte; beteiligt war auch Ehrenfried Walther von Tschirnhaus, dessen Anteil umstritten ist. 1710 wurde in Meißen die erste europäische Porzellanmanufaktur gegründet. Porzellan wird aus Kaolin, Feldspat und Quarz gebrannt."
+              },
+              {
+                "ueberschrift": "Gummi",
+                "text": "Naturkautschuk wird aus dem Milchsaft (Latex) des Kautschukbaums Hevea brasiliensis gewonnen. Roher Kautschuk wird bei Hitze klebrig und bei Kälte spröde. Charles Goodyear entdeckte 1839, dass Erhitzen mit Schwefel ihn dauerhaft elastisch macht – die Vulkanisation, benannt nach Vulcanus, dem römischen Gott des Feuers."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r1k1",
+              "typ": "karteikarte",
+              "frage": "Welcher Rohstoff ist der Hauptbestandteil von Glas?",
+              "antwort": "Quarzsand (Siliziumdioxid)",
+              "falsch": [
+                "Ton (Aluminiumsilikat)",
+                "Gips (Calciumsulfat)",
+                "Bauxit (Aluminiumerz)"
+              ],
+              "erklaerung": "Dazu kommen Soda und Kalk."
+            },
+            {
+              "id": "g10r1k2",
+              "typ": "karteikarte",
+              "frage": "Welche Technik machte Glasgefäße um das 1. Jahrhundert v. Chr. erschwinglich?",
+              "antwort": "Das Glasblasen",
+              "falsch": [
+                "Das maschinelle Glaspressen",
+                "Das Glasschleifen",
+                "Das Floatglasverfahren"
+              ]
+            },
+            {
+              "id": "g10r1k3",
+              "typ": "karteikarte",
+              "frage": "Auf welche Insel mussten Venedigs Glasmacher ab 1291 ziehen?",
+              "antwort": "Murano",
+              "falsch": [
+                "Burano",
+                "Torcello",
+                "Giudecca"
+              ],
+              "erklaerung": "Grund war die Brandgefahr durch die Glasöfen in der Stadt."
+            },
+            {
+              "id": "g10r1k4",
+              "typ": "karteikarte",
+              "frage": "Worauf schwimmt flüssiges Glas beim Floatglasverfahren?",
+              "antwort": "Auf geschmolzenem Zinn",
+              "falsch": [
+                "Auf geschmolzenem Blei",
+                "Auf flüssigem Quecksilber",
+                "Auf heißem Salzwasser"
+              ],
+              "erklaerung": "So entstehen völlig ebene Fensterscheiben."
+            },
+            {
+              "id": "g10r1k5",
+              "typ": "karteikarte",
+              "frage": "Welchem Alchemisten wird die erste europäische Herstellung von Hartporzellan um 1708 meist zugeschrieben?",
+              "antwort": "Johann Friedrich Böttger",
+              "falsch": [
+                "Johann Kunckel",
+                "Johann Joachim Kändler",
+                "Josiah Wedgwood"
+              ],
+              "erklaerung": "Eigentlich sollte er für August den Starken Gold machen."
+            },
+            {
+              "id": "g10r1k6",
+              "typ": "karteikarte",
+              "frage": "In welcher Stadt entstand 1710 die erste europäische Porzellanmanufaktur?",
+              "antwort": "In Meißen",
+              "falsch": [
+                "In Wien",
+                "In München",
+                "In Berlin"
+              ]
+            },
+            {
+              "id": "g10r1k7",
+              "typ": "karteikarte",
+              "frage": "Aus welchen drei Rohstoffen wird Porzellan gebrannt?",
+              "antwort": "Kaolin, Feldspat und Quarz",
+              "falsch": [
+                "Kreide, Soda und Pottasche",
+                "Gips, Kalk und Holzasche",
+                "Schiefer, Graphit und Asche"
+              ]
+            },
+            {
+              "id": "g10r1k8",
+              "typ": "karteikarte",
+              "frage": "Woraus wird Naturkautschuk gewonnen?",
+              "antwort": "Aus dem Milchsaft des Kautschukbaums",
+              "falsch": [
+                "Aus dem Harz von Kiefern",
+                "Aus der Rinde der Korkeiche",
+                "Aus dem Saft des Ahornbaums"
+              ]
+            },
+            {
+              "id": "g10r1k9",
+              "typ": "karteikarte",
+              "frage": "Womit erhitzte Charles Goodyear 1839 Kautschuk, um ihn dauerhaft elastisch zu machen?",
+              "antwort": "Mit Schwefel",
+              "falsch": [
+                "Mit Phosphor",
+                "Mit Chlor",
+                "Mit Kochsalz"
+              ],
+              "erklaerung": "Der Vorgang heißt Vulkanisation – nach Vulcanus, dem Gott des Feuers."
+            }
+          ]
+        },
+        {
+          "id": "g10r2",
+          "titel": "Kunststoffe",
+          "raumtyp": "kueche",
+          "zusammenfassung": {
+            "darstellung": "buch",
+            "abschnitte": [
+              {
+                "ueberschrift": "Bakelit",
+                "text": "1907 entwickelte der belgisch-amerikanische Chemiker Leo Baekeland das Bakelit, den ersten vollsynthetischen Kunststoff. Es entsteht aus Phenol und Formaldehyd. Als Duroplast schmilzt Bakelit nach dem Aushärten nicht mehr, sondern zersetzt sich bei starker Hitze – ideal für Telefone, Schalter und Radiogehäuse."
+              },
+              {
+                "ueberschrift": "Nylon & Perlon",
+                "text": "Wallace Carothers und sein Team erfanden 1935 bei DuPont das Nylon. Berühmt wurde es ab 1939/40 durch Damenstrümpfe, die man bald einfach „Nylons“ nannte. In Deutschland entwickelte Paul Schlack 1938 eine verwandte Polyamidfaser: Perlon."
+              },
+              {
+                "ueberschrift": "Teflon & Kevlar",
+                "text": "Roy Plunkett entdeckte 1938 bei DuPont zufällig PTFE, besser bekannt als Teflon: In einer scheinbar leeren Gasflasche fand er ein weißes Pulver. PTFE besteht aus Kohlenstoff und Fluor; an ihm haftet fast nichts. 1965 erfand Stephanie Kwolek, ebenfalls bei DuPont, die extrem reißfeste Faser Kevlar, die etwa in Schutzwesten steckt."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r2k1",
+              "typ": "karteikarte",
+              "frage": "Wie heißt der erste vollsynthetische Kunststoff, 1907 von Leo Baekeland entwickelt?",
+              "antwort": "Bakelit",
+              "falsch": [
+                "Celluloid",
+                "Polyethylen",
+                "Galalith"
+              ]
+            },
+            {
+              "id": "g10r2k2",
+              "typ": "karteikarte",
+              "frage": "Aus welchen zwei Stoffen entsteht Bakelit?",
+              "antwort": "Aus Phenol und Formaldehyd",
+              "falsch": [
+                "Aus Ethylen und Chlor",
+                "Aus Zellulose und Kampfer",
+                "Aus Styrol und Butadien"
+              ]
+            },
+            {
+              "id": "g10r2k3",
+              "typ": "karteikarte",
+              "frage": "Was passiert mit ausgehärtetem Bakelit bei starker Hitze?",
+              "antwort": "Es zersetzt sich, statt zu schmelzen",
+              "falsch": [
+                "Es schmilzt und lässt sich neu formen",
+                "Es wird wieder weich und biegsam",
+                "Es verdampft rückstandslos"
+              ],
+              "erklaerung": "Solche Kunststoffe heißen Duroplaste."
+            },
+            {
+              "id": "g10r2k4",
+              "typ": "karteikarte",
+              "frage": "Wer erfand 1935 bei DuPont das Nylon?",
+              "antwort": "Wallace Carothers",
+              "falsch": [
+                "Hermann Staudinger",
+                "Paul Schlack",
+                "Leo Baekeland"
+              ]
+            },
+            {
+              "id": "g10r2k5",
+              "typ": "karteikarte",
+              "frage": "Mit welchem Produkt wurde Nylon ab 1939/40 berühmt?",
+              "antwort": "Mit Damenstrümpfen",
+              "falsch": [
+                "Mit Regenmänteln",
+                "Mit Badeanzügen",
+                "Mit Krawatten"
+              ],
+              "erklaerung": "Man nannte sie bald einfach „Nylons“."
+            },
+            {
+              "id": "g10r2k6",
+              "typ": "karteikarte",
+              "frage": "Welche Polyamidfaser entwickelte Paul Schlack 1938 in Deutschland?",
+              "antwort": "Perlon",
+              "falsch": [
+                "Dralon",
+                "Trevira",
+                "Diolen"
+              ]
+            },
+            {
+              "id": "g10r2k7",
+              "typ": "karteikarte",
+              "frage": "Wer entdeckte 1938 zufällig PTFE (Teflon)?",
+              "antwort": "Roy Plunkett",
+              "falsch": [
+                "Stephanie Kwolek",
+                "Hermann Staudinger",
+                "Karl Ziegler"
+              ],
+              "erklaerung": "Er fand das weiße Pulver in einer scheinbar leeren Gasflasche."
+            },
+            {
+              "id": "g10r2k8",
+              "typ": "karteikarte",
+              "frage": "Welches Element steckt neben Kohlenstoff im PTFE?",
+              "antwort": "Fluor",
+              "falsch": [
+                "Chlor",
+                "Stickstoff",
+                "Silizium"
+              ],
+              "erklaerung": "Deshalb haftet an Teflon fast nichts."
+            },
+            {
+              "id": "g10r2k9",
+              "typ": "karteikarte",
+              "frage": "Welche reißfeste Faser erfand Stephanie Kwolek 1965?",
+              "antwort": "Kevlar",
+              "falsch": [
+                "Lycra",
+                "Gore-Tex",
+                "Dyneema"
+              ],
+              "erklaerung": "Sie steckt etwa in Schutzwesten."
+            }
+          ]
+        },
+        {
+          "id": "g10r3",
+          "titel": "Dünger, Dynamit & Co.",
+          "raumtyp": "dachboden",
+          "zusammenfassung": {
+            "darstellung": "sprechblase",
+            "abschnitte": [
+              {
+                "ueberschrift": "Haber-Bosch-Verfahren",
+                "text": "Fritz Haber gelang 1909 in Karlsruhe die Synthese von Ammoniak aus Stickstoff und Wasserstoff. Carl Bosch machte daraus bei der BASF ein Großverfahren; 1913 lief in Oppau die erste Anlage. Als Katalysator dient vor allem Eisen. Der größte Teil des Ammoniaks wird zu Kunstdünger verarbeitet, der heute einen großen Teil der Menschheit ernährt."
+              },
+              {
+                "ueberschrift": "Dynamit",
+                "text": "Nitroglycerin ist ein starker, aber gefährlich stoßempfindlicher Sprengstoff. Alfred Nobel ließ es 1867 von Kieselgur aufsaugen und schuf so das sicher handhabbare Dynamit. Aus seinem Vermögen stiftete er die Nobelpreise."
+              },
+              {
+                "ueberschrift": "Aspirin & CFK",
+                "text": "Weidenrinde wird seit der Antike gegen Schmerzen und Fieber eingesetzt; sie enthält Salicylverbindungen. Bei Bayer wurde 1897 reine Acetylsalicylsäure hergestellt – die Synthese wird meist Felix Hoffmann zugeschrieben –, und 1899 kam sie als Aspirin auf den Markt. Kohlenstofffaserverstärkter Kunststoff (CFK) ist sehr fest und zugleich sehr leicht; deshalb steckt er in Flugzeugen, Rennwagen und Fahrrädern."
+              }
+            ]
+          },
+          "karten": [
+            {
+              "id": "g10r3k1",
+              "typ": "karteikarte",
+              "frage": "Welchen Stoff stellt das Haber-Bosch-Verfahren her?",
+              "antwort": "Ammoniak",
+              "falsch": [
+                "Salpetersäure",
+                "Harnstoff",
+                "Methanol"
+              ],
+              "erklaerung": "Er entsteht aus Stickstoff und Wasserstoff."
+            },
+            {
+              "id": "g10r3k2",
+              "typ": "karteikarte",
+              "frage": "Wofür wird Ammoniak aus dem Haber-Bosch-Verfahren vor allem genutzt?",
+              "antwort": "Für Kunstdünger",
+              "falsch": [
+                "Für Autotreibstoff",
+                "Für Lebensmittelfarben",
+                "Für die Glasherstellung"
+              ]
+            },
+            {
+              "id": "g10r3k3",
+              "typ": "karteikarte",
+              "frage": "Welches Unternehmen nahm 1913 die erste Haber-Bosch-Anlage in Betrieb?",
+              "antwort": "Die BASF",
+              "falsch": [
+                "Die Hoechst AG",
+                "Die Firma Krupp",
+                "Die Firma Siemens"
+              ],
+              "erklaerung": "Die Anlage stand in Oppau, heute ein Stadtteil von Ludwigshafen."
+            },
+            {
+              "id": "g10r3k4",
+              "typ": "karteikarte",
+              "frage": "Welches Metall bildet die Grundlage des Katalysators im Haber-Bosch-Verfahren?",
+              "antwort": "Eisen",
+              "falsch": [
+                "Platin",
+                "Nickel",
+                "Kupfer"
+              ]
+            },
+            {
+              "id": "g10r3k5",
+              "typ": "karteikarte",
+              "frage": "Wer erfand 1867 das Dynamit?",
+              "antwort": "Alfred Nobel",
+              "falsch": [
+                "Ascanio Sobrero",
+                "Christian Friedrich Schönbein",
+                "Joseph Wilbrand"
+              ],
+              "erklaerung": "Aus seinem Vermögen stiftete er die Nobelpreise."
+            },
+            {
+              "id": "g10r3k6",
+              "typ": "karteikarte",
+              "frage": "Womit machte Nobel das gefährliche Nitroglycerin handhabbar?",
+              "antwort": "Er ließ es von Kieselgur aufsaugen",
+              "falsch": [
+                "Er verdünnte es mit Wasser",
+                "Er kühlte es dauerhaft mit Eis",
+                "Er goss es in Wachsblöcke"
+              ]
+            },
+            {
+              "id": "g10r3k7",
+              "typ": "karteikarte",
+              "frage": "Welche Baumrinde gilt als Vorläufer des Aspirins?",
+              "antwort": "Weidenrinde",
+              "falsch": [
+                "Eichenrinde",
+                "Chinarinde",
+                "Zimtrinde"
+              ],
+              "erklaerung": "Sie enthält Salicylverbindungen."
+            },
+            {
+              "id": "g10r3k8",
+              "typ": "karteikarte",
+              "frage": "Welches Unternehmen brachte 1899 Aspirin auf den Markt?",
+              "antwort": "Bayer",
+              "falsch": [
+                "Hoechst",
+                "Merck",
+                "Schering"
+              ]
+            },
+            {
+              "id": "g10r3k9",
+              "typ": "karteikarte",
+              "frage": "Warum wird kohlenstofffaserverstärkter Kunststoff (CFK) im Flugzeugbau eingesetzt?",
+              "antwort": "Er ist sehr fest und zugleich leicht",
+              "falsch": [
+                "Er ist sehr billig und leicht zu recyceln",
+                "Er ist durchsichtig und feuerfest",
+                "Er leitet Strom besser als Kupfer"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
