@@ -2,7 +2,7 @@
   "format": "meinelernstadt/v1",
   "stadt": {
     "name": "Lerntechniken",
-    "fach": "Lerntechniken (Demo)",
+    "fach": "Lernen lernen",
     "kategorie": "allgemein",
     "beschreibung": "Die Demo-Stadt: sechs Lerntechniken, mit denen du jede Klausur besser vorbereitest.",
     "klausurtermin": null
