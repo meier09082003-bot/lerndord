@@ -18,6 +18,7 @@ Rules:
    - Short answers (one sentence, at most four bullet points), of similar length and style to the other
      answers of the building, so the right answer cannot be spotted by its form.
    - "erklaerung" (optional) briefly adds the why; "quelle" names the chapter or page.
+   - "falsch" (for "karteikarte"): exactly 3 wrong but plausible answers on the same topic, in the same form and length as the correct one (e.g. other years, other terms of the same kind). They must be clearly wrong.
 4. Invent a short (at most 20 characters, no subtitle), ideally witty city name that fits the material and choose a "kategorie" from:
    jura, medizin, technik, sprachen, wirtschaft, natur, mathe, kunst, sozial, informatik.
    (jura = law, medizin = medicine, technik = engineering, sprachen = languages, wirtschaft = business, natur = natural sciences, mathe = math, kunst = arts, sozial = social sciences, informatik = computer science)
@@ -54,7 +55,7 @@ Schema:
           "id": "g1r1", "titel": "", "raumtyp": "",
           "zusammenfassung": { "darstellung": "", "abschnitte": [ { "ueberschrift": "", "text": "" } ] },
           "karten": [
-            { "id": "g1r1k1", "typ": "karteikarte", "frage": "", "antwort": "", "erklaerung": "", "quelle": "" },
+            { "id": "g1r1k1", "typ": "karteikarte", "frage": "", "antwort": "", "falsch": ["", "", ""], "erklaerung": "", "quelle": "" },
             { "id": "g1r1k2", "typ": "rechnung", "frage": "", "antwort": "", "ergebnis": 0, "einheit": "" }
           ]
         }

@@ -18,6 +18,7 @@ Regeln:
    - Antworten knapp (ein Satz, höchstens vier Stichpunkte), in ähnlicher Länge und im gleichen Stil wie die anderen
      Antworten des Gebäudes, damit man die richtige Antwort nicht an der Form erkennt.
    - "erklaerung" (optional) ergänzt kurz das Warum; "quelle" nennt Kapitel oder Seite.
+   - "falsch" (bei "karteikarte"): genau 3 falsche, aber plausible Antworten zum selben Thema, in gleicher Form und Länge wie die richtige (z. B. andere Jahreszahlen, andere Fachbegriffe derselben Art). Sie müssen eindeutig falsch sein.
 4. Erfinde einen kurzen (höchstens 20 Zeichen, ohne Untertitel), gern witzigen Stadtnamen passend zum Lernstoff und wähle eine "kategorie" aus:
    jura, medizin, technik, sprachen, wirtschaft, natur, mathe, kunst, sozial, informatik.
 5. Wähle passende Bewohner nur aus dieser Typenliste und erfinde Namen, Rolle, Begrüßung und 1–3 Sprüche zum Thema:
@@ -53,7 +54,7 @@ Schema:
           "id": "g1r1", "titel": "", "raumtyp": "",
           "zusammenfassung": { "darstellung": "", "abschnitte": [ { "ueberschrift": "", "text": "" } ] },
           "karten": [
-            { "id": "g1r1k1", "typ": "karteikarte", "frage": "", "antwort": "", "erklaerung": "", "quelle": "" },
+            { "id": "g1r1k1", "typ": "karteikarte", "frage": "", "antwort": "", "falsch": ["", "", ""], "erklaerung": "", "quelle": "" },
             { "id": "g1r1k2", "typ": "rechnung", "frage": "", "antwort": "", "ergebnis": 0, "einheit": "" }
           ]
         }
