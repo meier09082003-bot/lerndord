@@ -4032,12 +4032,12 @@
             {
               "id": "g10r3k7",
               "typ": "karteikarte",
-              "frage": "The collision of which plates formed the Alps?",
-              "antwort": "The African and Eurasian plates",
+              "frage": "Which smaller plate, in front of the African plate, pushed against Europe as the Alps formed?",
+              "antwort": "The Adriatic plate",
               "falsch": [
-                "The North American and Eurasian plates",
-                "The Arabian and Indian plates",
-                "The Pacific and Eurasian plates"
+                "The Aegean plate",
+                "The Anatolian plate",
+                "The Iberian plate"
               ],
               "erklaerung": "The small Adriatic plate acted like a battering ram."
             },
