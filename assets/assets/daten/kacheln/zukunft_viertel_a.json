@@ -4,9 +4,9 @@
   "hoehe": 600,
   "plaetze": [
     {
-      "x": 613,
-      "unten": 183,
-      "breite": 298,
+      "x": 612,
+      "unten": 184,
+      "breite": 238,
       "art": "thema"
     },
     {
@@ -16,24 +16,29 @@
       "art": "thema"
     },
     {
-      "x": 218,
-      "unten": 368,
-      "breite": 185,
+      "x": 224,
+      "unten": 356,
+      "breite": 189,
       "art": "thema"
     },
     {
       "x": 848,
-      "unten": 435,
-      "breite": 212,
+      "unten": 428,
+      "breite": 182,
       "art": "thema"
     },
     {
-      "x": 554,
-      "unten": 523,
-      "breite": 180,
+      "x": 553,
+      "unten": 519,
+      "breite": 165,
       "art": "thema"
     }
   ],
-  "deko": [],
-  "frei": [[820,180],[690,190],[770,190],[790,190],[690,430]]
+  "deko": [
+    {
+      "x": 601,
+      "unten": 534
+    }
+  ],
+  "frei": [[610,530]]
 }

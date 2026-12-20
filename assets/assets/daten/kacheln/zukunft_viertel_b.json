@@ -5,29 +5,34 @@
   "plaetze": [
     {
       "x": 487,
-      "unten": 227,
-      "breite": 232,
+      "unten": 222,
+      "breite": 214,
       "art": "thema"
     },
     {
-      "x": 218,
-      "unten": 368,
-      "breite": 185,
+      "x": 224,
+      "unten": 356,
+      "breite": 189,
       "art": "thema"
     },
     {
-      "x": 850,
-      "unten": 435,
-      "breite": 213,
+      "x": 848,
+      "unten": 428,
+      "breite": 183,
       "art": "thema"
     },
     {
       "x": 553,
-      "unten": 523,
-      "breite": 180,
+      "unten": 519,
+      "breite": 165,
       "art": "thema"
     }
   ],
-  "deko": [],
-  "frei": [[320,180],[490,290],[330,410],[690,430],[740,440]]
+  "deko": [
+    {
+      "x": 321,
+      "unten": 370
+    }
+  ],
+  "frei": [[340,360],[310,370],[330,370],[610,530]]
 }
