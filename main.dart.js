@@ -161679,7 +161679,7 @@ case 6:k=l.a
 j=l.b
 d=k+l.c
 l=j+l.d
-a0=A.bB7(new A.F(k,j,d,l).ec(1200),b1)
+a0=A.bB7(new A.F(k,j,d,l).ec(6000),b1)
 a0.sns(9e5)
 m.jG(a0)
 a0=q.E
@@ -161978,7 +161978,7 @@ gagf(){var s=this.vi
 return s===$?this.vi=this.dc.e:s},
 gagn(){var s=this.gagf(),r=this.p1.ax
 if(r.gu().a[0]===0||r.gu().a[1]===0)return 0.1
-return Math.max(r.gu().a[0]/s.c,r.gu().a[1]/s.d)*0.98},
+return Math.min(r.gu().a[0]/s.c,r.gu().a[1]/s.d)},
 Nb(a){return this.aWx(a)},
 aWx(a8){var s=0,r=A.p(t.H),q=this,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7
 var $async$Nb=A.q(function(a9,b0){if(a9===1)return A.m(b0,r)
