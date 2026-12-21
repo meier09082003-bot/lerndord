@@ -2,5 +2,12 @@
   "kachel": "scifi_natur",
   "breite": 1200,
   "hoehe": 600,
-  "plaetze": []
+  "plaetze": [],
+  "deko": [
+    {
+      "x": 681,
+      "unten": 385
+    }
+  ],
+  "frei": [[580,200],[310,270],[310,330],[670,390]]
 }

@@ -1,0 +1,13 @@
+{
+  "kachel": "scifi_rand_2",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [],
+  "deko": [
+    {
+      "x": 473,
+      "unten": 499
+    }
+  ],
+  "frei": []
+}

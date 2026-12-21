@@ -4,41 +4,35 @@
   "hoehe": 600,
   "plaetze": [
     {
-      "x": 581,
-      "unten": 195,
-      "breite": 233,
-      "art": "sonder"
-    },
-    {
-      "x": 1001,
-      "unten": 320,
-      "breite": 127,
-      "art": "thema"
-    },
-    {
-      "x": 212,
-      "unten": 350,
-      "breite": 170,
-      "art": "sonder"
-    },
-    {
-      "x": 713,
-      "unten": 370,
-      "breite": 252,
+      "x": 600,
+      "unten": 339,
+      "breite": 212,
       "art": "rathaus"
     },
     {
-      "x": 610,
-      "unten": 500,
-      "breite": 161,
+      "x": 600,
+      "unten": 165,
+      "breite": 195,
+      "art": "sonder"
+    },
+    {
+      "x": 942,
+      "unten": 336,
+      "breite": 195,
+      "art": "sonder"
+    },
+    {
+      "x": 600,
+      "unten": 507,
+      "breite": 195,
       "art": "sonder"
     }
   ],
   "deko": [
     {
-      "x": 763,
-      "unten": 475
+      "x": 303,
+      "unten": 246
     }
   ],
-  "frei": [[760,480]]
+  "frei": []
 }

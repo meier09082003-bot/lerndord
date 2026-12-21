@@ -1,0 +1,33 @@
+{
+  "kachel": "scifi_viertel_b_2",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 189,
+      "breite": 241,
+      "art": "thema"
+    },
+    {
+      "x": 936,
+      "unten": 333,
+      "breite": 179,
+      "art": "thema"
+    },
+    {
+      "x": 600,
+      "unten": 501,
+      "breite": 241,
+      "art": "thema"
+    },
+    {
+      "x": 264,
+      "unten": 333,
+      "breite": 179,
+      "art": "thema"
+    }
+  ],
+  "deko": [],
+  "frei": []
+}
