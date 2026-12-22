@@ -7,32 +7,36 @@
       "x": 600,
       "unten": 192,
       "breite": 230,
-      "art": "thema"
+      "art": "thema",
+      "form": "rund"
     },
     {
       "x": 900,
       "unten": 342,
       "breite": 230,
-      "art": "thema"
+      "art": "thema",
+      "form": "rund"
     },
     {
       "x": 600,
       "unten": 492,
       "breite": 230,
-      "art": "thema"
+      "art": "thema",
+      "form": "rund"
     },
     {
       "x": 300,
       "unten": 342,
       "breite": 230,
-      "art": "thema"
+      "art": "thema",
+      "form": "rund"
     }
   ],
   "deko": [
     {
-      "x": 997,
-      "unten": 357
+      "x": 747,
+      "unten": 162
     }
   ],
-  "frei": [[1000,360],[590,510]]
+  "frei": [[750,110],[740,120],[760,120],[760,140],[750,150],[740,160],[760,160],[1000,360],[590,510]]
 }

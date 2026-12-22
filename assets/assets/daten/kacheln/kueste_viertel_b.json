@@ -7,25 +7,29 @@
       "x": 600,
       "unten": 189,
       "breite": 241,
-      "art": "thema"
+      "art": "thema",
+      "form": "rund"
     },
     {
       "x": 936,
       "unten": 333,
       "breite": 179,
-      "art": "thema"
+      "art": "thema",
+      "form": "rund"
     },
     {
       "x": 600,
       "unten": 501,
       "breite": 241,
-      "art": "thema"
+      "art": "thema",
+      "form": "rund"
     },
     {
       "x": 264,
       "unten": 333,
       "breite": 179,
-      "art": "thema"
+      "art": "thema",
+      "form": "rund"
     }
   ],
   "deko": [

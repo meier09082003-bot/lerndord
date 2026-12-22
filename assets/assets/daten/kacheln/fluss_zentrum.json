@@ -7,25 +7,29 @@
       "x": 600,
       "unten": 350,
       "breite": 199,
-      "art": "rathaus"
+      "art": "rathaus",
+      "form": "raute"
     },
     {
       "x": 600,
       "unten": 175,
       "breite": 184,
-      "art": "sonder"
+      "art": "sonder",
+      "form": "raute"
     },
     {
       "x": 942,
       "unten": 346,
       "breite": 184,
-      "art": "sonder"
+      "art": "sonder",
+      "form": "raute"
     },
     {
       "x": 600,
       "unten": 517,
       "breite": 184,
-      "art": "sonder"
+      "art": "sonder",
+      "form": "raute"
     }
   ],
   "deko": [
