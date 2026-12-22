@@ -1,0 +1,38 @@
+{
+  "kachel": "kueste_viertel_b_2",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 189,
+      "breite": 241,
+      "art": "thema"
+    },
+    {
+      "x": 936,
+      "unten": 333,
+      "breite": 179,
+      "art": "thema"
+    },
+    {
+      "x": 600,
+      "unten": 501,
+      "breite": 241,
+      "art": "thema"
+    },
+    {
+      "x": 264,
+      "unten": 333,
+      "breite": 179,
+      "art": "thema"
+    }
+  ],
+  "deko": [
+    {
+      "x": 1008,
+      "unten": 349
+    }
+  ],
+  "frei": [[1010,350],[1030,350],[1000,360],[990,370],[750,490],[490,510],[520,520]]
+}

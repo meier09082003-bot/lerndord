@@ -1,0 +1,38 @@
+{
+  "kachel": "fluss_viertel_a_2",
+  "breite": 1200,
+  "hoehe": 600,
+  "plaetze": [
+    {
+      "x": 600,
+      "unten": 204,
+      "breite": 216,
+      "art": "thema"
+    },
+    {
+      "x": 900,
+      "unten": 354,
+      "breite": 216,
+      "art": "thema"
+    },
+    {
+      "x": 600,
+      "unten": 504,
+      "breite": 216,
+      "art": "thema"
+    },
+    {
+      "x": 300,
+      "unten": 354,
+      "breite": 216,
+      "art": "thema"
+    }
+  ],
+  "deko": [
+    {
+      "x": 998,
+      "unten": 363
+    }
+  ],
+  "frei": [[1030,350],[990,370]]
+}
